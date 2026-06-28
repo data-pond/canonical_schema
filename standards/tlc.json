@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "tlc",
+  "version": "1.0",
+  "label": "Thai Library Classification",
+  "description": "TLC notation identifying this subject classification.",
+  "governingBody": "National Library of Thailand",
+  "isoReference": null,
+  "revisionCycle": "continuous",
+  "status": "active",
+  "props": [
+    {
+      "name": "tlcNotation",
+      "type": "string",
+      "nullable": true,
+      "normalize": "tlc-notation",
+      "display": "as-is",
+      "pattern": "^[A-Z0-9\\.\\-\\s]+$",
+      "description": "TLC notation."
+    }
+  ],
+  "pk": "tlcNotation",
+  "uriScheme": "TLC:{{tlcNotation}}",
+  "linkedDataUri": "https://nlt.go.th/tlc/{{tlcNotation}}",
+  "externalApis": []
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@the_library/canonical-schemas",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./types/StandardAdapter": {
+      "types": "./types/StandardAdapter.ts",
+      "default": "./types/StandardAdapter.ts"
+    },
+    "./types/StandardDefinition": {
+      "types": "./types/StandardDefinition.ts",
+      "default": "./types/StandardDefinition.ts"
+    },
+    "./standards/*": "./standards/*.json",
+    "./definitions/*": "./definitions/*.json",
+    "./schemas/StandardDefinition/1.0": "./schemas/StandardDefinition.1.0.json",
+    "./package.json": "./package.json"
+  },
+  "files": ["types", "standards", "definitions", "schemas", "governance"],
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

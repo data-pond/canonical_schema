@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "lcc",
+  "version": "1.0",
+  "label": "Library of Congress Classification",
+  "description": "LCC notation identifying this subject classification.",
+  "governingBody": "Library of Congress",
+  "isoReference": null,
+  "revisionCycle": "continuous",
+  "status": "active",
+  "props": [
+    {
+      "name": "lccNotation",
+      "type": "string",
+      "nullable": true,
+      "normalize": "lcc-notation",
+      "display": "as-is",
+      "pattern": "^[A-Z0-9\\.\\s]+$",
+      "description": "LCC notation."
+    }
+  ],
+  "pk": "lccNotation",
+  "uriScheme": "LCC:{{lccNotation}}",
+  "linkedDataUri": "https://id.loc.gov/authorities/classification/{{lccNotation}}",
+  "externalApis": []
+}

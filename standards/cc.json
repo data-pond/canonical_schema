@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "cc",
+  "version": "1.0",
+  "label": "Colon Classification",
+  "description": "Colon Classification notation identifying this subject classification.",
+  "governingBody": "S.R. Ranganathan (historical)",
+  "isoReference": null,
+  "revisionCycle": "continuous",
+  "status": "active",
+  "props": [
+    {
+      "name": "ccNotation",
+      "type": "string",
+      "nullable": true,
+      "normalize": "cc-notation",
+      "display": "as-is",
+      "pattern": "^[A-Za-z0-9\\:\\,\\;\\-\\.\\'\\s]+$",
+      "description": "Colon Classification notation."
+    }
+  ],
+  "pk": "ccNotation",
+  "uriScheme": "CC:{{ccNotation}}",
+  "linkedDataUri": "https://isko.org/cc/{{ccNotation}}",
+  "externalApis": []
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "isni",
+  "version": "1.0",
+  "label": "International Standard Name Identifier",
+  "description": "A unique 16-digit number identifying public identities of creators and other contributors.",
+  "governingBody": "ISNI International Agency",
+  "isoReference": "ISO 27729:2012",
+  "revisionCycle": "irregular",
+  "status": "active",
+  "props": [
+    {
+      "name": "isniId",
+      "type": "string",
+      "nullable": true,
+      "normalize": "compact-16",
+      "display": "grouped-4x4",
+      "checkDigit": { "algorithm": "iso7064-mod11-2", "position": "last" },
+      "pattern": "^[0-9]{15}[0-9X]$",
+      "description": "ISNI identifying this person or corporate body."
+    }
+  ],
+  "pk": "isniId",
+  "uriScheme": "ISNI:{{isniId}}",
+  "linkedDataUri": "https://isni.org/isni/{{isniId}}",
+  "externalApis": [
+    {
+      "id": "isni-sru",
+      "name": "ISNI SRU API",
+      "kind": "search",
+      "maxResults": 10,
+      "rateLimit": null,
+      "fieldMapping": [
+        { "source": "isni",     "target": "isniId",     "overwrite": "always"   },
+        { "source": "forename", "target": "givenName",  "overwrite": "if-empty" },
+        { "source": "surname",  "target": "familyName", "overwrite": "if-empty" },
+        { "source": "deceased", "target": "deceased",   "overwrite": "if-empty" }
+      ]
+    }
+  ]
+}

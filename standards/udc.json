@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "udc",
+  "version": "1.0",
+  "label": "Universal Decimal Classification",
+  "description": "UDC notation identifying this subject classification.",
+  "governingBody": "UDC Consortium",
+  "isoReference": null,
+  "revisionCycle": "continuous",
+  "status": "active",
+  "props": [
+    {
+      "name": "udcNotation",
+      "type": "string",
+      "nullable": true,
+      "normalize": "udc-notation",
+      "display": "as-is",
+      "pattern": "^[0-9\\.\\-\\:\\+\\/\\(\\)\\[\\]\\=\\*\\\"\\s]+$",
+      "description": "UDC notation."
+    }
+  ],
+  "pk": "udcNotation",
+  "uriScheme": "UDC:{{udcNotation}}",
+  "linkedDataUri": "https://udcsummary.info/php/index.php?c={{udcNotation}}",
+  "externalApis": []
+}

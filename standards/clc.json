@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "clc",
+  "version": "1.0",
+  "label": "Chinese Library Classification",
+  "description": "CLC notation identifying this subject classification.",
+  "governingBody": "National Library of China",
+  "isoReference": null,
+  "revisionCycle": "continuous",
+  "status": "active",
+  "props": [
+    {
+      "name": "clcNotation",
+      "type": "string",
+      "nullable": true,
+      "normalize": "clc-notation",
+      "display": "as-is",
+      "pattern": "^[A-Z0-9\\.\\-\\+\\=\\s]+$",
+      "description": "CLC notation."
+    }
+  ],
+  "pk": "clcNotation",
+  "uriScheme": "CLC:{{clcNotation}}",
+  "linkedDataUri": "https://clc.nlc.cn/{{clcNotation}}",
+  "externalApis": []
+}

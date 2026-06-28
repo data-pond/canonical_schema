@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "bbk",
+  "version": "1.0",
+  "label": "Library-Bibliographical Classification",
+  "description": "BBK notation identifying this subject classification.",
+  "governingBody": "Russian State Library",
+  "isoReference": null,
+  "revisionCycle": "continuous",
+  "status": "active",
+  "props": [
+    {
+      "name": "bbkNotation",
+      "type": "string",
+      "nullable": true,
+      "normalize": "bbk-notation",
+      "display": "as-is",
+      "pattern": "^[0-9А-Яа-яA-Za-z\\.\\-\\s]+$",
+      "description": "BBK notation."
+    }
+  ],
+  "pk": "bbkNotation",
+  "uriScheme": "BBK:{{bbkNotation}}",
+  "linkedDataUri": "https://bbk.rsl.ru/external/{{bbkNotation}}",
+  "externalApis": []
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "orcid",
+  "version": "1.0",
+  "label": "Open Researcher and Contributor ID",
+  "description": "A persistent digital identifier that distinguishes one researcher from every other researcher.",
+  "governingBody": "ORCID Inc.",
+  "isoReference": null,
+  "revisionCycle": "irregular",
+  "status": "active",
+  "props": [
+    {
+      "name": "orcidId",
+      "type": "string",
+      "nullable": true,
+      "normalize": "hyphenated-4x4",
+      "display": "hyphenated-4x4",
+      "checkDigit": { "algorithm": "iso7064-mod11-2", "position": "last" },
+      "pattern": "^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]$",
+      "description": "ORCID iD identifying this researcher."
+    }
+  ],
+  "pk": "orcidId",
+  "uriScheme": "ORCID:{{orcidId}}",
+  "linkedDataUri": "https://orcid.org/{{orcidId}}",
+  "externalApis": [
+    {
+      "id": "orcid-lookup",
+      "name": "ORCID Public Record API",
+      "kind": "lookup",
+      "rateLimit": { "requests": 24, "windowSeconds": 1 },
+      "fieldMapping": [
+        { "source": "orcidId",    "target": "orcidId",    "overwrite": "always"   },
+        { "source": "givenNames", "target": "givenName",  "overwrite": "if-empty" },
+        { "source": "familyName", "target": "familyName", "overwrite": "if-empty" },
+        { "source": "biography",  "target": "biography",  "overwrite": "if-empty" }
+      ]
+    },
+    {
+      "id": "orcid-public-api",
+      "name": "ORCID Public Search API",
+      "kind": "search",
+      "maxResults": 10,
+      "rateLimit": null,
+      "fieldMapping": [
+        { "source": "orcidId",    "target": "orcidId",    "overwrite": "always"   },
+        { "source": "givenNames", "target": "givenName",  "overwrite": "if-empty" },
+        { "source": "familyName", "target": "familyName", "overwrite": "if-empty" }
+      ]
+    }
+  ]
+}

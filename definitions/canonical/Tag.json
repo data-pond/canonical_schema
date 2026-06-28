@@ -1,0 +1,22 @@
+{
+  "name": "Tag",
+  "typePrefix": "TG",
+  "canonical": true,
+  "uidStrategy": ["lcc", "ddc", "udc", "clc", "bbk", "tlc", "cc"],
+  "multipleInstances": false,
+  "props": [
+    { "name": "title",        "type": "string" },
+    { "name": "description",  "type": "string" },
+    { "name": "originalLang", "type": "string" },
+    { "name": "ageGradeBand", "type": "number", "bits": 8 },
+    { "name": "previewTxId",  "type": "string" },
+    { "name": "safe",         "type": "boolean" },
+    { "name": "deleted",      "type": "boolean" }
+  ],
+  "instanceFields": [],
+  "relations": [
+    { "name": "inTags", "targetType": "Tag",  "direction": "in"  },
+    { "name": "tags",   "targetType": "Tag",  "direction": "has" },
+    { "name": "books",  "targetType": "Book", "direction": "has" }
+  ]
+}

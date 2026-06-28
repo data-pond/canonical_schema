@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "isbn",
+  "version": "1.0",
+  "label": "International Standard Book Number",
+  "description": "A unique numeric commercial book identifier. ISBN-13 form is canonical.",
+  "governingBody": "International ISBN Agency",
+  "isoReference": "ISO 2108:2017",
+  "revisionCycle": "irregular",
+  "status": "active",
+  "props": [
+    {
+      "name": "isbn",
+      "type": "string",
+      "nullable": true,
+      "normalize": "compact-13",
+      "display": "hyphenated-13",
+      "checkDigit": { "algorithm": "isbn-13-luhn", "position": "last" },
+      "pattern": "^97[89][0-9]{10}$",
+      "description": "ISBN-13 identifying this manifestation."
+    }
+  ],
+  "pk": "isbn",
+  "uriScheme": "ISBN:{{isbn}}",
+  "linkedDataUri": "urn:isbn:{{isbn}}",
+  "externalApis": [
+    {
+      "id": "openlibrary",
+      "name": "Open Library Books API",
+      "kind": "lookup",
+      "rateLimit": { "requests": 100, "windowSeconds": 60 },
+      "fieldMapping": [
+        { "source": "title",       "target": "title",     "overwrite": "if-empty" },
+        { "source": "pageCount",   "target": "pageCount", "overwrite": "if-empty" },
+        { "source": "publishDate", "target": "pubYear",   "overwrite": "if-empty" },
+        { "source": "description", "target": "summary",   "overwrite": "if-empty" }
+      ]
+    },
+    {
+      "id": "googlebooks",
+      "name": "Google Books API",
+      "kind": "lookup",
+      "requiresApiKey": true,
+      "rateLimit": null,
+      "fieldMapping": [
+        { "source": "title",         "target": "title",     "overwrite": "if-empty" },
+        { "source": "pageCount",     "target": "pageCount", "overwrite": "if-empty" },
+        { "source": "publishedDate", "target": "pubYear",   "overwrite": "if-empty" },
+        { "source": "description",   "target": "summary",   "overwrite": "if-empty" },
+        { "source": "language",      "target": "language",  "overwrite": "always"   }
+      ]
+    }
+  ]
+}

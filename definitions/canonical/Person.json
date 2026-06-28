@@ -1,0 +1,34 @@
+{
+  "name": "Person",
+  "typePrefix": "PR",
+  "canonical": true,
+  "uidStrategy": ["isni", "orcid"],
+  "multipleInstances": false,
+  "props": [
+    { "name": "title",        "type": "string" },
+    { "name": "description",  "type": "string" },
+    { "name": "originalLang", "type": "string" },
+    { "name": "ageGradeBand", "type": "number", "bits": 8 },
+    { "name": "previewTxId",  "type": "string" },
+    { "name": "safe",         "type": "boolean" },
+    { "name": "deleted",      "type": "boolean" },
+    { "name": "birthDate",    "type": "string" },
+    { "name": "deathDate",    "type": "string" },
+    { "name": "nationality",  "type": "string" },
+    { "name": "wikiUrl",      "type": "string" }
+  ],
+  "instanceFields": [],
+  "relations": [
+    {
+      "name":       "authorOf",
+      "targetType": "Book",
+      "direction":  "in",
+      "inverted":   "authors"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "className": "Personne"
+    }
+  }
+}

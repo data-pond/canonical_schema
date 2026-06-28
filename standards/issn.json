@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "id": "issn",
+  "version": "1.0",
+  "label": "International Standard Serial Number",
+  "description": "A unique eight-digit number identifying a serial publication.",
+  "governingBody": "ISSN International Centre",
+  "isoReference": "ISO 3297:2007",
+  "revisionCycle": "irregular",
+  "status": "active",
+  "props": [
+    {
+      "name": "issn",
+      "type": "string",
+      "nullable": true,
+      "normalize": "hyphenated-8",
+      "display": "hyphenated-8",
+      "checkDigit": { "algorithm": "iso7064-mod11-2", "position": "last" },
+      "pattern": "^[0-9]{4}-[0-9]{3}[0-9X]$",
+      "description": "ISSN identifying this serial publication."
+    }
+  ],
+  "pk": "issn",
+  "uriScheme": "ISSN:{{issn}}",
+  "linkedDataUri": "https://portal.issn.org/resource/ISSN/{{issn}}",
+  "externalApis": [
+    {
+      "id": "issn-portal",
+      "name": "ISSN Portal",
+      "kind": "lookup",
+      "rateLimit": null,
+      "fieldMapping": [
+        { "source": "title",   "target": "title",   "overwrite": "if-empty" },
+        { "source": "medium",  "target": "medium",  "overwrite": "if-empty" },
+        { "source": "country", "target": "country", "overwrite": "if-empty" }
+      ]
+    }
+  ]
+}
