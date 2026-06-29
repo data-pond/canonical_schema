@@ -1,3 +1,19 @@
+/*
+ *   /*
+ *    * Copyright (c) 2026 DataPond D-Library Pty Ltd. ("The Sanctuary")
+ *    * Non-Profit Public Library — The World Library
+ *    *
+ *    * Licensed under the D-Open Code Sovereign Licence v1.0
+ *    * https://registry.world.bibliotech.com/licence
+ *    *
+ *    * Technical Guardian ("The Shield"): Pond Enterprise Pty Ltd. (ACN 694 747 987)
+ *    * All liability claims directed to Pond Enterprise Pty Ltd.
+ *    * Modification automatically voids the certified liability protection.
+ *    * Governing law: South Australia.
+ *
+ *
+ */
+
 export interface StandardProp {
   name: string;
   type: 'string' | 'uint32' | 'uint64';
