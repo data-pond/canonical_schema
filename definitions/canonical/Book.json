@@ -4,60 +4,232 @@
   "canonical": true,
   "uidStrategy": "native-only",
   "multipleInstances": true,
-  "instanceUidStrategy": ["isbn"],
+  "instanceUidStrategy": [
+    "isbn"
+  ],
   "props": [
-    { "name": "title",                  "type": "string" },
-    { "name": "description",            "type": "string" },
-    { "name": "originalLang",           "type": "string" },
-    { "name": "ageGradeBand",           "type": "number",  "bits": 8 },
-    { "name": "previewTxId",            "type": "string" },
-    { "name": "safe",                   "type": "boolean" },
-    { "name": "deleted",                "type": "boolean" },
-    { "name": "prerequisites",          "type": "string" },
-    { "name": "deweyDecimal",           "type": "string" },
-    { "name": "locCallNumber",          "type": "string" },
-    { "name": "copyrightStatus",        "type": "enum",    "enum": "CopyrightStatus" },
-    { "name": "textQuality",            "type": "enum",    "enum": "QualityScore" },
-    { "name": "illustrations",          "type": "enum",    "enum": "QualityScore" },
-    { "name": "educationQuality",       "type": "enum",    "enum": "QualityScore" },
-    { "name": "practicality",           "type": "enum",    "enum": "QualityScore" },
-    { "name": "accessibilityLevel",     "type": "enum",    "enum": "QualityScore" },
-    { "name": "teacherMaterials",       "type": "boolean" },
-    { "name": "pedagogicalScaffolding", "type": "enum",    "enum": "QualityScore" },
-    { "name": "clarityOfExplanation",   "type": "enum",    "enum": "QualityScore" },
-    { "name": "workedExamples",         "type": "enum",    "enum": "QualityScore" },
-    { "name": "exercisesAndAssessment", "type": "enum",    "enum": "QualityScore" },
-    { "name": "selfStudyReadiness",     "type": "enum",    "enum": "QualityScore" },
-    { "name": "referenceApparatus",     "type": "enum",    "enum": "QualityScore" },
-    { "name": "safetyGuidance",         "type": "enum",    "enum": "QualityScore" },
-    { "name": "contentCurrency",        "type": "enum",    "enum": "QualityScore" },
-    { "name": "ecoRegeneration",        "type": "enum",    "enum": "QualityScore" },
-    { "name": "communityLiving",        "type": "enum",    "enum": "QualityScore" },
-    { "name": "promotesPeace",          "type": "enum",    "enum": "QualityScore" },
-    { "name": "businessDevelopment",    "type": "enum",    "enum": "QualityScore" }
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "originalLang",
+      "type": "string"
+    },
+    {
+      "name": "ageGradeBand",
+      "type": "number",
+      "bits": 8
+    },
+    {
+      "name": "previewTxId",
+      "type": "string"
+    },
+    {
+      "name": "safe",
+      "type": "boolean"
+    },
+    {
+      "name": "deleted",
+      "type": "boolean"
+    },
+    {
+      "name": "prerequisites",
+      "type": "string"
+    },
+    {
+      "name": "deweyDecimal",
+      "type": "string"
+    },
+    {
+      "name": "locCallNumber",
+      "type": "string"
+    },
+    {
+      "name": "copyrightStatus",
+      "type": "enum",
+      "enum": "CopyrightStatus"
+    },
+    {
+      "name": "textQuality",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "illustrations",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "educationQuality",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "practicality",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "accessibilityLevel",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "teacherMaterials",
+      "type": "boolean"
+    },
+    {
+      "name": "pedagogicalScaffolding",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "clarityOfExplanation",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "workedExamples",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "exercisesAndAssessment",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "selfStudyReadiness",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "referenceApparatus",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "safetyGuidance",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "contentCurrency",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "ecoRegeneration",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "communityLiving",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "promotesPeace",
+      "type": "enum",
+      "enum": "QualityScore"
+    },
+    {
+      "name": "businessDevelopment",
+      "type": "enum",
+      "enum": "QualityScore"
+    }
   ],
   "instanceFields": [
-    { "name": "language",        "type": "string",  "identityComponent": true },
-    { "name": "downloadTxId",    "type": "string" },
-    { "name": "method",          "type": "enum",    "enum": "BookMethod" },
-    { "name": "isAiTranslation", "type": "boolean" },
-    { "name": "aiEngine",        "type": "string",  "nullable": true },
-    { "name": "addedAt",         "type": "number",  "bits": 32 },
-    { "name": "nbPages",         "type": "number",  "bits": 16 },
-    { "name": "sizeBytes",       "type": "number",  "bits": 32 },
-    { "name": "publisher",       "type": "string",  "nullable": true },
-    { "name": "publicationDate", "type": "string",  "nullable": true },
-    { "name": "publishedAt",     "type": "string",  "nullable": true },
-    { "name": "qualityScore",    "type": "enum",    "enum": "QualityScore" }
+    {
+      "name": "language",
+      "type": "string",
+      "identityComponent": true
+    },
+    {
+      "name": "downloadTxId",
+      "type": "string"
+    },
+    {
+      "name": "method",
+      "type": "enum",
+      "enum": "BookMethod"
+    },
+    {
+      "name": "isAiTranslation",
+      "type": "boolean"
+    },
+    {
+      "name": "aiEngine",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "addedAt",
+      "type": "number",
+      "bits": 32
+    },
+    {
+      "name": "nbPages",
+      "type": "number",
+      "bits": 16
+    },
+    {
+      "name": "sizeBytes",
+      "type": "number",
+      "bits": 32
+    },
+    {
+      "name": "publisher",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "publicationDate",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "publishedAt",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "qualityScore",
+      "type": "enum",
+      "enum": "QualityScore"
+    }
   ],
   "relations": [
-    { "name": "inTags",  "targetType": "Tag",    "direction": "in"  },
-    { "name": "authors", "targetType": "Person", "direction": "has" }
+    {
+      "name": "inTags",
+      "targetType": "Tag",
+      "direction": "in"
+    },
+    {
+      "name": "authors",
+      "targetType": "Person",
+      "direction": "has"
+    }
   ],
   "translations": {
     "fr": {
       "className": "Livre",
-      "props": { "title": "titre", "description": "description" }
+      "props": {
+        "title": "titre",
+        "description": "description"
+      }
+    },
+    "idn": {
+      "className": "Book",
+      "props": {
+        "title": "title",
+        "description": "description"
+      }
     }
   }
 }
