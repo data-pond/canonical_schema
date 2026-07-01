@@ -14,12 +14,8 @@
  *    * All liability claims about D-SAFE certification issues coming from the published D-Safe direction must be addressed with Pond Enterprise Pty Ltd.
  *    * Code Modification automatically voids the certified liability protection provided by Pond Enterprise.
  *    
- *    */
+ *
  */
- */
- */
- */
-
 export interface ValidationResult {
   valid: boolean;
   error?: string;
