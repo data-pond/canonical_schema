@@ -6,7 +6,7 @@
  *    * D-SAFE Certification issued by POND Enterprise.
  *    * Published under the D-Open Code Sovereign Licence v1.0 framework
  *    * DataPond D-Library All exclusive Right reserved on modifiying the code - CC Attribution to data pond, Non modifiable, Non Commercial.   
- *    * https://registry.world.bibliotech.com/licence
+ *    * https://registry.worldbibliotech.com/licence
  *    * Source code donated to DataPond D-Library by it's author: data pond.
  *    
  *    * 
