@@ -19,5 +19,25 @@
     { "name": "inTags", "targetType": "Tag",  "direction": "in"  },
     { "name": "tags",   "targetType": "Tag",  "direction": "has" },
     { "name": "books",  "targetType": "Book", "direction": "has" }
+  ],
+  "indexes": [
+    {
+      "name": "byClassificationSystem",
+      "keys": ["classificationSystem"],
+      "linkToUidStrategy": true,
+      "classifier": {
+        "type": "prefix",
+        "separator": "-",
+        "fallback": "standard",
+        "customMappings": {
+          "origin": "origin"
+        }
+      }
+    },
+    {
+      "name": "byNotation",
+      "keys": ["classificationSystem", "lccNotation"]
+    }
   ]
 }
+
