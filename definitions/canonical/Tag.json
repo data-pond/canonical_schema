@@ -12,7 +12,8 @@
     { "name": "ageGradeBand",       "type": "number", "bits": 8 },
     { "name": "previewTxId",        "type": "string" },
     { "name": "safe",               "type": "boolean" },
-    { "name": "deleted",            "type": "boolean" }
+    { "name": "deleted",            "type": "boolean" },
+    { "name": "isRootContainer",    "type": "boolean", "source": "extended" }
   ],
   "instanceFields": [],
   "relations": [
