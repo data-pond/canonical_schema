@@ -1,0 +1,38 @@
+{
+  "name": "ClassificationSystem",
+  "typePrefix": "CS",
+  "canonical": true,
+  "multipleInstances": false,
+  "props": [
+    { "name": "name",              "type": "string" },
+    { "name": "description",        "type": "string" },
+    { "name": "institution",       "type": "boolean" },
+    { "name": "country", "type": "string" },
+    { "name": "language", "type": "string" },
+    { "name": "safe",         "type": "boolean" },
+    { "name": "deleted",      "type": "boolean" },
+    { "name": "rootTagId", "type": "number"}
+  ],
+  "instanceFields": [],
+  "relations": [
+    { "name": "rootTag", "targetType": "Tag",  "direction": "in"  },
+    { "name": "tags",   "targetType": "Tag",  "direction": "has" },
+    { "name": "books",  "targetType": "Book", "direction": "has" }
+  ],
+  "indexes": [
+    {
+      "name": "byClassificationSystem",
+      "keys": ["name"],
+      "linkToUidStrategy": true,
+      "classifier": {
+        "type": "prefix",
+        "separator": "-",
+        "fallback": "standard",
+        "customMappings": {
+          "origin": "origin"
+        }
+      }
+    }
+  ]
+}
+
