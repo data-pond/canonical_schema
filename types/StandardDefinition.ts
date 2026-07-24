@@ -1,8 +1,10 @@
 /*
  * ==============================================================================
- * Copyright (c) [Year] [Your Name/Company Name]. All rights reserved.
+ * Copyright (c) 2026 DATAPOND Ꭰ-Library PTY (ACN 695045071). All rights reserved.
  *
- * This source code is provided under a custom Source-Available License.
+ * This source code is provided under Ꭰ-Open Code Sovereign License
+ * attributed to Professor Data @ https://datapond.earth.
+ *
  * The purpose of open availability is strictly for security auditing and privacy
  * transparency.
  *
