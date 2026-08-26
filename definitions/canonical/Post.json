@@ -1,0 +1,19 @@
+{
+  "name": "Post",
+  "typePrefix": "PO",
+  "canonical": true,
+  "isPrivate": false,
+  "uidStrategy": "native-only",
+  "multipleInstances": false,
+  "props": [
+    { "name": "isPinned", "type": "boolean" },
+    { "name": "isLocked", "type": "boolean" }
+  ],
+  "instanceFields": [],
+  "relations": [
+    { "name": "inTags", "targetType": "Tag", "direction": "in" },
+    { "name": "tags", "targetType": "Tag", "direction": "has", "inverted": "inTags" },
+    { "name": "parentPost", "targetType": "Post", "direction": "in", "cardinality": "1to1" },
+    { "name": "replies", "targetType": "Post", "direction": "has", "inverted": "parentPost" }
+  ]
+}
