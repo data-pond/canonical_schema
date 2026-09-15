@@ -67,7 +67,7 @@ Schema definitions in the D-SAFE ecosystem are split into two tiers.
     Person.json
     Tag.json
 
-packages/db_schema_v2            ← compiler + codec (consumes canonical-schemas)
+packages/db_schemas            ← compiler + codec (consumes canonical-schemas)
   definitions/                   ← app-level definitions only
     member.json                  ← canonical: false (DataPond-specific)
 ```
@@ -110,7 +110,7 @@ Classification standards (ddc and friends) have `externalApis: []` — the class
 
 ### Normalization and display algorithms
 
-Each `props[]` entry declares `normalize` and `display` algorithm IDs. The `db_schema_v2` compiler and `@the_library/standard-adapters` both implement these:
+Each `props[]` entry declares `normalize` and `display` algorithm IDs. The `@the_library/db_schemas` compiler and `@the_library/standard-adapters` both implement these:
 
 | Algorithm | Used by | Normalized form |
 |---|---|---|
@@ -156,7 +156,7 @@ The normalized form is always the standard's own authoritative storage format, n
 
 `instanceUidStrategy` applies the same logic to instance sub-objects of a `multipleInstances: true` model. `Book.instanceUidStrategy: ["isbn"]` injects the `isbn` prop onto `InstanceData`, generates `Book.LoadInstance("isbn:...")`, and registers an `isbnToInstance` crosswalk map in the Worker.
 
-The `db_schema_v2` compiler enforces at build time that every standard ID in a `uidStrategy` array exists in this package's `standards/` directory, has a non-null `uriScheme`, and declares a `pk` prop.
+The `@the_library/db_schemas` compiler enforces at build time that every standard ID in a `uidStrategy` array exists in this package's `standards/` directory, has a non-null `uriScheme`, and declares a `pk` prop.
 
 ---
 
@@ -178,7 +178,7 @@ Translations live inside the canonical definition files — not in app code. The
 }
 ```
 
-The `models_v2` schema generator's `--locale <lang>` flag emits thin TypeScript facade classes from these entries:
+The `@the_library/public/models` schema generator's `--locale <lang>` flag emits thin TypeScript facade classes from these entries:
 
 ```typescript
 // AUTO-GENERATED: Livre.ts (fr locale facade for Book)
@@ -199,7 +199,7 @@ Standard-contributed props also carry translation entries. See the `translations
 
 ## EVM-compatible TypeScript classes
 
-The definitions governed by this package are the foundation of a full ORM whose generated output is **natively compatible with EVM smart contract storage**. The `models_v2` schema generator reads `ModelDefinition` files from `definitions/canonical/` and emits TypeScript classes whose state is binary-encoded into on-chain patches — not stored in a traditional database.
+The definitions governed by this package are the foundation of a full ORM whose generated output is **natively compatible with EVM smart contract storage**. The `@the_library/public/models` schema generator reads `ModelDefinition` files from `definitions/canonical/` and emits TypeScript classes whose state is binary-encoded into on-chain patches — not stored in a traditional database.
 
 ### How the stack connects
 
@@ -207,10 +207,10 @@ The definitions governed by this package are the foundation of a full ORM whose 
 @the_library/canonical-schemas          ← defines props, types, propIds
         │
         ▼  (consumed at build time)
-packages/db_schema_v2                   ← compiler: assigns binary propIds, builds binary.json
+packages/db_schemas                   ← compiler: assigns binary propIds, builds binary.json
         │
         ▼  (code generation)
-packages/models_v2 → generated-src/    ← TypeScript classes with toPatch() / fromPatch()
+packages/public/src/models → generated-src/    ← TypeScript classes with toPatch() / fromPatch()
         │
         ▼  (EVM calldata)
 contracts/ — Factory, BouncerStorage,   ← smart contracts receive binary-encoded patches
@@ -220,12 +220,12 @@ contracts/ — Factory, BouncerStorage,   ← smart contracts receive binary-enc
 
 ### Binary encoding
 
-Every prop in `definitions/canonical/` maps to a globally stable numeric `propId` in `packages/db_schema_v2/dist/binary.json`. Canonical props occupy IDs **0–511**; app-level props start at **512**. This range split is what makes cross-institutional interoperability a structural property: any two apps built on the same canonical version agree on canonical propIds without any coordination — their on-chain patches are binary-compatible by construction.
+Every prop in `definitions/canonical/` maps to a globally stable numeric `propId` in `packages/db_schemas/dist/binary.json`. Canonical props occupy IDs **0–511**; app-level props start at **512**. This range split is what makes cross-institutional interoperability a structural property: any two apps built on the same canonical version agree on canonical propIds without any coordination — their on-chain patches are binary-compatible by construction.
 
 The generated class encodes its state into a compact binary patch:
 
 ```typescript
-// AUTO-GENERATED (models_v2 output)
+// AUTO-GENERATED (@the_library/public/models output)
 import { Book } from '@my-app/models';
 
 const book = new Book();
@@ -235,11 +235,11 @@ book.copyrightStatus = CopyrightStatus.InCopyright;
 // Serialize to binary-encoded EVM calldata:
 const patch = book.toPatch();   // Uint8Array — propId + value pairs, packed per binary.json
 
-// Submit via the Factory contract (web3-evm adapter):
+// Submit via the Factory contract (@the_library/public's EVM client):
 await factory.write.submitPatch([patch]);
 ```
 
-The patch codec (`db_schema_v2/src/codec.ts`), `binary.json`, `versions.json`, and the EVM contracts are entirely unaffected by locale, translations, or which external APIs are configured. The ORM's i18N layer and the standard-adapter field-mapping layer both live **above** the wire format — the chain sees only propIds and values.
+The patch codec (`@the_library/db_schemas`'s `src/codec.ts`), `binary.json`, `versions.json`, and the EVM contracts are entirely unaffected by locale, translations, or which external APIs are configured. The ORM's i18N layer and the standard-adapter field-mapping layer both live **above** the wire format — the chain sees only propIds and values.
 
 ### What the smart contracts store
 
@@ -273,7 +273,7 @@ Every model write goes through this pipeline: TypeScript ORM class → binary pa
   │  exports: apiKeyDictionary
   │
   ▼  (consumes both)
-packages/db_schema_v2 / apps/vue.datapond.earth / apps/book-manager
+packages/db_schemas / apps/vue.datapond.earth / apps/book-manager
 ```
 
 **Strict dependency rule:** `@the_library/canonical-schemas` must never import anything from `@the_library/standard-adapters`. This is enforced by the pnpm workspace dependency graph — `canonical-schemas/package.json` declares no dependency on `standard-adapters`. The `apiKeyDictionary` singleton that manages runtime API credentials lives entirely in `standard-adapters` and is unknown to this package.
@@ -294,7 +294,7 @@ export interface StandardAdapter<TProps, TApis> {
 }
 ```
 
-Each adapter in `standard-adapters` implements this interface. The `db_schema_v2` compiler imports `standard-adapters` at build time and validates that every `externalApis[].id` in a standard's JSON definition has a matching key in the corresponding adapter's `apis` object. A missing key is a fatal compile error.
+Each adapter in `standard-adapters` implements this interface. The `@the_library/db_schemas` compiler imports `standard-adapters` at build time and validates that every `externalApis[].id` in a standard's JSON definition has a matching key in the corresponding adapter's `apis` object. A missing key is a fatal compile error.
 
 ### `externalApis` and field mapping
 
@@ -319,7 +319,7 @@ The `externalApis[]` array in each standard definition describes the external AP
 - `overwrite: "if-empty"` — write only if the target prop is currently null.
 - `overwrite: "never"` — fetch for UI comparison; do not auto-apply.
 
-The `models_v2` codegen uses these entries to generate `fetchFrom{ApiId}()` and `searchFrom{ApiId}()` methods on the model class, with return types inferred from the adapter's TypeScript `TApis` map.
+The `@the_library/public/models` codegen uses these entries to generate `fetchFrom{ApiId}()` and `searchFrom{ApiId}()` methods on the model class, with return types inferred from the adapter's TypeScript `TApis` map.
 
 ### `ApiKeyDictionary`
 
@@ -537,6 +537,6 @@ Full licence text: [registry.worldbibliotech.com/licence.html](https://registry.
 | Package | Role |
 |---|---|
 | [`@the_library/standard-adapters`](../standard-adapters) | Runtime StandardAdapter implementations for all standards in this package |
-| [`packages/db_schema_v2`](../db_schema_v2) | ORM compiler and binary codec; consumes canonical definitions at build time |
-| [`packages/models_v2`](../models_v2) | TypeScript class generator; emits model classes and locale facade classes |
-| [`packages/web3-contracts`](../web3-contracts) | ABI files and deployed addresses for the on-chain registry |
+| [`@the_library/db_schemas`](../db_schemas) | ORM compiler and binary codec; consumes canonical definitions at build time |
+| [`@the_library/public`](../public) — `src/models/` | TypeScript class generator; emits model classes and locale facade classes |
+| [`@the_library/public`](../public) — `src/web3/` | EVM SDK: ABI files and deployed addresses for the on-chain registry |
