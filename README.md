@@ -214,8 +214,8 @@ packages/public/src/models → generated-src/    ← TypeScript classes with toP
         │
         ▼  (EVM calldata)
 contracts/ — Factory, BouncerStorage,   ← smart contracts receive binary-encoded patches
-             ScientistStorage, BackupStorage,    on CORE mainnet (chain 1116) and
-             AddressRegistry                     tCORE2 testnet (chain 1114)
+             ScientistStorage, BackupStorage,    on SONIC mainnet (chain 146) and
+             AddressRegistry                     SONIC_BLAZE testnet (chain 14601)
 ```
 
 ### Binary encoding
@@ -489,7 +489,7 @@ The complete content licence applied to all D-SAFE certified works is formally n
 - Attribution must be preserved in all reproductions and derivatives
 - Commercial use of the content itself is prohibited; the infrastructure hosting it may be commercial
 
-The D-CODE Licence is implemented on-chain via the `BouncerStorage` smart contract on CORE Chain (Chain ID 1116). The human-readable licence text is stored alongside every certified work on Arweave — it travels permanently with the content.
+The D-CODE Licence is implemented on-chain via the `BouncerStorage` smart contract on Sonic Chain (Chain ID 146). The human-readable licence text is stored alongside every certified work on Arweave — it travels permanently with the content.
 
 ### The D-SAFE K.nowledge label — inherited by the smart contracts
 
@@ -511,7 +511,7 @@ Because all content flowing through these contracts already carries the K certif
   │                                                                │
   │   Verified by:    dsafe.us  ·  manual human review            │
   │   Audit record:   Arweave   ·  permanent, immutable           │
-  │   Enforced by:    BouncerStorage  ·  CORE Chain 1116          │
+  │   Enforced by:    BouncerStorage  ·  Sonic Chain 146          │
   │                                                                │
   └────────────────────────────────────────────────────────────────┘
 ```
