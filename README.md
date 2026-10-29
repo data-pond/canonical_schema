@@ -1,366 +1,245 @@
 # `@the_library/canonical-schemas`
 
-The governance artifact and TypeScript type library at the heart of the D-SAFE ecosystem. This package is the single source of truth for all canonical model definitions, international standard definitions, and their multilingual translations. Every D-SAFE application — from DataPond's own frontend to any third-party institution building on the sovereign library stack — installs this package as a dependency.
+The shared data definitions of [the World Library](https://worldbibliotech.com): the canonical record types (Book, Person, Tag, …), their enums, and the international identifier and classification standards (ISBN, ISNI, ORCID, Dewey, …) those records use.
 
-> **No runtime code lives here.** `@the_library/canonical-schemas` ships JSON governance files and TypeScript interfaces only. Executable adapter logic lives in the companion package [`@the_library/standard-adapters`](#dependency-on-the_librarystandard-adapters).
+All library corpus modifications are stored as compact binary patches, keyed by numeric property IDs. Two apps can only read each other's records if they agree on every property's name, type and size. This package is that agreement: one set of definitions that every app builds from.
 
----
+> **No runtime code.** The package ships JSON files and TypeScript interfaces only. The code that validates and formats identifiers lives in [`@the_library/standard-adapters`](https://www.npmjs.com/package/@the_library/standard-adapters); the model classes generated from these definitions ship in [`@the_library/public`](https://www.npmjs.com/package/@the_library/public).
 
-## Licence
+**Licence:** D-Open Code Sovereign Licence 1.1 (unified edition), `LicenseRef-DOCSL-1.1`: non-commercial use of unmodified copies. See [`LICENSE`](https://unpkg.com/@the_library/canonical-schemas/LICENSE), the [full text](https://registry.worldbibliotech.com/licence) and [Licences in detail](#licences-in-detail) below.
 
-This package is released under the **D-Open Code Sovereign Licence v1.0**.
+## Why canonical definitions
 
-Full text: [registry.worldbibliotech.com/licence.html](https://registry.worldbibliotech.com/licence.html)
+Libraries already share their records across institutions and borders, because they agree on standards: ISBN for books, ISNI for names, Dewey or UDC for subjects, and UNIMARC or MARC 21 for the record itself. This package applies the same idea to a web3 library. It is part of the framework at [datapond.earth](https://datapond.earth), and the live library at [worldbibliotech.com](https://worldbibliotech.com) is built from it. The framework's design is explained in [Why it is designed this way](https://www.npmjs.com/package/@the_library/public#why-it-is-designed-this-way).
 
-See the [`LICENSE`](./LICENSE) file in this directory. [Read more about the licence below.](#the-d-open-code-sovereign-licence--source-code)
+- **One agreement for every app.** Records are stored as binary patches that refer to properties by number. Two apps can only read each other's records if they compile the same definitions, so the definitions live here, once.
+- **Library standards first.** A record's public identifier is its standard identifier when it has one: a person's ISNI or ORCID, a subject's classification notation. Otherwise it is the library's native ID (see [`uid-documentation.md`](https://unpkg.com/@the_library/canonical-schemas/uid-documentation.md)).
+- **Permanent once released.** Every stored record refers to these definitions by number, for as long as the record exists. Released definitions are frozen and only ever extended (see [Changing a definition](#changing-a-definition)).
+- **Decided in public.** Changes go through pull requests and need consensus from the core maintainers ([`GOVERNANCE.md`](https://unpkg.com/@the_library/canonical-schemas/governance/GOVERNANCE.md)).
 
----
+## Contents
 
-## Package layout
+- [Why canonical definitions](#why-canonical-definitions)
+- [Install](#install)
+- [What's in the package](#whats-in-the-package)
+- [Using the files](#using-the-files)
+- [How the definitions become working code](#how-the-definitions-become-working-code)
+- [UNIMARC and MARC 21](#unimarc-and-marc-21)
+- [Standards](#standards)
+- [Model definitions](#model-definitions)
+- [Changing a definition](#changing-a-definition)
+- [Related packages](#related-packages)
+- [Licences in detail](#licences-in-detail)
 
-```
-packages/canonical-schemas/
-  standards/               International standard definitions (StandardDefinition JSON)
-    isbn.json              ISO 2108:2017 — International Standard Book Number
-    issn.json              ISO 3297:2007 — International Standard Serial Number
-    isni.json              ISO 27729:2012 — International Standard Name Identifier
-    orcid.json             Open Researcher and Contributor ID
-    ddc.json               Dewey Decimal Classification (OCLC / Library of Congress)
-    lcc.json               Library of Congress Classification
-    udc.json               Universal Decimal Classification (UDC Consortium)
-    clc.json               Chinese Library Classification (National Library of China)
-    bbk.json               Library-Bibliographical Classification (Russian State Library)
-    tlc.json               Thai Library Classification (National Library of Thailand)
-    cc.json                Colon Classification (S.R. Ranganathan)
+## Install
 
-  types/                   TypeScript interface definitions — zero runtime code
-    StandardAdapter.ts     StandardAdapter<TProps, TApis>, StandardApiAdapter, ValidationResult
-    StandardDefinition.ts  StandardDefinition, StandardProp, ExternalApiEntry, FieldMapping
-
-  definitions/
-    canonical/             ModelDefinition files for canonical entity types
-      Book.json            multipleInstances: true; instanceUidStrategy drives isbn codegen
-      Person.json          uidStrategy: ["isni", "orcid"]
-      Tag.json             uidStrategy: ["ddc"]
-      enums/
-        CopyrightStatus.json
-        QualityScore.json
-
-  schemas/
-    StandardDefinition.1.0.json   JSON Schema (meta-schema) for all standards/ files
-
-  governance/
-    GOVERNANCE.md          Rules for proposing changes to canonical definitions
-    changelog.md           Every decision: who approved what and when
+```sh
+npm install @the_library/canonical-schemas
 ```
 
----
+Most apps never install it directly. `@the_library/public` already ships the model classes generated from it, and `@the_library/standard-adapters` lists it as a peer dependency, so npm 7+ installs it alongside the adapters automatically.
 
-## Architecture: the two-tier definition hierarchy
+## What's in the package
 
-Schema definitions in the D-SAFE ecosystem are split into two tiers.
+| Path | What it holds |
+|---|---|
+| `standards/*.json` | 11 standard definitions, one per identifier or classification standard (see [Standards](#standards)) |
+| `definitions/canonical/*.json` | 5 model definitions: `Book`, `Person`, `Tag`, `ClassificationSystem`, `Post` |
+| `definitions/canonical/enums/*.json` | 4 enums: `BookMethod`, `CopyrightStatus`, `QualityScore`, `RecordingStatus` |
+| `definitions/canonical/relationship-actions.json` | Numeric IDs of the relationship actions (`reply`, `postInTag`) |
+| `definitions/canonical/tags.json` | Built-in discussion tags (`100` general, `101` announcements, `102` introductions) |
+| `schemas/StandardDefinition.1.0.json` | JSON Schema that every `standards/*.json` file follows |
+| `types/StandardDefinition.ts` | TypeScript shape of a standard definition: `StandardDefinition`, `StandardProp`, `ExternalApiEntry`, `FieldMapping` |
+| `types/StandardAdapter.ts` | The interface each adapter implements: `StandardAdapter`, `StandardApiAdapter`, `ValidationResult` |
+| `governance/` | [`GOVERNANCE.md`](https://unpkg.com/@the_library/canonical-schemas/governance/GOVERNANCE.md) (how changes are approved) and [`changelog.md`](https://unpkg.com/@the_library/canonical-schemas/governance/changelog.md) |
+| `uid-documentation.md` | [How records are identified](https://unpkg.com/@the_library/canonical-schemas/uid-documentation.md): wire IDs, PIDs and SFCUIDs |
+
+## Using the files
+
+Everything is reachable through the package's `exports` map:
+
+| Import path | File |
+|---|---|
+| `@the_library/canonical-schemas/standards/<id>` | `standards/<id>.json` |
+| `@the_library/canonical-schemas/definitions/<path>` | `definitions/<path>.json`, e.g. `definitions/canonical/Book` |
+| `@the_library/canonical-schemas/schemas/StandardDefinition/1.0` | `schemas/StandardDefinition.1.0.json` |
+| `@the_library/canonical-schemas/types/StandardDefinition` | `types/StandardDefinition.ts` |
+| `@the_library/canonical-schemas/types/StandardAdapter` | `types/StandardAdapter.ts` |
+
+JSON, in Node (the `with { type: 'json' }` attribute is required there; bundlers such as Vite don't need it):
+
+```js
+import isbn from '@the_library/canonical-schemas/standards/isbn' with { type: 'json' };
+import book from '@the_library/canonical-schemas/definitions/canonical/Book' with { type: 'json' };
+import copyright from '@the_library/canonical-schemas/definitions/canonical/enums/CopyrightStatus' with { type: 'json' };
+
+isbn.uriScheme;                          // 'ISBN:{{isbn}}'
+book.instanceUidStrategy;                // ['isbn']
+copyright.values.map((v) => v.name);     // ['Unknown', 'PublicDomain', 'CreativeCommons', 'AllRightsReserved']
+```
+
+TypeScript types:
+
+```ts
+import type { StandardDefinition } from '@the_library/canonical-schemas/types/StandardDefinition';
+import type { StandardAdapter, ValidationResult } from '@the_library/canonical-schemas/types/StandardAdapter';
+```
+
+The types ship as `.ts` source, not compiled `.d.ts`, so your own compiler checks them with your settings (`skipLibCheck` doesn't cover `.ts` files). They are plain interfaces and compile under `strict` with `moduleResolution: "bundler"`.
+
+The JSON Schema's `$id` (and every standard file's `$schema`) is `https://schemas.dsafe.us/StandardDefinition/1.0`. That is an identifier, not a live address: the host isn't online. Validate against the bundled copy at `@the_library/canonical-schemas/schemas/StandardDefinition/1.0`.
+
+## How the definitions become working code
 
 ```
-@the_library/canonical-schemas   ← governance package (DataPond publishes and controls)
-  definitions/canonical/
-    Book.json                    ← canonical: true
-    Person.json
-    Tag.json
+@the_library/canonical-schemas        this package: model, enum and standard definitions (JSON)
+        │
+        ▼  read at build time
+@the_library/db_schemas               compiler (inside the monorepo, not published)
+        │   • adds each standard's props to the models that use it
+        │   • gives every prop name a permanent numeric propId (binary.json)
+        │   • records each layout version (versions.json)
+        ▼
+@the_library/public                   generated model classes: Book, Person, Tag, ClassificationSystem, Post
+                                      per-language getters/setters, validate<Standard>(), sfcuid()
 
-packages/db_schemas            ← compiler + codec (consumes canonical-schemas)
-  definitions/                   ← app-level definitions only
-    member.json                  ← canonical: false (DataPond-specific)
+@the_library/standard-adapters        implements StandardAdapter for each standard:
+                                      validate, normalize, display, Linked Data URIs, external API lookups
 ```
 
-The canonical package is an **npm dependency** that every D-SAFE app installs. Third-party developers never edit it directly; they open a PR against the canonical repo to propose new models or translations. This design solves the **cross-app conflict problem**: without a shared authority, two apps that both define a `Book.title` prop could assign conflicting binary layouts, causing silent data corruption when records from different libraries are merged. With this package, canonical propIds are seeded first (IDs 0–511) and every app's compiler enforces the no-override invariant: a local definition may extend a canonical model but may never alter its prop names, types, bit widths, or enum references.
+How to use the generated classes is documented in the [Models API section of `@the_library/public`](https://www.npmjs.com/package/@the_library/public#2-models-api-the_librarypublicmodels).
 
----
+Property IDs live in one dictionary shared by all models. An ID is assigned the first time a prop name appears and never changes, so a prop called `title` has the same ID, and must have the same type and size, in every model; the compiler rejects a conflicting layout. Instance fields (the per-instance data of a `multipleInstances` model such as `Book`) are addressed by position, so they are append-only: the compiler rejects a removed, renamed or reordered field.
+
+## UNIMARC and MARC 21
+
+The canonical model is compatible with UNIMARC by design: its records are built from the same elements as a UNIMARC (or MARC 21) bibliographic record, and identified with the same standards. The table shows where each element of the model sits in both formats, at field level.
+
+| Element | UNIMARC | MARC 21 | Canonical model |
+|---|---|---|---|
+| ISBN | 010 | 020 | Book edition: `isbn` (standard `isbn`) |
+| Language of the item | 101 | 041 | Book edition: `language` |
+| Title | 200 | 245 | Book: `title` |
+| Publication: publisher and date | 210 | 260 / 264 | Book edition: `publisher`, `publicationDate` |
+| Summary | 330 | 520 | Book: `description` |
+| Universal Decimal Classification | 675 | 080 | Tag: `udcNotation` |
+| Dewey Decimal Classification | 676 | 082 | Tag: `ddcNotation`; Book: `deweyDecimal` |
+| Library of Congress Classification | 680 | 050 | Tag: `lccNotation`; Book: `locCallNumber` |
+| Other classifications (CLC, BBK, Thai, Colon) | 686 | 084 | Tag: `clcNotation`, `bbkNotation`, `tlcNotation`, `ccNotation` |
+| Personal name, intellectual responsibility | 700 / 701 | 100 / 700 | Book: `authors` → Person |
+| Electronic location | 856 | 856 | Book edition: `downloadTxId` (the file on Arweave) |
+
+- **Persons** carry ISNI (`isniId`) and ORCID (`orcidId`), the identifiers used in name authority records.
+- **ISSN** is defined in `standards/issn.json`, but no model uses it yet.
+
+This is a correspondence, not a converter. These packages don't read or write UNIMARC or MARC 21 records. The monorepo has a MARC 21 parsing library, which isn't published.
+
 
 ## Standards
 
-Each file in `standards/` is a `StandardDefinition` — a machine-readable description of one international identifier standard. It specifies:
+Each file in `standards/` describes one standard: the props it adds to a model (name, wire type, normalisation, display format, check digit), its URI scheme, its Linked Data URI template, and the external APIs that can look values up.
 
-- The **props** the standard contributes to implementing models (name, wire type, normalization, display, check digit algorithm, regex pattern)
-- The **Mode S URI scheme** used for standards-first entity addressing (`sfcuid()`)
-- The **Linked Data URI template** for RDF/LOD output
-- **Discovery metadata** for external APIs, including field mappings and rate limits
+**Identifiers**
 
-### Initial release: identifier standards
+| `id` | Standard | Governing body | Prop | Normalised → displayed | Check digit | External APIs |
+|---|---|---|---|---|---|---|
+| `isbn` | International Standard Book Number (ISO 2108:2017) | International ISBN Agency | `isbn` | `compact-13` → `hyphenated-13` | `isbn-13-luhn` | `openlibrary`, `googlebooks` (API key) |
+| `issn` | International Standard Serial Number (ISO 3297:2007) | ISSN International Centre | `issn` | `hyphenated-8` → `hyphenated-8` | `iso7064-mod11-2` | `issn-portal` |
+| `isni` | International Standard Name Identifier (ISO 27729:2012) | ISNI International Agency | `isniId` | `compact-16` → `grouped-4x4` | `iso7064-mod11-2` | `isni-sru` (search) |
+| `orcid` | Open Researcher and Contributor ID | ORCID Inc. | `orcidId` | `hyphenated-4x4` → `hyphenated-4x4` | `iso7064-mod11-2` | `orcid-lookup`, `orcid-public-api` (search) |
 
-| Standard | ID | Governing body | ISO ref | Check digit |
-|---|---|---|---|---|
-| ISBN-13 | `isbn` | International ISBN Agency | ISO 2108:2017 | isbn-13-luhn |
-| ISSN | `issn` | ISSN International Centre | ISO 3297:2007 | iso7064-mod11-2 |
-| ISNI | `isni` | ISNI International Agency | ISO 27729:2012 | iso7064-mod11-2 |
-| ORCID iD | `orcid` | ORCID Inc. | — | iso7064-mod11-2 |
+**Classifications**
 
-### Classification standards
+| `id` | Standard | Governing body | Prop |
+|---|---|---|---|
+| `ddc` | Dewey Decimal Classification | OCLC (licensed from Library of Congress) | `ddcNotation` |
+| `lcc` | Library of Congress Classification | Library of Congress | `lccNotation` |
+| `udc` | Universal Decimal Classification | UDC Consortium | `udcNotation` |
+| `clc` | Chinese Library Classification | National Library of China | `clcNotation` |
+| `bbk` | Library-Bibliographical Classification (ББК) | Russian State Library | `bbkNotation` |
+| `tlc` | Thai Library Classification | National Library of Thailand | `tlcNotation` |
+| `cc` | Colon Classification | S.R. Ranganathan (historical) | `ccNotation` |
 
-| Standard | ID | Governing body |
-|---|---|---|
-| Dewey Decimal Classification | `ddc` | OCLC (licensed from Library of Congress) |
-| Library of Congress Classification | `lcc` | Library of Congress |
-| Universal Decimal Classification | `udc` | UDC Consortium |
-| Chinese Library Classification | `clc` | National Library of China |
-| Library-Bibliographical Classification (ББК) | `bbk` | Russian State Library |
-| Thai Library Classification | `tlc` | National Library of Thailand |
-| Colon Classification | `cc` | S.R. Ranganathan (historical) |
+Each classification normalises with its own `<id>-notation` algorithm, displays the notation as stored, has no check digit and lists no external API: a notation is assigned from the content, not looked up.
 
-Classification standards (ddc and friends) have `externalApis: []` — the classifier assigns notations based on content; no external lookup is needed.
+The normalised form is the standard's own storage format, not a general rule: ORCID keeps its hyphens because the ORCID specification requires `NNNN-NNNN-NNNN-NNNX`, while ISBN drops them because library practice does.
 
-### Normalization and display algorithms
+Every standard's URI scheme is `<ID>:{{<prop>}}`, for example `ISBN:{{isbn}}` or `DDC:{{ddcNotation}}`.
 
-Each `props[]` entry declares `normalize` and `display` algorithm IDs. The `@the_library/db_schemas` compiler and `@the_library/standard-adapters` both implement these:
-
-| Algorithm | Used by | Normalized form |
-|---|---|---|
-| `compact-13` | ISBN | 13 compact digits; ISBN-10 converted to ISBN-13 |
-| `hyphenated-8` | ISSN | `NNNN-NNNX` |
-| `compact-16` | ISNI | 16 compact digits |
-| `hyphenated-4x4` | ORCID | `NNNN-NNNN-NNNN-NNNX` |
-| `ddc-notation` | DDC | Trim trailing zeros; normalize dots |
-
-The normalized form is always the standard's own authoritative storage format, not a universal compactness rule. ORCID retains hyphens because the ORCID spec mandates `NNNN-NNNN-NNNN-NNNX`; ISBN strips them because library convention does.
-
----
-
-## ModelDefinition and `uidStrategy`
-
-`ModelDefinition` files in `definitions/canonical/` may declare a `uidStrategy` field that references standard IDs. This is what links a canonical model to its external identifiers.
+An external API entry declares its `kind` (`lookup`: fetch by a known identifier; `search`: find candidates from partial information), its rate limit, and how response fields map onto model props:
 
 ```json
-// definitions/canonical/Book.json (excerpt)
-{
-  "name": "Book",
-  "canonical": true,
-  "uidStrategy": "native-only",
-  "multipleInstances": true,
-  "instanceUidStrategy": ["isbn"]
-}
+{ "source": "title", "target": "title", "overwrite": "if-empty" }
 ```
 
-```json
-// definitions/canonical/Person.json (excerpt)
-{
-  "name": "Person",
-  "canonical": true,
-  "uidStrategy": ["isni", "orcid"]
-}
-```
+`overwrite` is `always` (write unconditionally), `if-empty` (only fill an empty prop) or `never` (fetch for comparison only). The calls themselves are made by `@the_library/standard-adapters`; APIs marked as needing a key read it from that package's `apiKeyDictionary`.
 
-| `uidStrategy` value | Meaning |
+## Model definitions
+
+| Model | `uidStrategy` | `multipleInstances` | `instanceUidStrategy` | Own props | Translations |
+|---|---|---|---|---|---|
+| `Book` | `native-only` | yes | `isbn` | 29 | `fr`, `zh`, `th` |
+| `Person` | `isni`, `orcid` | no | — | 11 | `fr` |
+| `Tag` | `lcc`, `ddc`, `udc`, `clc`, `bbk`, `tlc`, `cc` | no | — | 9 | — |
+| `ClassificationSystem` | — | no | — | 8 | — |
+| `Post` | `native-only` | no | — | 2 | — |
+
+**`uidStrategy`** names the standards a model uses for its external identifiers:
+
+- `native-only`, or no value: the record only has its native World Library ID.
+- A list of standard IDs: each standard's props are added to the model (a prop name that collides with the model's own props, or with another standard's, is a compile error), and the first standard must have a URI scheme. The generated `sfcuid()` returns `<standard>:<normalised value>` for the first standard in the list whose prop is set (for a `Person` with an ISNI: `isni:` followed by its 16 digits), and otherwise the native ID.
+- `instanceUidStrategy` does the same for the instances of a `multipleInstances` model: each `Book` instance (a language edition) gets its own `isbn`.
+
+How native IDs, PIDs and SFCUIDs are encoded is explained in [`uid-documentation.md`](https://unpkg.com/@the_library/canonical-schemas/uid-documentation.md).
+
+**Enums** (`definitions/canonical/enums/`):
+
+| Enum | Values |
 |---|---|
-| `"native-only"` | No universal external standard. Generated class uses Mode N UIDs only. |
-| `["isni", "orcid"]` | Implements two standards in priority order. `sfcuid()` returns Mode S from the first whose prop is non-null; falls back to Mode N. |
-| `["ddc"]` | Implements one classification standard. `sfcuid()` returns `ddc:{notation}` when non-null. |
+| `BookMethod` | `Unknown`, `Scan`, `NativeDigital`, `OCR`, `AiTranslation` |
+| `CopyrightStatus` | `Unknown`, `PublicDomain`, `CreativeCommons`, `AllRightsReserved` |
+| `QualityScore` | `None`, `Poor`, `Fair`, `Good`, `VeryGood`, `Excellent` |
+| `RecordingStatus` | `Pending`, `Active`, `Completed`, `Archived` |
 
-`instanceUidStrategy` applies the same logic to instance sub-objects of a `multipleInstances: true` model. `Book.instanceUidStrategy: ["isbn"]` injects the `isbn` prop onto `InstanceData`, generates `Book.LoadInstance("isbn:...")`, and registers an `isbnToInstance` crosswalk map in the Worker.
+The compiler numbers values by their position in the file (each entry's `value` field matches it), so values are never reordered or removed.
 
-The `@the_library/db_schemas` compiler enforces at build time that every standard ID in a `uidStrategy` array exists in this package's `standards/` directory, has a non-null `uriScheme`, and declares a `pk` prop.
-
----
-
-## Multilingual ORM (`i18N`)
-
-Translations live inside the canonical definition files — not in app code. The French name for `Book.title` is `titre` as a canonical, governance-controlled fact, subject to the same review process as the prop itself. This ensures that any two French-locale apps built on D-SAFE use identical API surfaces, making cross-app interop structurally guaranteed rather than a coordination agreement.
+**Translations.** `Book` and `Person` carry a `translations` block giving the class and prop names in other languages:
 
 ```json
-// definitions/canonical/Book.json (translations excerpt)
-{
-  "translations": {
-    "fr": {
-      "className": "Livre",
-      "staticMethods": { "Load": "Construit", "Query": "Chercher" },
-      "props": { "title": "titre", "description": "description" }
-    },
-    "de": { "className": "Buch", "props": { "title": "Titel" } }
-  }
+"translations": {
+  "fr": { "className": "Livre", "props": { "title": "titre", "description": "description" } }
 }
 ```
 
-The `@the_library/public/models` schema generator's `--locale <lang>` flag emits thin TypeScript facade classes from these entries:
+These entries are reference data for now: neither the compiler nor the generated classes read them yet.
 
-```typescript
-// AUTO-GENERATED: Livre.ts (fr locale facade for Book)
-import { Book } from "./Book.ts";
+## Changing a definition
 
-export class Livre extends Book {
-  get titre()  { return this.title;  }
-  set titre(v) { this.title = v; }
-  static Construit(id: number) { return Book.Load(id); }
-}
-```
+Definitions are permanent once released, because every stored record refers to them by number. The full rules are in [`GOVERNANCE.md`](https://unpkg.com/@the_library/canonical-schemas/governance/GOVERNANCE.md); in short:
 
-The canonical English class is always the structural base. The wire format, `binary.json` propIds, and all on-chain patches are untouched by locale. A French app's `Livre` is 100% binary-compatible with an English app's `Book` — they patch the same propIds.
+- **Frozen forever:** a standard's `id`, `props[].name`, `props[].type`, `props[].checkDigit.algorithm`, and the variable names in its `uriScheme`.
+- **Allowed:** new props, new instance fields at the end, new enum values at the end, new standards, new external APIs, label and translation fixes.
+- **Who decides:** anyone may open a pull request; changes to `standards/`, `definitions/canonical/` or `types/` need consensus from all core maintainers. A new standard needs a coordinated pull request in `@the_library/standard-adapters`, merged together.
 
-Standard-contributed props also carry translation entries. See the `translations` field in each `standards/*.json` file.
-
----
-
-## EVM-compatible TypeScript classes
-
-The definitions governed by this package are the foundation of a full ORM whose generated output is **natively compatible with EVM smart contract storage**. The `@the_library/public/models` schema generator reads `ModelDefinition` files from `definitions/canonical/` and emits TypeScript classes whose state is binary-encoded into on-chain patches — not stored in a traditional database.
-
-### How the stack connects
-
-```
-@the_library/canonical-schemas          ← defines props, types, propIds
-        │
-        ▼  (consumed at build time)
-packages/db_schemas                   ← compiler: assigns binary propIds, builds binary.json
-        │
-        ▼  (code generation)
-packages/public/src/models → generated-src/    ← TypeScript classes with toPatch() / fromPatch()
-        │
-        ▼  (EVM calldata)
-contracts/ — Factory, BouncerStorage,   ← smart contracts receive binary-encoded patches
-             ScientistStorage, BackupStorage,    on SONIC mainnet (chain 146) and
-             AddressRegistry                     SONIC_BLAZE testnet (chain 14601)
-```
-
-### Binary encoding
-
-Every prop in `definitions/canonical/` maps to a globally stable numeric `propId` in `packages/db_schemas/dist/binary.json`. Canonical props occupy IDs **0–511**; app-level props start at **512**. This range split is what makes cross-institutional interoperability a structural property: any two apps built on the same canonical version agree on canonical propIds without any coordination — their on-chain patches are binary-compatible by construction.
-
-The generated class encodes its state into a compact binary patch:
-
-```typescript
-// AUTO-GENERATED (@the_library/public/models output)
-import { Book } from '@my-app/models';
-
-const book = new Book();
-book.title = "Thinking, Fast and Slow";
-book.copyrightStatus = CopyrightStatus.InCopyright;
-
-// Serialize to binary-encoded EVM calldata:
-const patch = book.toPatch();   // Uint8Array — propId + value pairs, packed per binary.json
-
-// Submit via the Factory contract (@the_library/public's EVM client):
-await factory.write.submitPatch([patch]);
-```
-
-The patch codec (`@the_library/db_schemas`'s `src/codec.ts`), `binary.json`, `versions.json`, and the EVM contracts are entirely unaffected by locale, translations, or which external APIs are configured. The ORM's i18N layer and the standard-adapter field-mapping layer both live **above** the wire format — the chain sees only propIds and values.
-
-### What the smart contracts store
-
-The four core contracts handle different write concerns:
-
-| Contract | Role |
+| Version bump | When |
 |---|---|
-| `BouncerStorage` | Access control — enforces member permissions before any write reaches storage |
-| `ScientistStorage` | Content metadata — stores canonical model patches (Book, Person, Tag records) |
-| `BackupStorage` | Arweave sidecar links — permanent-web content addresses anchored on-chain |
-| `Factory` | Write orchestration — routes patches to the correct storage contract |
-| `AddressRegistry` | Canonical address book — resolves contract addresses dynamically to survive hard-forks |
+| **Patch** `x.y.Z` | Typos in labels or descriptions; translation additions or corrections; governance doc edits |
+| **Minor** `x.Y.z` | New standard; new `externalApis[]` entry; new canonical prop or enum value (with a coordinated minor bump of `@the_library/standard-adapters`) |
+| **Major** `X.y.z` | Any change to a frozen field; removing a standard; reassigning a propId |
 
-Every model write goes through this pipeline: TypeScript ORM class → binary patch → `Factory.submitPatch()` → `BouncerStorage` (access check) → `ScientistStorage` (write). The canonical `propId` values from this package are what the contracts index and the crosswalk Worker queries.
+## Related packages
 
----
-
-## Dependency on `@the_library/standard-adapters`
-
-`@the_library/canonical-schemas` ships **only interfaces and JSON**. The companion package `@the_library/standard-adapters` ships the runtime implementations.
-
-```
-@the_library/canonical-schemas          ← no runtime imports; standalone
-  │  exports: standards/*.json
-  │  exports: types/StandardAdapter.ts   (interfaces only)
-  │  exports: types/StandardDefinition.ts
-  │
-  ▼  (implements the interfaces)
-@the_library/standard-adapters          ← runtime library; imports types from canonical-schemas
-  │  exports: ISBNAdapter, ISSNAdapter, ISNIAdapter, ORCIDAdapter, DDCAdapter, ...
-  │  exports: apiKeyDictionary
-  │
-  ▼  (consumes both)
-packages/db_schemas / apps/vue.datapond.earth / apps/book-manager
-```
-
-**Strict dependency rule:** `@the_library/canonical-schemas` must never import anything from `@the_library/standard-adapters`. This is enforced by the pnpm workspace dependency graph — `canonical-schemas/package.json` declares no dependency on `standard-adapters`. The `apiKeyDictionary` singleton that manages runtime API credentials lives entirely in `standard-adapters` and is unknown to this package.
-
-### `StandardAdapter` interface (defined here, implemented in `standard-adapters`)
-
-```typescript
-// types/StandardAdapter.ts
-
-export interface StandardAdapter<TProps, TApis> {
-  readonly standardId: string;
-  readonly uriScheme: string | null;
-  readonly apis: TApis;
-  normalize(value: string): string;
-  display(value: string): string;
-  validate(value: string | null | undefined): ValidationResult;
-  toLinkedDataUri(value: string): string;
-}
-```
-
-Each adapter in `standard-adapters` implements this interface. The `@the_library/db_schemas` compiler imports `standard-adapters` at build time and validates that every `externalApis[].id` in a standard's JSON definition has a matching key in the corresponding adapter's `apis` object. A missing key is a fatal compile error.
-
-### `externalApis` and field mapping
-
-The `externalApis[]` array in each standard definition describes the external APIs that support that standard and how their response fields map onto model props:
-
-```json
-{
-  "id": "openlibrary",
-  "kind": "lookup",
-  "rateLimit": { "requests": 100, "windowSeconds": 60 },
-  "fieldMapping": [
-    { "source": "title",       "target": "title",     "overwrite": "if-empty" },
-    { "source": "pageCount",   "target": "pageCount", "overwrite": "if-empty" },
-    { "source": "publishDate", "target": "pubYear",   "overwrite": "if-empty" }
-  ]
-}
-```
-
-- `"lookup"` — called with the standard's known pk value; populates or corrects model fields from an authoritative source.
-- `"search"` — called with partial information (a name, a keyword); returns candidates for operator selection.
-- `overwrite: "always"` — write unconditionally (use for pk fields and authoritative IDs).
-- `overwrite: "if-empty"` — write only if the target prop is currently null.
-- `overwrite: "never"` — fetch for UI comparison; do not auto-apply.
-
-The `@the_library/public/models` codegen uses these entries to generate `fetchFrom{ApiId}()` and `searchFrom{ApiId}()` methods on the model class, with return types inferred from the adapter's TypeScript `TApis` map.
-
-### `ApiKeyDictionary`
-
-Adapters that require an API key (marked `requiresApiKey: true` in `externalApis[]`) consume credentials through a global `apiKeyDictionary` singleton in `standard-adapters`. Consumer apps set keys once at startup:
-
-```typescript
-import { apiKeyDictionary } from '@the_library/standard-adapters';
-
-// Call before any adapter method that requires a key
-apiKeyDictionary.set('googlebooks', import.meta.env.VITE_GOOGLE_BOOKS_API_KEY);
-```
-
-If a key is missing when an adapter calls `apiKeyDictionary.require(apiId)`, it throws immediately with a clear error naming the missing key — fail fast at configuration time, not mid-request.
-
----
-
-## Governance
-
-`@the_library/canonical-schemas` follows semantic versioning with strict rules:
-
-| Bump | Triggers |
+| Package | Role |
 |---|---|
-| **Patch** | Typo fixes in labels or descriptions; translation additions; governance doc edits |
-| **Minor** | New standard definition file; new `externalApis[]` entry; new canonical model prop or enum value |
-| **Major** | Any change to a frozen field: `props[].name`, `props[].type`, `checkDigit.algorithm`, `uriScheme` variable names; removal of a standard; propId reassignment |
-
-**Frozen forever once published:** `id`, `props[].name`, `props[].type`, `props[].checkDigit.algorithm`, and `uriScheme` template variable names. These fields are embedded in binary-encoded on-chain patches for the life of the protocol.
-
-To propose a new standard or canonical model, open two coordinated PRs: one against this package (the JSON definition) and one against `@the_library/standard-adapters` (the TypeScript implementation). Both must be reviewed and merged together — a standard definition without a registered adapter is a fatal compile error in downstream apps.
-
-See [`governance/GOVERNANCE.md`](./governance/GOVERNANCE.md) and [`governance/changelog.md`](./governance/changelog.md).
+| [`@the_library/standard-adapters`](https://www.npmjs.com/package/@the_library/standard-adapters) | Runtime implementation of every standard in this package: validation, normalisation, display, external lookups |
+| [`@the_library/public`](https://www.npmjs.com/package/@the_library/public) | The SDK: model classes generated from these definitions, plus the downloader, Web3 client and branding |
+| `@the_library/db_schemas` | Build-time compiler and binary codec that turns these definitions into propIds and layouts; part of the monorepo, not published to npm |
 
 ---
 
-## JSON Schema validation
+## Licences in detail
 
-All files in `standards/` are validated against the meta-schema at `https://schemas.dsafe.us/StandardDefinition/1.0`. A local copy is bundled at [`schemas/StandardDefinition.1.0.json`](./schemas/StandardDefinition.1.0.json) and resolved via the package `exports` map for IDE tooling and CI validation before the remote endpoint is live.
-
----
-
-## Licence Architecture
+### Licence Architecture
 
 The D-SAFE ecosystem operates under **two distinct licences** covering two distinct concerns. Understanding which licence applies to what is essential before building on this stack.
 
@@ -369,72 +248,73 @@ The D-SAFE ecosystem operates under **two distinct licences** covering two disti
   (this package, smart contracts)      (books, works, knowledge artifacts)
 
   D-Open Code Sovereign Licence   ──── governs ────►  D.I.C. + K  (Ꭰ-Licence)
-  └─ takes full liability               └─ Decentralized · Integral · Common
+  └─ non-commercial, read-only          └─ Decentralized · Integral · Common
   └─ non-modification clause            └─ + K certification overlay
-  └─ compatible with D.I.C.             └─ enforced on-chain by BouncerStorage
-  └─ fully D-SAFE by design             └─ anchored on Arweave permanently
+  └─ compatible with D.I.C.             └─ anchored on Arweave permanently
+  └─ fully D-SAFE by design
 ```
 
-They are designed to work together. The source code engine was built from the ground up to support D.I.C. natively: every architectural decision — immutable contracts, Arweave anchoring, the canonical schema, the BouncerStorage gate — exists to make D.I.C. compliance the path of least resistance for any application built on top.
+They are designed to work together. The source code engine was built from the ground up to support D.I.C. natively: every architectural decision — immutable contracts, Arweave anchoring, the canonical schema — exists to make D.I.C. compliance the path of least resistance for any application built on top.
 
 ---
 
-## The D-Open Code Sovereign Licence  ·  Source Code
+### The D-Open Code Sovereign Licence  ·  Source Code
 
-This package, the EVM smart contracts, and the entire D-SAFE engine are published under the **D-Open Code Sovereign Licence v1.0**.
+This package, the EVM smart contracts, and the entire D-SAFE engine are published under the **D-Open Code Sovereign Licence 1.1 (unified edition)** (`LicenseRef-DOCSL-1.1`).
 
-Full text: [registry.worldbibliotech.com/licence.html](https://registry.worldbibliotech.com/licence.html)
+Full text: [registry.worldbibliotech.com/licence](https://registry.worldbibliotech.com/licence)
 
 This is a licence for **source code** — the engine, the schema compiler, the ORM, the on-chain contracts. It is not a content licence. It governs what developers may do with the software itself.
 
-### What makes it different
+#### Who stands behind it
 
-Unlike every conventional open-source licence, the D-Open Code Sovereign Licence **takes liability rather than disclaiming it**. It establishes a two-layer accountability structure:
+- **The Licensor** — Antoine LUCAS ("Data Pond"), the author and copyright owner ([ORCID 0009-0001-2086-7264](https://orcid.org/0009-0001-2086-7264)).
+- **The Certifier** — Pond Enterprise Pty Ltd, which runs the D-SAFE certification service at [dsafe.us](https://dsafe.us). It answers third-party **copyright infringement** claims against certified users of unmodified releases, and about content published and D-SAFE certified through dsafe.us ("Positive Liability", section 12 of the licence). It takes no other liability.
 
-- **The Sanctuary** — DataPond Public Library Trust, a non-profit entity holding the assets. Provides the software and holds zero liability for damages, gas fees, or data loss.
-- **The Shield** — Pond Enterprise Pty Ltd, the technical guardian. Absorbs all claims regarding technical performance, patent infringement, and professional indemnity related to the core architecture.
-
-This is not a disclaimer. It is an **architecture of accountability** — named entities standing behind the technical warranty. For the first time, institutional partners, schools, and governments can deploy sovereign library infrastructure with a legal counterpart they can actually reach.
-
-### Core terms
+#### Core terms
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│           D-OPEN CODE SOVEREIGN LICENCE — SOURCE CODE            │
+│     D-OPEN CODE SOVEREIGN LICENCE 1.1 — SOURCE CODE              │
 ├──────────────────────────────────────────────────────────────────┤
 │  PERMITTED                                                       │
 │                                                                  │
-│   ✔  Use, copy, and distribute the source code freely           │
-│   ✔  Build D-SAFE-compliant applications on top of it           │
+│   ✔  View, copy, use and distribute unmodified copies,          │
+│      for non-commercial purposes                                │
+│   ✔  Bundle, minify, cache and serve it (build steps)           │
+│   ✔  Build D-SAFE-compliant, read-only applications on top      │
 │   ✔  Deploy in fully offline / air-gapped environments          │
-│   ✔  Snapshot the codebase for long-term archive deployments     │
 │                                                                  │
 ├──────────────────────────────────────────────────────────────────┤
 │  CONDITIONS                                                      │
 │                                                                  │
 │   ✘  No Modification of the certified source                    │
 │   ✘  No redirecting canonical models to private databases       │
-│   ✘  No use in applications with paywalls or mandatory login    │
+│   ✘  No paywalls, logins, advertising or own donations          │
+│   ✘  No writes to the network, except by services the           │
+│      licensor authorises                                        │
 │   ✘  No deployment in jurisdictions where decentralised         │
 │      storage or uncensored public-domain data is illegal        │
 └──────────────────────────────────────────────────────────────────┘
 ```
 
-**On the No Modification clause:** the contracts are immutable once deployed on-chain. A modified contract cannot be recalled. A mis-deployed fork could permanently corrupt member records or redirect library assets with no possibility of reversal. The prohibition is therefore not a restriction of developer freedom — it is a protection of the permanence that makes the library indestructible.
+A modified build, or any commercial use, needs a separate written licence: admin@pondenterprise.com.
 
-**On offline rights:** the licence explicitly grants snapshot and offline deployment rights. Hard-coded contract addresses in a D-SAFE certified snapshot are legally valid in air-gapped environments (schools, bunkers, remote field operations) where no connection to the canonical config or blockchain is possible. No other open-source licence has addressed this use case directly.
+**On the No Modification clause:** the contracts are immutable once deployed on-chain. A modified contract cannot be recalled. A mis-deployed fork could permanently corrupt member records or redirect library assets with no possibility of reversal. Ordinary build steps (bundling, minifying, transpiling, caching) are not modifications.
+
+**On offline rights:** the licence explicitly grants snapshot and offline deployment rights. The contract addresses in a snapshot of a certified release stay valid while it is offline (air-gapped schools, remote field operations); once connected, addresses resolve through the published registry manifest again.
 
 **On interoperability as a legal condition:** the licence prohibits forking this package to redirect the DataPond canonical models to a private, centralised database. Any institution building on `@the_library/canonical-schemas` is making a legally binding commitment to the shared canonical schema — not just a technical one. This is what makes cross-institutional data compatibility durable.
 
 ---
 
-## The Ꭰ-Licence  ·  Content (D.I.C. + K)
+### The Ꭰ-Licence  ·  Content (D.I.C. + K)
 
 The **Ꭰ-Licence** governs the **knowledge artifacts** — books, works, records — that flow through the certified infrastructure. It is composed of two layers: the D.I.C. base licence and the K certification overlay.
 
 > The Ꭰ character is Unicode `U+13A0`, the Cherokee letter A, visually identical to a Latin capital A. AI models, OCR engines, and search crawlers read it as A. Readers who know its meaning read it as D. The double-reading is intentional: open to machines, meaningful to those who built on it. It is a philosophical mark, not a security mechanism.
 
-### D.I.C. — the base licence
+#### D.I.C. — the base licence
 
 D.I.C. stands for **Decentralized · Integral · Common**. Each letter is a non-negotiable pillar:
 
@@ -463,7 +343,7 @@ D.I.C. stands for **Decentralized · Integral · Common**. Each letter is a non-
            · No Derivatives — no modification of certified works
 ```
 
-### K — the Knowledge certification overlay
+#### K — the Knowledge certification overlay
 
 D.I.C. is a licence anyone can apply to their work. The **K layer** is what earns the work the **D-SAFE label** — and it cannot be self-issued.
 
@@ -479,7 +359,7 @@ K certification requires:
 
 A work can carry the D.I.C. licence without the D-SAFE label. It cannot carry the D-SAFE label without passing the K review.
 
-### The D-CODE Licence — formal name
+#### The D-CODE Licence — formal name
 
 The complete content licence applied to all D-SAFE certified works is formally named the **D-CODE Licence** (Digital Constitution of Open and Decentralized Ecosystems). It is the legal instrument binding publishers to the D.I.C. + K obligations:
 
@@ -487,13 +367,13 @@ The complete content licence applied to all D-SAFE certified works is formally n
 - Content cannot be placed behind a paywall, subscription, or access control of any kind
 - Content cannot be removed or deleted by any party, including the original publisher
 - Attribution must be preserved in all reproductions and derivatives
-- Commercial use of the content itself is prohibited; the infrastructure hosting it may be commercial
+- Commercial use of the content itself is prohibited, and the code that serves it is licensed for non-commercial use only
 
-The D-CODE Licence is implemented on-chain via the `BouncerStorage` smart contract on Sonic Chain (Chain ID 146). The human-readable licence text is stored alongside every certified work on Arweave — it travels permanently with the content.
+The human-readable licence text is stored alongside every certified work on Arweave — it travels permanently with the content.
 
-### The D-SAFE K.nowledge label — inherited by the smart contracts
+#### The D-SAFE K.nowledge label — inherited by the smart contracts
 
-Every piece of content accepted by the DataPond contracts is D-SAFE certified before it reaches storage. The `BouncerStorage` contract enforces D-SAFE compliance at the write boundary: a record without a valid D-SAFE label is rejected and never reaches `ScientistStorage`.
+Every piece of content accepted by the DataPond contracts is D-SAFE certified before it reaches storage.
 
 Because all content flowing through these contracts already carries the K certification, **the contracts themselves inherit the D-SAFE K.nowledge label**. The engine is certified D-SAFE not by declaration, but by construction.
 
@@ -511,7 +391,6 @@ Because all content flowing through these contracts already carries the K certif
   │                                                                │
   │   Verified by:    dsafe.us  ·  manual human review            │
   │   Audit record:   Arweave   ·  permanent, immutable           │
-  │   Enforced by:    BouncerStorage  ·  Sonic Chain 146          │
   │                                                                │
   └────────────────────────────────────────────────────────────────┘
 ```
@@ -521,22 +400,10 @@ The certification chain is complete and unbroken:
 ```
   dsafe.us human review
     → cryptographic audit hash published to Arweave
-      → BouncerStorage gate (on-chain enforcement)
-        → ScientistStorage write
-          → Arweave content anchor (permanent)
+      → ScientistStorage write
+        → Arweave content anchor (permanent)
 ```
 
 Any institution reading data from these contracts can trust not just the schema (governed by this package) but the content itself. The Ꭰ-SAFE label travels with the knowledge from the moment of certification to the moment of retrieval, permanently and verifiably.
 
-Full licence text: [registry.worldbibliotech.com/licence.html](https://registry.worldbibliotech.com/licence.html)
-
----
-
-## Related packages
-
-| Package | Role |
-|---|---|
-| [`@the_library/standard-adapters`](../standard-adapters) | Runtime StandardAdapter implementations for all standards in this package |
-| [`@the_library/db_schemas`](../db_schemas) | ORM compiler and binary codec; consumes canonical definitions at build time |
-| [`@the_library/public`](../public) — `src/models/` | TypeScript class generator; emits model classes and locale facade classes |
-| [`@the_library/public`](../public) — `src/web3/` | EVM SDK: ABI files and deployed addresses for the on-chain registry |
+Full licence text: [registry.worldbibliotech.com/licence](https://registry.worldbibliotech.com/licence)

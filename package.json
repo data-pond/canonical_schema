@@ -1,6 +1,7 @@
 {
   "name": "@the_library/canonical-schemas",
   "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "exports": {
     "./types/StandardAdapter": {
@@ -16,7 +17,7 @@
     "./schemas/StandardDefinition/1.0": "./schemas/StandardDefinition.1.0.json",
     "./package.json": "./package.json"
   },
-  "files": ["types", "standards", "definitions", "schemas", "governance"],
+  "files": ["types", "standards", "definitions", "schemas", "governance", "uid-documentation.md", "THIRD_PARTY_NOTICES"],
   "devDependencies": {
     "typescript": "^6.0.3"
   }
