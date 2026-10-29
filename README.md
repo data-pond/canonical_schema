@@ -178,8 +178,8 @@ An external API entry declares its `kind` (`lookup`: fetch by a known identifier
 
 | Model | `uidStrategy` | `multipleInstances` | `instanceUidStrategy` | Own props | Translations |
 |---|---|---|---|---|---|
-| `Book` | `native-only` | yes | `isbn` | 29 | `fr`, `zh`, `th` |
-| `Person` | `isni`, `orcid` | no | — | 11 | `fr` |
+| `Book` | `native-only` | yes | `isbn` | 29 | `fra`, `zho`, `tha` |
+| `Person` | `isni`, `orcid` | no | — | 11 | `fra` |
 | `Tag` | `lcc`, `ddc`, `udc`, `clc`, `bbk`, `tlc`, `cc` | no | — | 9 | — |
 | `ClassificationSystem` | — | no | — | 8 | — |
 | `Post` | `native-only` | no | — | 2 | — |
@@ -203,11 +203,11 @@ How native IDs, PIDs and SFCUIDs are encoded is explained in [`uid-documentation
 
 The compiler numbers values by their position in the file (each entry's `value` field matches it), so values are never reordered or removed.
 
-**Translations.** `Book` and `Person` carry a `translations` block giving the class and prop names in other languages:
+**Translations.** `Book` and `Person` carry a `translations` block giving the class and prop names in other languages, keyed by ISO 639-3 language code — the same three-letter codes the records use (`eng`, `fra`, `zho`, …; the full list is `LANG_ID_ENCODE` in `@the_library/db_schemas`):
 
 ```json
 "translations": {
-  "fr": { "className": "Livre", "props": { "title": "titre", "description": "description" } }
+  "fra": { "className": "Livre", "props": { "title": "titre", "description": "description" } }
 }
 ```
 

@@ -229,6 +229,13 @@ A Book is always Mode N — ISBN identifies an *edition*, not the Work itself. A
 - `isni:0000000121032683` → a Person whose ISNI is `0000000121032683`.
 - `ddc:510` → the Tag representing DDC class 510 (Mathematics).
 
+**In the World Library today**, the live library at [worldbibliotech.com](https://worldbibliotech.com) doesn't put PIDs or SFCUIDs in its links yet. Its pages address records by wireId, with hash routing:
+
+- `https://worldbibliotech.com/#/read/4740` — Book 4740
+- `https://worldbibliotech.com/#/topic/510` and `https://worldbibliotech.com/#/bookList/510` — Tag 510
+
+The identifiers in this document are what the model classes produce and resolve (`toPID()`, `fromPID()`, `Book.LoadInstance()`), for sharing, export and catalogue use.
+
 **When a book has no ISBN** (for example, a handwritten manuscript digitized without a commercial edition), its edition gets a Mode DERIVED ID based on the Book's native ID plus its language, such as `DL:C:DERIVED:DL:C:BK:BK000000000043E1:eng`.
 
 **Scope C vs U:** Records you create as a librarian through the official pipeline are Canonical (C). Records users create in their personal libraries are User-created (U). Both types share the same ID format — the only difference is the scope letter and the top bit of the wireId.
