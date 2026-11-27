@@ -87,7 +87,7 @@ import type { StandardAdapter, ValidationResult } from '@the_library/canonical-s
 
 The types ship as `.ts` source, not compiled `.d.ts`, so your own compiler checks them with your settings (`skipLibCheck` doesn't cover `.ts` files). They are plain interfaces and compile under `strict` with `moduleResolution: "bundler"`.
 
-The JSON Schema's `$id` (and every standard file's `$schema`) is `https://schemas.dsafe.us/StandardDefinition/1.0`. That is an identifier, not a live address: the host isn't online. Validate against the bundled copy at `@the_library/canonical-schemas/schemas/StandardDefinition/1.0`.
+The JSON Schema's `$id` (and every standard file's `$schema`) is `https://schemas.dsafe.ai/StandardDefinition/1.0`. That is an identifier, not a live address: the host isn't online. Validate against the bundled copy at `@the_library/canonical-schemas/schemas/StandardDefinition/1.0`.
 
 ## How the definitions become working code
 
@@ -269,7 +269,7 @@ This is a licence for **source code** — the engine, the schema compiler, the O
 #### Who stands behind it
 
 - **The Licensor** — Antoine LUCAS ("Data Pond"), the author and copyright owner ([ORCID 0009-0001-2086-7264](https://orcid.org/0009-0001-2086-7264)).
-- **The Certifier** — Pond Enterprise Pty Ltd, which runs the D-SAFE certification service at [dsafe.us](https://dsafe.us). It answers third-party **copyright infringement** claims against certified users of unmodified releases, and about content published and D-SAFE certified through dsafe.us ("Positive Liability", section 12 of the licence). It takes no other liability.
+- **The Certifier** — Pond Enterprise Pty Ltd, which runs the D-SAFE certification service at [dsafe.ai](https://dsafe.ai). It answers third-party **copyright infringement** claims against certified users of unmodified releases, and about content published and D-SAFE certified through dsafe.ai ("Positive Liability", section 12 of the licence). It takes no other liability.
 
 #### Core terms
 
@@ -389,7 +389,7 @@ Because all content flowing through these contracts already carries the K certif
   │     · Advertising, paywalls, and social media feeds            │
   │     · AI-generated content (human authorship required)         │
   │                                                                │
-  │   Verified by:    dsafe.us  ·  manual human review            │
+  │   Verified by:    dsafe.ai  ·  manual human review            │
   │   Audit record:   Arweave   ·  permanent, immutable           │
   │                                                                │
   └────────────────────────────────────────────────────────────────┘
@@ -398,7 +398,7 @@ Because all content flowing through these contracts already carries the K certif
 The certification chain is complete and unbroken:
 
 ```
-  dsafe.us human review
+  dsafe.ai human review
     → cryptographic audit hash published to Arweave
       → ScientistStorage write
         → Arweave content anchor (permanent)

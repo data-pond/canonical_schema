@@ -1,13 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://schemas.dsafe.us/StandardDefinition/1.0",
+  "$id": "https://schemas.dsafe.ai/StandardDefinition/1.0",
   "title": "StandardDefinition",
   "description": "Defines one international identifier standard within the D-SAFE ORM.",
   "type": "object",
   "required": ["$schema", "id", "version", "label", "governingBody", "revisionCycle", "status", "props"],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string", "const": "https://schemas.dsafe.us/StandardDefinition/1.0" },
+    "$schema": { "type": "string", "const": "https://schemas.dsafe.ai/StandardDefinition/1.0" },
     "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$", "description": "Stable lowercase kebab-case identifier. Frozen once published." },
     "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+$", "description": "Semver of the definition file (not the ISO standard version)." },
     "label": { "type": "string" },
