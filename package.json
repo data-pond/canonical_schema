@@ -1,6 +1,6 @@
 {
   "name": "@the_library/canonical-schemas",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
@@ -15,6 +15,7 @@
       "types": "./dist/StandardDefinition.d.ts"
     },
     "./standards/*": "./standards/*.json",
+    "./settings/*": "./settings/*.json",
     "./definitions/*": "./definitions/*.json",
     "./schemas/StandardDefinition/1.0": "./schemas/StandardDefinition.1.0.json",
     "./package.json": "./package.json"
@@ -22,6 +23,7 @@
   "files": [
     "dist",
     "standards",
+    "settings",
     "definitions",
     "schemas",
     "governance",

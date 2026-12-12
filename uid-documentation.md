@@ -121,6 +121,7 @@ The two-character type prefix comes from each model's `typePrefix` in `definitio
 | `TG` | Tag | A subject classification, topic, or collection tag. |
 | `CS` | ClassificationSystem | A classification scheme a Tag belongs to. |
 | `PO` | Post | A discussion post. |
+| `ST` | Settings | A public reader setting record (per device or all-device). |
 
 A Book's editions (instances) have no prefix and no Mode N ID of their own: an edition is identified through Mode S (its ISBN) or Mode DERIVED (§4.3).
 
