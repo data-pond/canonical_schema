@@ -1,0 +1,2854 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: tlc (heb / he)
+# Scheme: https://w3id.org/worldbibliotech/schemes/tlc/
+# Concepts: 711
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-15T20:27:58.385Z
+
+<https://w3id.org/worldbibliotech/schemes/tlc/000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי המידע, מדעי המחשב וידע כללי"@he . # wire:9223358337604965978
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ידע"@he . # wire:9223362512447469090
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חיים אינטלקטואליים"@he . # wire:9223359159215668607
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הון אקדמי ולמידה"@he . # wire:9223366383913502167
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחקר"@he . # wire:9223363640457759895
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ידע סותר"@he . # wire:9223365792133615506
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיבוד נתונים ומדעי המחשב"@he . # wire:9223371505126966469
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חומרת מחשבים"@he . # wire:9223369579634572999
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחשבים אישיים"@he . # wire:9223358203914383681
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחשב שולחני"@he . # wire:9223370390417204351
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחשבים ניידים ומחברות"@he . # wire:9223363159968802768
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טאבלטים והתקנים ניידים"@he . # wire:9223356669694874890
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שרתים ומחשבי מיינפריים"@he . # wire:9223357194944789133
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שרתי Rack"@he . # wire:9223365050440282864
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחשב מרכזי"@he . # wire:9223354527129515323
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחשוב ענן"@he . # wire:9223362537429945026
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יחידת עיבוד מרכזית"@he . # wire:9223362236095048678
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ארכיטקטורת CPU"@he . # wire:9223365407385595694
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מיקרו-מעבד"@he . # wire:9223368729546278294
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "GPU ומעבדים גרפיים"@he . # wire:9223366849494203938
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זיכרון ואחסון נתונים"@he . # wire:9223367204241787079
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "RAM ו-ROM"@he . # wire:9223363874340408120
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כוננים קשיחים ו-SSD"@he . # wire:9223368070995806298
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אמצעי אחסון נתונים מסוגים שונים"@he . # wire:9223365025083501323
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "התקני שידור וקליטה של נתונים"@he . # wire:9223367800157800765
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "התקני קלט (מקלדת, עכבר)"@he . # wire:9223357791277946056
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "התקני פלט (צג, מדפסת)"@he . # wire:9223362970491177866
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "התקנים אורקוליים"@he . # wire:9223360688663021374
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ארכיטקטורת מחשבים"@he . # wire:9223366302876642332
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תכנון יחידת עיבוד"@he . # wire:9223362791932267084
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.22.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיבוד בצינור (Pipeline)"@he . # wire:9223369627800052894
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.22.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיבוד מקבילי"@he . # wire:9223361910807429042
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.25> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ארכיטקטורת זיכרון"@he . # wire:9223364960166948769
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.25.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מטמון והיררכיית זיכרון"@he . # wire:9223364331340314357
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.25.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זיכרון וירטואלי"@he . # wire:9223367043831787156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מערכות משובצות (Embedded systems)"@he . # wire:9223362204276132280
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מיקרו-בקר"@he . # wire:9223357451506651411
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מערכת הפעלה בזמן אמת"@he . # wire:9223357645925739926
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תקשורת מחשבים"@he . # wire:9223357518941419734
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פרוטוקולי תקשורת"@he . # wire:9223365148944442737
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "HTTP ו-HTTPS"@he . # wire:9223358533879107938
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פרוטוקולים אחרים"@he . # wire:9223364149109556572
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אינטרנט"@he . # wire:9223361784457229048
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תשתית האינטרנט"@he . # wire:9223368835517041792
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שירותי אינטרנט"@he . # wire:9223358300900458639
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלוקצ'יין וטכנולוגיות מבוזרות"@he . # wire:9223360197771406252
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "האינטרנט העולמי (World Wide Web)"@he . # wire:9223358625256484340
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דפדפן אינטרנט"@he . # wire:9223356764508939490
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיתוח אתרים"@he . # wire:9223366344280982700
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Web 3.0 והאינטרנט הסמנטי"@he . # wire:9223355198417589114
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רשתות מחשבים"@he . # wire:9223361780171529556
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רשת מקומית (LAN)"@he . # wire:9223359406648920582
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אתרנט"@he . # wire:9223369169262522728
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתגים ונתבים"@he . # wire:9223370259168291581
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רשת אלחוטית (Wi-Fi)"@he . # wire:9223371990307335061
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תקן IEEE 802.11"@he . # wire:9223362537228244683
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רשתות סלולריות 4G/5G"@he . # wire:9223361336497325553
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Bluetooth ו-NFC"@he . # wire:9223359575449630451
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "האינטרנט של הדברים (IoT)"@he . # wire:9223363104639829862
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "התקני IoT"@he . # wire:9223361511374957338
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פרוטוקולי IoT"@he . # wire:9223354944127458441
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יישומי IoT"@he . # wire:9223368341748677688
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אבטחת רשתות"@he . # wire:9223357117013293265
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חומות אש ומערכות הגנה"@he . # wire:9223356549239883633
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "VPN והצפנה"@he . # wire:9223364905902787454
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתקפות סייבר והגנה"@he . # wire:9223367037313482412
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בינה מלאכותית"@he . # wire:9223356694629982681
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "למידת מכונה (Machine Learning)"@he . # wire:9223361988832556355
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "למידה מונחית"@he . # wire:9223368568807772829
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "למידה ללא פיקוח"@he . # wire:9223362082754185523
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "למידת חיזוק"@he . # wire:9223359793270396635
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רשתות עצביות (Neural Networks)"@he . # wire:9223361733815472083
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "למידה עמוקה"@he . # wire:9223360957019150792
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רשתות עצביות קונבולוציוניות"@he . # wire:9223365197746570677
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Transformer ומודלים לשוניים גדולים (LLM)"@he . # wire:9223364539791560894
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיבוד שפה טבעית (NLP)"@he . # wire:9223371311510089235
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תרגום מכונה"@he . # wire:9223366766688824034
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זיהוי דיבור"@he . # wire:9223367302836423905
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "צ'אטבוטים ועוזרים קוליים"@he . # wire:9223365812325360788
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ראייה ממוחשבת (Computer Vision)"@he . # wire:9223371761973794211
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זיהוי תמונות"@he . # wire:9223369390995065428
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זיהוי אובייקטים"@he . # wire:9223358725998482430
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיבוד וידאו"@he . # wire:9223364029764279971
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מערכות מומחה ויישומי בינה מלאכותית"@he . # wire:9223355852350501270
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מערכות מומחה"@he . # wire:9223358310604491356
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רובוטיקה"@he . # wire:9223361399534059597
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בינה מלאכותית למדע"@he . # wire:9223367209600062660
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תכנות מחשבים"@he . # wire:9223361037890443125
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תכנות"@he . # wire:9223364684830311637
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תכנות מונחה עצמים"@he . # wire:9223360761761832447
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עקרונות תכנות מונחה עצמים (OOP)"@he . # wire:9223369978569020519
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תבניות עיצוב"@he . # wire:9223365701627910039
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תכנות פונקציונלי"@he . # wire:9223358804895687635
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שפות תכנות"@he . # wire:9223363612689763444
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "JavaScript ו-TypeScript"@he . # wire:9223359814355367358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Java ו-Kotlin"@he . # wire:9223365609369645299
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "C, C++ ו-Rust"@he . # wire:9223364910671120193
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Go ושפות מערכת"@he . # wire:9223357448950848469
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שפות סקריפט אחרות"@he . # wire:9223365784766696029
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אלגוריתמים ומבני נתונים"@he . # wire:9223371274687929242
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אלגוריתמי חיפוש"@he . # wire:9223362142716961057
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אלגוריתמי מיון"@he . # wire:9223369204528082008
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מבני נתונים (עצים, גרפים וכו')"@he . # wire:9223358198151707003
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיתוח תוכנה"@he . # wire:9223363417819247603
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שיטות Agile ו-Scrum"@he . # wire:9223371275866830358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "DevOps ו-CI/CD"@he . # wire:9223361882721604571
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בדיקות תוכנה"@he . # wire:9223358841536241752
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תוכנות למשימות ייעודיות"@he . # wire:9223360164264949325
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "נתונים במערכות מחשב"@he . # wire:9223360674225658558
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בסיסי נתונים (Databases)"@he . # wire:9223364768357372838
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בסיסי נתונים יחסיים (SQL)"@he . # wire:9223370121452240920
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בסיסי נתונים NoSQL"@he . # wire:9223368494486094987
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בסיסי נתונים גרפיים"@he . # wire:9223359577537368599
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיצוב בסיסי נתונים"@he . # wire:9223362446205135288
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.75> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אחזור מידע"@he . # wire:9223354459090368015
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.75.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מנועי חיפוש"@he . # wire:9223363965720818110
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.75.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אינדקסים ואינדוקס"@he . # wire:9223368715144428692
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדע הנתונים (Data Science)"@he . # wire:9223357395451989257
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ניתוח נתונים"@he . # wire:9223355006861614797
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הדמיית נתונים"@he . # wire:9223354485743033566
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ביג דאטה"@he . # wire:9223365623621210225
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אבטחת מחשבים"@he . # wire:9223359622602968027
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "קריפטוגרפיה (Cryptography)"@he . # wire:9223362303068083854
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הצפנה סימטרית"@he . # wire:9223359067119022896
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הצפנה א-סימטרית"@he . # wire:9223359525368839423
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חתימה דיגיטלית"@he . # wire:9223362660178965120
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלוקצ'יין ומטבעות דיגיטליים"@he . # wire:9223361913935333147
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.83> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אבטחת מידע"@he . # wire:9223361439587500530
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.83.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדיניות פרטיות"@he . # wire:9223371845418462235
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.83.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הגנת מידע אישי"@he . # wire:9223368866825748519
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אבטחת סייבר"@he . # wire:9223368963132518662
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בדיקות חדירה"@he . # wire:9223365109970813775
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תוכנות זדוניות ווירוסים"@he . # wire:9223370225979811340
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זיהוי חדירות"@he . # wire:9223361081283474329
+
+<https://w3id.org/worldbibliotech/schemes/tlc/010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ביבליוגרפיה"@he . # wire:9223366156535473545
+
+<https://w3id.org/worldbibliotech/schemes/tlc/020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי הספרייה והמידע"@he . # wire:9223354837734656624
+
+<https://w3id.org/worldbibliotech/schemes/tlc/020.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה ותורת מדעי הספרייה"@he . # wire:9223362123132248701
+
+<https://w3id.org/worldbibliotech/schemes/tlc/021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יחסי ספרייה וחברה"@he . # wire:9223364833165955328
+
+<https://w3id.org/worldbibliotech/schemes/tlc/025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תפעול ספריות"@he . # wire:9223371019731194926
+
+<https://w3id.org/worldbibliotech/schemes/tlc/027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרייה כללית"@he . # wire:9223366210140834378
+
+<https://w3id.org/worldbibliotech/schemes/tlc/028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "קידום הקריאה"@he . # wire:9223360195556486938
+
+<https://w3id.org/worldbibliotech/schemes/tlc/030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרי עזר כלליים ואנציקלופדיות"@he . # wire:9223361591815922581
+
+<https://w3id.org/worldbibliotech/schemes/tlc/050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פרסומים סדרתיים"@he . # wire:9223359141637246414
+
+<https://w3id.org/worldbibliotech/schemes/tlc/060> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ארגון ומוזיאולוגיה"@he . # wire:9223359389615474500
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תקשורת המונים, עיתונאות ודפוס"@he . # wire:9223358333739811549
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תקשורת המונים"@he . # wire:9223370242301216805
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיתונאות"@he . # wire:9223365696527913019
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דפוס והוצאה לאור"@he . # wire:9223356721990217623
+
+<https://w3id.org/worldbibliotech/schemes/tlc/100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה ופסיכולוגיה"@he . # wire:9223367684934378251
+
+<https://w3id.org/worldbibliotech/schemes/tlc/100g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה"@he . # wire:9223354915109978295
+
+<https://w3id.org/worldbibliotech/schemes/tlc/110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מטאפיזיקה"@he . # wire:9223364470022256503
+
+<https://w3id.org/worldbibliotech/schemes/tlc/111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סובייקטיביות"@he . # wire:9223362802166901923
+
+<https://w3id.org/worldbibliotech/schemes/tlc/113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה של הטבע"@he . # wire:9223361544394338975
+
+<https://w3id.org/worldbibliotech/schemes/tlc/114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חלל"@he . # wire:9223367948758555817
+
+<https://w3id.org/worldbibliotech/schemes/tlc/115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זמן"@he . # wire:9223363137989976517
+
+<https://w3id.org/worldbibliotech/schemes/tlc/116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שינוי"@he . # wire:9223371328357740968
+
+<https://w3id.org/worldbibliotech/schemes/tlc/120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אפיסטמולוגיה, סיבתיות ואנושיות"@he . # wire:9223356896019564247
+
+<https://w3id.org/worldbibliotech/schemes/tlc/121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אפיסטמולוגיה"@he . # wire:9223356282838494342
+
+<https://w3id.org/worldbibliotech/schemes/tlc/122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סיבה ותוצאה"@he . # wire:9223360173439701457
+
+<https://w3id.org/worldbibliotech/schemes/tlc/128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אנושות"@he . # wire:9223358162048568474
+
+<https://w3id.org/worldbibliotech/schemes/tlc/130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תופעות על-טבעיות"@he . # wire:9223364655601298705
+
+<https://w3id.org/worldbibliotech/schemes/tlc/140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אסכולות מחשבה פילוסופית"@he . # wire:9223355710012647686
+
+<https://w3id.org/worldbibliotech/schemes/tlc/141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אידיאליזם ושיטות קשורות"@he . # wire:9223365248847580291
+
+<https://w3id.org/worldbibliotech/schemes/tlc/142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה ביקורתית"@he . # wire:9223358183468285370
+
+<https://w3id.org/worldbibliotech/schemes/tlc/144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הומניזם ומערכות קשורות"@he . # wire:9223366852240084514
+
+<https://w3id.org/worldbibliotech/schemes/tlc/149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מערכות פילוסופיות אחרות"@he . # wire:9223371914009749676
+
+<https://w3id.org/worldbibliotech/schemes/tlc/150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פסיכולוגיה"@he . # wire:9223365864549263055
+
+<https://w3id.org/worldbibliotech/schemes/tlc/152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תפיסה, תנועה ורגש"@he . # wire:9223354979876265367
+
+<https://w3id.org/worldbibliotech/schemes/tlc/153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תהליכים נפשיים ושכליים"@he . # wire:9223359162302145083
+
+<https://w3id.org/worldbibliotech/schemes/tlc/154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תת-המודע ומצבי תודעה משתנים"@he . # wire:9223355193205272781
+
+<https://w3id.org/worldbibliotech/schemes/tlc/155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פסיכולוגיה התפתחותית"@he . # wire:9223365480670658400
+
+<https://w3id.org/worldbibliotech/schemes/tlc/157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פסיכולוגיה פתולוגית ופסיכולוגיה קלינית"@he . # wire:9223355368661326269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פסיכולוגיה יישומית"@he . # wire:9223361660468985948
+
+<https://w3id.org/worldbibliotech/schemes/tlc/160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "לוגיקה"@he . # wire:9223355318448868584
+
+<https://w3id.org/worldbibliotech/schemes/tlc/170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אתיקה"@he . # wire:9223367121748582156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מערכת אתיקה"@he . # wire:9223367992889495590
+
+<https://w3id.org/worldbibliotech/schemes/tlc/172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אתיקה פוליטית"@he . # wire:9223358296158970394
+
+<https://w3id.org/worldbibliotech/schemes/tlc/174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אתיקה מקצועית"@he . # wire:9223367316215475238
+
+<https://w3id.org/worldbibliotech/schemes/tlc/177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אתיקה של יחסים חברתיים"@he . # wire:9223366147692094209
+
+<https://w3id.org/worldbibliotech/schemes/tlc/180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה עתיקה, ימי-ביניימית ומזרחית"@he . # wire:9223368406352250676
+
+<https://w3id.org/worldbibliotech/schemes/tlc/181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה מזרחית"@he . # wire:9223357216521100810
+
+<https://w3id.org/worldbibliotech/schemes/tlc/182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה יוונית קדם-סוקרטית"@he . # wire:9223370732655022644
+
+<https://w3id.org/worldbibliotech/schemes/tlc/184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיית אפלטון"@he . # wire:9223364614744911188
+
+<https://w3id.org/worldbibliotech/schemes/tlc/185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיית אריסטו"@he . # wire:9223364504709443195
+
+<https://w3id.org/worldbibliotech/schemes/tlc/189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה מערבית של ימי הביניים"@he . # wire:9223367958030299967
+
+<https://w3id.org/worldbibliotech/schemes/tlc/190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה מערבית מודרנית"@he . # wire:9223365528252241847
+
+<https://w3id.org/worldbibliotech/schemes/tlc/200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דת"@he . # wire:9223370345509336530
+
+<https://w3id.org/worldbibliotech/schemes/tlc/200g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דת (כללי)"@he . # wire:9223357367120775022
+
+<https://w3id.org/worldbibliotech/schemes/tlc/210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תיאולוגיה טבעית"@he . # wire:9223367894647822607
+
+<https://w3id.org/worldbibliotech/schemes/tlc/220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תנ\"ך"@he . # wire:9223355328286564779
+
+<https://w3id.org/worldbibliotech/schemes/tlc/221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הברית הישנה"@he . # wire:9223359500520413079
+
+<https://w3id.org/worldbibliotech/schemes/tlc/225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הברית החדשה"@he . # wire:9223370969881635977
+
+<https://w3id.org/worldbibliotech/schemes/tlc/230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תיאולוגיה נוצרית"@he . # wire:9223358721221542318
+
+<https://w3id.org/worldbibliotech/schemes/tlc/260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תיאולוגיה חברתית נוצרית"@he . # wire:9223363228505898152
+
+<https://w3id.org/worldbibliotech/schemes/tlc/270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה וגאוגרפיה של הכנסייה"@he . # wire:9223363221235257696
+
+<https://w3id.org/worldbibliotech/schemes/tlc/280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זרמים בנצרות"@he . # wire:9223363019045617399
+
+<https://w3id.org/worldbibliotech/schemes/tlc/281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הכנסייה הקדומה והכנסיות המזרחיות"@he . # wire:9223358032522292949
+
+<https://w3id.org/worldbibliotech/schemes/tlc/282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הכנסייה הקתולית"@he . # wire:9223362861689910227
+
+<https://w3id.org/worldbibliotech/schemes/tlc/283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הכנסייה האנגליקנית"@he . # wire:9223361879992341003
+
+<https://w3id.org/worldbibliotech/schemes/tlc/284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הכנסייה הלותרנית והכנסיות הרפורמיות"@he . # wire:9223357727789507686
+
+<https://w3id.org/worldbibliotech/schemes/tlc/289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כנסיות אחרות"@he . # wire:9223355534664504257
+
+<https://w3id.org/worldbibliotech/schemes/tlc/290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דתות אחרות"@he . # wire:9223364076323041382
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דתות הודו"@he . # wire:9223360060683175356
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיזם (Buddhism)"@he . # wire:9223367309706336320
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חיי הבודהה ודרכו"@he . # wire:9223369789939305848
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "לידתו ונעוריו של הבודהה"@he . # wire:9223370526234650203
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ההארה והטפת הדהרמה"@he . # wire:9223371948412195446
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הפרינירוואנה והפצת הבודהיזם"@he . # wire:9223371128797161462
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טריפיטקה"@he . # wire:9223356866546601812
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "וינאיה פיטאקה (Vinaya Pitaka)"@he . # wire:9223368877175660906
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מהאוויבהנגה (Mahavibhanga)"@he . # wire:9223366006515677524
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ויבהנגה של הבהיקוני (Bhikkhuni Vibhanga)"@he . # wire:9223363922648358795
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חנדהקה ופריווארה"@he . # wire:9223362165376093891
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סוטה פיטאקה (Sutta Pitaka)"@he . # wire:9223360834006582701
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דיגהה ניקאיה (Digha Nikaya)"@he . # wire:9223370031197379281
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מג'ג'הימה ניקאיה (Majjhima Nikaya)"@he . # wire:9223371828701399964
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סאמיוטה ניקאיה (Samyutta Nikaya)"@he . # wire:9223366385174082326
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אנגוטרה ניקאיה (Anguttara Nikaya)"@he . # wire:9223358379669882145
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חודקה ניקאיה (Khuddaka Nikaya)"@he . # wire:9223359605414247214
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אבהידהמה פיטאקה (Abhidhamma Pitaka)"@he . # wire:9223355175687873523
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דהמהסנגהני"@he . # wire:9223367785245386860
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ויבהנגה ופטהانا"@he . # wire:9223354668199894755
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיקרי הדהרמה"@he . # wire:9223368234986047045
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ארבע האמיתות הנאצלות (Four Noble Truths)"@he . # wire:9223366206815351471
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הנתיב המתומן (Noble Eightfold Path)"@he . # wire:9223356517593361691
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שלושת המאפיינים (Three Characteristics)"@he . # wire:9223364345700232488
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "קארמה וגלגול הנשמות"@he . # wire:9223367900316487927
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "נירוואנה (Nirvana)"@he . # wire:9223358922754765756
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "התהוות מותנית (Dependent Origination)"@he . # wire:9223366796297261090
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זרמים בבודהיזם"@he . # wire:9223355209398415595
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טהרוואדה (Theravada)"@he . # wire:9223360170463695224
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיזם תרוואדה בתאילנד"@he . # wire:9223367875624283797
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיזם תרוואדה בסרי לנקה"@he . # wire:9223363689364287161
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיזם תרוואדה במיאנמר"@he . # wire:9223365445388949656
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מהאיאנה (Mahayana)"@he . # wire:9223357326131432366
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיזם סיני"@he . # wire:9223365946033396925
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיזם יפני"@he . # wire:9223365420363780111
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיסטוות"@he . # wire:9223370179256412438
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "וג'ריאנה (Vajrayana)"@he . # wire:9223356618616113794
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיזם טיבטי"@he . # wire:9223366861512254539
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מנטרות וטקסים"@he . # wire:9223355052756552558
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זן (Zen Buddhism)"@he . # wire:9223370632457069539
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה ומורי זן"@he . # wire:9223366459611401461
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תרגול זן"@he . # wire:9223364904399616715
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מנזרים ומוסדות בודהיסטיים"@he . # wire:9223365128092722627
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.351> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מקדשים בבודהה בתאילנד"@he . # wire:9223367528328149369
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הסנגהה והממשל של הקהילה הנזירית"@he . # wire:9223371175908210898
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מקדשים בולטים באסיה"@he . # wire:9223370670202131558
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טקסים ופרקטיקות"@he . # wire:9223359196934203046
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תפילה ותפילה"@he . # wire:9223362823602772742
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תרגול מדיטציה (Meditation)"@he . # wire:9223371366714301952
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סמטה (Samatha)"@he . # wire:9223357142939317503
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ויפאסנה (Vipassana)"@he . # wire:9223358154436368573
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שיטות מדיטציה שונות"@he . # wire:9223367213177927475
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עשיית merits ונדיבות"@he . # wire:9223362966655937414
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ימים קדושים בבודהיזם"@he . # wire:9223357055495385463
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יום ויסאכה בוצ'ה"@he . # wire:9223358115947011252
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יום מאקה בוצ'ה"@he . # wire:9223355871654628633
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יום אסאלהה בוצ'ה ותחילת הנזירות"@he . # wire:9223355199035691055
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיזם בתאילנד"@he . # wire:9223358848831433175
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של הבודהיזם בתאילנד"@he . # wire:9223357086547581827
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הקהילה הנזירית התאילנדית והממשל שלה"@he . # wire:9223362556056045156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פסלי בודהה ואמנות בודהיסטית"@he . # wire:9223366441242124075
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בודהיזם ותרבות תאילנדית"@he . # wire:9223362859070758983
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה בודהיסטית"@he . # wire:9223359965017071644
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פסיכולוגיה בודהיסטית"@he . # wire:9223368163102235179
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אתיקה בודהיסטית"@he . # wire:9223370922245522955
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אפיסטמולוגיה בודהיסטית"@he . # wire:9223359520685968757
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הינדואיזם (Hinduism)"@he . # wire:9223369221481993112
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה והתפתחות"@he . # wire:9223366858858593401
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כתבי הוודות והאופנישדות"@he . # wire:9223359885452961478
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אלים ופולחן"@he . # wire:9223361392625479825
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מערכת הקאסטות"@he . # wire:9223362968355748500
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.45> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יוגה ופרקטיקות"@he . # wire:9223369466103056453
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ג'ייניזם (Jainism)"@he . # wire:9223361903114196053
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סיקיזם (Sikhism)"@he . # wire:9223370277525080498
+
+<https://w3id.org/worldbibliotech/schemes/tlc/296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יהדות"@he . # wire:9223358474705067152
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אסלאם"@he . # wire:9223365002914157422
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הקוראן"@he . # wire:9223366346412298933
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיקרי האמונה האסלאמית"@he . # wire:9223355876462791757
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פולחן דתי אסלאמי"@he . # wire:9223355196571874560
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מנהיגים וארגונים אסלאמיים"@he . # wire:9223357589951929760
+
+<https://w3id.org/worldbibliotech/schemes/tlc/299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דתות אחרות"@he . # wire:9223362152905361639
+
+<https://w3id.org/worldbibliotech/schemes/tlc/300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי החברה"@he . # wire:9223366223604215778
+
+<https://w3id.org/worldbibliotech/schemes/tlc/300g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי החברה (כללי)"@he . # wire:9223358549815750111
+
+<https://w3id.org/worldbibliotech/schemes/tlc/302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אינטראקציה חברתית"@he . # wire:9223367980517208309
+
+<https://w3id.org/worldbibliotech/schemes/tlc/305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "קבוצות חברתיות"@he . # wire:9223355490499628072
+
+<https://w3id.org/worldbibliotech/schemes/tlc/310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סטטיסטיקה כללית ודמוגרפיה"@he . # wire:9223360338669065771
+
+<https://w3id.org/worldbibliotech/schemes/tlc/320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדע המדינה"@he . # wire:9223357255118885263
+
+<https://w3id.org/worldbibliotech/schemes/tlc/321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מערכת פוליטית"@he . # wire:9223357474915916799
+
+<https://w3id.org/worldbibliotech/schemes/tlc/323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זכויות אזרחיות ופוליטיות"@he . # wire:9223369922772058530
+
+<https://w3id.org/worldbibliotech/schemes/tlc/324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תהליך פוליטי"@he . # wire:9223359366446538694
+
+<https://w3id.org/worldbibliotech/schemes/tlc/327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יחסים בינלאומיים"@he . # wire:9223356525852048596
+
+<https://w3id.org/worldbibliotech/schemes/tlc/328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תהליך חקיקה"@he . # wire:9223360461663772899
+
+<https://w3id.org/worldbibliotech/schemes/tlc/330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלכלה"@he . # wire:9223355831032455722
+
+<https://w3id.org/worldbibliotech/schemes/tlc/331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלכלת עבודה"@he . # wire:9223355750122550304
+
+<https://w3id.org/worldbibliotech/schemes/tlc/332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלכלה פיננסית"@he . # wire:9223370742022160117
+
+<https://w3id.org/worldbibliotech/schemes/tlc/335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סוציאליזם ומשטרים קשורים"@he . # wire:9223363489017507115
+
+<https://w3id.org/worldbibliotech/schemes/tlc/336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מימון ציבורי"@he . # wire:9223371860747596514
+
+<https://w3id.org/worldbibliotech/schemes/tlc/337> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלכלה בינלאומית"@he . # wire:9223371969264218800
+
+<https://w3id.org/worldbibliotech/schemes/tlc/338> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלכלת הייצור"@he . # wire:9223362364412980222
+
+<https://w3id.org/worldbibliotech/schemes/tlc/339> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מקרו-כלכלה"@he . # wire:9223356386616564791
+
+<https://w3id.org/worldbibliotech/schemes/tlc/340> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משפטים"@he . # wire:9223370038257424418
+
+<https://w3id.org/worldbibliotech/schemes/tlc/341> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משפט בינלאומי"@he . # wire:9223362028640635287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משפט חוקתי ומשפט מנהלי"@he . # wire:9223363776335509945
+
+<https://w3id.org/worldbibliotech/schemes/tlc/343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משפט צבאי, הגנה לאומית, רכוש ציבורי"@he . # wire:9223356916904917265
+
+<https://w3id.org/worldbibliotech/schemes/tlc/344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דיני עבודה, רווחה חברתית, חינוך"@he . # wire:9223365767225149205
+
+<https://w3id.org/worldbibliotech/schemes/tlc/345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משפט פלילי"@he . # wire:9223356543630177706
+
+<https://w3id.org/worldbibliotech/schemes/tlc/346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משפט פרטי"@he . # wire:9223366717619824903
+
+<https://w3id.org/worldbibliotech/schemes/tlc/347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סדר דין אזרחי"@he . # wire:9223354719178669175
+
+<https://w3id.org/worldbibliotech/schemes/tlc/350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מנהל ציבורי"@he . # wire:9223364813294342380
+
+<https://w3id.org/worldbibliotech/schemes/tlc/351> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מינהל ציבורי"@he . # wire:9223370360695519519
+
+<https://w3id.org/worldbibliotech/schemes/tlc/352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שלטון מקומי"@he . # wire:9223367107679387255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מינהל ציבורי בתחומים שונים"@he . # wire:9223358614512142141
+
+<https://w3id.org/worldbibliotech/schemes/tlc/355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי הצבא"@he . # wire:9223364701613032874
+
+<https://w3id.org/worldbibliotech/schemes/tlc/359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חיל הים"@he . # wire:9223362247531075399
+
+<https://w3id.org/worldbibliotech/schemes/tlc/360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בעיות חברתיות ושירותים חברתיים"@he . # wire:9223356541710061318
+
+<https://w3id.org/worldbibliotech/schemes/tlc/361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בעיות חברתיות ושירותים חברתיים כלליים"@he . # wire:9223359695497320364
+
+<https://w3id.org/worldbibliotech/schemes/tlc/362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בעיות חברתיות ושירותים חברתיים"@he . # wire:9223366891818630255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בעיות חברתיות ושירותים חברתיים"@he . # wire:9223357667195040287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בעיות חברתיות ושירותים חברתיים"@he . # wire:9223354844851794096
+
+<https://w3id.org/worldbibliotech/schemes/tlc/368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בעיות חברתיות ושירותים חברתיים"@he . # wire:9223370030452359033
+
+<https://w3id.org/worldbibliotech/schemes/tlc/370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חינוך"@he . # wire:9223362658121085138
+
+<https://w3id.org/worldbibliotech/schemes/tlc/371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בתי ספר ופעילויות בית ספריות"@he . # wire:9223363309208342831
+
+<https://w3id.org/worldbibliotech/schemes/tlc/372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חינוך יסודי"@he . # wire:9223363920370799089
+
+<https://w3id.org/worldbibliotech/schemes/tlc/373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חינוך תיכוני"@he . # wire:9223364635081971434
+
+<https://w3id.org/worldbibliotech/schemes/tlc/374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חינוך מבוגרים"@he . # wire:9223363706492908920
+
+<https://w3id.org/worldbibliotech/schemes/tlc/375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תוכנית לימודים"@he . # wire:9223359400507155326
+
+<https://w3id.org/worldbibliotech/schemes/tlc/378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השכלה גבוהה"@he . # wire:9223371276509345672
+
+<https://w3id.org/worldbibliotech/schemes/tlc/380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מסחר ותחבורה"@he . # wire:9223355346321456334
+
+<https://w3id.org/worldbibliotech/schemes/tlc/381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סחר פנים"@he . # wire:9223361251778509418
+
+<https://w3id.org/worldbibliotech/schemes/tlc/382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סחר בינלאומי"@he . # wire:9223365347923144612
+
+<https://w3id.org/worldbibliotech/schemes/tlc/383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תקשורת דואר"@he . # wire:9223360204403076148
+
+<https://w3id.org/worldbibliotech/schemes/tlc/384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תקשורת טלקומוניקציה"@he . # wire:9223355214830315432
+
+<https://w3id.org/worldbibliotech/schemes/tlc/385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תחבורה מסילתית"@he . # wire:9223367690104463129
+
+<https://w3id.org/worldbibliotech/schemes/tlc/387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תחבורה ימית, תחבורה אווירית"@he . # wire:9223364274920289242
+
+<https://w3id.org/worldbibliotech/schemes/tlc/388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תחבורה יבשתית"@he . # wire:9223359770382502053
+
+<https://w3id.org/worldbibliotech/schemes/tlc/390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מנהגים, מסורות ופולקלור"@he . # wire:9223364087253829771
+
+<https://w3id.org/worldbibliotech/schemes/tlc/391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תלבושות ולבוש"@he . # wire:9223367267246368387
+
+<https://w3id.org/worldbibliotech/schemes/tlc/392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מנהגי חיי היום-יום"@he . # wire:9223357328636644068
+
+<https://w3id.org/worldbibliotech/schemes/tlc/394> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מסורות כלליות"@he . # wire:9223368574636864536
+
+<https://w3id.org/worldbibliotech/schemes/tlc/395> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "נימוסים וכללי התנהגות חברתית"@he . # wire:9223357187283184728
+
+<https://w3id.org/worldbibliotech/schemes/tlc/398> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פולקלור"@he . # wire:9223370193043616601
+
+<https://w3id.org/worldbibliotech/schemes/tlc/400> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלשנות ושפה"@he . # wire:9223364955485801310
+
+<https://w3id.org/worldbibliotech/schemes/tlc/400g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלשנות כללית"@he . # wire:9223370163223219917
+
+<https://w3id.org/worldbibliotech/schemes/tlc/410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלשנות"@he . # wire:9223357436589184180
+
+<https://w3id.org/worldbibliotech/schemes/tlc/411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלשנות"@he . # wire:9223363879006650335
+
+<https://w3id.org/worldbibliotech/schemes/tlc/412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלשנות"@he . # wire:9223357581281143876
+
+<https://w3id.org/worldbibliotech/schemes/tlc/413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלשנות"@he . # wire:9223371067199942930
+
+<https://w3id.org/worldbibliotech/schemes/tlc/415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלשנות"@he . # wire:9223365675363491238
+
+<https://w3id.org/worldbibliotech/schemes/tlc/418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בלשנות"@he . # wire:9223363546565627452
+
+<https://w3id.org/worldbibliotech/schemes/tlc/420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה האנגלית"@he . # wire:9223358029466865374
+
+<https://w3id.org/worldbibliotech/schemes/tlc/421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פונולוגיה של האנגלית"@he . # wire:9223361948408694174
+
+<https://w3id.org/worldbibliotech/schemes/tlc/423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מילון אנגלי"@he . # wire:9223368163446760853
+
+<https://w3id.org/worldbibliotech/schemes/tlc/425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דקדוק אנגלי"@he . # wire:9223365755481052990
+
+<https://w3id.org/worldbibliotech/schemes/tlc/428> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שימוש באנגלית"@he . # wire:9223370232418808159
+
+<https://w3id.org/worldbibliotech/schemes/tlc/430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה הגרמנית"@he . # wire:9223360442268590136
+
+<https://w3id.org/worldbibliotech/schemes/tlc/433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה הגרמנית"@he . # wire:9223358670311784613
+
+<https://w3id.org/worldbibliotech/schemes/tlc/435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה הגרמנית"@he . # wire:9223364400036553654
+
+<https://w3id.org/worldbibliotech/schemes/tlc/440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה הצרפתית"@he . # wire:9223363670300322980
+
+<https://w3id.org/worldbibliotech/schemes/tlc/443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה הצרפתית"@he . # wire:9223358602563370110
+
+<https://w3id.org/worldbibliotech/schemes/tlc/445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה הצרפתית"@he . # wire:9223357053313190626
+
+<https://w3id.org/worldbibliotech/schemes/tlc/450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "איטלקית, רומנית ושפות קרובות"@he . # wire:9223357145002516364
+
+<https://w3id.org/worldbibliotech/schemes/tlc/460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרדית ופורטוגזית"@he . # wire:9223357539495188568
+
+<https://w3id.org/worldbibliotech/schemes/tlc/480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה היוונית"@he . # wire:9223355626480242232
+
+<https://w3id.org/worldbibliotech/schemes/tlc/490> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שפות אחרות"@he . # wire:9223364168024324885
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שפות אחרות"@he . # wire:9223370836435472219
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה הסינית"@he . # wire:9223365342120607871
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מנדרינית"@he . # wire:9223359081629850533
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ניבים של סינית"@he . # wire:9223356176025059160
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כתב ותווים סיניים"@he . # wire:9223361562475029745
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה היפנית"@he . # wire:9223356230020440099
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היראגאנה וקאטאקאנה"@he . # wire:9223363930996929491
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "קאנג'י"@he . # wire:9223354759218892351
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה הקוריאנית"@he . # wire:9223363199385215585
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "השפה התאית"@he . # wire:9223355096724938036
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אורתוגרפיה וכתיבה בשפה התאית"@he . # wire:9223369964162810839
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיצורים ותנועות"@he . # wire:9223363739391934237
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סימני טון"@he . # wire:9223372005310806803
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "איות"@he . # wire:9223371237939894743
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דקדוק השפה התאית"@he . # wire:9223366244808391748
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שמות עצם"@he . # wire:9223363310943014211
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פעלים"@he . # wire:9223366636624497443
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שמות תואר"@he . # wire:9223360186569101606
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משפטים ומבנה"@he . # wire:9223366056383304636
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אוצר מילים בשפה התאית"@he . # wire:9223360249876468928
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אוצר מילים מלכותי"@he . # wire:9223366843717912373
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מילים שאולות מפאלי וסנסקריט"@he . # wire:9223364996398251927
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מילים שאולות משפות אחרות"@he . # wire:9223364276538412711
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ניבים של תאית"@he . # wire:9223360542024960726
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ניב צפוני (קאם מואנג)"@he . # wire:9223371622741900042
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ניב איסאן"@he . # wire:9223369315860943071
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ניב דרומי"@he . # wire:9223368901962226427
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות בשפה התאית"@he . # wire:9223360892257621143
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.95.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות עתיקה"@he . # wire:9223368657109270735
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.95.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות בת זמננו"@he . # wire:9223365208112635650
+
+<https://w3id.org/worldbibliotech/schemes/tlc/500> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי הטבע ומתמטיקה"@he . # wire:9223360287035051974
+
+<https://w3id.org/worldbibliotech/schemes/tlc/510> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתמטיקה"@he . # wire:9223356059089172693
+
+<https://w3id.org/worldbibliotech/schemes/tlc/511> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתמטיקה"@he . # wire:9223368150497035234
+
+<https://w3id.org/worldbibliotech/schemes/tlc/512> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתמטיקה"@he . # wire:9223370385277045330
+
+<https://w3id.org/worldbibliotech/schemes/tlc/513> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתמטיקה"@he . # wire:9223371853500094511
+
+<https://w3id.org/worldbibliotech/schemes/tlc/514> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתמטיקה"@he . # wire:9223356110075929426
+
+<https://w3id.org/worldbibliotech/schemes/tlc/515> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתמטיקה"@he . # wire:9223358033519592403
+
+<https://w3id.org/worldbibliotech/schemes/tlc/516> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתמטיקה"@he . # wire:9223368997286176320
+
+<https://w3id.org/worldbibliotech/schemes/tlc/519> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מתמטיקה"@he . # wire:9223370131479903768
+
+<https://w3id.org/worldbibliotech/schemes/tlc/520> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אסטרונומיה"@he . # wire:9223354668404795854
+
+<https://w3id.org/worldbibliotech/schemes/tlc/521> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אסטרונומיה"@he . # wire:9223355755962365456
+
+<https://w3id.org/worldbibliotech/schemes/tlc/523> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אסטרונומיה"@he . # wire:9223366739564931712
+
+<https://w3id.org/worldbibliotech/schemes/tlc/524> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אסטרונומיה"@he . # wire:9223366025445105592
+
+<https://w3id.org/worldbibliotech/schemes/tlc/525> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אסטרונומיה"@he . # wire:9223355271517603922
+
+<https://w3id.org/worldbibliotech/schemes/tlc/529> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אסטרונומיה"@he . # wire:9223364359359756909
+
+<https://w3id.org/worldbibliotech/schemes/tlc/530> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיזיקה"@he . # wire:9223364915385164550
+
+<https://w3id.org/worldbibliotech/schemes/tlc/531> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיזיקה"@he . # wire:9223358057902110936
+
+<https://w3id.org/worldbibliotech/schemes/tlc/532> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיזיקה"@he . # wire:9223366024617980683
+
+<https://w3id.org/worldbibliotech/schemes/tlc/534> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיזיקה"@he . # wire:9223359014617689834
+
+<https://w3id.org/worldbibliotech/schemes/tlc/535> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיזיקה"@he . # wire:9223368274335094788
+
+<https://w3id.org/worldbibliotech/schemes/tlc/536> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חום"@he . # wire:9223369727515901763
+
+<https://w3id.org/worldbibliotech/schemes/tlc/537> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חשמל ואלקטרוניקה"@he . # wire:9223359394133567395
+
+<https://w3id.org/worldbibliotech/schemes/tlc/539> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיזיקה מודרנית"@he . # wire:9223358987593909165
+
+<https://w3id.org/worldbibliotech/schemes/tlc/540> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כימיה"@he . # wire:9223362956398387701
+
+<https://w3id.org/worldbibliotech/schemes/tlc/541> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כימיה פיזיקלית"@he . # wire:9223367190310235549
+
+<https://w3id.org/worldbibliotech/schemes/tlc/543> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כימיה אנליטית"@he . # wire:9223369286617312741
+
+<https://w3id.org/worldbibliotech/schemes/tlc/546> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כימיה אי-אורגנית"@he . # wire:9223364154269392388
+
+<https://w3id.org/worldbibliotech/schemes/tlc/547> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כימיה אורגנית"@he . # wire:9223358873210002230
+
+<https://w3id.org/worldbibliotech/schemes/tlc/549> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מינרלוגיה"@he . # wire:9223357867175032103
+
+<https://w3id.org/worldbibliotech/schemes/tlc/550> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי כדור הארץ"@he . # wire:9223360418196182258
+
+<https://w3id.org/worldbibliotech/schemes/tlc/551> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאולוגיה, הידרולוגיה ומטאורולוגיה"@he . # wire:9223356522066958387
+
+<https://w3id.org/worldbibliotech/schemes/tlc/552> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פטרולוגיה"@he . # wire:9223360416281875914
+
+<https://w3id.org/worldbibliotech/schemes/tlc/553> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאולוגיה כלכלית"@he . # wire:9223368068371891839
+
+<https://w3id.org/worldbibliotech/schemes/tlc/555> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי כדור הארץ של אסיה"@he . # wire:9223371530443523822
+
+<https://w3id.org/worldbibliotech/schemes/tlc/559> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי כדור הארץ של כוכבי לכת אחרים"@he . # wire:9223370426410266267
+
+<https://w3id.org/worldbibliotech/schemes/tlc/560> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פלאונטולוגיה"@he . # wire:9223367636357739611
+
+<https://w3id.org/worldbibliotech/schemes/tlc/561> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פלאובוטניקה"@he . # wire:9223363416211470298
+
+<https://w3id.org/worldbibliotech/schemes/tlc/562> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חסרי חוליות קדומים"@he . # wire:9223359804838668922
+
+<https://w3id.org/worldbibliotech/schemes/tlc/566> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בעלי חוליות קדומים"@he . # wire:9223361435478213359
+
+<https://w3id.org/worldbibliotech/schemes/tlc/569> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יונקים קדומים"@he . # wire:9223356531299083973
+
+<https://w3id.org/worldbibliotech/schemes/tlc/570> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ביולוגיה"@he . # wire:9223358967394844840
+
+<https://w3id.org/worldbibliotech/schemes/tlc/571> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיזיולוגיה ונושאים קשורים"@he . # wire:9223370952437141443
+
+<https://w3id.org/worldbibliotech/schemes/tlc/572> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ביוכימיה"@he . # wire:9223367071861825791
+
+<https://w3id.org/worldbibliotech/schemes/tlc/574> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אקולוגיה"@he . # wire:9223358046953191168
+
+<https://w3id.org/worldbibliotech/schemes/tlc/576> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גנטיקה ואבולוציה"@he . # wire:9223355117332048321
+
+<https://w3id.org/worldbibliotech/schemes/tlc/579> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מיקרואורגניזמים, פטריות ואצות"@he . # wire:9223361063971069231
+
+<https://w3id.org/worldbibliotech/schemes/tlc/580> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בוטניקה"@he . # wire:9223360366022305551
+
+<https://w3id.org/worldbibliotech/schemes/tlc/582> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "צמחים בעלי מאפיינים בוטניים מיוחדים"@he . # wire:9223354902836400139
+
+<https://w3id.org/worldbibliotech/schemes/tlc/583> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דו-פסיגיים"@he . # wire:9223370507448784156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/584> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חד-פסיגיים"@he . # wire:9223359059796337072
+
+<https://w3id.org/worldbibliotech/schemes/tlc/585> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חשופי זרע, אורנים"@he . # wire:9223362805366788096
+
+<https://w3id.org/worldbibliotech/schemes/tlc/586> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "צמחים חסרי זרעים"@he . # wire:9223363560113153178
+
+<https://w3id.org/worldbibliotech/schemes/tlc/590> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זואולוגיה"@he . # wire:9223361269487120914
+
+<https://w3id.org/worldbibliotech/schemes/tlc/592> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חסרי חוליות"@he . # wire:9223359637704421910
+
+<https://w3id.org/worldbibliotech/schemes/tlc/595> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פרוקי רגליים וחרקים"@he . # wire:9223355735466479224
+
+<https://w3id.org/worldbibliotech/schemes/tlc/597> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בעלי חוליות בעלי דם קר, דגים"@he . # wire:9223360651531219001
+
+<https://w3id.org/worldbibliotech/schemes/tlc/598> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "זוחלים ועופות"@he . # wire:9223364094516187147
+
+<https://w3id.org/worldbibliotech/schemes/tlc/599> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יונקים"@he . # wire:9223359773383781746
+
+<https://w3id.org/worldbibliotech/schemes/tlc/600> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טכנולוגיה ומדעים יישומיים"@he . # wire:9223362261748390144
+
+<https://w3id.org/worldbibliotech/schemes/tlc/610> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מדעי הרפואה"@he . # wire:9223361031118520251
+
+<https://w3id.org/worldbibliotech/schemes/tlc/611> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אנטומיה של האדם"@he . # wire:9223370910157100510
+
+<https://w3id.org/worldbibliotech/schemes/tlc/612> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיזיולוגיה של האדם"@he . # wire:9223366841387491626
+
+<https://w3id.org/worldbibliotech/schemes/tlc/613> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בריאות אישית"@he . # wire:9223355393218181482
+
+<https://w3id.org/worldbibliotech/schemes/tlc/615> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פרמקולוגיה וטיפול"@he . # wire:9223363484756906760
+
+<https://w3id.org/worldbibliotech/schemes/tlc/616> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחלות"@he . # wire:9223363757445639093
+
+<https://w3id.org/worldbibliotech/schemes/tlc/617> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כירורגיה ותחומי רפואה נלווים"@he . # wire:9223366951024965331
+
+<https://w3id.org/worldbibliotech/schemes/tlc/618> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גינקולוגיה ותחומי התמחות אחרים"@he . # wire:9223365729311024845
+
+<https://w3id.org/worldbibliotech/schemes/tlc/619> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רפואה וטרינרית"@he . # wire:9223356836682205646
+
+<https://w3id.org/worldbibliotech/schemes/tlc/620> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הנדסה"@he . # wire:9223359005005310079
+
+<https://w3id.org/worldbibliotech/schemes/tlc/621> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיזיקה יישומית"@he . # wire:9223360055514039269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/622> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הנדסת מכרות"@he . # wire:9223362335655063222
+
+<https://w3id.org/worldbibliotech/schemes/tlc/624> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הנדסה אזרחית"@he . # wire:9223362983272121048
+
+<https://w3id.org/worldbibliotech/schemes/tlc/625> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הנדסת מסילות ברזל וכבישים"@he . # wire:9223361043180605371
+
+<https://w3id.org/worldbibliotech/schemes/tlc/627> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הנדסת תברואה"@he . # wire:9223364534880858296
+
+<https://w3id.org/worldbibliotech/schemes/tlc/628> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הנדסת סביבה"@he . # wire:9223354748954597203
+
+<https://w3id.org/worldbibliotech/schemes/tlc/629> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תחומי הנדסה אחרים"@he . # wire:9223367060835780861
+
+<https://w3id.org/worldbibliotech/schemes/tlc/630> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חקלאות"@he . # wire:9223364762075500689
+
+<https://w3id.org/worldbibliotech/schemes/tlc/631> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טכניקות חקלאיות, ציוד וחומרים"@he . # wire:9223354572444591000
+
+<https://w3id.org/worldbibliotech/schemes/tlc/632> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחלות צמחים ומזיקי צמחים"@he . # wire:9223362389467609602
+
+<https://w3id.org/worldbibliotech/schemes/tlc/633> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גידולי שדה וגידולי גננות"@he . # wire:9223366613715129785
+
+<https://w3id.org/worldbibliotech/schemes/tlc/634> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מטעי פירות וייעור"@he . # wire:9223356872678372040
+
+<https://w3id.org/worldbibliotech/schemes/tlc/635> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ירקות (צמחי גן ירק)"@he . # wire:9223365304272784001
+
+<https://w3id.org/worldbibliotech/schemes/tlc/636> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גידול בעלי חיים"@he . # wire:9223354713971658085
+
+<https://w3id.org/worldbibliotech/schemes/tlc/639> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ציד, דיג ושימור"@he . # wire:9223354741740751173
+
+<https://w3id.org/worldbibliotech/schemes/tlc/640> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלכלת בית"@he . # wire:9223358932210807390
+
+<https://w3id.org/worldbibliotech/schemes/tlc/641> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מזון ומשקאות"@he . # wire:9223357861509372287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/642> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ארוחות ועריכת שולחן"@he . # wire:9223359595696504798
+
+<https://w3id.org/worldbibliotech/schemes/tlc/643> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מבני מגורים וציוד ביתי"@he . # wire:9223359662402141300
+
+<https://w3id.org/worldbibliotech/schemes/tlc/646> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תפירת בגדים וניהול משק הבית"@he . # wire:9223369633107984210
+
+<https://w3id.org/worldbibliotech/schemes/tlc/649> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גידול ילדים"@he . # wire:9223358192299353219
+
+<https://w3id.org/worldbibliotech/schemes/tlc/650> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ניהול"@he . # wire:9223364110269775269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/651> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שירותי משרד"@he . # wire:9223368013664464968
+
+<https://w3id.org/worldbibliotech/schemes/tlc/657> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חשבונאות"@he . # wire:9223360898632472296
+
+<https://w3id.org/worldbibliotech/schemes/tlc/658> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ניהול כללי"@he . # wire:9223367175159535325
+
+<https://w3id.org/worldbibliotech/schemes/tlc/659> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פרסום ויחסי ציבור"@he . # wire:9223368688377801140
+
+<https://w3id.org/worldbibliotech/schemes/tlc/660> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הנדסה כימית"@he . # wire:9223363256257825431
+
+<https://w3id.org/worldbibliotech/schemes/tlc/661> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כימיקלים תעשייתיים"@he . # wire:9223369804575288528
+
+<https://w3id.org/worldbibliotech/schemes/tlc/662> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חומרי נפץ, דלקים"@he . # wire:9223359248261917797
+
+<https://w3id.org/worldbibliotech/schemes/tlc/663> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טכנולוגיית משקאות"@he . # wire:9223357654741325913
+
+<https://w3id.org/worldbibliotech/schemes/tlc/664> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טכנולוגיית מזון"@he . # wire:9223369197402216914
+
+<https://w3id.org/worldbibliotech/schemes/tlc/665> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שמנים תעשייתיים, שומנים, שעוות, גזים"@he . # wire:9223358609095091099
+
+<https://w3id.org/worldbibliotech/schemes/tlc/666> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תעשיית הקרמיקה"@he . # wire:9223355404565501837
+
+<https://w3id.org/worldbibliotech/schemes/tlc/669> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מטלורגיה"@he . # wire:9223363589614145053
+
+<https://w3id.org/worldbibliotech/schemes/tlc/670> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ייצור"@he . # wire:9223368718509097285
+
+<https://w3id.org/worldbibliotech/schemes/tlc/671> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיבוד מתכות"@he . # wire:9223357506106719825
+
+<https://w3id.org/worldbibliotech/schemes/tlc/674> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיבוד עץ"@he . # wire:9223360109054701202
+
+<https://w3id.org/worldbibliotech/schemes/tlc/676> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ייצור עיסת נייר ונייר"@he . # wire:9223358933567604423
+
+<https://w3id.org/worldbibliotech/schemes/tlc/677> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טקסטיל"@he . # wire:9223358318927752063
+
+<https://w3id.org/worldbibliotech/schemes/tlc/678> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אלסטומרים ומוצריהם"@he . # wire:9223362878558663644
+
+<https://w3id.org/worldbibliotech/schemes/tlc/690> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בנייה"@he . # wire:9223369519056557379
+
+<https://w3id.org/worldbibliotech/schemes/tlc/691> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חומרי בניין"@he . # wire:9223368693843006675
+
+<https://w3id.org/worldbibliotech/schemes/tlc/694> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בנייה בעץ ונגרות"@he . # wire:9223355076154667475
+
+<https://w3id.org/worldbibliotech/schemes/tlc/696> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שירותים ציבוריים"@he . # wire:9223367364270211131
+
+<https://w3id.org/worldbibliotech/schemes/tlc/697> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מערכות חימום, אוורור ומיזוג אוויר"@he . # wire:9223355065946513869
+
+<https://w3id.org/worldbibliotech/schemes/tlc/700> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אמנויות, פנאי ונופש"@he . # wire:9223363404291817826
+
+<https://w3id.org/worldbibliotech/schemes/tlc/701> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה ותיאוריה של האמנויות היפות"@he . # wire:9223371379544593529
+
+<https://w3id.org/worldbibliotech/schemes/tlc/710> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אמנות נוף ואדריכלות נוף"@he . # wire:9223362372990101501
+
+<https://w3id.org/worldbibliotech/schemes/tlc/711> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תכנון פריסת חלל"@he . # wire:9223356371732505458
+
+<https://w3id.org/worldbibliotech/schemes/tlc/712> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיצוב נוף"@he . # wire:9223362180658172143
+
+<https://w3id.org/worldbibliotech/schemes/tlc/719> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "נוף טבעי"@he . # wire:9223366594154752135
+
+<https://w3id.org/worldbibliotech/schemes/tlc/720> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אדריכלות"@he . # wire:9223357711706647166
+
+<https://w3id.org/worldbibliotech/schemes/tlc/721> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מבנה ורכיבי אדריכלות"@he . # wire:9223355023235404087
+
+<https://w3id.org/worldbibliotech/schemes/tlc/722> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אדריכלות עתיקה"@he . # wire:9223356252433391447
+
+<https://w3id.org/worldbibliotech/schemes/tlc/724> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אדריכלות מודרנית"@he . # wire:9223369429820988629
+
+<https://w3id.org/worldbibliotech/schemes/tlc/725> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מבנים ציבוריים"@he . # wire:9223362239908108287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/726> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מבנים דתיים"@he . # wire:9223365210865782293
+
+<https://w3id.org/worldbibliotech/schemes/tlc/728> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מבני מגורים"@he . # wire:9223358523303335395
+
+<https://w3id.org/worldbibliotech/schemes/tlc/730> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיסול"@he . # wire:9223360844340276847
+
+<https://w3id.org/worldbibliotech/schemes/tlc/731> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תהליכי פיסול וצורות פיסול"@he . # wire:9223367758590572492
+
+<https://w3id.org/worldbibliotech/schemes/tlc/736> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גילוף עץ"@he . # wire:9223367378207702861
+
+<https://w3id.org/worldbibliotech/schemes/tlc/738> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אמנות קרמיקה"@he . # wire:9223362352888289785
+
+<https://w3id.org/worldbibliotech/schemes/tlc/740> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אמנויות שימושיות ועיצוב"@he . # wire:9223360132676193291
+
+<https://w3id.org/worldbibliotech/schemes/tlc/741> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רישום"@he . # wire:9223364040085278603
+
+<https://w3id.org/worldbibliotech/schemes/tlc/745> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אמנויות דקורטיביות"@he . # wire:9223356638955468542
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אמנות טקסטיל"@he . # wire:9223358342950245232
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגה"@he . # wire:9223366327812437707
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ציוד אריגה ונולים"@he . # wire:9223368411382328377
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סוגים שונים של נולי יד"@he . # wire:9223356510897668919
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "נול ממוכן"@he . # wire:9223371283576481843
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הכנת חוטים וסיבים"@he . # wire:9223368659515158743
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חומרים וסיבים"@he . # wire:9223355087134443301
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סיבים טבעיים (כותנה, משי, צמר, פשתן)"@he . # wire:9223364180183943410
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סיבים סינתטיים"@he . # wire:9223363486864252866
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "חוט מעורב"@he . # wire:9223355938348699953
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגה ידנית"@he . # wire:9223367324819662803
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טכניקות אריגה בסיסיות"@he . # wire:9223359079439244255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת בד פשוט"@he . # wire:9223363445473754700
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת טוויל"@he . # wire:9223369096710571848
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת סאטן"@he . # wire:9223363968116807934
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ערב נוסף"@he . # wire:9223354517165044455
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת משי"@he . # wire:9223371817109077812
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משי תאילנדי"@he . # wire:9223365466906209305
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משי מודמי"@he . # wire:9223359749027608951
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פְּרָה קִי"@he . # wire:9223357143450683347
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת כותנה"@he . # wire:9223366865258822174
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כותנה ארוגה ביד"@he . # wire:9223366011891292641
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בד ארוג מקומי"@he . # wire:9223359417448901217
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת טקסטיל מקומי ואתני"@he . # wire:9223356297634708839
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בד ארוג של שבטי ההרים"@he . # wire:9223370162048708067
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בד ארוג צפוני"@he . # wire:9223359921991477666
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בד ארוג איסאן"@he . # wire:9223365432780734201
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בד ארוג דרומי"@he . # wire:9223357698374442400
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת שטיחים ואריגת טפטים"@he . # wire:9223365431045066866
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת שטיחים טורקית"@he . # wire:9223366482846740497
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת טפטים"@he . # wire:9223366238458271682
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת מחצלות והנעלה"@he . # wire:9223368309813271815
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגה במכונה"@he . # wire:9223368992257330714
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.16.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "נולים תעשייתיים"@he . # wire:9223370315841241479
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.16.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ייצור טקסטיל"@he . # wire:9223358108654578358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רקמה"@he . # wire:9223360030334611021
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סוגי רקמה שונים"@he . # wire:9223360980042706622
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תפר צלב"@he . # wire:9223364779027204136
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רקמת תפר שרשרת"@he . # wire:9223357420459365226
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רקמת תפר סאטן"@he . # wire:9223357117426871910
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דגמי רקמה תאילנדיים"@he . # wire:9223368905369602578
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רקמה אתנית"@he . # wire:9223362968536159566
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.27> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רקמה במכונה"@he . # wire:9223365228946681045
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סריגה וקרושה"@he . # wire:9223367818455385435
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סריגה"@he . # wire:9223355844149866489
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.32.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סריגת יד"@he . # wire:9223357185007607475
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.32.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תבנית עיצוב ארוג"@he . # wire:9223357163000211748
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סריגת קרושה"@he . # wire:9223363062459910664
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.34.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טכניקות בסיסיות"@he . # wire:9223370164025783607
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.34.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תחרת קרושה"@he . # wire:9223355438451535120
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מקרמה"@he . # wire:9223368134947038998
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.35.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "קשרים וטכניקות קליעה"@he . # wire:9223356748559377010
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.35.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עבודות תלייה וקישוטים"@he . # wire:9223360041187093217
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "יצירת תחרה"@he . # wire:9223366324539516768
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דגמי תחרת סלילים"@he . # wire:9223356571612470968
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תחרת מחט"@he . # wire:9223370550665460678
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.46> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טלאים וכיבוד"@he . # wire:9223370941553785108
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.46.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בד טלאים"@he . # wire:9223363702026104002
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.46.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עבודות טלאים תאילנדיות"@he . # wire:9223364665974057864
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הדפסה וצביעת בדים"@he . # wire:9223354976890313425
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "צביעה"@he . # wire:9223367129353792275
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "צבע טבעי"@he . # wire:9223358573959323488
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "צבעים סינתטיים"@he . # wire:9223355547128636040
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טכניקות צביעה"@he . # wire:9223362372110018514
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הדפסת באטיק (באטיק)"@he . # wire:9223361128748142822
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בטיק מסורתי"@he . # wire:9223356976922762216
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "בטיק תאילנדי"@he . # wire:9223356783917050976
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "סוגים אחרים של הדפסת בדים"@he . # wire:9223364173659946903
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הדפסת מסך"@he . # wire:9223358689725565977
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הדפסה דיגיטלית"@he . # wire:9223371719668919107
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תפירה וטלאים"@he . # wire:9223362688065823049
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.6.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תפירה ועיצוב"@he . # wire:9223363909233598709
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "קליעת סלים ומלאכות יד"@he . # wire:9223363156080786947
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת סלים"@he . # wire:9223366768536098358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "קליעת נצרים תאילנדית"@he . # wire:9223363503694346090
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אריגת סלים ומלאכות יד עממיות"@he . # wire:9223356022317317810
+
+<https://w3id.org/worldbibliotech/schemes/tlc/747> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עיצוב פנים"@he . # wire:9223356620122751628
+
+<https://w3id.org/worldbibliotech/schemes/tlc/750> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ציור"@he . # wire:9223370014397925330
+
+<https://w3id.org/worldbibliotech/schemes/tlc/751> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טכניקות וחומרים בציור"@he . # wire:9223363086066765180
+
+<https://w3id.org/worldbibliotech/schemes/tlc/754> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ציור רגיל"@he . # wire:9223371554562633255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/755> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ציור דתי"@he . # wire:9223369409001028545
+
+<https://w3id.org/worldbibliotech/schemes/tlc/757> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דיוקנאות"@he . # wire:9223368618255617521
+
+<https://w3id.org/worldbibliotech/schemes/tlc/758> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ציור נוף"@he . # wire:9223366692397461819
+
+<https://w3id.org/worldbibliotech/schemes/tlc/760> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "אמנות הדפוס"@he . # wire:9223363275926394881
+
+<https://w3id.org/worldbibliotech/schemes/tlc/761> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תהליך תבליט נמוך"@he . # wire:9223368655920546584
+
+<https://w3id.org/worldbibliotech/schemes/tlc/763> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תהליך ליתוגרפי"@he . # wire:9223371172059673493
+
+<https://w3id.org/worldbibliotech/schemes/tlc/767> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תחריט קו"@he . # wire:9223357107994307166
+
+<https://w3id.org/worldbibliotech/schemes/tlc/770> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "צילום"@he . # wire:9223355136053821453
+
+<https://w3id.org/worldbibliotech/schemes/tlc/771> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "טכניקות, ציוד וחומרים בצילום"@he . # wire:9223366414024076368
+
+<https://w3id.org/worldbibliotech/schemes/tlc/775> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "צילום דיגיטלי"@he . # wire:9223361744074873034
+
+<https://w3id.org/worldbibliotech/schemes/tlc/778> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ענפי הצילום וסוגיו"@he . # wire:9223355883186032388
+
+<https://w3id.org/worldbibliotech/schemes/tlc/780> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מוזיקה"@he . # wire:9223367028536459923
+
+<https://w3id.org/worldbibliotech/schemes/tlc/781> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "עקרונות כלליים וצורות מוזיקליות"@he . # wire:9223368089820171225
+
+<https://w3id.org/worldbibliotech/schemes/tlc/782> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מוזיקה ווקאלית"@he . # wire:9223362885518491879
+
+<https://w3id.org/worldbibliotech/schemes/tlc/784> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלי נגינה ותזמורות"@he . # wire:9223368787646954350
+
+<https://w3id.org/worldbibliotech/schemes/tlc/786> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלי מקלדת"@he . # wire:9223366168745249337
+
+<https://w3id.org/worldbibliotech/schemes/tlc/787> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלי מיתר"@he . # wire:9223371297244190375
+
+<https://w3id.org/worldbibliotech/schemes/tlc/788> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "כלי נשיפה"@he . # wire:9223363327791259216
+
+<https://w3id.org/worldbibliotech/schemes/tlc/790> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספורט ופנאי"@he . # wire:9223359512060836065
+
+<https://w3id.org/worldbibliotech/schemes/tlc/791> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הופעה ציבורית"@he . # wire:9223360454323273744
+
+<https://w3id.org/worldbibliotech/schemes/tlc/792> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "הצגת תיאטרון"@he . # wire:9223361049775433144
+
+<https://w3id.org/worldbibliotech/schemes/tlc/793> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "משחקי פנים ובידור"@he . # wire:9223368846093707230
+
+<https://w3id.org/worldbibliotech/schemes/tlc/796> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספורט ומשחקי חוץ"@he . # wire:9223363956955610258
+
+<https://w3id.org/worldbibliotech/schemes/tlc/797> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספורט ימי וספורט אווירי"@he . # wire:9223370086494012680
+
+<https://w3id.org/worldbibliotech/schemes/tlc/799> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "דיג, ציד וירי"@he . # wire:9223370570253382550
+
+<https://w3id.org/worldbibliotech/schemes/tlc/800> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות"@he . # wire:9223368956212174489
+
+<https://w3id.org/worldbibliotech/schemes/tlc/800g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות כללית"@he . # wire:9223355994826796566
+
+<https://w3id.org/worldbibliotech/schemes/tlc/801> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה ותיאוריה ספרותית"@he . # wire:9223369982538220921
+
+<https://w3id.org/worldbibliotech/schemes/tlc/810> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות אמריקאית"@he . # wire:9223356837507762395
+
+<https://w3id.org/worldbibliotech/schemes/tlc/811> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שירה אמריקאית"@he . # wire:9223364071851694769
+
+<https://w3id.org/worldbibliotech/schemes/tlc/812> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחזות אמריקאיים"@he . # wire:9223367678470728528
+
+<https://w3id.org/worldbibliotech/schemes/tlc/813> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רומנים אמריקאיים"@he . # wire:9223361798392006257
+
+<https://w3id.org/worldbibliotech/schemes/tlc/820> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות אנגלית"@he . # wire:9223356839118352731
+
+<https://w3id.org/worldbibliotech/schemes/tlc/821> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שירה אנגלית"@he . # wire:9223369770513865452
+
+<https://w3id.org/worldbibliotech/schemes/tlc/822> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחזות אנגליים"@he . # wire:9223360209769633439
+
+<https://w3id.org/worldbibliotech/schemes/tlc/823> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רומנים אנגליים"@he . # wire:9223355431696876174
+
+<https://w3id.org/worldbibliotech/schemes/tlc/830> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות גרמנית"@he . # wire:9223361073037619793
+
+<https://w3id.org/worldbibliotech/schemes/tlc/840> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות צרפתית"@he . # wire:9223367657054450171
+
+<https://w3id.org/worldbibliotech/schemes/tlc/890> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות בשפות אחרות"@he . # wire:9223357900986440844
+
+<https://w3id.org/worldbibliotech/schemes/tlc/891> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות הודו-אירופית"@he . # wire:9223370718190496019
+
+<https://w3id.org/worldbibliotech/schemes/tlc/892> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות ערבית"@he . # wire:9223359344997090733
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות סינית"@he . # wire:9223369617345891626
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות יפנית"@he . # wire:9223355515276805867
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות תאילנדית"@he . # wire:9223356522251715867
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "שירה תאית"@he . # wire:9223369956881824767
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פרוזה תאית"@he . # wire:9223368192884683327
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מחזות תאיים"@he . # wire:9223365886839529287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "רומנים תאיים"@he . # wire:9223362373810020900
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ספרות תאית קלאסית"@he . # wire:9223357206765424623
+
+<https://w3id.org/worldbibliotech/schemes/tlc/900> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה וגאוגרפיה"@he . # wire:9223369371534074792
+
+<https://w3id.org/worldbibliotech/schemes/tlc/900g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה כללית"@he . # wire:9223361051544799962
+
+<https://w3id.org/worldbibliotech/schemes/tlc/901> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פילוסופיה ותורת ההיסטוריה"@he . # wire:9223366153882590954
+
+<https://w3id.org/worldbibliotech/schemes/tlc/910> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאוגרפיה ותיירות"@he . # wire:9223369707858861259
+
+<https://w3id.org/worldbibliotech/schemes/tlc/911> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאוגרפיה היסטורית"@he . # wire:9223363549163381785
+
+<https://w3id.org/worldbibliotech/schemes/tlc/912> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מפה"@he . # wire:9223358200985747764
+
+<https://w3id.org/worldbibliotech/schemes/tlc/914> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאוגרפיה ותיירות של אירופה"@he . # wire:9223369977191798886
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאוגרפיה ותיירות של אסיה"@he . # wire:9223357764853511264
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאוגרפיה ותיירות של סין"@he . # wire:9223362464058571782
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאוגרפיה ותיירות של יפן"@he . # wire:9223367229390219923
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאוגרפיה ותיירות של תאילנד"@he . # wire:9223360519839711770
+
+<https://w3id.org/worldbibliotech/schemes/tlc/917> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאוגרפיה ותיירות של אמריקה הצפונית"@he . # wire:9223355673425699303
+
+<https://w3id.org/worldbibliotech/schemes/tlc/919> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "גאוגרפיה ותיירות של אוקיאניה"@he . # wire:9223360821911847960
+
+<https://w3id.org/worldbibliotech/schemes/tlc/920> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ביוגרפיות וגנאלוגיה"@he . # wire:9223361784501759028
+
+<https://w3id.org/worldbibliotech/schemes/tlc/930> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה עתיקה"@he . # wire:9223355819725878237
+
+<https://w3id.org/worldbibliotech/schemes/tlc/931> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של סין העתיקה"@he . # wire:9223363428736605412
+
+<https://w3id.org/worldbibliotech/schemes/tlc/932> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של מצרים העתיקה"@he . # wire:9223363811451555864
+
+<https://w3id.org/worldbibliotech/schemes/tlc/934> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של הודו העתיקה"@he . # wire:9223359353280796042
+
+<https://w3id.org/worldbibliotech/schemes/tlc/937> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה רומית"@he . # wire:9223358140830914562
+
+<https://w3id.org/worldbibliotech/schemes/tlc/938> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של יוון העתיקה"@he . # wire:9223366616686351725
+
+<https://w3id.org/worldbibliotech/schemes/tlc/940> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של אירופה"@he . # wire:9223371544383892044
+
+<https://w3id.org/worldbibliotech/schemes/tlc/941> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של אנגליה"@he . # wire:9223366799433410813
+
+<https://w3id.org/worldbibliotech/schemes/tlc/943> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה גרמנית"@he . # wire:9223367646631471884
+
+<https://w3id.org/worldbibliotech/schemes/tlc/944> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה צרפתית"@he . # wire:9223369642367826004
+
+<https://w3id.org/worldbibliotech/schemes/tlc/945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה איטלקית"@he . # wire:9223360264175814681
+
+<https://w3id.org/worldbibliotech/schemes/tlc/947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה רוסית"@he . # wire:9223360886205207966
+
+<https://w3id.org/worldbibliotech/schemes/tlc/950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של אסיה"@he . # wire:9223372009508801269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של סין"@he . # wire:9223360729889256718
+
+<https://w3id.org/worldbibliotech/schemes/tlc/952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של יפן"@he . # wire:9223367609199371250
+
+<https://w3id.org/worldbibliotech/schemes/tlc/953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של קוריאה"@he . # wire:9223356337821852133
+
+<https://w3id.org/worldbibliotech/schemes/tlc/954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של הודו"@he . # wire:9223361338880419837
+
+<https://w3id.org/worldbibliotech/schemes/tlc/955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של איראן"@he . # wire:9223362327012222512
+
+<https://w3id.org/worldbibliotech/schemes/tlc/956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של המזרח התיכון"@he . # wire:9223368085971092318
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של דרום-מזרח אסיה"@he . # wire:9223361164006319837
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של תאילנד"@he . # wire:9223367122382661947
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ממלכת סוקותאי"@he . # wire:9223371647216827805
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ממלכת איוטאיה"@he . # wire:9223369645877373762
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תונבורי"@he . # wire:9223364471292632160
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תקופת רטנקוסין"@he . # wire:9223369345076987732
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תאילנד המודרנית (אחרי 2475)"@he . # wire:9223370450232657585
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "מהפכת 2475 (1932) ושינוי צורת המשטר"@he . # wire:9223358557341590151
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תאילנד בתקופת מלחמת העולם השנייה"@he . # wire:9223368362149942723
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "פיתוח הדמוקרטיה"@he . # wire:9223367475744622330
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "תוכניות פיתוח כלכלי וחברתי לאומיות"@he . # wire:9223371689936075121
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה פוליטית בת זמננו"@he . # wire:9223356786405174288
+
+<https://w3id.org/worldbibliotech/schemes/tlc/960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של אפריקה"@he . # wire:9223366244964168950
+
+<https://w3id.org/worldbibliotech/schemes/tlc/970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של אמריקה הצפונית"@he . # wire:9223356922267421808
+
+<https://w3id.org/worldbibliotech/schemes/tlc/971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של קנדה"@he . # wire:9223364967959245211
+
+<https://w3id.org/worldbibliotech/schemes/tlc/973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של ארצות הברית"@he . # wire:9223371107133906008
+
+<https://w3id.org/worldbibliotech/schemes/tlc/980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של אמריקה הדרומית"@he . # wire:9223356655900362495
+
+<https://w3id.org/worldbibliotech/schemes/tlc/981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של ברזיל"@he . # wire:9223367372905325660
+
+<https://w3id.org/worldbibliotech/schemes/tlc/982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "היסטוריה של ארגנטינה"@he . # wire:9223369732149567942

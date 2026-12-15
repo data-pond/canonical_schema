@@ -1,0 +1,630 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: cc (tha / th)
+# Scheme: https://w3id.org/worldbibliotech/schemes/cc/
+# Concepts: 155
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-15T14:06:58.063Z
+
+<https://w3id.org/worldbibliotech/schemes/cc/A> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ความรู้ทั่วไป"@th . # wire:9223365173962404545
+
+<https://w3id.org/worldbibliotech/schemes/cc/A1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "บรรณารักษศาสตร์"@th . # wire:9223362685480311195
+
+<https://w3id.org/worldbibliotech/schemes/cc/A2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "บรรณานุกรม"@th . # wire:9223364925653282404
+
+<https://w3id.org/worldbibliotech/schemes/cc/A3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วารสารศาสตร์"@th . # wire:9223362157484815916
+
+<https://w3id.org/worldbibliotech/schemes/cc/A4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สารานุกรม"@th . # wire:9223359312039628495
+
+<https://w3id.org/worldbibliotech/schemes/cc/A5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "บรรณวิทยา"@th . # wire:9223363576402283652
+
+<https://w3id.org/worldbibliotech/schemes/cc/A8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "งานเอกสาร"@th . # wire:9223371513254485760
+
+<https://w3id.org/worldbibliotech/schemes/cc/A9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "พิพิธภัณฑ์และหอศิลป์"@th . # wire:9223355552463388732
+
+<https://w3id.org/worldbibliotech/schemes/cc/B> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "คณิตศาสตร์"@th . # wire:9223367220462955531
+
+<https://w3id.org/worldbibliotech/schemes/cc/B2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "พีชคณิต"@th . # wire:9223354885305083196
+
+<https://w3id.org/worldbibliotech/schemes/cc/B3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "การวิเคราะห์"@th . # wire:9223360638754840108
+
+<https://w3id.org/worldbibliotech/schemes/cc/B4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เรขาคณิตวิเคราะห์"@th . # wire:9223369786099877341
+
+<https://w3id.org/worldbibliotech/schemes/cc/B5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ทฤษฎีจำนวน"@th . # wire:9223367886029647969
+
+<https://w3id.org/worldbibliotech/schemes/cc/B6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เรขาคณิต"@th . # wire:9223363907637052955
+
+<https://w3id.org/worldbibliotech/schemes/cc/B7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กลศาสตร์"@th . # wire:9223354868234007846
+
+<https://w3id.org/worldbibliotech/schemes/cc/B8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ฟิสิกส์ของของไหล"@th . # wire:9223356682718618125
+
+<https://w3id.org/worldbibliotech/schemes/cc/B9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ดาราศาสตร์"@th . # wire:9223356650340433887
+
+<https://w3id.org/worldbibliotech/schemes/cc/C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ฟิสิกส์"@th . # wire:9223360211308543498
+
+<https://w3id.org/worldbibliotech/schemes/cc/C1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ฟิสิกส์โมเลกุล"@th . # wire:9223363747689735221
+
+<https://w3id.org/worldbibliotech/schemes/cc/C2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ความร้อน"@th . # wire:9223369596274873385
+
+<https://w3id.org/worldbibliotech/schemes/cc/C3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "แสง"@th . # wire:9223363522936532138
+
+<https://w3id.org/worldbibliotech/schemes/cc/C4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เสียง"@th . # wire:9223366342716893448
+
+<https://w3id.org/worldbibliotech/schemes/cc/C5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ไฟฟ้าและ magnetism"@th . # wire:9223365832264043539
+
+<https://w3id.org/worldbibliotech/schemes/cc/C6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ฟิสิกส์อะตอมและฟิสิกส์นิวเคลียร์"@th . # wire:9223363604701448581
+
+<https://w3id.org/worldbibliotech/schemes/cc/D> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วิศวกรรมศาสตร์"@th . # wire:9223365211439277554
+
+<https://w3id.org/worldbibliotech/schemes/cc/D1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วิศวกรรมเครื่องกล"@th . # wire:9223360845997520931
+
+<https://w3id.org/worldbibliotech/schemes/cc/D2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วิศวกรรมไฟฟ้า"@th . # wire:9223366743976592127
+
+<https://w3id.org/worldbibliotech/schemes/cc/D3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วิศวกรรมโยธา"@th . # wire:9223355912543319178
+
+<https://w3id.org/worldbibliotech/schemes/cc/D4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วิศวกรรมอุตสาหการ"@th . # wire:9223371892802295086
+
+<https://w3id.org/worldbibliotech/schemes/cc/D5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วิศวกรรมเหมืองแร่"@th . # wire:9223361954625640352
+
+<https://w3id.org/worldbibliotech/schemes/cc/E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เคมี"@th . # wire:9223356534295007383
+
+<https://w3id.org/worldbibliotech/schemes/cc/E1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เคมีฟิสิกัล"@th . # wire:9223363923707613370
+
+<https://w3id.org/worldbibliotech/schemes/cc/E2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เคมีอนินทรีย์"@th . # wire:9223371817731031959
+
+<https://w3id.org/worldbibliotech/schemes/cc/E3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เคมีอินทรีย์"@th . # wire:9223360446646793329
+
+<https://w3id.org/worldbibliotech/schemes/cc/E4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เคมีวิเคราะห์"@th . # wire:9223370012927988243
+
+<https://w3id.org/worldbibliotech/schemes/cc/E5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เคมีเภสัชภัณฑ์"@th . # wire:9223359889211893159
+
+<https://w3id.org/worldbibliotech/schemes/cc/F> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เทคโนโลยี"@th . # wire:9223365250819675460
+
+<https://w3id.org/worldbibliotech/schemes/cc/F1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เทคโนโลยีเคมี"@th . # wire:9223365671771190573
+
+<https://w3id.org/worldbibliotech/schemes/cc/F2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เทคโนโลยีอาหาร"@th . # wire:9223358806391602709
+
+<https://w3id.org/worldbibliotech/schemes/cc/F3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เทคโนโลยีการเกษตร"@th . # wire:9223368819767052078
+
+<https://w3id.org/worldbibliotech/schemes/cc/F5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เทคโนโลยีสิ่งทอ"@th . # wire:9223365509296386008
+
+<https://w3id.org/worldbibliotech/schemes/cc/G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ชีววิทยา"@th . # wire:9223355867838881034
+
+<https://w3id.org/worldbibliotech/schemes/cc/G1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เซลล์วิทยา"@th . # wire:9223355130523488958
+
+<https://w3id.org/worldbibliotech/schemes/cc/G2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สรีรวิทยา"@th . # wire:9223360533008910187
+
+<https://w3id.org/worldbibliotech/schemes/cc/G3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "พันธุศาสตร์"@th . # wire:9223366415493522121
+
+<https://w3id.org/worldbibliotech/schemes/cc/G4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "จุลชีววิทยา"@th . # wire:9223368625527423256
+
+<https://w3id.org/worldbibliotech/schemes/cc/H> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ธรณีวิทยา"@th . # wire:9223360101847099257
+
+<https://w3id.org/worldbibliotech/schemes/cc/H1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศิลาวิทยา"@th . # wire:9223369134233962516
+
+<https://w3id.org/worldbibliotech/schemes/cc/H2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "แร่วิทยา"@th . # wire:9223364424056673175
+
+<https://w3id.org/worldbibliotech/schemes/cc/H3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ผลึกวิทยา"@th . # wire:9223363141264726111
+
+<https://w3id.org/worldbibliotech/schemes/cc/H4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ธรณีสัณฐานวิทยา"@th . # wire:9223369780799495461
+
+<https://w3id.org/worldbibliotech/schemes/cc/I> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "พฤกษศาสตร์"@th . # wire:9223359453028241903
+
+<https://w3id.org/worldbibliotech/schemes/cc/I1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สัณฐานวิทยาของพืช"@th . # wire:9223369704166150304
+
+<https://w3id.org/worldbibliotech/schemes/cc/I2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สรีรวิทยาของพืช"@th . # wire:9223356373571325451
+
+<https://w3id.org/worldbibliotech/schemes/cc/I3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "นิเวศวิทยาของพืช"@th . # wire:9223360781183848514
+
+<https://w3id.org/worldbibliotech/schemes/cc/I4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "อนุกรมวิธานของพืช"@th . # wire:9223361912857208174
+
+<https://w3id.org/worldbibliotech/schemes/cc/J> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เกษตรศาสตร์"@th . # wire:9223362653703254775
+
+<https://w3id.org/worldbibliotech/schemes/cc/J1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "พืชศาสตร์"@th . # wire:9223369252530552038
+
+<https://w3id.org/worldbibliotech/schemes/cc/J2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "พืชสวน"@th . # wire:9223367816571677497
+
+<https://w3id.org/worldbibliotech/schemes/cc/J3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "การเลี้ยงสัตว์"@th . # wire:9223362119733682760
+
+<https://w3id.org/worldbibliotech/schemes/cc/J4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ปฐพีวิทยา"@th . # wire:9223361846659689411
+
+<https://w3id.org/worldbibliotech/schemes/cc/J5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "การชลประทาน"@th . # wire:9223362421965785053
+
+<https://w3id.org/worldbibliotech/schemes/cc/K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สัตววิทยา"@th . # wire:9223358195881959362
+
+<https://w3id.org/worldbibliotech/schemes/cc/K1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สัณฐานวิทยาของสัตว์"@th . # wire:9223363291588688796
+
+<https://w3id.org/worldbibliotech/schemes/cc/K2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สรีรวิทยาของสัตว์"@th . # wire:9223364250565822663
+
+<https://w3id.org/worldbibliotech/schemes/cc/K3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "นิเวศวิทยาของสัตว์"@th . # wire:9223371185437777938
+
+<https://w3id.org/worldbibliotech/schemes/cc/K4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "อนุกรมวิธานของสัตว์"@th . # wire:9223362416733054554
+
+<https://w3id.org/worldbibliotech/schemes/cc/KZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "การเลี้ยงสัตว์"@th . # wire:9223363763619761986
+
+<https://w3id.org/worldbibliotech/schemes/cc/L> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "แพทยศาสตร์"@th . # wire:9223362744168926811
+
+<https://w3id.org/worldbibliotech/schemes/cc/L1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กายวิภาคศาสตร์"@th . # wire:9223367481415494450
+
+<https://w3id.org/worldbibliotech/schemes/cc/L2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สรีรวิทยา"@th . # wire:9223368075933501095
+
+<https://w3id.org/worldbibliotech/schemes/cc/L3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "พยาธิวิทยา"@th . # wire:9223358067013807553
+
+<https://w3id.org/worldbibliotech/schemes/cc/L4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศัลยศาสตร์"@th . # wire:9223368436804154485
+
+<https://w3id.org/worldbibliotech/schemes/cc/L5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "นรีเวชวิทยา"@th . # wire:9223355246001130522
+
+<https://w3id.org/worldbibliotech/schemes/cc/L6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กุมารเวชศาสตร์"@th . # wire:9223357405226804494
+
+<https://w3id.org/worldbibliotech/schemes/cc/L7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "จิตเวชศาสตร์"@th . # wire:9223358111420517178
+
+<https://w3id.org/worldbibliotech/schemes/cc/LZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เภสัชวิทยา"@th . # wire:9223362565790478497
+
+<https://w3id.org/worldbibliotech/schemes/cc/M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศิลปะประยุกต์"@th . # wire:9223363183657286081
+
+<https://w3id.org/worldbibliotech/schemes/cc/M1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สถาปัตยกรรม"@th . # wire:9223367040539603377
+
+<https://w3id.org/worldbibliotech/schemes/cc/M2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ประติมากรรม"@th . # wire:9223362622521344017
+
+<https://w3id.org/worldbibliotech/schemes/cc/M3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เทคโนโลยีเครื่องหนัง"@th . # wire:9223365701406936973
+
+<https://w3id.org/worldbibliotech/schemes/cc/M4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เทคโนโลยีสิ่งทอ"@th . # wire:9223370038591919666
+
+<https://w3id.org/worldbibliotech/schemes/cc/MZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เทคโนโลยีสิ่งทอ (รายละเอียด)"@th . # wire:9223358933236394570
+
+<https://w3id.org/worldbibliotech/schemes/cc/N> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศิลปกรรม"@th . # wire:9223367402893714066
+
+<https://w3id.org/worldbibliotech/schemes/cc/NA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สถาปัตยกรรม (วิจิตรศิลป์)"@th . # wire:9223369206163089710
+
+<https://w3id.org/worldbibliotech/schemes/cc/NC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เครื่องปั้นดินเผา"@th . # wire:9223367428631125340
+
+<https://w3id.org/worldbibliotech/schemes/cc/ND> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ประติมากรรม"@th . # wire:9223358315105161777
+
+<https://w3id.org/worldbibliotech/schemes/cc/NE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "จิตรกรรม"@th . # wire:9223361265751763936
+
+<https://w3id.org/worldbibliotech/schemes/cc/NF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ดนตรี"@th . # wire:9223360738182111101
+
+<https://w3id.org/worldbibliotech/schemes/cc/NG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "นาฏศิลป์"@th . # wire:9223358686856111317
+
+<https://w3id.org/worldbibliotech/schemes/cc/NK> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ละคร"@th . # wire:9223355821445201602
+
+<https://w3id.org/worldbibliotech/schemes/cc/O> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วรรณคดี"@th . # wire:9223362286426005901
+
+<https://w3id.org/worldbibliotech/schemes/cc/O1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กวีนิพนธ์"@th . # wire:9223366028396493000
+
+<https://w3id.org/worldbibliotech/schemes/cc/O2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ละคร"@th . # wire:9223367486716000512
+
+<https://w3id.org/worldbibliotech/schemes/cc/O3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "นวนิยาย"@th . # wire:9223365881315864777
+
+<https://w3id.org/worldbibliotech/schemes/cc/O4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ชีวประวัติ"@th . # wire:9223371197197895317
+
+<https://w3id.org/worldbibliotech/schemes/cc/P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ภาษาศาสตร์"@th . # wire:9223366158310172896
+
+<https://w3id.org/worldbibliotech/schemes/cc/P1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สัทวิทยา"@th . # wire:9223356982927878992
+
+<https://w3id.org/worldbibliotech/schemes/cc/P2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วิทยาหน่วยคำ"@th . # wire:9223361914260934123
+
+<https://w3id.org/worldbibliotech/schemes/cc/P3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วากยสัมพันธ์"@th . # wire:9223371351237189720
+
+<https://w3id.org/worldbibliotech/schemes/cc/P4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "อรรถศาสตร์"@th . # wire:9223371801114944105
+
+<https://w3id.org/worldbibliotech/schemes/cc/P5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศัพทศาสตร์"@th . # wire:9223356732574020892
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศาสนา"@th . # wire:9223363929928347350
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศาสนาฮินดู"@th . # wire:9223358788271684142
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศาสนาพุทธ"@th . # wire:9223362127849179740
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศาสนาอิสลาม"@th . # wire:9223369519835332859
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศาสนาคริสต์"@th . # wire:9223356411110107518
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ศาสนายิว"@th . # wire:9223363244552088160
+
+<https://w3id.org/worldbibliotech/schemes/cc/R> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ปรัชญา"@th . # wire:9223359192136439416
+
+<https://w3id.org/worldbibliotech/schemes/cc/R1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ประวัติปรัชญา"@th . # wire:9223365626952281657
+
+<https://w3id.org/worldbibliotech/schemes/cc/R2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ตรรกศาสตร์"@th . # wire:9223363873724887192
+
+<https://w3id.org/worldbibliotech/schemes/cc/R3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "จริยศาสตร์"@th . # wire:9223370727978918786
+
+<https://w3id.org/worldbibliotech/schemes/cc/R4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สุนทรียศาสตร์"@th . # wire:9223364029010264170
+
+<https://w3id.org/worldbibliotech/schemes/cc/S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "จิตวิทยา"@th . # wire:9223365695362245794
+
+<https://w3id.org/worldbibliotech/schemes/cc/S1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "จิตวิทยาทั่วไป"@th . # wire:9223364464123272865
+
+<https://w3id.org/worldbibliotech/schemes/cc/S2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "จิตวิทยาการทดลอง"@th . # wire:9223359199858959369
+
+<https://w3id.org/worldbibliotech/schemes/cc/S3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "จิตวิทยาประยุกต์"@th . # wire:9223355920391872955
+
+<https://w3id.org/worldbibliotech/schemes/cc/S4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "จิตวิทยาสังคม"@th . # wire:9223365562093751936
+
+<https://w3id.org/worldbibliotech/schemes/cc/T> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "การศึกษา"@th . # wire:9223369693159415407
+
+<https://w3id.org/worldbibliotech/schemes/cc/T1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ทฤษฎีการศึกษา"@th . # wire:9223368275054687015
+
+<https://w3id.org/worldbibliotech/schemes/cc/T2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "วิธีการสอน"@th . # wire:9223360540521263506
+
+<https://w3id.org/worldbibliotech/schemes/cc/T3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "การบริหารโรงเรียน"@th . # wire:9223367590730972522
+
+<https://w3id.org/worldbibliotech/schemes/cc/U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ภูมิศาสตร์"@th . # wire:9223371302276666435
+
+<https://w3id.org/worldbibliotech/schemes/cc/U1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ภูมิศาสตร์กายภาพ"@th . # wire:9223358458742907196
+
+<https://w3id.org/worldbibliotech/schemes/cc/U2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ภูมิศาสตร์คณิตศาสตร์"@th . # wire:9223362223726572049
+
+<https://w3id.org/worldbibliotech/schemes/cc/U3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ภูมิอากาศวิทยา"@th . # wire:9223369388709632821
+
+<https://w3id.org/worldbibliotech/schemes/cc/U4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ภูมิศาสตร์ภูมิภาค"@th . # wire:9223358442324541456
+
+<https://w3id.org/worldbibliotech/schemes/cc/V> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ประวัติศาสตร์"@th . # wire:9223360185679817823
+
+<https://w3id.org/worldbibliotech/schemes/cc/V1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ประวัติศาสตร์โบราณ"@th . # wire:9223354462729154143
+
+<https://w3id.org/worldbibliotech/schemes/cc/V2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ประวัติศาสตร์ยุคกลาง"@th . # wire:9223369212994148736
+
+<https://w3id.org/worldbibliotech/schemes/cc/V3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ประวัติศาสตร์สมัยใหม่"@th . # wire:9223356938249313232
+
+<https://w3id.org/worldbibliotech/schemes/cc/V4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ประวัติศาสตร์อินเดีย"@th . # wire:9223368214416459140
+
+<https://w3id.org/worldbibliotech/schemes/cc/W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "รัฐศาสตร์"@th . # wire:9223362205299769943
+
+<https://w3id.org/worldbibliotech/schemes/cc/W1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ทฤษฎีการเมือง"@th . # wire:9223359624521971003
+
+<https://w3id.org/worldbibliotech/schemes/cc/W2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "รัฐบาล"@th . # wire:9223360614761097043
+
+<https://w3id.org/worldbibliotech/schemes/cc/W3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "การบริหารรัฐกิจ"@th . # wire:9223360758103575543
+
+<https://w3id.org/worldbibliotech/schemes/cc/W4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ความสัมพันธ์ระหว่างประเทศ"@th . # wire:9223361807713214102
+
+<https://w3id.org/worldbibliotech/schemes/cc/W5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กฎหมาย"@th . # wire:9223371169713634320
+
+<https://w3id.org/worldbibliotech/schemes/cc/X> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เศรษฐศาสตร์"@th . # wire:9223362736473963203
+
+<https://w3id.org/worldbibliotech/schemes/cc/X1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ทฤษฎีเศรษฐศาสตร์"@th . # wire:9223359508423594349
+
+<https://w3id.org/worldbibliotech/schemes/cc/X2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "พาณิชยศาสตร์"@th . # wire:9223366560834650284
+
+<https://w3id.org/worldbibliotech/schemes/cc/X3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "อุตสาหกรรม"@th . # wire:9223360852493151662
+
+<https://w3id.org/worldbibliotech/schemes/cc/X4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "เศรษฐศาสตร์แรงงาน"@th . # wire:9223354748623487452
+
+<https://w3id.org/worldbibliotech/schemes/cc/X5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "การเงิน"@th . # wire:9223360044755907657
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สังคมวิทยา"@th . # wire:9223356617429879873
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ทฤษฎีสังคม"@th . # wire:9223370531489806773
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สถาบันทางสังคม"@th . # wire:9223366449494022722
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "พยาธิวิทยาสังคม"@th . # wire:9223370306760655043
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "สวัสดิการสังคม"@th . # wire:9223358785392052717
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กฎหมาย"@th . # wire:9223362186693280535
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "นิติศาสตร์"@th . # wire:9223361757960712696
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กฎหมายรัฐธรรมนูญ"@th . # wire:9223368934422655323
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กฎหมายอาญา"@th . # wire:9223356505172342698
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กฎหมายแพ่ง"@th . # wire:9223355506016611947
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "กฎหมายระหว่างประเทศ"@th . # wire:9223362255140138042

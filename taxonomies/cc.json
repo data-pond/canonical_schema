@@ -2,11 +2,11 @@
   "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
   "id": "cc",
   "name": "Colon Classification",
-  "description": "Colon Classification classification scheme (imported from SKOS).",
+  "description": "Colon Classification notation identifying this subject classification.",
   "schemeUri": "https://w3id.org/worldbibliotech/schemes/cc/",
   "uriScheme": "CC:{{originalId}}",
-  "linkedDataUri": "https://w3id.org/worldbibliotech/schemes/cc/",
-  "governingBody": "unknown",
+  "linkedDataUri": "https://isko.org/cc/{{originalId}}",
+  "governingBody": "S.R. Ranganathan (historical)",
   "rightsHolder": null,
   "licence": null,
   "language": "en",
@@ -22,23 +22,23 @@
       "conceptCount": 155,
       "origin": "official",
       "versionLabel": "2026-12-15",
-      "originalName": "cc-derived.ttl",
-      "addedAt": "2026-12-15T13:19:38.070Z",
-      "arweaveTxId": "chws79WhjOP9n18iyDeJJnbREpECbjH5NKecfoWXp4A",
-      "publishedAt": "2026-12-15T13:19:42.137Z"
+      "originalName": "cc-2026-12-15-85f6da7e.ttl",
+      "addedAt": "2026-12-15T14:00:18.748Z",
+      "arweaveTxId": "CV1dMzSEc-c81B0lCG7To7Eh4gX4kTxLMEYUlf0m-5Y",
+      "publishedAt": "2026-12-15T21:23:54.345Z"
     }
   ],
   "tagCorpora": [
     {
       "path": "taxonomies/tags_cc",
-      "contentSha256": "ac5acf2934906a1dd2c377cea77b2f5cc33f559a15670894c04314b777e963e6",
+      "contentSha256": "5cc1bfaaccaab87296c126d743d24c1a9d4abe04eccdccec921b3a7ea36f5933",
       "tagCount": 156,
       "languages": 27,
-      "createdAt": "2026-12-15T13:19:38.081Z",
+      "createdAt": "2026-12-15T14:00:18.829Z",
       "sourcePointerArweaveTxId": null,
       "mappingSha256": "30e5f5b004eeafada63b36380c6a7595c4aab50d55cc42eb894f1a9410d8a522",
-      "arweaveTxId": null,
-      "mappingArweaveTxId": "onOcKmE4sKUiVcFanixV0dYw-wjKFNwmPpOwzmyNXj8"
+      "arweaveTxId": "cslzezGx2m_QSM8VPNVrzGx98Mo1eemX7G6XTEFVcQY",
+      "mappingArweaveTxId": "DiZlJ7ur6JZPWRkP0m8H4CCWBv9rp9dENl1Qp80uHWs"
     }
   ]
 }

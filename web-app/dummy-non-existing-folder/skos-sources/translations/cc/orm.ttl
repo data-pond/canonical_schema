@@ -1,0 +1,630 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: cc (orm / om)
+# Scheme: https://w3id.org/worldbibliotech/schemes/cc/
+# Concepts: 155
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-15T14:06:58.063Z
+
+<https://w3id.org/worldbibliotech/schemes/cc/A> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Waliigala"@om . # wire:9223365173962404545
+
+<https://w3id.org/worldbibliotech/schemes/cc/A1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saayinsii Mana Kitaabaa"@om . # wire:9223362685480311195
+
+<https://w3id.org/worldbibliotech/schemes/cc/A2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Kitaabaa fi Barreeffama"@om . # wire:9223364925653282404
+
+<https://w3id.org/worldbibliotech/schemes/cc/A3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Gaazexeessummaa"@om . # wire:9223362157484815916
+
+<https://w3id.org/worldbibliotech/schemes/cc/A4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Insaayikiloppiidiyaa"@om . # wire:9223359312039628495
+
+<https://w3id.org/worldbibliotech/schemes/cc/A5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saayinsii kitaabaa"@om . # wire:9223363576402283652
+
+<https://w3id.org/worldbibliotech/schemes/cc/A8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Dokumenteeshinii"@om . # wire:9223371513254485760
+
+<https://w3id.org/worldbibliotech/schemes/cc/A9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Muziyeemota fi galarii aartii"@om . # wire:9223355552463388732
+
+<https://w3id.org/worldbibliotech/schemes/cc/B> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Herrega"@om . # wire:9223367220462955531
+
+<https://w3id.org/worldbibliotech/schemes/cc/B2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Aljebraa"@om . # wire:9223354885305083196
+
+<https://w3id.org/worldbibliotech/schemes/cc/B3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Xiinxala"@om . # wire:9223360638754840108
+
+<https://w3id.org/worldbibliotech/schemes/cc/B4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Ji'oomitirii xiinxalaa"@om . # wire:9223369786099877341
+
+<https://w3id.org/worldbibliotech/schemes/cc/B5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Tiyoorii lakkoofsaa"@om . # wire:9223367886029647969
+
+<https://w3id.org/worldbibliotech/schemes/cc/B6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Ji'oomitirii"@om . # wire:9223363907637052955
+
+<https://w3id.org/worldbibliotech/schemes/cc/B7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Mekaaniksii"@om . # wire:9223354868234007846
+
+<https://w3id.org/worldbibliotech/schemes/cc/B8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fiiziksii dhangala'aa"@om . # wire:9223356682718618125
+
+<https://w3id.org/worldbibliotech/schemes/cc/B9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Astiroonoomii"@om . # wire:9223356650340433887
+
+<https://w3id.org/worldbibliotech/schemes/cc/C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fiiziksii"@om . # wire:9223360211308543498
+
+<https://w3id.org/worldbibliotech/schemes/cc/C1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fiiziksii moleekulii"@om . # wire:9223363747689735221
+
+<https://w3id.org/worldbibliotech/schemes/cc/C2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Ho'a"@om . # wire:9223369596274873385
+
+<https://w3id.org/worldbibliotech/schemes/cc/C3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Ifa"@om . # wire:9223363522936532138
+
+<https://w3id.org/worldbibliotech/schemes/cc/C4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Sagalee"@om . # wire:9223366342716893448
+
+<https://w3id.org/worldbibliotech/schemes/cc/C5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Elektirikii fi maagneetizimii"@om . # wire:9223365832264043539
+
+<https://w3id.org/worldbibliotech/schemes/cc/C6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fiiziksii atoomii fi niwukilaraa"@om . # wire:9223363604701448581
+
+<https://w3id.org/worldbibliotech/schemes/cc/D> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Injineriingii"@om . # wire:9223365211439277554
+
+<https://w3id.org/worldbibliotech/schemes/cc/D1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Injinooringii mekaanikaa"@om . # wire:9223360845997520931
+
+<https://w3id.org/worldbibliotech/schemes/cc/D2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Injinooringii elektirikaa"@om . # wire:9223366743976592127
+
+<https://w3id.org/worldbibliotech/schemes/cc/D3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Injinooringii siivilii"@om . # wire:9223355912543319178
+
+<https://w3id.org/worldbibliotech/schemes/cc/D4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Injinooringii industirii"@om . # wire:9223371892802295086
+
+<https://w3id.org/worldbibliotech/schemes/cc/D5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Injinooringii albuudaa"@om . # wire:9223361954625640352
+
+<https://w3id.org/worldbibliotech/schemes/cc/E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Keemistrii"@om . # wire:9223356534295007383
+
+<https://w3id.org/worldbibliotech/schemes/cc/E1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Keemistirii fiizikaa"@om . # wire:9223363923707613370
+
+<https://w3id.org/worldbibliotech/schemes/cc/E2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Keemistirii inorgaanikii"@om . # wire:9223371817731031959
+
+<https://w3id.org/worldbibliotech/schemes/cc/E3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Keemistirii orgaanikii"@om . # wire:9223360446646793329
+
+<https://w3id.org/worldbibliotech/schemes/cc/E4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Keemistirii xiinxalaa"@om . # wire:9223370012927988243
+
+<https://w3id.org/worldbibliotech/schemes/cc/E5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Keemistirii qorichaa"@om . # wire:9223359889211893159
+
+<https://w3id.org/worldbibliotech/schemes/cc/F> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Teeknoolojii"@om . # wire:9223365250819675460
+
+<https://w3id.org/worldbibliotech/schemes/cc/F1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Teeknoolojii keemikaalaa"@om . # wire:9223365671771190573
+
+<https://w3id.org/worldbibliotech/schemes/cc/F2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Teeknoolojii nyaataa"@om . # wire:9223358806391602709
+
+<https://w3id.org/worldbibliotech/schemes/cc/F3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Teeknoolojii qonnaa"@om . # wire:9223368819767052078
+
+<https://w3id.org/worldbibliotech/schemes/cc/F5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Teeknoolojii uffataa"@om . # wire:9223365509296386008
+
+<https://w3id.org/worldbibliotech/schemes/cc/G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Baayolojii"@om . # wire:9223355867838881034
+
+<https://w3id.org/worldbibliotech/schemes/cc/G1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saayitoolojii"@om . # wire:9223355130523488958
+
+<https://w3id.org/worldbibliotech/schemes/cc/G2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fiziyoolojii"@om . # wire:9223360533008910187
+
+<https://w3id.org/worldbibliotech/schemes/cc/G3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Jeneetikii"@om . # wire:9223366415493522121
+
+<https://w3id.org/worldbibliotech/schemes/cc/G4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Maaykiroobayoolojii"@om . # wire:9223368625527423256
+
+<https://w3id.org/worldbibliotech/schemes/cc/H> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Jiyoolojii"@om . # wire:9223360101847099257
+
+<https://w3id.org/worldbibliotech/schemes/cc/H1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Petroolojii"@om . # wire:9223369134233962516
+
+<https://w3id.org/worldbibliotech/schemes/cc/H2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Mineraalojii"@om . # wire:9223364424056673175
+
+<https://w3id.org/worldbibliotech/schemes/cc/H3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Kiristaalografii"@om . # wire:9223363141264726111
+
+<https://w3id.org/worldbibliotech/schemes/cc/H4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Jiyoomorfolojii"@om . # wire:9223369780799495461
+
+<https://w3id.org/worldbibliotech/schemes/cc/I> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Botaanikii"@om . # wire:9223359453028241903
+
+<https://w3id.org/worldbibliotech/schemes/cc/I1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Morfolojii biqiltuu"@om . # wire:9223369704166150304
+
+<https://w3id.org/worldbibliotech/schemes/cc/I2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fiziyoolojii biqiltuu"@om . # wire:9223356373571325451
+
+<https://w3id.org/worldbibliotech/schemes/cc/I3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Ikoolojii biqiltuu"@om . # wire:9223360781183848514
+
+<https://w3id.org/worldbibliotech/schemes/cc/I4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Taksinoomii biqiltuu"@om . # wire:9223361912857208174
+
+<https://w3id.org/worldbibliotech/schemes/cc/J> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Qonnaa"@om . # wire:9223362653703254775
+
+<https://w3id.org/worldbibliotech/schemes/cc/J1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saayinsii midhaanii"@om . # wire:9223369252530552038
+
+<https://w3id.org/worldbibliotech/schemes/cc/J2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Hortikaltarii"@om . # wire:9223367816571677497
+
+<https://w3id.org/worldbibliotech/schemes/cc/J3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Horsiisaa beeyladaa"@om . # wire:9223362119733682760
+
+<https://w3id.org/worldbibliotech/schemes/cc/J4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saayinsii biyyee"@om . # wire:9223361846659689411
+
+<https://w3id.org/worldbibliotech/schemes/cc/J5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Jisaan"@om . # wire:9223362421965785053
+
+<https://w3id.org/worldbibliotech/schemes/cc/K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Zoolojii"@om . # wire:9223358195881959362
+
+<https://w3id.org/worldbibliotech/schemes/cc/K1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Morfolojii beeyladaa"@om . # wire:9223363291588688796
+
+<https://w3id.org/worldbibliotech/schemes/cc/K2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fiziyoolojii beeyladaa"@om . # wire:9223364250565822663
+
+<https://w3id.org/worldbibliotech/schemes/cc/K3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Ikoolojii beeyladaa"@om . # wire:9223371185437777938
+
+<https://w3id.org/worldbibliotech/schemes/cc/K4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Taksinoomii beeyladaa"@om . # wire:9223362416733054554
+
+<https://w3id.org/worldbibliotech/schemes/cc/KZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Horsiisaa beeyladaa"@om . # wire:9223363763619761986
+
+<https://w3id.org/worldbibliotech/schemes/cc/L> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fayyaa"@om . # wire:9223362744168926811
+
+<https://w3id.org/worldbibliotech/schemes/cc/L1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Anaatomii"@om . # wire:9223367481415494450
+
+<https://w3id.org/worldbibliotech/schemes/cc/L2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fiziyoolojii"@om . # wire:9223368075933501095
+
+<https://w3id.org/worldbibliotech/schemes/cc/L3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Paatoolojii"@om . # wire:9223358067013807553
+
+<https://w3id.org/worldbibliotech/schemes/cc/L4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Baquumsa"@om . # wire:9223368436804154485
+
+<https://w3id.org/worldbibliotech/schemes/cc/L5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Gaynaakoolojii"@om . # wire:9223355246001130522
+
+<https://w3id.org/worldbibliotech/schemes/cc/L6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Paayidiyatiriksii"@om . # wire:9223357405226804494
+
+<https://w3id.org/worldbibliotech/schemes/cc/L7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saayikiyaatirii"@om . # wire:9223358111420517178
+
+<https://w3id.org/worldbibliotech/schemes/cc/LZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Farmakoolojii"@om . # wire:9223362565790478497
+
+<https://w3id.org/worldbibliotech/schemes/cc/M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Ogummaa Fayyadamaa"@om . # wire:9223363183657286081
+
+<https://w3id.org/worldbibliotech/schemes/cc/M1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Imaarsa"@om . # wire:9223367040539603377
+
+<https://w3id.org/worldbibliotech/schemes/cc/M2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Sanyii uumuu"@om . # wire:9223362622521344017
+
+<https://w3id.org/worldbibliotech/schemes/cc/M3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Teeknoolojii gogaa"@om . # wire:9223365701406936973
+
+<https://w3id.org/worldbibliotech/schemes/cc/M4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Teeknoolojii uffataa"@om . # wire:9223370038591919666
+
+<https://w3id.org/worldbibliotech/schemes/cc/MZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Teeknoolojii uffataa (bal'inaan)"@om . # wire:9223358933236394570
+
+<https://w3id.org/worldbibliotech/schemes/cc/N> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Ogummaa Bareedaa"@om . # wire:9223367402893714066
+
+<https://w3id.org/worldbibliotech/schemes/cc/NA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Imaarsa (aartii bareedaa)"@om . # wire:9223369206163089710
+
+<https://w3id.org/worldbibliotech/schemes/cc/NC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seraamiksii"@om . # wire:9223367428631125340
+
+<https://w3id.org/worldbibliotech/schemes/cc/ND> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Sanyii uumuu"@om . # wire:9223358315105161777
+
+<https://w3id.org/worldbibliotech/schemes/cc/NE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fakkii kaasuu"@om . # wire:9223361265751763936
+
+<https://w3id.org/worldbibliotech/schemes/cc/NF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Muuziqaa"@om . # wire:9223360738182111101
+
+<https://w3id.org/worldbibliotech/schemes/cc/NG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Shubbisaa"@om . # wire:9223358686856111317
+
+<https://w3id.org/worldbibliotech/schemes/cc/NK> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Diraamaa"@om . # wire:9223355821445201602
+
+<https://w3id.org/worldbibliotech/schemes/cc/O> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Afaarsa"@om . # wire:9223362286426005901
+
+<https://w3id.org/worldbibliotech/schemes/cc/O1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Walaloo"@om . # wire:9223366028396493000
+
+<https://w3id.org/worldbibliotech/schemes/cc/O2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Diraamaa"@om . # wire:9223367486716000512
+
+<https://w3id.org/worldbibliotech/schemes/cc/O3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Aseena"@om . # wire:9223365881315864777
+
+<https://w3id.org/worldbibliotech/schemes/cc/O4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seenaa jireenyaa"@om . # wire:9223371197197895317
+
+<https://w3id.org/worldbibliotech/schemes/cc/P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Afaanii"@om . # wire:9223366158310172896
+
+<https://w3id.org/worldbibliotech/schemes/cc/P1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Sagaleewwanii"@om . # wire:9223356982927878992
+
+<https://w3id.org/worldbibliotech/schemes/cc/P2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Moorfoolojii"@om . # wire:9223361914260934123
+
+<https://w3id.org/worldbibliotech/schemes/cc/P3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Sintaksii"@om . # wire:9223371351237189720
+
+<https://w3id.org/worldbibliotech/schemes/cc/P4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Hiikaa jechootaa"@om . # wire:9223371801114944105
+
+<https://w3id.org/worldbibliotech/schemes/cc/P5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Galmee jechootaa"@om . # wire:9223356732574020892
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Amantii"@om . # wire:9223363929928347350
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Hindummaa"@om . # wire:9223358788271684142
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Budizimii"@om . # wire:9223362127849179740
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Islaamummaa"@om . # wire:9223369519835332859
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Kiristaanummaa"@om . # wire:9223356411110107518
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Yihuudummaa"@om . # wire:9223363244552088160
+
+<https://w3id.org/worldbibliotech/schemes/cc/R> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Falaasama"@om . # wire:9223359192136439416
+
+<https://w3id.org/worldbibliotech/schemes/cc/R1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seenaa falaasamaa"@om . # wire:9223365626952281657
+
+<https://w3id.org/worldbibliotech/schemes/cc/R2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Loogikii"@om . # wire:9223363873724887192
+
+<https://w3id.org/worldbibliotech/schemes/cc/R3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Naamusa"@om . # wire:9223370727978918786
+
+<https://w3id.org/worldbibliotech/schemes/cc/R4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Miidhagina"@om . # wire:9223364029010264170
+
+<https://w3id.org/worldbibliotech/schemes/cc/S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saayikoolojii"@om . # wire:9223365695362245794
+
+<https://w3id.org/worldbibliotech/schemes/cc/S1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saikooloojii waliigalaa"@om . # wire:9223364464123272865
+
+<https://w3id.org/worldbibliotech/schemes/cc/S2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saikooloojii yaalii"@om . # wire:9223359199858959369
+
+<https://w3id.org/worldbibliotech/schemes/cc/S3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saikooloojii hojiirra oole"@om . # wire:9223355920391872955
+
+<https://w3id.org/worldbibliotech/schemes/cc/S4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saikooloojii hawaasummaa"@om . # wire:9223365562093751936
+
+<https://w3id.org/worldbibliotech/schemes/cc/T> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Barnoota"@om . # wire:9223369693159415407
+
+<https://w3id.org/worldbibliotech/schemes/cc/T1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Tiyoorii barnootaa"@om . # wire:9223368275054687015
+
+<https://w3id.org/worldbibliotech/schemes/cc/T2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Mala barsiisuu"@om . # wire:9223360540521263506
+
+<https://w3id.org/worldbibliotech/schemes/cc/T3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Bulchiinsa mana barumsaa"@om . # wire:9223367590730972522
+
+<https://w3id.org/worldbibliotech/schemes/cc/U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Jiyoogiraafii"@om . # wire:9223371302276666435
+
+<https://w3id.org/worldbibliotech/schemes/cc/U1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Jograafii uumamaa"@om . # wire:9223358458742907196
+
+<https://w3id.org/worldbibliotech/schemes/cc/U2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Jograafii herregaa"@om . # wire:9223362223726572049
+
+<https://w3id.org/worldbibliotech/schemes/cc/U3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Qilleensa saayinsii"@om . # wire:9223369388709632821
+
+<https://w3id.org/worldbibliotech/schemes/cc/U4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Jograafii naannoo"@om . # wire:9223358442324541456
+
+<https://w3id.org/worldbibliotech/schemes/cc/V> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seenaa"@om . # wire:9223360185679817823
+
+<https://w3id.org/worldbibliotech/schemes/cc/V1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seenaa durii"@om . # wire:9223354462729154143
+
+<https://w3id.org/worldbibliotech/schemes/cc/V2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seenaa giddu-galeessaa"@om . # wire:9223369212994148736
+
+<https://w3id.org/worldbibliotech/schemes/cc/V3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seenaa ammayyaa"@om . # wire:9223356938249313232
+
+<https://w3id.org/worldbibliotech/schemes/cc/V4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seenaa Hindii"@om . # wire:9223368214416459140
+
+<https://w3id.org/worldbibliotech/schemes/cc/W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Saayinsii Siyaasaa"@om . # wire:9223362205299769943
+
+<https://w3id.org/worldbibliotech/schemes/cc/W1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Tiyoorii siyaasaa"@om . # wire:9223359624521971003
+
+<https://w3id.org/worldbibliotech/schemes/cc/W2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Mootummaa"@om . # wire:9223360614761097043
+
+<https://w3id.org/worldbibliotech/schemes/cc/W3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Bulchiinsa uummataa"@om . # wire:9223360758103575543
+
+<https://w3id.org/worldbibliotech/schemes/cc/W4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Hariiroo idil-addunyaa"@om . # wire:9223361807713214102
+
+<https://w3id.org/worldbibliotech/schemes/cc/W5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seera"@om . # wire:9223371169713634320
+
+<https://w3id.org/worldbibliotech/schemes/cc/X> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Ekonomiksii"@om . # wire:9223362736473963203
+
+<https://w3id.org/worldbibliotech/schemes/cc/X1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Tiyoorii dinagdee"@om . # wire:9223359508423594349
+
+<https://w3id.org/worldbibliotech/schemes/cc/X2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Daldala"@om . # wire:9223366560834650284
+
+<https://w3id.org/worldbibliotech/schemes/cc/X3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Industirii"@om . # wire:9223360852493151662
+
+<https://w3id.org/worldbibliotech/schemes/cc/X4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Dinagdee hojjettootaa"@om . # wire:9223354748623487452
+
+<https://w3id.org/worldbibliotech/schemes/cc/X5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Faayinaansii"@om . # wire:9223360044755907657
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Soosholojii"@om . # wire:9223356617429879873
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Tiyoorii hawaasummaa"@om . # wire:9223370531489806773
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Dhaabbilee hawaasummaa"@om . # wire:9223366449494022722
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Dhukkuba hawaasummaa"@om . # wire:9223370306760655043
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Fayyadama hawaasummaa"@om . # wire:9223358785392052717
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seera"@om . # wire:9223362186693280535
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seera qorannoo"@om . # wire:9223361757960712696
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seera Heera Mootummaa"@om . # wire:9223368934422655323
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seera Yakkaa"@om . # wire:9223356505172342698
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seera Ummataa"@om . # wire:9223355506016611947
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "Seera Idil-addunyaa"@om . # wire:9223362255140138042

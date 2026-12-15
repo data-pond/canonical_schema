@@ -1,0 +1,2850 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: tlc (ita / it)
+# Scheme: https://w3id.org/worldbibliotech/schemes/tlc/
+# Concepts: 710
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-15T20:27:58.385Z
+
+<https://w3id.org/worldbibliotech/schemes/tlc/000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienza dell'informazione, informatica e conoscenza generale"@it . # wire:9223358337604965978
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Conoscenza"@it . # wire:9223362512447469090
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Vita intellettuale"@it . # wire:9223359159215668607
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Capitale accademico e di apprendimento"@it . # wire:9223366383913502167
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ricerca"@it . # wire:9223363640457759895
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Conoscenza contraddittoria"@it . # wire:9223365792133615506
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Elaborazione dati e informatica"@it . # wire:9223371505126966469
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Hardware"@it . # wire:9223369579634572999
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Personal computer"@it . # wire:9223358203914383681
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Computer desktop"@it . # wire:9223370390417204351
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Laptop e notebook"@it . # wire:9223363159968802768
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tablet e dispositivi portatili"@it . # wire:9223356669694874890
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Server e mainframe"@it . # wire:9223357194944789133
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Server rack"@it . # wire:9223365050440282864
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Mainframe"@it . # wire:9223354527129515323
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Cloud computing"@it . # wire:9223362537429945026
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Unità di elaborazione centrale"@it . # wire:9223362236095048678
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Architettura della CPU"@it . # wire:9223365407385595694
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Microprocessori"@it . # wire:9223368729546278294
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "GPU e processori grafici"@it . # wire:9223366849494203938
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Memoria e archiviazione dei dati"@it . # wire:9223367204241787079
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "RAM e ROM"@it . # wire:9223363874340408120
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dischi rigidi e SSD"@it . # wire:9223368070995806298
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Supporti di memorizzazione dati"@it . # wire:9223365025083501323
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dispositivi di trasmissione dei dati"@it . # wire:9223367800157800765
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dispositivi di input (tastiera, mouse)"@it . # wire:9223357791277946056
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dispositivi di output (monitor, stampante)"@it . # wire:9223362970491177866
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dispositivi audiovisivi"@it . # wire:9223360688663021374
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Architettura dei computer"@it . # wire:9223366302876642332
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Progettazione dell'unità di elaborazione"@it . # wire:9223362791932267084
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.22.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Esecuzione pipeline"@it . # wire:9223369627800052894
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.22.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Elaborazione parallela"@it . # wire:9223361910807429042
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.25> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Architettura della memoria"@it . # wire:9223364960166948769
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.25.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Cache e gerarchia di memoria"@it . # wire:9223364331340314357
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.25.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Memoria virtuale"@it . # wire:9223367043831787156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sistemi embedded"@it . # wire:9223362204276132280
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Microcontrollori"@it . # wire:9223357451506651411
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sistemi operativi in tempo reale"@it . # wire:9223357645925739926
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Comunicazione informatica"@it . # wire:9223357518941419734
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Protocolli di comunicazione"@it . # wire:9223365148944442737
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "HTTP e HTTPS"@it . # wire:9223358533879107938
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altri protocolli"@it . # wire:9223364149109556572
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Internet"@it . # wire:9223361784457229048
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Infrastruttura di Internet"@it . # wire:9223368835517041792
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Servizi Internet"@it . # wire:9223358300900458639
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Blockchain e tecnologie distribuite"@it . # wire:9223360197771406252
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "World Wide Web"@it . # wire:9223358625256484340
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Browser web"@it . # wire:9223356764508939490
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sviluppo web"@it . # wire:9223366344280982700
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Web 3.0 e web semantico"@it . # wire:9223355198417589114
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Reti di computer"@it . # wire:9223361780171529556
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Reti locali (LAN)"@it . # wire:9223359406648920582
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ethernet"@it . # wire:9223369169262522728
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Switch e router"@it . # wire:9223370259168291581
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Reti wireless (Wi-Fi)"@it . # wire:9223371990307335061
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Standard IEEE 802.11"@it . # wire:9223362537228244683
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Reti mobili 4G/5G"@it . # wire:9223361336497325553
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Bluetooth e NFC"@it . # wire:9223359575449630451
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Internet delle cose (IoT)"@it . # wire:9223363104639829862
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dispositivi IoT"@it . # wire:9223361511374957338
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Protocolli IoT"@it . # wire:9223354944127458441
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Applicazioni IoT"@it . # wire:9223368341748677688
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sicurezza delle reti"@it . # wire:9223357117013293265
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Firewall e sistemi di protezione"@it . # wire:9223356549239883633
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "VPN e crittografia"@it . # wire:9223364905902787454
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Attacchi informatici e difesa"@it . # wire:9223367037313482412
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Intelligenza artificiale"@it . # wire:9223356694629982681
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Apprendimento automatico (Machine Learning)"@it . # wire:9223361988832556355
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Apprendimento supervisionato"@it . # wire:9223368568807772829
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Apprendimento non supervisionato"@it . # wire:9223362082754185523
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Apprendimento per rinforzo"@it . # wire:9223359793270396635
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Reti neurali artificiali (Neural Networks)"@it . # wire:9223361733815472083
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Reti neurali convoluzionali"@it . # wire:9223365197746570677
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Transformer e LLM"@it . # wire:9223364539791560894
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Elaborazione del linguaggio naturale (NLP)"@it . # wire:9223371311510089235
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Traduzione automatica"@it . # wire:9223366766688824034
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Riconoscimento vocale"@it . # wire:9223367302836423905
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chatbot e assistenti vocali"@it . # wire:9223365812325360788
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Visione artificiale (Computer Vision)"@it . # wire:9223371761973794211
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Riconoscimento di immagini"@it . # wire:9223369390995065428
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Rilevamento di oggetti"@it . # wire:9223358725998482430
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Elaborazione video"@it . # wire:9223364029764279971
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sistemi esperti e IA applicata"@it . # wire:9223355852350501270
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sistemi esperti"@it . # wire:9223358310604491356
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Robotica"@it . # wire:9223361399534059597
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "IA per le scienze"@it . # wire:9223367209600062660
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Programmazione informatica"@it . # wire:9223361037890443125
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Programmazione"@it . # wire:9223364684830311637
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Programmazione orientata agli oggetti"@it . # wire:9223360761761832447
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Concetti di OOP"@it . # wire:9223369978569020519
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Design pattern"@it . # wire:9223365701627910039
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Programmazione funzionale"@it . # wire:9223358804895687635
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguaggi di programmazione"@it . # wire:9223363612689763444
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "JavaScript e TypeScript"@it . # wire:9223359814355367358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Java e Kotlin"@it . # wire:9223365609369645299
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "C, C++ e Rust"@it . # wire:9223364910671120193
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Go e linguaggi di sistema"@it . # wire:9223357448950848469
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altri linguaggi di scripting"@it . # wire:9223365784766696029
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Algoritmi e strutture dati"@it . # wire:9223371274687929242
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Algoritmi di ricerca"@it . # wire:9223362142716961057
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Algoritmi di ordinamento"@it . # wire:9223369204528082008
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Strutture dati (alberi, grafi, ecc.)"@it . # wire:9223358198151707003
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sviluppo software"@it . # wire:9223363417819247603
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Metodologie Agile e Scrum"@it . # wire:9223371275866830358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "DevOps e CI/CD"@it . # wire:9223361882721604571
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Test del software"@it . # wire:9223358841536241752
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Programmi per applicazioni specifiche"@it . # wire:9223360164264949325
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dati nei sistemi informatici"@it . # wire:9223360674225658558
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Basi di dati (Databases)"@it . # wire:9223364768357372838
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Basi di dati relazionali (SQL)"@it . # wire:9223370121452240920
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Basi di dati NoSQL"@it . # wire:9223368494486094987
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Basi di dati a grafo"@it . # wire:9223359577537368599
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Progettazione di basi di dati"@it . # wire:9223362446205135288
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.75> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Recupero dell'informazione"@it . # wire:9223354459090368015
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.75.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Motori di ricerca"@it . # wire:9223363965720818110
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.75.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Indici e indicizzazione"@it . # wire:9223368715144428692
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienza dei dati (Data Science)"@it . # wire:9223357395451989257
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Analisi dei dati"@it . # wire:9223355006861614797
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Visualizzazione dei dati"@it . # wire:9223354485743033566
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Big Data"@it . # wire:9223365623621210225
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sicurezza informatica"@it . # wire:9223359622602968027
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Crittografia (Cryptography)"@it . # wire:9223362303068083854
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Crittografia simmetrica"@it . # wire:9223359067119022896
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Crittografia asimmetrica"@it . # wire:9223359525368839423
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Firma digitale"@it . # wire:9223362660178965120
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Blockchain e valute digitali"@it . # wire:9223361913935333147
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.83> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sicurezza dei dati"@it . # wire:9223361439587500530
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.83.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Politiche sulla privacy"@it . # wire:9223371845418462235
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.83.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Protezione dei dati personali"@it . # wire:9223368866825748519
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sicurezza informatica"@it . # wire:9223368963132518662
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Penetration testing"@it . # wire:9223365109970813775
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Malware e virus"@it . # wire:9223370225979811340
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Rilevamento delle intrusioni"@it . # wire:9223361081283474329
+
+<https://w3id.org/worldbibliotech/schemes/tlc/010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Bibliografia"@it . # wire:9223366156535473545
+
+<https://w3id.org/worldbibliotech/schemes/tlc/020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Biblioteconomia e scienza dell'informazione"@it . # wire:9223354837734656624
+
+<https://w3id.org/worldbibliotech/schemes/tlc/020.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia e teoria della biblioteconomia"@it . # wire:9223362123132248701
+
+<https://w3id.org/worldbibliotech/schemes/tlc/021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Rapporto tra biblioteca e società"@it . # wire:9223364833165955328
+
+<https://w3id.org/worldbibliotech/schemes/tlc/025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Operazioni bibliotecarie"@it . # wire:9223371019731194926
+
+<https://w3id.org/worldbibliotech/schemes/tlc/027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Biblioteca generale"@it . # wire:9223366210140834378
+
+<https://w3id.org/worldbibliotech/schemes/tlc/028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Promozione della lettura"@it . # wire:9223360195556486938
+
+<https://w3id.org/worldbibliotech/schemes/tlc/030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Opere di consultazione generali ed enciclopedie"@it . # wire:9223361591815922581
+
+<https://w3id.org/worldbibliotech/schemes/tlc/050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pubblicazioni periodiche"@it . # wire:9223359141637246414
+
+<https://w3id.org/worldbibliotech/schemes/tlc/060> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Organizzazione e museologia"@it . # wire:9223359389615474500
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Comunicazione di massa, giornalismo e stampa"@it . # wire:9223358333739811549
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Comunicazione di massa"@it . # wire:9223370242301216805
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Giornalismo"@it . # wire:9223365696527913019
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Stampa ed editoria"@it . # wire:9223356721990217623
+
+<https://w3id.org/worldbibliotech/schemes/tlc/100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia e psicologia"@it . # wire:9223367684934378251
+
+<https://w3id.org/worldbibliotech/schemes/tlc/100g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia"@it . # wire:9223354915109978295
+
+<https://w3id.org/worldbibliotech/schemes/tlc/110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Metafisica"@it . # wire:9223364470022256503
+
+<https://w3id.org/worldbibliotech/schemes/tlc/111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sostanzialismo"@it . # wire:9223362802166901923
+
+<https://w3id.org/worldbibliotech/schemes/tlc/113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia della natura"@it . # wire:9223361544394338975
+
+<https://w3id.org/worldbibliotech/schemes/tlc/114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Spazio"@it . # wire:9223367948758555817
+
+<https://w3id.org/worldbibliotech/schemes/tlc/115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tempo"@it . # wire:9223363137989976517
+
+<https://w3id.org/worldbibliotech/schemes/tlc/116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Cambiamento"@it . # wire:9223371328357740968
+
+<https://w3id.org/worldbibliotech/schemes/tlc/120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Epistemologia, causalità e umanità"@it . # wire:9223356896019564247
+
+<https://w3id.org/worldbibliotech/schemes/tlc/121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Epistemologia"@it . # wire:9223356282838494342
+
+<https://w3id.org/worldbibliotech/schemes/tlc/122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Causa ed effetto"@it . # wire:9223360173439701457
+
+<https://w3id.org/worldbibliotech/schemes/tlc/128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Umanità"@it . # wire:9223358162048568474
+
+<https://w3id.org/worldbibliotech/schemes/tlc/130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fenomeni soprannaturali"@it . # wire:9223364655601298705
+
+<https://w3id.org/worldbibliotech/schemes/tlc/140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scuole di pensiero filosofico"@it . # wire:9223355710012647686
+
+<https://w3id.org/worldbibliotech/schemes/tlc/141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Idealismo e sistemi correlati"@it . # wire:9223365248847580291
+
+<https://w3id.org/worldbibliotech/schemes/tlc/142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia critica"@it . # wire:9223358183468285370
+
+<https://w3id.org/worldbibliotech/schemes/tlc/144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Umanesimo e sistemi correlati"@it . # wire:9223366852240084514
+
+<https://w3id.org/worldbibliotech/schemes/tlc/149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altri sistemi filosofici"@it . # wire:9223371914009749676
+
+<https://w3id.org/worldbibliotech/schemes/tlc/150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Psicologia"@it . # wire:9223365864549263055
+
+<https://w3id.org/worldbibliotech/schemes/tlc/152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Percezione, movimento, emozione"@it . # wire:9223354979876265367
+
+<https://w3id.org/worldbibliotech/schemes/tlc/153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Processi mentali e intellettuali"@it . # wire:9223359162302145083
+
+<https://w3id.org/worldbibliotech/schemes/tlc/154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Subconscio e stati mentali alterati"@it . # wire:9223355193205272781
+
+<https://w3id.org/worldbibliotech/schemes/tlc/155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Psicologia dello sviluppo"@it . # wire:9223365480670658400
+
+<https://w3id.org/worldbibliotech/schemes/tlc/157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Psicologia anormale e psicologia clinica"@it . # wire:9223355368661326269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Psicologia applicata"@it . # wire:9223361660468985948
+
+<https://w3id.org/worldbibliotech/schemes/tlc/160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Logica"@it . # wire:9223355318448868584
+
+<https://w3id.org/worldbibliotech/schemes/tlc/170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Etica"@it . # wire:9223367121748582156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sistemi etici"@it . # wire:9223367992889495590
+
+<https://w3id.org/worldbibliotech/schemes/tlc/172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Etica politica"@it . # wire:9223358296158970394
+
+<https://w3id.org/worldbibliotech/schemes/tlc/174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Etica professionale"@it . # wire:9223367316215475238
+
+<https://w3id.org/worldbibliotech/schemes/tlc/177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Etica delle relazioni sociali"@it . # wire:9223366147692094209
+
+<https://w3id.org/worldbibliotech/schemes/tlc/180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia antica, medievale e orientale"@it . # wire:9223368406352250676
+
+<https://w3id.org/worldbibliotech/schemes/tlc/181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia orientale"@it . # wire:9223357216521100810
+
+<https://w3id.org/worldbibliotech/schemes/tlc/182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia greca presocratica"@it . # wire:9223370732655022644
+
+<https://w3id.org/worldbibliotech/schemes/tlc/184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia di Platone"@it . # wire:9223364614744911188
+
+<https://w3id.org/worldbibliotech/schemes/tlc/185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia di Aristotele"@it . # wire:9223364504709443195
+
+<https://w3id.org/worldbibliotech/schemes/tlc/189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia medievale occidentale"@it . # wire:9223367958030299967
+
+<https://w3id.org/worldbibliotech/schemes/tlc/190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia occidentale moderna"@it . # wire:9223365528252241847
+
+<https://w3id.org/worldbibliotech/schemes/tlc/200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Religione"@it . # wire:9223370345509336530
+
+<https://w3id.org/worldbibliotech/schemes/tlc/200g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Religione (generale)"@it . # wire:9223357367120775022
+
+<https://w3id.org/worldbibliotech/schemes/tlc/210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Teologia naturale"@it . # wire:9223367894647822607
+
+<https://w3id.org/worldbibliotech/schemes/tlc/220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Bibbia"@it . # wire:9223355328286564779
+
+<https://w3id.org/worldbibliotech/schemes/tlc/221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Antico Testamento"@it . # wire:9223359500520413079
+
+<https://w3id.org/worldbibliotech/schemes/tlc/225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Nuovo Testamento"@it . # wire:9223370969881635977
+
+<https://w3id.org/worldbibliotech/schemes/tlc/230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Teologia cristiana"@it . # wire:9223358721221542318
+
+<https://w3id.org/worldbibliotech/schemes/tlc/260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Teologia sociale cristiana"@it . # wire:9223363228505898152
+
+<https://w3id.org/worldbibliotech/schemes/tlc/270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia e geografia della Chiesa"@it . # wire:9223363221235257696
+
+<https://w3id.org/worldbibliotech/schemes/tlc/280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Confessioni cristiane"@it . # wire:9223363019045617399
+
+<https://w3id.org/worldbibliotech/schemes/tlc/281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chiesa primitiva e Chiese orientali"@it . # wire:9223358032522292949
+
+<https://w3id.org/worldbibliotech/schemes/tlc/282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chiesa cattolica romana"@it . # wire:9223362861689910227
+
+<https://w3id.org/worldbibliotech/schemes/tlc/283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chiesa anglicana"@it . # wire:9223361879992341003
+
+<https://w3id.org/worldbibliotech/schemes/tlc/284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chiese luterane e riformate"@it . # wire:9223357727789507686
+
+<https://w3id.org/worldbibliotech/schemes/tlc/289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altre confessioni cristiane"@it . # wire:9223355534664504257
+
+<https://w3id.org/worldbibliotech/schemes/tlc/290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altre religioni"@it . # wire:9223364076323041382
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Religioni dell'India"@it . # wire:9223360060683175356
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Buddismo (Buddhism)"@it . # wire:9223367309706336320
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Vita e insegnamenti del Buddha"@it . # wire:9223369789939305848
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Nascita e giovinezza del Buddha"@it . # wire:9223370526234650203
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Il risveglio e la predicazione del Dharma"@it . # wire:9223371948412195446
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Parinirvana e diffusione del Buddhismo"@it . # wire:9223371128797161462
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tripitaka"@it . # wire:9223356866546601812
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Vinaya Pitaka"@it . # wire:9223368877175660906
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Mahavibhanga (Mahavibhanga)"@it . # wire:9223366006515677524
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Bhikkhunīvibhaṅga (Bhikkhuni Vibhanga)"@it . # wire:9223363922648358795
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Khandhaka e Parivāra"@it . # wire:9223362165376093891
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sutta Pitaka"@it . # wire:9223360834006582701
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dīgha Nikāya (Digha Nikaya)"@it . # wire:9223370031197379281
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Majjhima Nikāya (Majjhima Nikaya)"@it . # wire:9223371828701399964
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Saṃyutta Nikāya (Samyutta Nikaya)"@it . # wire:9223366385174082326
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Aṅguttara Nikāya (Anguttara Nikaya)"@it . # wire:9223358379669882145
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Khuddaka Nikāya (Khuddaka Nikaya)"@it . # wire:9223359605414247214
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Abhidhamma Pitaka"@it . # wire:9223355175687873523
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dhammasaṅgaṇī"@it . # wire:9223367785245386860
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Vibhaṅga e Paṭṭhāna"@it . # wire:9223354668199894755
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Principi dottrinali fondamentali"@it . # wire:9223368234986047045
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Le Quattro Nobili Verità"@it . # wire:9223366206815351471
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Il Nobile Ottuplice Sentiero"@it . # wire:9223356517593361691
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Le Tre Caratteristiche"@it . # wire:9223364345700232488
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Karma e reincarnazione"@it . # wire:9223367900316487927
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Nirvana"@it . # wire:9223358922754765756
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Origine dipendente"@it . # wire:9223366796297261090
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scuole buddhiste"@it . # wire:9223355209398415595
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Theravada"@it . # wire:9223360170463695224
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Buddhismo Theravada in Thailandia"@it . # wire:9223367875624283797
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Buddhismo Theravada in Sri Lanka"@it . # wire:9223363689364287161
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Buddhismo Theravada in Myanmar"@it . # wire:9223365445388949656
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Mahayana"@it . # wire:9223357326131432366
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Buddhismo cinese"@it . # wire:9223365946033396925
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Buddhismo giapponese"@it . # wire:9223365420363780111
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Bodhisattva"@it . # wire:9223370179256412438
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Vajrayana"@it . # wire:9223356618616113794
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Buddhismo tibetano"@it . # wire:9223366861512254539
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Mantra e rituali"@it . # wire:9223355052756552558
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Zen"@it . # wire:9223370632457069539
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia e maestri dello Zen"@it . # wire:9223366459611401461
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pratica dello Zen"@it . # wire:9223364904399616715
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Templi e istituzioni buddhiste"@it . # wire:9223365128092722627
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.351> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Templi in Thailandia"@it . # wire:9223367528328149369
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sangha e governo dell'ordine monastico"@it . # wire:9223371175908210898
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Templi importanti in Asia"@it . # wire:9223370670202131558
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Riti e pratiche"@it . # wire:9223359196934203046
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Recitazione di preghiere e suppliche"@it . # wire:9223362823602772742
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pratica della meditazione (Meditation)"@it . # wire:9223371366714301952
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Samatha (Samatha)"@it . # wire:9223357142939317503
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Vipassanā (Vipassana)"@it . # wire:9223358154436368573
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tipi di meditazione seduta"@it . # wire:9223367213177927475
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Merito e offerte"@it . # wire:9223362966655937414
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Giorni festivi buddhisti"@it . # wire:9223357055495385463
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Visakha Bucha"@it . # wire:9223358115947011252
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Makha Bucha"@it . # wire:9223355871654628633
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Asalha Bucha e inizio della Quaresima buddhista"@it . # wire:9223355199035691055
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Buddhismo in Thailandia"@it . # wire:9223358848831433175
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia del buddhismo in Thailandia"@it . # wire:9223357086547581827
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ordine monastico thailandese e sua amministrazione"@it . # wire:9223362556056045156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Immagini del Buddha e arte buddhista"@it . # wire:9223366441242124075
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Buddhismo e cultura thailandese"@it . # wire:9223362859070758983
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia buddhista"@it . # wire:9223359965017071644
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Psicologia buddhista"@it . # wire:9223368163102235179
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Etica buddhista"@it . # wire:9223370922245522955
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Epistemologia buddhista"@it . # wire:9223359520685968757
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Induismo (Hinduism)"@it . # wire:9223369221481993112
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia e sviluppo"@it . # wire:9223366858858593401
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Veda e Upanishad"@it . # wire:9223359885452961478
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Divinità e culto"@it . # wire:9223361392625479825
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sistema delle caste"@it . # wire:9223362968355748500
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.45> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Yoga e pratica"@it . # wire:9223369466103056453
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Giainismo (Jainism)"@it . # wire:9223361903114196053
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sikhismo (Sikhism)"@it . # wire:9223370277525080498
+
+<https://w3id.org/worldbibliotech/schemes/tlc/296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ebraismo"@it . # wire:9223358474705067152
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Islam"@it . # wire:9223365002914157422
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Corano"@it . # wire:9223366346412298933
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dottrina islamica"@it . # wire:9223355876462791757
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pratiche religiose islamiche"@it . # wire:9223355196571874560
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Guide e organizzazioni islamiche"@it . # wire:9223357589951929760
+
+<https://w3id.org/worldbibliotech/schemes/tlc/299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altre religioni"@it . # wire:9223362152905361639
+
+<https://w3id.org/worldbibliotech/schemes/tlc/300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienze sociali"@it . # wire:9223366223604215778
+
+<https://w3id.org/worldbibliotech/schemes/tlc/300g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienze sociali (Generale)"@it . # wire:9223358549815750111
+
+<https://w3id.org/worldbibliotech/schemes/tlc/302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Interazione sociale"@it . # wire:9223367980517208309
+
+<https://w3id.org/worldbibliotech/schemes/tlc/305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Gruppi sociali"@it . # wire:9223355490499628072
+
+<https://w3id.org/worldbibliotech/schemes/tlc/310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Statistica generale e demografia"@it . # wire:9223360338669065771
+
+<https://w3id.org/worldbibliotech/schemes/tlc/320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienza politica"@it . # wire:9223357255118885263
+
+<https://w3id.org/worldbibliotech/schemes/tlc/321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sistema politico"@it . # wire:9223357474915916799
+
+<https://w3id.org/worldbibliotech/schemes/tlc/323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Diritti civili e politici"@it . # wire:9223369922772058530
+
+<https://w3id.org/worldbibliotech/schemes/tlc/324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Processo politico"@it . # wire:9223359366446538694
+
+<https://w3id.org/worldbibliotech/schemes/tlc/327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Relazioni internazionali"@it . # wire:9223356525852048596
+
+<https://w3id.org/worldbibliotech/schemes/tlc/328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Processo legislativo"@it . # wire:9223360461663772899
+
+<https://w3id.org/worldbibliotech/schemes/tlc/330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Economia"@it . # wire:9223355831032455722
+
+<https://w3id.org/worldbibliotech/schemes/tlc/331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Economia del lavoro"@it . # wire:9223355750122550304
+
+<https://w3id.org/worldbibliotech/schemes/tlc/332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Economia finanziaria"@it . # wire:9223370742022160117
+
+<https://w3id.org/worldbibliotech/schemes/tlc/335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Socialismo e sistemi correlati"@it . # wire:9223363489017507115
+
+<https://w3id.org/worldbibliotech/schemes/tlc/336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Finanza pubblica"@it . # wire:9223371860747596514
+
+<https://w3id.org/worldbibliotech/schemes/tlc/337> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Economia internazionale"@it . # wire:9223371969264218800
+
+<https://w3id.org/worldbibliotech/schemes/tlc/338> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Economia della produzione"@it . # wire:9223362364412980222
+
+<https://w3id.org/worldbibliotech/schemes/tlc/339> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Macroeconomia"@it . # wire:9223356386616564791
+
+<https://w3id.org/worldbibliotech/schemes/tlc/340> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Diritto"@it . # wire:9223370038257424418
+
+<https://w3id.org/worldbibliotech/schemes/tlc/341> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Diritto internazionale"@it . # wire:9223362028640635287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Diritto costituzionale e diritto amministrativo"@it . # wire:9223363776335509945
+
+<https://w3id.org/worldbibliotech/schemes/tlc/343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Diritto militare, difesa nazionale, demanio pubblico"@it . # wire:9223356916904917265
+
+<https://w3id.org/worldbibliotech/schemes/tlc/344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Diritto del lavoro, previdenza sociale, educazione"@it . # wire:9223365767225149205
+
+<https://w3id.org/worldbibliotech/schemes/tlc/345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Diritto penale"@it . # wire:9223356543630177706
+
+<https://w3id.org/worldbibliotech/schemes/tlc/346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Diritto privato"@it . # wire:9223366717619824903
+
+<https://w3id.org/worldbibliotech/schemes/tlc/347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Procedura civile"@it . # wire:9223354719178669175
+
+<https://w3id.org/worldbibliotech/schemes/tlc/350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Amministrazione pubblica"@it . # wire:9223364813294342380
+
+<https://w3id.org/worldbibliotech/schemes/tlc/351> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Amministrazione pubblica"@it . # wire:9223370360695519519
+
+<https://w3id.org/worldbibliotech/schemes/tlc/352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Amministrazione locale"@it . # wire:9223367107679387255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Amministrazione pubblica per settori"@it . # wire:9223358614512142141
+
+<https://w3id.org/worldbibliotech/schemes/tlc/355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienza militare"@it . # wire:9223364701613032874
+
+<https://w3id.org/worldbibliotech/schemes/tlc/359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Marina militare"@it . # wire:9223362247531075399
+
+<https://w3id.org/worldbibliotech/schemes/tlc/360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Problemi sociali e servizi sociali"@it . # wire:9223356541710061318
+
+<https://w3id.org/worldbibliotech/schemes/tlc/361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Problemi sociali e servizi sociali in generale"@it . # wire:9223359695497320364
+
+<https://w3id.org/worldbibliotech/schemes/tlc/362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Problemi sociali e servizi sociali"@it . # wire:9223366891818630255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Problemi sociali e servizi sociali"@it . # wire:9223357667195040287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Problemi sociali e servizi sociali"@it . # wire:9223354844851794096
+
+<https://w3id.org/worldbibliotech/schemes/tlc/368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Problemi sociali e servizi sociali"@it . # wire:9223370030452359033
+
+<https://w3id.org/worldbibliotech/schemes/tlc/370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Educazione"@it . # wire:9223362658121085138
+
+<https://w3id.org/worldbibliotech/schemes/tlc/371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scuole e attività scolastiche"@it . # wire:9223363309208342831
+
+<https://w3id.org/worldbibliotech/schemes/tlc/372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Istruzione primaria"@it . # wire:9223363920370799089
+
+<https://w3id.org/worldbibliotech/schemes/tlc/373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Istruzione secondaria"@it . # wire:9223364635081971434
+
+<https://w3id.org/worldbibliotech/schemes/tlc/374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Educazione degli adulti"@it . # wire:9223363706492908920
+
+<https://w3id.org/worldbibliotech/schemes/tlc/375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Curricolo"@it . # wire:9223359400507155326
+
+<https://w3id.org/worldbibliotech/schemes/tlc/378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Istruzione superiore"@it . # wire:9223371276509345672
+
+<https://w3id.org/worldbibliotech/schemes/tlc/380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Commercio e trasporti"@it . # wire:9223355346321456334
+
+<https://w3id.org/worldbibliotech/schemes/tlc/381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Commercio interno"@it . # wire:9223361251778509418
+
+<https://w3id.org/worldbibliotech/schemes/tlc/382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Commercio internazionale"@it . # wire:9223365347923144612
+
+<https://w3id.org/worldbibliotech/schemes/tlc/383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Comunicazioni postali"@it . # wire:9223360204403076148
+
+<https://w3id.org/worldbibliotech/schemes/tlc/384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Telecomunicazioni"@it . # wire:9223355214830315432
+
+<https://w3id.org/worldbibliotech/schemes/tlc/385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Trasporto ferroviario"@it . # wire:9223367690104463129
+
+<https://w3id.org/worldbibliotech/schemes/tlc/387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Trasporto marittimo, trasporto aereo"@it . # wire:9223364274920289242
+
+<https://w3id.org/worldbibliotech/schemes/tlc/388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Trasporto terrestre"@it . # wire:9223359770382502053
+
+<https://w3id.org/worldbibliotech/schemes/tlc/390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Usanze, tradizioni e folclore"@it . # wire:9223364087253829771
+
+<https://w3id.org/worldbibliotech/schemes/tlc/391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Costume e abbigliamento"@it . # wire:9223367267246368387
+
+<https://w3id.org/worldbibliotech/schemes/tlc/392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Usanze della vita quotidiana"@it . # wire:9223357328636644068
+
+<https://w3id.org/worldbibliotech/schemes/tlc/394> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tradizioni generali"@it . # wire:9223368574636864536
+
+<https://w3id.org/worldbibliotech/schemes/tlc/395> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Etichetta e buone maniere"@it . # wire:9223357187283184728
+
+<https://w3id.org/worldbibliotech/schemes/tlc/398> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Folclore"@it . # wire:9223370193043616601
+
+<https://w3id.org/worldbibliotech/schemes/tlc/400> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguistica e lingua"@it . # wire:9223364955485801310
+
+<https://w3id.org/worldbibliotech/schemes/tlc/400g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguistica generale"@it . # wire:9223370163223219917
+
+<https://w3id.org/worldbibliotech/schemes/tlc/410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguistica"@it . # wire:9223357436589184180
+
+<https://w3id.org/worldbibliotech/schemes/tlc/411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguistica"@it . # wire:9223363879006650335
+
+<https://w3id.org/worldbibliotech/schemes/tlc/412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguistica"@it . # wire:9223357581281143876
+
+<https://w3id.org/worldbibliotech/schemes/tlc/413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguistica"@it . # wire:9223371067199942930
+
+<https://w3id.org/worldbibliotech/schemes/tlc/415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguistica"@it . # wire:9223365675363491238
+
+<https://w3id.org/worldbibliotech/schemes/tlc/418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguistica"@it . # wire:9223363546565627452
+
+<https://w3id.org/worldbibliotech/schemes/tlc/420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua inglese"@it . # wire:9223358029466865374
+
+<https://w3id.org/worldbibliotech/schemes/tlc/421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fonologia inglese"@it . # wire:9223361948408694174
+
+<https://w3id.org/worldbibliotech/schemes/tlc/423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dizionario inglese"@it . # wire:9223368163446760853
+
+<https://w3id.org/worldbibliotech/schemes/tlc/425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Grammatica inglese"@it . # wire:9223365755481052990
+
+<https://w3id.org/worldbibliotech/schemes/tlc/428> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Uso dell'inglese"@it . # wire:9223370232418808159
+
+<https://w3id.org/worldbibliotech/schemes/tlc/430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua tedesca"@it . # wire:9223360442268590136
+
+<https://w3id.org/worldbibliotech/schemes/tlc/433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua tedesca"@it . # wire:9223358670311784613
+
+<https://w3id.org/worldbibliotech/schemes/tlc/435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua tedesca"@it . # wire:9223364400036553654
+
+<https://w3id.org/worldbibliotech/schemes/tlc/440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua francese"@it . # wire:9223363670300322980
+
+<https://w3id.org/worldbibliotech/schemes/tlc/443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua francese"@it . # wire:9223358602563370110
+
+<https://w3id.org/worldbibliotech/schemes/tlc/445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua francese"@it . # wire:9223357053313190626
+
+<https://w3id.org/worldbibliotech/schemes/tlc/450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua italiana, romena e lingue correlate"@it . # wire:9223357145002516364
+
+<https://w3id.org/worldbibliotech/schemes/tlc/460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Spagnolo e portoghese"@it . # wire:9223357539495188568
+
+<https://w3id.org/worldbibliotech/schemes/tlc/480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua greca"@it . # wire:9223355626480242232
+
+<https://w3id.org/worldbibliotech/schemes/tlc/490> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altre lingue"@it . # wire:9223364168024324885
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altre lingue"@it . # wire:9223370836435472219
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua cinese"@it . # wire:9223365342120607871
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Cinese mandarino"@it . # wire:9223359081629850533
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dialetti cinesi"@it . # wire:9223356176025059160
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scrittura e caratteri cinesi"@it . # wire:9223361562475029745
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua giapponese"@it . # wire:9223356230020440099
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Hiragana e katakana"@it . # wire:9223363930996929491
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Kanji"@it . # wire:9223354759218892351
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua coreana"@it . # wire:9223363199385215585
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lingua thailandese"@it . # wire:9223355096724938036
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ortografia e scrittura della lingua thai"@it . # wire:9223369964162810839
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Consonanti e vocali"@it . # wire:9223363739391934237
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Segni diacritici tonali"@it . # wire:9223372005310806803
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ortografia"@it . # wire:9223371237939894743
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Grammatica della lingua thai"@it . # wire:9223366244808391748
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sostantivi"@it . # wire:9223363310943014211
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Verbi"@it . # wire:9223366636624497443
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Aggettivi"@it . # wire:9223360186569101606
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Frasi e struttura"@it . # wire:9223366056383304636
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lessico della lingua thai"@it . # wire:9223360249876468928
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Linguaggio reale (Rachasap)"@it . # wire:9223366843717912373
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Prestiti dal pali e dal sanscrito"@it . # wire:9223364996398251927
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Prestiti da altre lingue"@it . # wire:9223364276538412711
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dialetti thai"@it . # wire:9223360542024960726
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dialetto settentrionale (Kham Mueang)"@it . # wire:9223371622741900042
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dialetto isan"@it . # wire:9223369315860943071
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dialetto meridionale"@it . # wire:9223368901962226427
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura thai"@it . # wire:9223360892257621143
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.95.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura antica"@it . # wire:9223368657109270735
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.95.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura contemporanea"@it . # wire:9223365208112635650
+
+<https://w3id.org/worldbibliotech/schemes/tlc/500> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienze naturali e matematica"@it . # wire:9223360287035051974
+
+<https://w3id.org/worldbibliotech/schemes/tlc/510> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Matematica"@it . # wire:9223356059089172693
+
+<https://w3id.org/worldbibliotech/schemes/tlc/511> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Matematica"@it . # wire:9223368150497035234
+
+<https://w3id.org/worldbibliotech/schemes/tlc/512> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Matematica"@it . # wire:9223370385277045330
+
+<https://w3id.org/worldbibliotech/schemes/tlc/513> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Matematica"@it . # wire:9223371853500094511
+
+<https://w3id.org/worldbibliotech/schemes/tlc/514> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Matematica"@it . # wire:9223356110075929426
+
+<https://w3id.org/worldbibliotech/schemes/tlc/515> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Matematica"@it . # wire:9223358033519592403
+
+<https://w3id.org/worldbibliotech/schemes/tlc/516> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Matematica"@it . # wire:9223368997286176320
+
+<https://w3id.org/worldbibliotech/schemes/tlc/519> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Matematica"@it . # wire:9223370131479903768
+
+<https://w3id.org/worldbibliotech/schemes/tlc/520> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Astronomia"@it . # wire:9223354668404795854
+
+<https://w3id.org/worldbibliotech/schemes/tlc/521> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Astronomia"@it . # wire:9223355755962365456
+
+<https://w3id.org/worldbibliotech/schemes/tlc/523> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Astronomia"@it . # wire:9223366739564931712
+
+<https://w3id.org/worldbibliotech/schemes/tlc/524> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Astronomia"@it . # wire:9223366025445105592
+
+<https://w3id.org/worldbibliotech/schemes/tlc/525> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Astronomia"@it . # wire:9223355271517603922
+
+<https://w3id.org/worldbibliotech/schemes/tlc/529> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Astronomia"@it . # wire:9223364359359756909
+
+<https://w3id.org/worldbibliotech/schemes/tlc/530> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fisica"@it . # wire:9223364915385164550
+
+<https://w3id.org/worldbibliotech/schemes/tlc/531> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fisica"@it . # wire:9223358057902110936
+
+<https://w3id.org/worldbibliotech/schemes/tlc/532> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fisica"@it . # wire:9223366024617980683
+
+<https://w3id.org/worldbibliotech/schemes/tlc/534> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fisica"@it . # wire:9223359014617689834
+
+<https://w3id.org/worldbibliotech/schemes/tlc/535> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fisica"@it . # wire:9223368274335094788
+
+<https://w3id.org/worldbibliotech/schemes/tlc/536> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Calore"@it . # wire:9223369727515901763
+
+<https://w3id.org/worldbibliotech/schemes/tlc/537> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Elettricità ed elettronica"@it . # wire:9223359394133567395
+
+<https://w3id.org/worldbibliotech/schemes/tlc/539> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fisica moderna"@it . # wire:9223358987593909165
+
+<https://w3id.org/worldbibliotech/schemes/tlc/540> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chimica"@it . # wire:9223362956398387701
+
+<https://w3id.org/worldbibliotech/schemes/tlc/541> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chimica fisica"@it . # wire:9223367190310235549
+
+<https://w3id.org/worldbibliotech/schemes/tlc/543> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chimica analitica"@it . # wire:9223369286617312741
+
+<https://w3id.org/worldbibliotech/schemes/tlc/546> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chimica inorganica"@it . # wire:9223364154269392388
+
+<https://w3id.org/worldbibliotech/schemes/tlc/547> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chimica organica"@it . # wire:9223358873210002230
+
+<https://w3id.org/worldbibliotech/schemes/tlc/549> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Mineralogia"@it . # wire:9223357867175032103
+
+<https://w3id.org/worldbibliotech/schemes/tlc/550> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienze della Terra"@it . # wire:9223360418196182258
+
+<https://w3id.org/worldbibliotech/schemes/tlc/551> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geologia, idrologia, meteorologia"@it . # wire:9223356522066958387
+
+<https://w3id.org/worldbibliotech/schemes/tlc/552> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Petrologia"@it . # wire:9223360416281875914
+
+<https://w3id.org/worldbibliotech/schemes/tlc/553> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geologia economica"@it . # wire:9223368068371891839
+
+<https://w3id.org/worldbibliotech/schemes/tlc/555> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienze della Terra dell'Asia"@it . # wire:9223371530443523822
+
+<https://w3id.org/worldbibliotech/schemes/tlc/559> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienze della Terra per altri pianeti"@it . # wire:9223370426410266267
+
+<https://w3id.org/worldbibliotech/schemes/tlc/560> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Paleontologia"@it . # wire:9223367636357739611
+
+<https://w3id.org/worldbibliotech/schemes/tlc/561> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Paleobotanica"@it . # wire:9223363416211470298
+
+<https://w3id.org/worldbibliotech/schemes/tlc/562> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Invertebrati antichi"@it . # wire:9223359804838668922
+
+<https://w3id.org/worldbibliotech/schemes/tlc/566> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Vertebrati antichi"@it . # wire:9223361435478213359
+
+<https://w3id.org/worldbibliotech/schemes/tlc/569> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Mammiferi antichi"@it . # wire:9223356531299083973
+
+<https://w3id.org/worldbibliotech/schemes/tlc/570> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Biologia"@it . # wire:9223358967394844840
+
+<https://w3id.org/worldbibliotech/schemes/tlc/571> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fisiologia e argomenti correlati"@it . # wire:9223370952437141443
+
+<https://w3id.org/worldbibliotech/schemes/tlc/572> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Biochimica"@it . # wire:9223367071861825791
+
+<https://w3id.org/worldbibliotech/schemes/tlc/574> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ecologia"@it . # wire:9223358046953191168
+
+<https://w3id.org/worldbibliotech/schemes/tlc/576> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Genetica ed evoluzione"@it . # wire:9223355117332048321
+
+<https://w3id.org/worldbibliotech/schemes/tlc/579> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Microrganismi, funghi, alghe"@it . # wire:9223361063971069231
+
+<https://w3id.org/worldbibliotech/schemes/tlc/580> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Botanica"@it . # wire:9223360366022305551
+
+<https://w3id.org/worldbibliotech/schemes/tlc/582> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Piante con caratteristiche botaniche speciali"@it . # wire:9223354902836400139
+
+<https://w3id.org/worldbibliotech/schemes/tlc/583> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Dicotiledoni"@it . # wire:9223370507448784156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/584> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Monocotiledoni"@it . # wire:9223359059796337072
+
+<https://w3id.org/worldbibliotech/schemes/tlc/585> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Gimnosperme, pini"@it . # wire:9223362805366788096
+
+<https://w3id.org/worldbibliotech/schemes/tlc/586> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Piante senza semi"@it . # wire:9223363560113153178
+
+<https://w3id.org/worldbibliotech/schemes/tlc/590> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Zoologia"@it . # wire:9223361269487120914
+
+<https://w3id.org/worldbibliotech/schemes/tlc/592> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Invertebrati"@it . # wire:9223359637704421910
+
+<https://w3id.org/worldbibliotech/schemes/tlc/595> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Artropodi, insetti"@it . # wire:9223355735466479224
+
+<https://w3id.org/worldbibliotech/schemes/tlc/597> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Vertebrati a sangue freddo, pesci"@it . # wire:9223360651531219001
+
+<https://w3id.org/worldbibliotech/schemes/tlc/598> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Rettili, uccelli"@it . # wire:9223364094516187147
+
+<https://w3id.org/worldbibliotech/schemes/tlc/599> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Mammiferi"@it . # wire:9223359773383781746
+
+<https://w3id.org/worldbibliotech/schemes/tlc/600> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tecnologia e scienze applicate"@it . # wire:9223362261748390144
+
+<https://w3id.org/worldbibliotech/schemes/tlc/610> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scienze mediche"@it . # wire:9223361031118520251
+
+<https://w3id.org/worldbibliotech/schemes/tlc/611> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Anatomia umana"@it . # wire:9223370910157100510
+
+<https://w3id.org/worldbibliotech/schemes/tlc/612> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fisiologia umana"@it . # wire:9223366841387491626
+
+<https://w3id.org/worldbibliotech/schemes/tlc/613> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Salute personale"@it . # wire:9223355393218181482
+
+<https://w3id.org/worldbibliotech/schemes/tlc/615> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Farmacologia e terapia"@it . # wire:9223363484756906760
+
+<https://w3id.org/worldbibliotech/schemes/tlc/616> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Malattie"@it . # wire:9223363757445639093
+
+<https://w3id.org/worldbibliotech/schemes/tlc/617> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chirurgia e discipline mediche correlate"@it . # wire:9223366951024965331
+
+<https://w3id.org/worldbibliotech/schemes/tlc/618> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ginecologia e altre specialità mediche"@it . # wire:9223365729311024845
+
+<https://w3id.org/worldbibliotech/schemes/tlc/619> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Medicina veterinaria"@it . # wire:9223356836682205646
+
+<https://w3id.org/worldbibliotech/schemes/tlc/620> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ingegneria"@it . # wire:9223359005005310079
+
+<https://w3id.org/worldbibliotech/schemes/tlc/621> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fisica applicata"@it . # wire:9223360055514039269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/622> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ingegneria mineraria"@it . # wire:9223362335655063222
+
+<https://w3id.org/worldbibliotech/schemes/tlc/624> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ingegneria civile"@it . # wire:9223362983272121048
+
+<https://w3id.org/worldbibliotech/schemes/tlc/625> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ingegneria ferroviaria e stradale"@it . # wire:9223361043180605371
+
+<https://w3id.org/worldbibliotech/schemes/tlc/627> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ingegneria sanitaria"@it . # wire:9223364534880858296
+
+<https://w3id.org/worldbibliotech/schemes/tlc/628> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ingegneria ambientale"@it . # wire:9223354748954597203
+
+<https://w3id.org/worldbibliotech/schemes/tlc/629> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altri rami dell'ingegneria"@it . # wire:9223367060835780861
+
+<https://w3id.org/worldbibliotech/schemes/tlc/630> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Agricoltura"@it . # wire:9223364762075500689
+
+<https://w3id.org/worldbibliotech/schemes/tlc/631> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tecniche, attrezzature e materiali agricoli"@it . # wire:9223354572444591000
+
+<https://w3id.org/worldbibliotech/schemes/tlc/632> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Malattie delle piante, parassiti delle piante"@it . # wire:9223362389467609602
+
+<https://w3id.org/worldbibliotech/schemes/tlc/633> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Colture erbacee e colture orticole"@it . # wire:9223366613715129785
+
+<https://w3id.org/worldbibliotech/schemes/tlc/634> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Frutteti e silvicoltura"@it . # wire:9223356872678372040
+
+<https://w3id.org/worldbibliotech/schemes/tlc/635> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ortaggi (piante da orto)"@it . # wire:9223365304272784001
+
+<https://w3id.org/worldbibliotech/schemes/tlc/636> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Allevamento del bestiame"@it . # wire:9223354713971658085
+
+<https://w3id.org/worldbibliotech/schemes/tlc/639> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Caccia, pesca, conservazione"@it . # wire:9223354741740751173
+
+<https://w3id.org/worldbibliotech/schemes/tlc/640> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Economia domestica"@it . # wire:9223358932210807390
+
+<https://w3id.org/worldbibliotech/schemes/tlc/641> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Alimenti e bevande"@it . # wire:9223357861509372287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/642> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pasti e apparecchiatura della tavola"@it . # wire:9223359595696504798
+
+<https://w3id.org/worldbibliotech/schemes/tlc/643> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Edifici residenziali e attrezzature domestiche"@it . # wire:9223359662402141300
+
+<https://w3id.org/worldbibliotech/schemes/tlc/646> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sartoria e gestione domestica"@it . # wire:9223369633107984210
+
+<https://w3id.org/worldbibliotech/schemes/tlc/649> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Educazione dei figli"@it . # wire:9223358192299353219
+
+<https://w3id.org/worldbibliotech/schemes/tlc/650> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Management"@it . # wire:9223364110269775269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/651> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Servizi di ufficio"@it . # wire:9223368013664464968
+
+<https://w3id.org/worldbibliotech/schemes/tlc/657> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Contabilità"@it . # wire:9223360898632472296
+
+<https://w3id.org/worldbibliotech/schemes/tlc/658> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Gestione generale"@it . # wire:9223367175159535325
+
+<https://w3id.org/worldbibliotech/schemes/tlc/659> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pubblicità e relazioni pubbliche"@it . # wire:9223368688377801140
+
+<https://w3id.org/worldbibliotech/schemes/tlc/660> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ingegneria chimica"@it . # wire:9223363256257825431
+
+<https://w3id.org/worldbibliotech/schemes/tlc/661> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Prodotti chimici industriali"@it . # wire:9223369804575288528
+
+<https://w3id.org/worldbibliotech/schemes/tlc/662> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Esplosivi e combustibili"@it . # wire:9223359248261917797
+
+<https://w3id.org/worldbibliotech/schemes/tlc/663> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tecnologia delle bevande"@it . # wire:9223357654741325913
+
+<https://w3id.org/worldbibliotech/schemes/tlc/664> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tecnologia alimentare"@it . # wire:9223369197402216914
+
+<https://w3id.org/worldbibliotech/schemes/tlc/665> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Oli industriali, grassi, cere e gas"@it . # wire:9223358609095091099
+
+<https://w3id.org/worldbibliotech/schemes/tlc/666> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Industria ceramica"@it . # wire:9223355404565501837
+
+<https://w3id.org/worldbibliotech/schemes/tlc/669> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Metallurgia"@it . # wire:9223363589614145053
+
+<https://w3id.org/worldbibliotech/schemes/tlc/670> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Produzione"@it . # wire:9223368718509097285
+
+<https://w3id.org/worldbibliotech/schemes/tlc/671> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lavorazione dei metalli"@it . # wire:9223357506106719825
+
+<https://w3id.org/worldbibliotech/schemes/tlc/674> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lavorazione del legno"@it . # wire:9223360109054701202
+
+<https://w3id.org/worldbibliotech/schemes/tlc/676> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Produzione di pasta di cellulosa e carta"@it . # wire:9223358933567604423
+
+<https://w3id.org/worldbibliotech/schemes/tlc/677> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessuti"@it . # wire:9223358318927752063
+
+<https://w3id.org/worldbibliotech/schemes/tlc/678> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Elastomeri e prodotti"@it . # wire:9223362878558663644
+
+<https://w3id.org/worldbibliotech/schemes/tlc/690> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Costruzioni"@it . # wire:9223369519056557379
+
+<https://w3id.org/worldbibliotech/schemes/tlc/691> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Materiali da costruzione"@it . # wire:9223368693843006675
+
+<https://w3id.org/worldbibliotech/schemes/tlc/694> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Costruzioni in legno e carpenteria"@it . # wire:9223355076154667475
+
+<https://w3id.org/worldbibliotech/schemes/tlc/696> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Servizi pubblici"@it . # wire:9223367364270211131
+
+<https://w3id.org/worldbibliotech/schemes/tlc/697> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sistemi di riscaldamento, ventilazione e condizionamento dell'aria"@it . # wire:9223355065946513869
+
+<https://w3id.org/worldbibliotech/schemes/tlc/700> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Arti, ricreazione e tempo libero"@it . # wire:9223363404291817826
+
+<https://w3id.org/worldbibliotech/schemes/tlc/701> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia e teoria delle belle arti"@it . # wire:9223371379544593529
+
+<https://w3id.org/worldbibliotech/schemes/tlc/710> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Arte del paesaggio e architettura del paesaggio"@it . # wire:9223362372990101501
+
+<https://w3id.org/worldbibliotech/schemes/tlc/711> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pianificazione della disposizione degli spazi"@it . # wire:9223356371732505458
+
+<https://w3id.org/worldbibliotech/schemes/tlc/712> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Progettazione del paesaggio"@it . # wire:9223362180658172143
+
+<https://w3id.org/worldbibliotech/schemes/tlc/719> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Paesaggio naturale"@it . # wire:9223366594154752135
+
+<https://w3id.org/worldbibliotech/schemes/tlc/720> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Architettura"@it . # wire:9223357711706647166
+
+<https://w3id.org/worldbibliotech/schemes/tlc/721> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Strutture e componenti architettoniche"@it . # wire:9223355023235404087
+
+<https://w3id.org/worldbibliotech/schemes/tlc/722> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Architettura antica"@it . # wire:9223356252433391447
+
+<https://w3id.org/worldbibliotech/schemes/tlc/724> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Architettura moderna"@it . # wire:9223369429820988629
+
+<https://w3id.org/worldbibliotech/schemes/tlc/725> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Edifici pubblici"@it . # wire:9223362239908108287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/726> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Edifici religiosi"@it . # wire:9223365210865782293
+
+<https://w3id.org/worldbibliotech/schemes/tlc/728> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Edifici residenziali"@it . # wire:9223358523303335395
+
+<https://w3id.org/worldbibliotech/schemes/tlc/730> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Scultura"@it . # wire:9223360844340276847
+
+<https://w3id.org/worldbibliotech/schemes/tlc/731> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Processi e forme della scultura"@it . # wire:9223367758590572492
+
+<https://w3id.org/worldbibliotech/schemes/tlc/736> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Intaglio del legno"@it . # wire:9223367378207702861
+
+<https://w3id.org/worldbibliotech/schemes/tlc/738> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Arte ceramica"@it . # wire:9223362352888289785
+
+<https://w3id.org/worldbibliotech/schemes/tlc/740> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Arti applicate e design"@it . # wire:9223360132676193291
+
+<https://w3id.org/worldbibliotech/schemes/tlc/741> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Disegno"@it . # wire:9223364040085278603
+
+<https://w3id.org/worldbibliotech/schemes/tlc/745> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Arti decorative"@it . # wire:9223356638955468542
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Arte tessile"@it . # wire:9223358342950245232
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura"@it . # wire:9223366327812437707
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Attrezzature per la tessitura e telai"@it . # wire:9223368411382328377
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tipi di telai manuali"@it . # wire:9223356510897668919
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Telaio meccanico"@it . # wire:9223371283576481843
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Preparazione di filati e fibre"@it . # wire:9223368659515158743
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Materiali e fibre"@it . # wire:9223355087134443301
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fibre naturali (cotone, seta, lana, lino)"@it . # wire:9223364180183943410
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fibre sintetiche"@it . # wire:9223363486864252866
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filato misto"@it . # wire:9223355938348699953
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura a mano"@it . # wire:9223367324819662803
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tecniche di tessitura di base"@it . # wire:9223359079439244255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tela semplice"@it . # wire:9223363445473754700
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura a saia"@it . # wire:9223369096710571848
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura a raso"@it . # wire:9223363968116807934
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Trama supplementare"@it . # wire:9223354517165044455
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura della seta"@it . # wire:9223371817109077812
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Seta thailandese"@it . # wire:9223365466906209305
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Seta mudmee"@it . # wire:9223359749027608951
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Phra Khi"@it . # wire:9223357143450683347
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura del cotone"@it . # wire:9223366865258822174
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Cotone tessuto a mano"@it . # wire:9223366011891292641
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessuto locale"@it . # wire:9223359417448901217
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura di tessuti locali ed etnici"@it . # wire:9223356297634708839
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessuto delle tribù delle colline"@it . # wire:9223370162048708067
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessuto del Nord"@it . # wire:9223359921991477666
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessuto dell'Isan"@it . # wire:9223365432780734201
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessuto del Sud"@it . # wire:9223357698374442400
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura di tappeti e tessitura di arazzi"@it . # wire:9223365431045066866
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura di tappeti turchi"@it . # wire:9223366482846740497
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura di arazzi"@it . # wire:9223366238458271682
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura di stuoie e calzature"@it . # wire:9223368309813271815
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessitura a macchina"@it . # wire:9223368992257330714
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.16.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Telai industriali"@it . # wire:9223370315841241479
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.16.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Produzione tessile"@it . # wire:9223358108654578358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ricamo"@it . # wire:9223360030334611021
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tipi vari di ricamo"@it . # wire:9223360980042706622
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Punto croce"@it . # wire:9223364779027204136
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ricamo a punto catenella"@it . # wire:9223357420459365226
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ricamo a punto raso"@it . # wire:9223357117426871910
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Motivi di ricamo thailandesi"@it . # wire:9223368905369602578
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ricamo etnico"@it . # wire:9223362968536159566
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.27> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ricamo a macchina"@it . # wire:9223365228946681045
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Maglieria e uncinetto"@it . # wire:9223367818455385435
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lavorazione a maglia"@it . # wire:9223355844149866489
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.32.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lavorazione a maglia a mano"@it . # wire:9223357185007607475
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.32.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Motivo di tessuto a maglia"@it . # wire:9223357163000211748
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Uncinetto"@it . # wire:9223363062459910664
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.34.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tecniche di base"@it . # wire:9223370164025783607
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.34.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Merletto all'uncinetto"@it . # wire:9223355438451535120
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Macramè"@it . # wire:9223368134947038998
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.35.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Nodi e tecniche di annodatura"@it . # wire:9223356748559377010
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.35.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Lavori sospesi e decorazioni"@it . # wire:9223360041187093217
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Merletto"@it . # wire:9223366324539516768
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Motivi di merletto a fuselli"@it . # wire:9223356571612470968
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Merletto ad ago"@it . # wire:9223370550665460678
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.46> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Patchwork e trapuntatura"@it . # wire:9223370941553785108
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.46.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tessuto patchwork"@it . # wire:9223363702026104002
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.46.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Trapunta thailandese"@it . # wire:9223364665974057864
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Stampa e tintura dei tessuti"@it . # wire:9223354976890313425
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tintura"@it . # wire:9223367129353792275
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Colore naturale"@it . # wire:9223358573959323488
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Coloranti sintetici"@it . # wire:9223355547128636040
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tecniche di tintura"@it . # wire:9223362372110018514
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Stampa batik (Batik)"@it . # wire:9223361128748142822
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Batik tradizionale"@it . # wire:9223356976922762216
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Batik thailandese"@it . # wire:9223356783917050976
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Altri tipi di stampa su tessuto"@it . # wire:9223364173659946903
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Serigrafia"@it . # wire:9223358689725565977
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Stampa digitale"@it . # wire:9223371719668919107
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Cucito e trapuntatura"@it . # wire:9223362688065823049
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.6.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Cucito e progettazione"@it . # wire:9223363909233598709
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Cesteria e artigianato"@it . # wire:9223363156080786947
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Intreccio di cesti"@it . # wire:9223366768536098358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Vimini thailandesi"@it . # wire:9223363503694346090
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Intreccio di cesti e artigianato popolare"@it . # wire:9223356022317317810
+
+<https://w3id.org/worldbibliotech/schemes/tlc/747> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Arredamento d'interni"@it . # wire:9223356620122751628
+
+<https://w3id.org/worldbibliotech/schemes/tlc/750> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pittura"@it . # wire:9223370014397925330
+
+<https://w3id.org/worldbibliotech/schemes/tlc/751> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tecniche e materiali della pittura"@it . # wire:9223363086066765180
+
+<https://w3id.org/worldbibliotech/schemes/tlc/754> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pittura ordinaria"@it . # wire:9223371554562633255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/755> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pittura religiosa"@it . # wire:9223369409001028545
+
+<https://w3id.org/worldbibliotech/schemes/tlc/757> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Ritratti"@it . # wire:9223368618255617521
+
+<https://w3id.org/worldbibliotech/schemes/tlc/758> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pittura paesaggistica"@it . # wire:9223366692397461819
+
+<https://w3id.org/worldbibliotech/schemes/tlc/760> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Arte della stampa"@it . # wire:9223363275926394881
+
+<https://w3id.org/worldbibliotech/schemes/tlc/761> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Procedimento a bassorilievo"@it . # wire:9223368655920546584
+
+<https://w3id.org/worldbibliotech/schemes/tlc/763> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Procedimento litografico"@it . # wire:9223371172059673493
+
+<https://w3id.org/worldbibliotech/schemes/tlc/767> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Incisione a linee"@it . # wire:9223357107994307166
+
+<https://w3id.org/worldbibliotech/schemes/tlc/770> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fotografia"@it . # wire:9223355136053821453
+
+<https://w3id.org/worldbibliotech/schemes/tlc/771> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Tecniche, attrezzature e materiali fotografici"@it . # wire:9223366414024076368
+
+<https://w3id.org/worldbibliotech/schemes/tlc/775> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Fotografia digitale"@it . # wire:9223361744074873034
+
+<https://w3id.org/worldbibliotech/schemes/tlc/778> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Rami e tipi di fotografia"@it . # wire:9223355883186032388
+
+<https://w3id.org/worldbibliotech/schemes/tlc/780> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Musica"@it . # wire:9223367028536459923
+
+<https://w3id.org/worldbibliotech/schemes/tlc/781> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Principi generali e forme musicali"@it . # wire:9223368089820171225
+
+<https://w3id.org/worldbibliotech/schemes/tlc/782> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Musica vocale"@it . # wire:9223362885518491879
+
+<https://w3id.org/worldbibliotech/schemes/tlc/784> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Strumenti musicali e complessi bandistici"@it . # wire:9223368787646954350
+
+<https://w3id.org/worldbibliotech/schemes/tlc/786> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Strumenti a tastiera"@it . # wire:9223366168745249337
+
+<https://w3id.org/worldbibliotech/schemes/tlc/787> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Strumenti a corda"@it . # wire:9223371297244190375
+
+<https://w3id.org/worldbibliotech/schemes/tlc/788> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Strumenti a fiato"@it . # wire:9223363327791259216
+
+<https://w3id.org/worldbibliotech/schemes/tlc/790> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sport e ricreazione"@it . # wire:9223359512060836065
+
+<https://w3id.org/worldbibliotech/schemes/tlc/791> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Spettacolo pubblico"@it . # wire:9223360454323273744
+
+<https://w3id.org/worldbibliotech/schemes/tlc/792> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Spettacolo teatrale"@it . # wire:9223361049775433144
+
+<https://w3id.org/worldbibliotech/schemes/tlc/793> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Giochi e intrattenimenti da interni"@it . # wire:9223368846093707230
+
+<https://w3id.org/worldbibliotech/schemes/tlc/796> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sport e giochi all'aperto"@it . # wire:9223363956955610258
+
+<https://w3id.org/worldbibliotech/schemes/tlc/797> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sport acquatici e sport aerei"@it . # wire:9223370086494012680
+
+<https://w3id.org/worldbibliotech/schemes/tlc/799> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Pesca, caccia, tiro"@it . # wire:9223370570253382550
+
+<https://w3id.org/worldbibliotech/schemes/tlc/800> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura"@it . # wire:9223368956212174489
+
+<https://w3id.org/worldbibliotech/schemes/tlc/800g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura generale"@it . # wire:9223355994826796566
+
+<https://w3id.org/worldbibliotech/schemes/tlc/801> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia e teoria letteraria"@it . # wire:9223369982538220921
+
+<https://w3id.org/worldbibliotech/schemes/tlc/810> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura americana"@it . # wire:9223356837507762395
+
+<https://w3id.org/worldbibliotech/schemes/tlc/811> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Poesia americana"@it . # wire:9223364071851694769
+
+<https://w3id.org/worldbibliotech/schemes/tlc/812> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Teatro americano"@it . # wire:9223367678470728528
+
+<https://w3id.org/worldbibliotech/schemes/tlc/813> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Narrativa americana"@it . # wire:9223361798392006257
+
+<https://w3id.org/worldbibliotech/schemes/tlc/820> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura inglese"@it . # wire:9223356839118352731
+
+<https://w3id.org/worldbibliotech/schemes/tlc/821> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Poesia inglese"@it . # wire:9223369770513865452
+
+<https://w3id.org/worldbibliotech/schemes/tlc/822> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Teatro inglese"@it . # wire:9223360209769633439
+
+<https://w3id.org/worldbibliotech/schemes/tlc/823> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Narrativa inglese"@it . # wire:9223355431696876174
+
+<https://w3id.org/worldbibliotech/schemes/tlc/830> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura tedesca"@it . # wire:9223361073037619793
+
+<https://w3id.org/worldbibliotech/schemes/tlc/840> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura francese"@it . # wire:9223367657054450171
+
+<https://w3id.org/worldbibliotech/schemes/tlc/890> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura in altre lingue"@it . # wire:9223357900986440844
+
+<https://w3id.org/worldbibliotech/schemes/tlc/891> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura indoeuropea"@it . # wire:9223370718190496019
+
+<https://w3id.org/worldbibliotech/schemes/tlc/892> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura araba"@it . # wire:9223359344997090733
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura cinese"@it . # wire:9223369617345891626
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura giapponese"@it . # wire:9223355515276805867
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura thailandese"@it . # wire:9223356522251715867
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Poesia thailandese"@it . # wire:9223369956881824767
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Prosa thailandese"@it . # wire:9223368192884683327
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Teatro thailandese"@it . # wire:9223365886839529287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Romanzi thailandesi"@it . # wire:9223362373810020900
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Letteratura classica thailandese"@it . # wire:9223357206765424623
+
+<https://w3id.org/worldbibliotech/schemes/tlc/900> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia e geografia"@it . # wire:9223369371534074792
+
+<https://w3id.org/worldbibliotech/schemes/tlc/900g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia generale"@it . # wire:9223361051544799962
+
+<https://w3id.org/worldbibliotech/schemes/tlc/901> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Filosofia e teoria della storia"@it . # wire:9223366153882590954
+
+<https://w3id.org/worldbibliotech/schemes/tlc/910> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geografia e turismo"@it . # wire:9223369707858861259
+
+<https://w3id.org/worldbibliotech/schemes/tlc/911> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geografia storica"@it . # wire:9223363549163381785
+
+<https://w3id.org/worldbibliotech/schemes/tlc/912> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Carte geografiche"@it . # wire:9223358200985747764
+
+<https://w3id.org/worldbibliotech/schemes/tlc/914> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geografia e turismo dell'Europa"@it . # wire:9223369977191798886
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geografia e turismo dell'Asia"@it . # wire:9223357764853511264
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geografia e turismo della Cina"@it . # wire:9223362464058571782
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geografia e turismo del Giappone"@it . # wire:9223367229390219923
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geografia e turismo della Thailandia"@it . # wire:9223360519839711770
+
+<https://w3id.org/worldbibliotech/schemes/tlc/917> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geografia e turismo dell'America settentrionale"@it . # wire:9223355673425699303
+
+<https://w3id.org/worldbibliotech/schemes/tlc/919> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Geografia e turismo dell'Oceania"@it . # wire:9223360821911847960
+
+<https://w3id.org/worldbibliotech/schemes/tlc/920> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Biografie e genealogia"@it . # wire:9223361784501759028
+
+<https://w3id.org/worldbibliotech/schemes/tlc/930> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia antica"@it . # wire:9223355819725878237
+
+<https://w3id.org/worldbibliotech/schemes/tlc/931> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia della Cina antica"@it . # wire:9223363428736605412
+
+<https://w3id.org/worldbibliotech/schemes/tlc/932> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'Egitto antico"@it . # wire:9223363811451555864
+
+<https://w3id.org/worldbibliotech/schemes/tlc/934> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'India antica"@it . # wire:9223359353280796042
+
+<https://w3id.org/worldbibliotech/schemes/tlc/937> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia romana"@it . # wire:9223358140830914562
+
+<https://w3id.org/worldbibliotech/schemes/tlc/938> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia della Grecia antica"@it . # wire:9223366616686351725
+
+<https://w3id.org/worldbibliotech/schemes/tlc/940> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'Europa"@it . # wire:9223371544383892044
+
+<https://w3id.org/worldbibliotech/schemes/tlc/941> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'Inghilterra"@it . # wire:9223366799433410813
+
+<https://w3id.org/worldbibliotech/schemes/tlc/943> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia della Germania"@it . # wire:9223367646631471884
+
+<https://w3id.org/worldbibliotech/schemes/tlc/944> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia della Francia"@it . # wire:9223369642367826004
+
+<https://w3id.org/worldbibliotech/schemes/tlc/945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'Italia"@it . # wire:9223360264175814681
+
+<https://w3id.org/worldbibliotech/schemes/tlc/947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia della Russia"@it . # wire:9223360886205207966
+
+<https://w3id.org/worldbibliotech/schemes/tlc/950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'Asia"@it . # wire:9223372009508801269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia della Cina"@it . # wire:9223360729889256718
+
+<https://w3id.org/worldbibliotech/schemes/tlc/952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia del Giappone"@it . # wire:9223367609199371250
+
+<https://w3id.org/worldbibliotech/schemes/tlc/953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia della Corea"@it . # wire:9223356337821852133
+
+<https://w3id.org/worldbibliotech/schemes/tlc/954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'India"@it . # wire:9223361338880419837
+
+<https://w3id.org/worldbibliotech/schemes/tlc/955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'Iran"@it . # wire:9223362327012222512
+
+<https://w3id.org/worldbibliotech/schemes/tlc/956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia del Medio Oriente"@it . # wire:9223368085971092318
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia del Sud-est asiatico"@it . # wire:9223361164006319837
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia della Thailandia"@it . # wire:9223367122382661947
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Regno di Sukhothai"@it . # wire:9223371647216827805
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Regno di Ayutthaya"@it . # wire:9223369645877373762
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Thonburi"@it . # wire:9223364471292632160
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Periodo Rattanakosin"@it . # wire:9223369345076987732
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Thailandia moderna (dopo il 1932)"@it . # wire:9223370450232657585
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "La rivoluzione del 1932 e il cambiamento di regime"@it . # wire:9223358557341590151
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "La Thailandia durante la Seconda guerra mondiale"@it . # wire:9223368362149942723
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Sviluppo della democrazia"@it . # wire:9223367475744622330
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Piani di sviluppo economico e sociale nazionale"@it . # wire:9223371689936075121
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia politica contemporanea"@it . # wire:9223356786405174288
+
+<https://w3id.org/worldbibliotech/schemes/tlc/960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'Africa"@it . # wire:9223366244964168950
+
+<https://w3id.org/worldbibliotech/schemes/tlc/970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'America settentrionale"@it . # wire:9223356922267421808
+
+<https://w3id.org/worldbibliotech/schemes/tlc/971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia del Canada"@it . # wire:9223364967959245211
+
+<https://w3id.org/worldbibliotech/schemes/tlc/973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia degli Stati Uniti"@it . # wire:9223371107133906008
+
+<https://w3id.org/worldbibliotech/schemes/tlc/980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'America meridionale"@it . # wire:9223356655900362495
+
+<https://w3id.org/worldbibliotech/schemes/tlc/981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia del Brasile"@it . # wire:9223367372905325660
+
+<https://w3id.org/worldbibliotech/schemes/tlc/982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Storia dell'Argentina"@it . # wire:9223369732149567942

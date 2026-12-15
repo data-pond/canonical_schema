@@ -1,0 +1,2842 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: tlc (gez / gez)
+# Scheme: https://w3id.org/worldbibliotech/schemes/tlc/
+# Concepts: 708
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-15T20:27:58.385Z
+
+<https://w3id.org/worldbibliotech/schemes/tlc/000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የመረጃ ሳይንስ፣ የኮምፒውተር ሳይንስ እና አጠቃላይ እውቀት"@gez . # wire:9223358337604965978
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "እውቀት"@gez . # wire:9223362512447469090
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣእምሮኣዊ ህይወት"@gez . # wire:9223359159215668607
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣካዳሚኣዊን ትምህርታዊን ሃብቲ"@gez . # wire:9223366383913502167
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምርምር"@gez . # wire:9223363640457759895
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተቓያያዲ ፍልጠት"@gez . # wire:9223365792133615506
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የመረጃ አሰናዳት እና የኮምፒውተር ሳይንስ"@gez . # wire:9223371505126966469
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኮምፒውተር ሃርድዌር"@gez . # wire:9223369579634572999
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኮምፒውተር ውልቃዊ"@gez . # wire:9223358203914383681
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኮምፒውተር ገበታ"@gez . # wire:9223370390417204351
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ላፕቶፕን ኖትቡክን"@gez . # wire:9223363159968802768
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.11.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታብሌትን መሣርያት ተንቀሳቃሲን"@gez . # wire:9223356669694874890
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰርቨርና ሜንፍሬም"@gez . # wire:9223357194944789133
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አገልጋይ ራክ"@gez . # wire:9223365050440282864
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኮምፒውተር ዓቢ"@gez . # wire:9223354527129515323
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስሌት ደመና"@gez . # wire:9223362537429945026
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ክፍለ ማዕከላዊ አሠራር"@gez . # wire:9223362236095048678
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስነ ሕንጻ CPU"@gez . # wire:9223365407385595694
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማይክሮፕሮሰሰር"@gez . # wire:9223368729546278294
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.16.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "GPUን አቀናባሪ ግራፊክን"@gez . # wire:9223366849494203938
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትውስታና ማከማቸት መረጃ"@gez . # wire:9223367204241787079
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "RAMን ROMን"@gez . # wire:9223363874340408120
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዲስክ ጽኑን SSDን"@gez . # wire:9223368070995806298
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.17.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሣርያት ምዝገባ መረጃ ዝተፈላለዩ"@gez . # wire:9223365025083501323
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሣሪያ ማስተላለፍ መረጃ"@gez . # wire:9223367800157800765
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሳርያተ ምቕባል ሓበሬታ (ቁልፍ ጽሑፍ፣ መዓኮር)"@gez . # wire:9223357791277946056
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሳርያተ ምርኢት (ስክሪን፣ ማተምያ)"@gez . # wire:9223362970491177866
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.19.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሳርያተ ስምዕን ምርኢትን"@gez . # wire:9223360688663021374
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኮምፒውተር አርክቴክቸር"@gez . # wire:9223366302876642332
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ንድፈ ኣሰናዳኢ መስርሕ"@gez . # wire:9223362791932267084
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.22.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስራሕ ብPipeline"@gez . # wire:9223369627800052894
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.22.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምስራሕ ብትይይት"@gez . # wire:9223361910807429042
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.25> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ንድፈ ኣሰናዳኢ ትዕዝነት"@gez . # wire:9223364960166948769
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.25.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካሽን ምድላው ትዝካር"@gez . # wire:9223364331340314357
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.25.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትዝካር ምስላዊ"@gez . # wire:9223367043831787156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስርዓታት እተኣስሩ (Embedded systems)"@gez . # wire:9223362204276132280
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማይክሮኮንትሮለር"@gez . # wire:9223357451506651411
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስርዓተ ምስራሕ ብጊዜ ሓቂ"@gez . # wire:9223357645925739926
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኮምፒውተር ግንኙነት"@gez . # wire:9223357518941419734
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፕሮቶኮላት ርክብ"@gez . # wire:9223365148944442737
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "HTTP ከምኡውን HTTPS"@gez . # wire:9223358533879107938
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካልኦት ፕሮቶኮላት"@gez . # wire:9223364149109556572
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኢንተርነት"@gez . # wire:9223361784457229048
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሰረተ ልማድ ኢንተርነት"@gez . # wire:9223368835517041792
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣገልግሎታት ኢንተርነት"@gez . # wire:9223358300900458639
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ብሎክቼይንን ቴክኖሎጂ ምክፋልን"@gez . # wire:9223360197771406252
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዓለም ሰፊ ወብ"@gez . # wire:9223358625256484340
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መዳህሰሲ ወብ"@gez . # wire:9223356764508939490
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምልማዕ ወብ"@gez . # wire:9223366344280982700
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.65.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ወብ 3.0 ከምኡውን ሴማንቲክ ወብ"@gez . # wire:9223355198417589114
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኮምፒውተር መረቦች"@gez . # wire:9223361780171529556
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መርበባት ከባቢያዊ (LAN)"@gez . # wire:9223359406648920582
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኢተርነት"@gez . # wire:9223369169262522728
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስዊችን ራውተርን"@gez . # wire:9223370259168291581
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መርበባት ብዘይ ገመድ (Wi-Fi)"@gez . # wire:9223371990307335061
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስርዓተ IEEE 802.11"@gez . # wire:9223362537228244683
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መርበብ ሞባይል 4G/5G"@gez . # wire:9223361336497325553
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Bluetooth ከምኡውን NFC"@gez . # wire:9223359575449630451
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኢንተርነት ናይ ኩሉ ነገር (IoT)"@gez . # wire:9223363104639829862
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሳርያት IoT"@gez . # wire:9223361511374957338
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፕሮቶኮላት IoT"@gez . # wire:9223354944127458441
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣጠቓቕማ IoT"@gez . # wire:9223368341748677688
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ድሕነት መርበብ"@gez . # wire:9223357117013293265
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፋየርዋልን ስርዓተ ምክልኻልን"@gez . # wire:9223356549239883633
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "VPN ከምኡውን ምስጢር ጽሑፍ"@gez . # wire:9223364905902787454
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መጥቃዕቲ ሳይበርን ምክልኻልን"@gez . # wire:9223367037313482412
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰው ሠራሽ አስተውሎት"@gez . # wire:9223356694629982681
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርቲ ማሽን (Machine Learning)"@gez . # wire:9223361988832556355
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርቲ ብኣምላኽ ምምሃር"@gez . # wire:9223368568807772829
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርቲ ብዘይ ኣምሓላዊ"@gez . # wire:9223362082754185523
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርቲ ብምትሕዝታ"@gez . # wire:9223359793270396635
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መርበባት ነርቭ (Neural Networks)"@gez . # wire:9223361733815472083
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Transformer ን LLM"@gez . # wire:9223364539791560894
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምስራሕ ቋንቋ ተፈጥሮ (NLP)"@gez . # wire:9223371311510089235
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትርጉም ብማሽን"@gez . # wire:9223366766688824034
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምልላይ ቃል"@gez . # wire:9223367302836423905
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Chatbots ን ሓጋዚ ድምጺ"@gez . # wire:9223365812325360788
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ራእይ ኮምፒዩተር (Computer Vision)"@gez . # wire:9223371761973794211
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምልላይ ስእሊ"@gez . # wire:9223369390995065428
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምልላይ ነገር"@gez . # wire:9223358725998482430
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምስራሕ ቪድዮ"@gez . # wire:9223364029764279971
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስርዓታት ኣዋቂን AI ተግባራዊን"@gez . # wire:9223355852350501270
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስርዓት ኣጋይስ"@gez . # wire:9223358310604491356
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሮቦት (Robotics)"@gez . # wire:9223361399534059597
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "AI ን ሳይንስ"@gez . # wire:9223367209600062660
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኮምፒውተር ፕሮግራም አዘጋጅነት"@gez . # wire:9223361037890443125
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኮምፒውተር ፕሮግራም አዘጋጃ"@gez . # wire:9223364684830311637
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፕሮግራም ብኣቕላስ"@gez . # wire:9223360761761832447
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሓሳባት OOP"@gez . # wire:9223369978569020519
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፕሮግራም ብተግባር"@gez . # wire:9223358804895687635
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቋንቋታት ፕሮግራም"@gez . # wire:9223363612689763444
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "JavaScript ን TypeScript"@gez . # wire:9223359814355367358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Java ን Kotlin"@gez . # wire:9223365609369645299
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "C, C++ ን Rust"@gez . # wire:9223364910671120193
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Go ን ቋንቋታት ስርዓት"@gez . # wire:9223357448950848469
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካልኦት ቋንቋታት ስክሪፕት"@gez . # wire:9223365784766696029
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣልጎሪዝማትን ኣወቃቕማት ዳታን"@gez . # wire:9223371274687929242
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣልጎሪዝም ምድላይ"@gez . # wire:9223362142716961057
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣልጎሪዝም ምስራዕ"@gez . # wire:9223369204528082008
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣወዳድባ ዳታ (ኦም ግራፍ ወዘተ)"@gez . # wire:9223358198151707003
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምዕባለ ሶፍትዌር"@gez . # wire:9223363417819247603
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣገባባት Agile ን Scrum"@gez . # wire:9223371275866830358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "DevOps ን CI/CD"@gez . # wire:9223361882721604571
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.15.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምፍታን ሶፍትዌር"@gez . # wire:9223358841536241752
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የተግባር ሶፍትዌር"@gez . # wire:9223360164264949325
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "በኮምፒውተር ሥርዓቶች ውስጥ ያለ መረጃ"@gez . # wire:9223360674225658558
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መዝገበ ዳታ (Databases)"@gez . # wire:9223364768357372838
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዳታቤዝ ተዛማዲ (SQL)"@gez . # wire:9223370121452240920
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዳታቤዝ NoSQL"@gez . # wire:9223368494486094987
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መዝገበ ውሂብ ግራፍ"@gez . # wire:9223359577537368599
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ንድፈ መዝገበ ውሂብ"@gez . # wire:9223362446205135288
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.75> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምርካብ ሓበሬታ"@gez . # wire:9223354459090368015
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.75.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መደልወ ምርምር (Search engines)"@gez . # wire:9223363965720818110
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.75.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መዝገበ ቃላትን ማውጣትና ማውጣት"@gez . # wire:9223368715144428692
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሳይንስ ዳታ (Data Science)"@gez . # wire:9223357395451989257
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትንተና ውሂብ"@gez . # wire:9223355006861614797
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምስላዊ አቀራረብ ውሂብ"@gez . # wire:9223354485743033566
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "Big Data"@gez . # wire:9223365623621210225
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኮምፒውተር ደኅንነት"@gez . # wire:9223359622602968027
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምስጢር ጽሑፍ (Cryptography)"@gez . # wire:9223362303068083854
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሚዛናዊ ምስጢር ጽሑፍ"@gez . # wire:9223359067119022896
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዘይሚዛናዊ ምስጢር ጽሑፍ"@gez . # wire:9223359525368839423
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዲጂታል ፊርማ"@gez . # wire:9223362660178965120
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ብሎክቼይንና ዲጂታል ገንዘብ"@gez . # wire:9223361913935333147
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.83> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ድሕነት ሓበሬታ"@gez . # wire:9223361439587500530
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.83.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፖሊሲ ምስጢራዊነት"@gez . # wire:9223371845418462235
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.83.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መከላከል ውልቃዊ ውሂብ"@gez . # wire:9223368866825748519
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ድሕነት ሳይበር"@gez . # wire:9223368963132518662
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፈተና መግባት ስርዓት"@gez . # wire:9223365109970813775
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መጥፎ ሶፍትዌርና ቫይረስ"@gez . # wire:9223370225979811340
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማስተዋል ወራሪ መግባት"@gez . # wire:9223361081283474329
+
+<https://w3id.org/worldbibliotech/schemes/tlc/010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የመጻሕፍት ዝርዝር ጥናት"@gez . # wire:9223366156535473545
+
+<https://w3id.org/worldbibliotech/schemes/tlc/020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቤተ መጻሕፍት እና የመረጃ ሳይንስ"@gez . # wire:9223354837734656624
+
+<https://w3id.org/worldbibliotech/schemes/tlc/020.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፍልስፍናን ኣረኣእያ ስነ-መጻሕፍትን"@gez . # wire:9223362123132248701
+
+<https://w3id.org/worldbibliotech/schemes/tlc/021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዝምድና ቤተ-መጻሕፍትን ሕብረተሰብን"@gez . # wire:9223364833165955328
+
+<https://w3id.org/worldbibliotech/schemes/tlc/025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣገልግሎት ቤተ-መጻሕፍት"@gez . # wire:9223371019731194926
+
+<https://w3id.org/worldbibliotech/schemes/tlc/027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጠቅላላ ቤተ-መጻሕፍት"@gez . # wire:9223366210140834378
+
+<https://w3id.org/worldbibliotech/schemes/tlc/028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምስፋፋት ንባብ"@gez . # wire:9223360195556486938
+
+<https://w3id.org/worldbibliotech/schemes/tlc/030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አጠቃላይ የማጣቀሻ መጻሕፍት እና ኢንሳይክሎፒዲያዎች"@gez . # wire:9223361591815922581
+
+<https://w3id.org/worldbibliotech/schemes/tlc/050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተከታታይ ሕትመቶች"@gez . # wire:9223359141637246414
+
+<https://w3id.org/worldbibliotech/schemes/tlc/060> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የተቋም አደረጃጀት እና የሙዚየም ጥናት"@gez . # wire:9223359389615474500
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የብዙሃን መገናኛ፣ ጋዜጠኝነት እና ሕትመት"@gez . # wire:9223358333739811549
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕዝብ መገናኛ ሚዲያ"@gez . # wire:9223370242301216805
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጋዜጠኝነት"@gez . # wire:9223365696527913019
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሕትመትና ማተም"@gez . # wire:9223356721990217623
+
+<https://w3id.org/worldbibliotech/schemes/tlc/100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፍልስፍና እና ሥነ ልቦና"@gez . # wire:9223367684934378251
+
+<https://w3id.org/worldbibliotech/schemes/tlc/100g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፍልስፍና"@gez . # wire:9223354915109978295
+
+<https://w3id.org/worldbibliotech/schemes/tlc/110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነ ፍጡር"@gez . # wire:9223364470022256503
+
+<https://w3id.org/worldbibliotech/schemes/tlc/111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኦንቶሎጂ"@gez . # wire:9223362802166901923
+
+<https://w3id.org/worldbibliotech/schemes/tlc/113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የተፈጥሮ ፍልስፍና"@gez . # wire:9223361544394338975
+
+<https://w3id.org/worldbibliotech/schemes/tlc/114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጠፈር"@gez . # wire:9223367948758555817
+
+<https://w3id.org/worldbibliotech/schemes/tlc/115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጊዜ"@gez . # wire:9223363137989976517
+
+<https://w3id.org/worldbibliotech/schemes/tlc/116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ለውጥ"@gez . # wire:9223371328357740968
+
+<https://w3id.org/worldbibliotech/schemes/tlc/120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእውቀት ጥናት፣ ምክንያታዊነት እና የሰው ልጅ ባሕርይ"@gez . # wire:9223356896019564247
+
+<https://w3id.org/worldbibliotech/schemes/tlc/121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኤፒስቴሞሎጂ"@gez . # wire:9223356282838494342
+
+<https://w3id.org/worldbibliotech/schemes/tlc/122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምክንያትና ውጤት"@gez . # wire:9223360173439701457
+
+<https://w3id.org/worldbibliotech/schemes/tlc/128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰብአዊነት"@gez . # wire:9223358162048568474
+
+<https://w3id.org/worldbibliotech/schemes/tlc/130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ከተፈጥሮ በላይ የሆኑ ክስተቶች"@gez . # wire:9223364655601298705
+
+<https://w3id.org/worldbibliotech/schemes/tlc/140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የፍልስፍና አስተሳሰብ ትምህርት ቤቶች"@gez . # wire:9223355710012647686
+
+<https://w3id.org/worldbibliotech/schemes/tlc/141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኢዲያሊዝምና ተዛማጅ ሥርዓቶች"@gez . # wire:9223365248847580291
+
+<https://w3id.org/worldbibliotech/schemes/tlc/142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትችታዊ ፍልስፍና"@gez . # wire:9223358183468285370
+
+<https://w3id.org/worldbibliotech/schemes/tlc/144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰብአዊነትን እና ተዛማጅ ሥርዓታት"@gez . # wire:9223366852240084514
+
+<https://w3id.org/worldbibliotech/schemes/tlc/149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካልኦት ፍልስፍናዊ ሥርዓታት"@gez . # wire:9223371914009749676
+
+<https://w3id.org/worldbibliotech/schemes/tlc/150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነ ልቦና"@gez . # wire:9223365864549263055
+
+<https://w3id.org/worldbibliotech/schemes/tlc/152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ልቅያ እንቅስቃሴ ስሜት"@gez . # wire:9223354979876265367
+
+<https://w3id.org/worldbibliotech/schemes/tlc/153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ናይ ኣእምሮን ኣእምሮኣዊን ሂደታት"@gez . # wire:9223359162302145083
+
+<https://w3id.org/worldbibliotech/schemes/tlc/154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትሕቲ ንቕሓን ዝተለወጡ ኩነታት ንቕሓን"@gez . # wire:9223355193205272781
+
+<https://w3id.org/worldbibliotech/schemes/tlc/155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ናይ ምዕባለ ስነ-ልቦና"@gez . # wire:9223365480670658400
+
+<https://w3id.org/worldbibliotech/schemes/tlc/157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ናይ ሕማቕ ስነ-ልቦናን ክሊኒካዊ ስነ-ልቦናን"@gez . # wire:9223355368661326269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተግባራዊ ስነ-ልቦና"@gez . # wire:9223361660468985948
+
+<https://w3id.org/worldbibliotech/schemes/tlc/160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነ አስተሳሰብ"@gez . # wire:9223355318448868584
+
+<https://w3id.org/worldbibliotech/schemes/tlc/170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነ ምግባር"@gez . # wire:9223367121748582156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥርዓተ ምግባር"@gez . # wire:9223367992889495590
+
+<https://w3id.org/worldbibliotech/schemes/tlc/172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥርዓተ ምግባር ፖለቲካዊ"@gez . # wire:9223358296158970394
+
+<https://w3id.org/worldbibliotech/schemes/tlc/174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥርዓተ ምግባር ሙያዊ"@gez . # wire:9223367316215475238
+
+<https://w3id.org/worldbibliotech/schemes/tlc/177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥርዓተ ምግባር ማኅበራዊ ግንኙነት"@gez . # wire:9223366147692094209
+
+<https://w3id.org/worldbibliotech/schemes/tlc/180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የጥንት፣ የመካከለኛው ዘመን እና የምሥራቅ ፍልስፍና"@gez . # wire:9223368406352250676
+
+<https://w3id.org/worldbibliotech/schemes/tlc/181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምሥራቃዊ ፍልስፍና"@gez . # wire:9223357216521100810
+
+<https://w3id.org/worldbibliotech/schemes/tlc/182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቅድሚ ሶክራተስ ዝነበረ ግሪካዊ ፍልስፍና"@gez . # wire:9223370732655022644
+
+<https://w3id.org/worldbibliotech/schemes/tlc/184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፕላቶናዊ ፍልስፍና"@gez . # wire:9223364614744911188
+
+<https://w3id.org/worldbibliotech/schemes/tlc/185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣርስቶተላዊ ፍልስፍና"@gez . # wire:9223364504709443195
+
+<https://w3id.org/worldbibliotech/schemes/tlc/189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምዕራባዊ መካከለኛ ዘመን ፍልስፍና"@gez . # wire:9223367958030299967
+
+<https://w3id.org/worldbibliotech/schemes/tlc/190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የዘመናዊ ምዕራባዊ ፍልስፍና"@gez . # wire:9223365528252241847
+
+<https://w3id.org/worldbibliotech/schemes/tlc/200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሃይማኖት"@gez . # wire:9223370345509336530
+
+<https://w3id.org/worldbibliotech/schemes/tlc/200g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሃይማኖት (ጠቅላላ)"@gez . # wire:9223357367120775022
+
+<https://w3id.org/worldbibliotech/schemes/tlc/210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተፈጥሮ ነገረ መለኮት"@gez . # wire:9223367894647822607
+
+<https://w3id.org/worldbibliotech/schemes/tlc/220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መጽሐፍ ቅዱስ"@gez . # wire:9223355328286564779
+
+<https://w3id.org/worldbibliotech/schemes/tlc/221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ብሉይ ኪዳን"@gez . # wire:9223359500520413079
+
+<https://w3id.org/worldbibliotech/schemes/tlc/225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሓድሽ ኪዳን"@gez . # wire:9223370969881635977
+
+<https://w3id.org/worldbibliotech/schemes/tlc/230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ክርስቲያናዊ ነገረ መለኮት"@gez . # wire:9223358721221542318
+
+<https://w3id.org/worldbibliotech/schemes/tlc/260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ክርስቲያናዊ ማኅበራዊ ነገረ መለኮት"@gez . # wire:9223363228505898152
+
+<https://w3id.org/worldbibliotech/schemes/tlc/270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቤተ ክርስቲያን ታሪክና መልክዓ ምድር"@gez . # wire:9223363221235257696
+
+<https://w3id.org/worldbibliotech/schemes/tlc/280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የክርስትና ኑፋቄዎች"@gez . # wire:9223363019045617399
+
+<https://w3id.org/worldbibliotech/schemes/tlc/281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቀዳማይ ቤተ ክርስቲያንን ምሥራቃዊ ኣብያተ ክርስቲያናትን"@gez . # wire:9223358032522292949
+
+<https://w3id.org/worldbibliotech/schemes/tlc/282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሮማን ካቶሊክ"@gez . # wire:9223362861689910227
+
+<https://w3id.org/worldbibliotech/schemes/tlc/283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣንግሊካን ቤተ ክርስቲያን"@gez . # wire:9223361879992341003
+
+<https://w3id.org/worldbibliotech/schemes/tlc/284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሉተራዊን ተሓድሶን ኣብያተ ክርስቲያናት"@gez . # wire:9223357727789507686
+
+<https://w3id.org/worldbibliotech/schemes/tlc/289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካልኦት ኣብያተ ክርስቲያናት"@gez . # wire:9223355534664504257
+
+<https://w3id.org/worldbibliotech/schemes/tlc/290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሌሎች ሃይማኖቶች"@gez . # wire:9223364076323041382
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሃይማኖታት ህንዲ"@gez . # wire:9223360060683175356
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቡድሂዝም (Buddhism)"@gez . # wire:9223367309706336320
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክና ሕይወት ቡድሃ"@gez . # wire:9223369789939305848
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትውልድን ዕድመ ንዕስ ቡዳ"@gez . # wire:9223370526234650203
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ብርሃንን ስብከትን"@gez . # wire:9223371948412195446
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፓሪኒርቫናን ስርጸት ቡድሂዝምን"@gez . # wire:9223371128797161462
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጸሎተ ሦስቱ መጻሕፍት (Tripitaka)"@gez . # wire:9223356866546601812
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቪናያ ፒታካ"@gez . # wire:9223368877175660906
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማሃቪባንጋ (Mahavibhanga)"@gez . # wire:9223366006515677524
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ግብጽነት ቪባንጋ (Bhikkhuni Vibhanga)"@gez . # wire:9223363922648358795
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካንዳካና ፓሪዋራ"@gez . # wire:9223362165376093891
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሱታ ፒታካ"@gez . # wire:9223360834006582701
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዲጋ ኒካያ (Digha Nikaya)"@gez . # wire:9223370031197379281
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማጅጂማ ኒካያ (Majjhima Nikaya)"@gez . # wire:9223371828701399964
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሳምዩታ ኒካያ (Samyutta Nikaya)"@gez . # wire:9223366385174082326
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አንጉታራ ኒካያ (Anguttara Nikaya)"@gez . # wire:9223358379669882145
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኩዳካ ኒካያ (Khuddaka Nikaya)"@gez . # wire:9223359605414247214
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አቢዳማ ፒታካ"@gez . # wire:9223355175687873523
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዳማሳንጋኒ"@gez . # wire:9223367785245386860
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቪባንጋና ፓትታና"@gez . # wire:9223354668199894755
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዋና ትምህርተ ቡድሃ"@gez . # wire:9223368234986047045
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አርባዕቱ ክቡራት ሓቅታት"@gez . # wire:9223366206815351471
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስምንቱ ክቡር መንገድ"@gez . # wire:9223356517593361691
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሠለስቱ ምልክታት"@gez . # wire:9223364345700232488
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካርማን ዳግም ልደትን"@gez . # wire:9223367900316487927
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኒርቫና"@gez . # wire:9223358922754765756
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጥገና አካል"@gez . # wire:9223366796297261090
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አንድነተ ቡድሃ"@gez . # wire:9223355209398415595
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቴራቫዳ"@gez . # wire:9223360170463695224
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "በታይላንድ የሚገኝ ቴራዋዳ ቡድሂዝም"@gez . # wire:9223367875624283797
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "በስሪላንካ የሚገኝ ቴራዋዳ ቡድሂዝም"@gez . # wire:9223363689364287161
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "በምያንማር የሚገኝ ቴራዋዳ ቡድሂዝም"@gez . # wire:9223365445388949656
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማሃያና"@gez . # wire:9223357326131432366
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቻይና ቡድሂዝም"@gez . # wire:9223365946033396925
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የጃፓን ቡድሂዝም"@gez . # wire:9223365420363780111
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቦዲሳትቫዎች"@gez . # wire:9223370179256412438
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቫጅራያና"@gez . # wire:9223356618616113794
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቲቤት ቡድሂዝም"@gez . # wire:9223366861512254539
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማንትራዎችና ሥርዓተ አምልኮ"@gez . # wire:9223355052756552558
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዜን ቡድሂዝም"@gez . # wire:9223370632457069539
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክና የዜን መምህራን"@gez . # wire:9223366459611401461
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የዜን ልምምድ"@gez . # wire:9223364904399616715
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቤተ ክርስቲያንና ተቋማት ቡድሃ"@gez . # wire:9223365128092722627
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.351> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አብያተ ክርስቲያናት ቡድሃ በታይላንድ"@gez . # wire:9223367528328149369
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሳንጋና አስተዳደር ገዳማዊ"@gez . # wire:9223371175908210898
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዋና አብያተ ክርስቲያናት ቡድሃ በእስያ"@gez . # wire:9223370670202131558
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥርዓተ አምልኮና ልማድ"@gez . # wire:9223359196934203046
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዝማሬና ጸሎት"@gez . # wire:9223362823602772742
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ልምምድ ማሰብ (Meditation)"@gez . # wire:9223371366714301952
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሳማታ ሜዲቴሽን (Samatha)"@gez . # wire:9223357142939317503
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቪፓሳና ሜዲቴሽን (Vipassana)"@gez . # wire:9223358154436368573
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የተለያዩ የመቀመጥ ሜዲቴሽን ዓይነቶች"@gez . # wire:9223367213177927475
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምጽዋትና ስጦታ"@gez . # wire:9223362966655937414
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቀናት ቅዱሳት ቡድሃዊ"@gez . # wire:9223357055495385463
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የዊሳካ ቡቻ ቀን"@gez . # wire:9223358115947011252
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የማካ ቡቻ ቀን"@gez . # wire:9223355871654628633
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የአሳልሃ ቡቻ ቀንና የቡድሂስት ጾም"@gez . # wire:9223355199035691055
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቡድሃ በኢትዮጵያ"@gez . # wire:9223358848831433175
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ቡድሃነት በታይላንድ"@gez . # wire:9223357086547581827
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሳንጋ ታይላንድና አስተዳደሩ"@gez . # wire:9223362556056045156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምስላት ቡድሃና ጥበብ ቡድሃዊ"@gez . # wire:9223366441242124075
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቡድሃነትና ባህል ታይላንድ"@gez . # wire:9223362859070758983
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፍልስፍና ቡድሃ"@gez . # wire:9223359965017071644
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሳይኮሎጂ ቡድሃዊ"@gez . # wire:9223368163102235179
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምግባር ቡድሃዊ"@gez . # wire:9223370922245522955
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኤፒስቴሞሎጂ ቡድሃዊ"@gez . # wire:9223359520685968757
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሂንዱዝም (Hinduism)"@gez . # wire:9223369221481993112
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክና ዕድገት"@gez . # wire:9223366858858593401
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መጻሕፍተ ቬዳና ኡፓኒሻድ"@gez . # wire:9223359885452961478
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አማልክትና አምልኮ"@gez . # wire:9223361392625479825
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥርዓተ ክፍለ ሕዝብ"@gez . # wire:9223362968355748500
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.45> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዮጋና ልማድ"@gez . # wire:9223369466103056453
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጃይኒዝም (Jainism)"@gez . # wire:9223361903114196053
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሲክሂዝም (Sikhism)"@gez . # wire:9223370277525080498
+
+<https://w3id.org/worldbibliotech/schemes/tlc/296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣይሁድነት"@gez . # wire:9223358474705067152
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "እስልምና"@gez . # wire:9223365002914157422
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቁርአን"@gez . # wire:9223366346412298933
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርቲ እስላማዊ"@gez . # wire:9223355876462791757
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥርዓት ሃይማኖት እስላማዊ"@gez . # wire:9223355196571874560
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መራሕቲን ማኅበራትን እስላማዊ"@gez . # wire:9223357589951929760
+
+<https://w3id.org/worldbibliotech/schemes/tlc/299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካልኦት ሃይማኖታት"@gez . # wire:9223362152905361639
+
+<https://w3id.org/worldbibliotech/schemes/tlc/300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የማኅበራዊ ሳይንሶች"@gez . # wire:9223366223604215778
+
+<https://w3id.org/worldbibliotech/schemes/tlc/300g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማኅበራዊ ሳይንሳት (ጠቅላላ)"@gez . # wire:9223358549815750111
+
+<https://w3id.org/worldbibliotech/schemes/tlc/302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማኅበራዊ ተግባር"@gez . # wire:9223367980517208309
+
+<https://w3id.org/worldbibliotech/schemes/tlc/305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማኅበራዊ ማኅበራት"@gez . # wire:9223355490499628072
+
+<https://w3id.org/worldbibliotech/schemes/tlc/310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጠቅላላ ስታቲስቲክስና የሕዝብ ቆጠራ"@gez . # wire:9223360338669065771
+
+<https://w3id.org/worldbibliotech/schemes/tlc/320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የፖለቲካ ሳይንስ"@gez . # wire:9223357255118885263
+
+<https://w3id.org/worldbibliotech/schemes/tlc/321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የፖለቲካ ሥርዓት"@gez . # wire:9223357474915916799
+
+<https://w3id.org/worldbibliotech/schemes/tlc/323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የዜግነትና የፖለቲካ መብቶች"@gez . # wire:9223369922772058530
+
+<https://w3id.org/worldbibliotech/schemes/tlc/324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የፖለቲካ ሂደት"@gez . # wire:9223359366446538694
+
+<https://w3id.org/worldbibliotech/schemes/tlc/327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዓለም አቀፍ ግንኙነቶች"@gez . # wire:9223356525852048596
+
+<https://w3id.org/worldbibliotech/schemes/tlc/328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕግ አውጪ ሂደት"@gez . # wire:9223360461663772899
+
+<https://w3id.org/worldbibliotech/schemes/tlc/330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኢኮኖሚክስ"@gez . # wire:9223355831032455722
+
+<https://w3id.org/worldbibliotech/schemes/tlc/331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሠራተኛ ኢኮኖሚክስ"@gez . # wire:9223355750122550304
+
+<https://w3id.org/worldbibliotech/schemes/tlc/332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የፋይናንስ ኢኮኖሚክስ"@gez . # wire:9223370742022160117
+
+<https://w3id.org/worldbibliotech/schemes/tlc/335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሶሻሊዝምና ተዛማጅ ሥርዓቶች"@gez . # wire:9223363489017507115
+
+<https://w3id.org/worldbibliotech/schemes/tlc/336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕዝብ ፋይናንስ"@gez . # wire:9223371860747596514
+
+<https://w3id.org/worldbibliotech/schemes/tlc/337> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዓለም አቀፍ ኢኮኖሚክስ"@gez . # wire:9223371969264218800
+
+<https://w3id.org/worldbibliotech/schemes/tlc/338> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የምርት ኢኮኖሚክስ"@gez . # wire:9223362364412980222
+
+<https://w3id.org/worldbibliotech/schemes/tlc/339> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማክሮ ኢኮኖሚክስ"@gez . # wire:9223356386616564791
+
+<https://w3id.org/worldbibliotech/schemes/tlc/340> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሕግ"@gez . # wire:9223370038257424418
+
+<https://w3id.org/worldbibliotech/schemes/tlc/341> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዓለም አቀፍ ሕግ"@gez . # wire:9223362028640635287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሕገ መንግሥትና የአስተዳደር ሕግ"@gez . # wire:9223363776335509945
+
+<https://w3id.org/worldbibliotech/schemes/tlc/343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የወታደራዊ ሕግ፣ ብሔራዊ መከላከያ፣ የሕዝብ ንብረት"@gez . # wire:9223356916904917265
+
+<https://w3id.org/worldbibliotech/schemes/tlc/344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሠራተኛ ሕግ፣ የማኅበራዊ ደኅንነት፣ ትምህርት"@gez . # wire:9223365767225149205
+
+<https://w3id.org/worldbibliotech/schemes/tlc/345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የወንጀል ሕግ"@gez . # wire:9223356543630177706
+
+<https://w3id.org/worldbibliotech/schemes/tlc/346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የግል ሕግ"@gez . # wire:9223366717619824903
+
+<https://w3id.org/worldbibliotech/schemes/tlc/347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የፍትሐ ብሔር ሥነ ሥርዓት"@gez . # wire:9223354719178669175
+
+<https://w3id.org/worldbibliotech/schemes/tlc/350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕዝብ አስተዳደር"@gez . # wire:9223364813294342380
+
+<https://w3id.org/worldbibliotech/schemes/tlc/351> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ህዝባዊ ኣስተዳደር"@gez . # wire:9223370360695519519
+
+<https://w3id.org/worldbibliotech/schemes/tlc/352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ከባቢያዊ መንግሥቲ"@gez . # wire:9223367107679387255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ህዝባዊ ኣስተዳደር ኣብ ፍሉያት መስኮታት"@gez . # wire:9223358614512142141
+
+<https://w3id.org/worldbibliotech/schemes/tlc/355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ወታደራዊ ሳይንስ"@gez . # wire:9223364701613032874
+
+<https://w3id.org/worldbibliotech/schemes/tlc/359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰራዊት ባሕሪ"@gez . # wire:9223362247531075399
+
+<https://w3id.org/worldbibliotech/schemes/tlc/360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማኅበራዊ ችግሮችና ማኅበራዊ አገልግሎቶች"@gez . # wire:9223356541710061318
+
+<https://w3id.org/worldbibliotech/schemes/tlc/361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማሕበራዊ ጸገማትን ማሕበራዊ ኣገልግሎታትን ብጠባይ"@gez . # wire:9223359695497320364
+
+<https://w3id.org/worldbibliotech/schemes/tlc/362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጸገማት ማኅበራዊና አገልግሎታት ማኅበራዊ"@gez . # wire:9223366891818630255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጸገማት ማኅበራዊና አገልግሎታት ማኅበራዊ"@gez . # wire:9223357667195040287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጸገማት ማኅበራዊና አገልግሎታት ማኅበራዊ"@gez . # wire:9223354844851794096
+
+<https://w3id.org/worldbibliotech/schemes/tlc/368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጸገማት ማኅበራዊና አገልግሎታት ማኅበራዊ"@gez . # wire:9223370030452359033
+
+<https://w3id.org/worldbibliotech/schemes/tlc/370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርት"@gez . # wire:9223362658121085138
+
+<https://w3id.org/worldbibliotech/schemes/tlc/371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አብያተ ትምህርትና ንግግራት ትምህርት"@gez . # wire:9223363309208342831
+
+<https://w3id.org/worldbibliotech/schemes/tlc/372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርት ቀዳማዊ"@gez . # wire:9223363920370799089
+
+<https://w3id.org/worldbibliotech/schemes/tlc/373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርት ካልኣዊ"@gez . # wire:9223364635081971434
+
+<https://w3id.org/worldbibliotech/schemes/tlc/374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርት ዓበይቲ"@gez . # wire:9223363706492908920
+
+<https://w3id.org/worldbibliotech/schemes/tlc/375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስርዓተ ትምህርቲ"@gez . # wire:9223359400507155326
+
+<https://w3id.org/worldbibliotech/schemes/tlc/378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትምህርት ላዕለዋይ"@gez . # wire:9223371276509345672
+
+<https://w3id.org/worldbibliotech/schemes/tlc/380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ንግድና ትራንስፖርት"@gez . # wire:9223355346321456334
+
+<https://w3id.org/worldbibliotech/schemes/tlc/381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ንግዲ ውሽጣዊ"@gez . # wire:9223361251778509418
+
+<https://w3id.org/worldbibliotech/schemes/tlc/382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ንግዲ ዓለምለኻዊ"@gez . # wire:9223365347923144612
+
+<https://w3id.org/worldbibliotech/schemes/tlc/383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ርክብ ፖስታ"@gez . # wire:9223360204403076148
+
+<https://w3id.org/worldbibliotech/schemes/tlc/384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ርክብ ርሑቕ"@gez . # wire:9223355214830315432
+
+<https://w3id.org/worldbibliotech/schemes/tlc/385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መጓዓዝያ ባቡር"@gez . # wire:9223367690104463129
+
+<https://w3id.org/worldbibliotech/schemes/tlc/387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መጓዓዝያ ማይ፣ መጓዓዝያ ኣየር"@gez . # wire:9223364274920289242
+
+<https://w3id.org/worldbibliotech/schemes/tlc/388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መጓዓዝያ ምድሪ"@gez . # wire:9223359770382502053
+
+<https://w3id.org/worldbibliotech/schemes/tlc/390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ልማዶች፣ ልምዶችና ተረት ተረት"@gez . # wire:9223364087253829771
+
+<https://w3id.org/worldbibliotech/schemes/tlc/391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ክዳንን ልብስን"@gez . # wire:9223367267246368387
+
+<https://w3id.org/worldbibliotech/schemes/tlc/392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ልማዳት ህይወት መዓልታዊ"@gez . # wire:9223357328636644068
+
+<https://w3id.org/worldbibliotech/schemes/tlc/394> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ልማዳት ጠቕላላ"@gez . # wire:9223368574636864536
+
+<https://w3id.org/worldbibliotech/schemes/tlc/395> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስርዓተ ምግባርን ምግባር ማኅበራዊን"@gez . # wire:9223357187283184728
+
+<https://w3id.org/worldbibliotech/schemes/tlc/398> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትውፊት ህዝብ"@gez . # wire:9223370193043616601
+
+<https://w3id.org/worldbibliotech/schemes/tlc/400> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቋንቋ ጥናት እና ቋንቋ"@gez . # wire:9223364955485801310
+
+<https://w3id.org/worldbibliotech/schemes/tlc/400g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጠቅላላ የቋንቋ ጥናት"@gez . # wire:9223370163223219917
+
+<https://w3id.org/worldbibliotech/schemes/tlc/410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቋንቋ ጥናት"@gez . # wire:9223357436589184180
+
+<https://w3id.org/worldbibliotech/schemes/tlc/411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቋንቋ ጥናት"@gez . # wire:9223363879006650335
+
+<https://w3id.org/worldbibliotech/schemes/tlc/412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቋንቋ ጥናት"@gez . # wire:9223357581281143876
+
+<https://w3id.org/worldbibliotech/schemes/tlc/413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቋንቋ ጥናት"@gez . # wire:9223371067199942930
+
+<https://w3id.org/worldbibliotech/schemes/tlc/415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቋንቋ ጥናት"@gez . # wire:9223365675363491238
+
+<https://w3id.org/worldbibliotech/schemes/tlc/418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቋንቋ ጥናት"@gez . # wire:9223363546565627452
+
+<https://w3id.org/worldbibliotech/schemes/tlc/420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንግሊዝኛ ቋንቋ"@gez . # wire:9223358029466865374
+
+<https://w3id.org/worldbibliotech/schemes/tlc/421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንግሊዝኛ ድምፅ ጥናት"@gez . # wire:9223361948408694174
+
+<https://w3id.org/worldbibliotech/schemes/tlc/423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንግሊዝኛ መዝገበ ቃላት"@gez . # wire:9223368163446760853
+
+<https://w3id.org/worldbibliotech/schemes/tlc/425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንግሊዝኛ ሰዋሰው"@gez . # wire:9223365755481052990
+
+<https://w3id.org/worldbibliotech/schemes/tlc/428> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንግሊዝኛ አጠቃቀም"@gez . # wire:9223370232418808159
+
+<https://w3id.org/worldbibliotech/schemes/tlc/430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የጀርመን ቋንቋ"@gez . # wire:9223360442268590136
+
+<https://w3id.org/worldbibliotech/schemes/tlc/433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የጀርመን ቋንቋ"@gez . # wire:9223358670311784613
+
+<https://w3id.org/worldbibliotech/schemes/tlc/435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የጀርመን ቋንቋ"@gez . # wire:9223364400036553654
+
+<https://w3id.org/worldbibliotech/schemes/tlc/440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የፈረንሳይኛ ቋንቋ"@gez . # wire:9223363670300322980
+
+<https://w3id.org/worldbibliotech/schemes/tlc/443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የፈረንሳይ ቋንቋ"@gez . # wire:9223358602563370110
+
+<https://w3id.org/worldbibliotech/schemes/tlc/445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የፈረንሳይ ቋንቋ"@gez . # wire:9223357053313190626
+
+<https://w3id.org/worldbibliotech/schemes/tlc/450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የጣሊያንኛ፣ የሮማንያኛና ተዛማጅ ቋንቋዎች"@gez . # wire:9223357145002516364
+
+<https://w3id.org/worldbibliotech/schemes/tlc/460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የስፓንያኛና የፖርቱጋልኛ"@gez . # wire:9223357539495188568
+
+<https://w3id.org/worldbibliotech/schemes/tlc/480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የግሪክ ቋንቋ"@gez . # wire:9223355626480242232
+
+<https://w3id.org/worldbibliotech/schemes/tlc/490> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሌሎች ቋንቋዎች"@gez . # wire:9223364168024324885
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሌሎች ቋንቋዎች"@gez . # wire:9223370836435472219
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቋንቋ ቻይናዊ (Chinese)"@gez . # wire:9223365342120607871
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማንዳሪን ቻይንኛ (Mandarin)"@gez . # wire:9223359081629850533
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዘቻይና ቋንቋታት"@gez . # wire:9223356176025059160
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጽሕፈትን ፊደላት ቻይና"@gez . # wire:9223361562475029745
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቋንቋ ጃፓናዊ (Japanese)"@gez . # wire:9223356230020440099
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሂራጋናን ካታካናን"@gez . # wire:9223363930996929491
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካንጂ"@gez . # wire:9223354759218892351
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቋንቋ ኮሪያዊ (Korean)"@gez . # wire:9223363199385215585
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቋንቋ ታይላንዳዊ (Thai Language)"@gez . # wire:9223355096724938036
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አጻጻፍን ጽሕፈት ቋንቋ ታይ"@gez . # wire:9223369964162810839
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተነባቢዎችና አናባቢዎች"@gez . # wire:9223363739391934237
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምልክቶች ቃና"@gez . # wire:9223372005310806803
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.91.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አጻጻፍ"@gez . # wire:9223371237939894743
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰዋስው ቋንቋ ታይ"@gez . # wire:9223366244808391748
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስሞች"@gez . # wire:9223363310943014211
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ግሶች"@gez . # wire:9223366636624497443
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቅጽል ስሞች"@gez . # wire:9223360186569101606
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዓረፍተ ነገሮችና አወቃቀር"@gez . # wire:9223366056383304636
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቃላት ቋንቋ ታይ"@gez . # wire:9223360249876468928
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቃላት ንጉሣዊ"@gez . # wire:9223366843717912373
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ብድር ቃላት ከፓሊና ሳንስክሪት"@gez . # wire:9223364996398251927
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.93.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ብድር ቃላት ከሌሎች ቋንቋዎች"@gez . # wire:9223364276538412711
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዘታይ ቋንቋታት"@gez . # wire:9223360542024960726
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቀበሌ ቋንቋ ሰሜን (ካም ሙዋንግ)"@gez . # wire:9223371622741900042
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቀበሌ ቋንቋ ኢሳን"@gez . # wire:9223369315860943071
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.94.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቀበሌ ቋንቋ ደቡብ"@gez . # wire:9223368901962226427
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነጽሑፍ ቋንቋ ታይ"@gez . # wire:9223360892257621143
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.95.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነ ጽሑፍ ጥንታዊ ታይላንድ"@gez . # wire:9223368657109270735
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.95.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነ ጽሑፍ ዘመናዊ ታይላንድ"@gez . # wire:9223365208112635650
+
+<https://w3id.org/worldbibliotech/schemes/tlc/500> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የተፈጥሮ ሳይንሶች እና ሒሳብ"@gez . # wire:9223360287035051974
+
+<https://w3id.org/worldbibliotech/schemes/tlc/510> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሒሳብ"@gez . # wire:9223356059089172693
+
+<https://w3id.org/worldbibliotech/schemes/tlc/511> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሒሳብ"@gez . # wire:9223368150497035234
+
+<https://w3id.org/worldbibliotech/schemes/tlc/512> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሒሳብ"@gez . # wire:9223370385277045330
+
+<https://w3id.org/worldbibliotech/schemes/tlc/513> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሒሳብ"@gez . # wire:9223371853500094511
+
+<https://w3id.org/worldbibliotech/schemes/tlc/514> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሒሳብ"@gez . # wire:9223356110075929426
+
+<https://w3id.org/worldbibliotech/schemes/tlc/515> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሒሳብ"@gez . # wire:9223358033519592403
+
+<https://w3id.org/worldbibliotech/schemes/tlc/516> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሒሳብ"@gez . # wire:9223368997286176320
+
+<https://w3id.org/worldbibliotech/schemes/tlc/519> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሒሳብ"@gez . # wire:9223370131479903768
+
+<https://w3id.org/worldbibliotech/schemes/tlc/520> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አስትሮኖሚ"@gez . # wire:9223354668404795854
+
+<https://w3id.org/worldbibliotech/schemes/tlc/521> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አስትሮኖሚ"@gez . # wire:9223355755962365456
+
+<https://w3id.org/worldbibliotech/schemes/tlc/523> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አስትሮኖሚ"@gez . # wire:9223366739564931712
+
+<https://w3id.org/worldbibliotech/schemes/tlc/524> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አስትሮኖሚ"@gez . # wire:9223366025445105592
+
+<https://w3id.org/worldbibliotech/schemes/tlc/525> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አስትሮኖሚ"@gez . # wire:9223355271517603922
+
+<https://w3id.org/worldbibliotech/schemes/tlc/529> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አስትሮኖሚ"@gez . # wire:9223364359359756909
+
+<https://w3id.org/worldbibliotech/schemes/tlc/530> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፊዚክስ"@gez . # wire:9223364915385164550
+
+<https://w3id.org/worldbibliotech/schemes/tlc/531> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፊዚክስ"@gez . # wire:9223358057902110936
+
+<https://w3id.org/worldbibliotech/schemes/tlc/532> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፊዚክስ"@gez . # wire:9223366024617980683
+
+<https://w3id.org/worldbibliotech/schemes/tlc/534> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፊዚክስ"@gez . # wire:9223359014617689834
+
+<https://w3id.org/worldbibliotech/schemes/tlc/535> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፊዚክስ"@gez . # wire:9223368274335094788
+
+<https://w3id.org/worldbibliotech/schemes/tlc/536> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሙቀት"@gez . # wire:9223369727515901763
+
+<https://w3id.org/worldbibliotech/schemes/tlc/537> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኤሌክትሪክን ኤሌክትሮኒክስን"@gez . # wire:9223359394133567395
+
+<https://w3id.org/worldbibliotech/schemes/tlc/539> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዘመናዊ ፊዚክስ"@gez . # wire:9223358987593909165
+
+<https://w3id.org/worldbibliotech/schemes/tlc/540> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኬሚስትሪ"@gez . # wire:9223362956398387701
+
+<https://w3id.org/worldbibliotech/schemes/tlc/541> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኬሚስትሪ ፊዚካዊት"@gez . # wire:9223367190310235549
+
+<https://w3id.org/worldbibliotech/schemes/tlc/543> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኬሚስትሪ ትንታነዊት"@gez . # wire:9223369286617312741
+
+<https://w3id.org/worldbibliotech/schemes/tlc/546> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኬሚስትሪ ኢኦርጋኒካዊት"@gez . # wire:9223364154269392388
+
+<https://w3id.org/worldbibliotech/schemes/tlc/547> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኬሚስትሪ ኦርጋኒካዊት"@gez . # wire:9223358873210002230
+
+<https://w3id.org/worldbibliotech/schemes/tlc/549> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሚኔራሎጂ"@gez . # wire:9223357867175032103
+
+<https://w3id.org/worldbibliotech/schemes/tlc/550> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የምድር ሳይንሶች"@gez . # wire:9223360418196182258
+
+<https://w3id.org/worldbibliotech/schemes/tlc/551> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጂኦሎጂ ሃይድሮሎጂ ሜቲዮሮሎጂ"@gez . # wire:9223356522066958387
+
+<https://w3id.org/worldbibliotech/schemes/tlc/552> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፔትሮሎጂ"@gez . # wire:9223360416281875914
+
+<https://w3id.org/worldbibliotech/schemes/tlc/553> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጂኦሎጂ ኢኮኖሚያዊት"@gez . # wire:9223368068371891839
+
+<https://w3id.org/worldbibliotech/schemes/tlc/555> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሳይንስ ምድር ኤስያ"@gez . # wire:9223371530443523822
+
+<https://w3id.org/worldbibliotech/schemes/tlc/559> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሳይንስ ምድር ንኻልኦት ፕላኔታት"@gez . # wire:9223370426410266267
+
+<https://w3id.org/worldbibliotech/schemes/tlc/560> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፓሊዮንቶሎጂ"@gez . # wire:9223367636357739611
+
+<https://w3id.org/worldbibliotech/schemes/tlc/561> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፓሌዮቦታኒ"@gez . # wire:9223363416211470298
+
+<https://w3id.org/worldbibliotech/schemes/tlc/562> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኢንቨርተብሬት ጥንታዊ"@gez . # wire:9223359804838668922
+
+<https://w3id.org/worldbibliotech/schemes/tlc/566> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቨርተብሬት ጥንታዊ"@gez . # wire:9223361435478213359
+
+<https://w3id.org/worldbibliotech/schemes/tlc/569> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማሜል ጥንታዊ"@gez . # wire:9223356531299083973
+
+<https://w3id.org/worldbibliotech/schemes/tlc/570> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ባዮሎጂ"@gez . # wire:9223358967394844840
+
+<https://w3id.org/worldbibliotech/schemes/tlc/571> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፊዚዮሎጂን ተዛማች ኣርእስትን"@gez . # wire:9223370952437141443
+
+<https://w3id.org/worldbibliotech/schemes/tlc/572> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ባዮኬሚስትሪ"@gez . # wire:9223367071861825791
+
+<https://w3id.org/worldbibliotech/schemes/tlc/574> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኢኮሎጂ"@gez . # wire:9223358046953191168
+
+<https://w3id.org/worldbibliotech/schemes/tlc/576> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጄኔቲክስን ዝርያ ምምሕዳርን"@gez . # wire:9223355117332048321
+
+<https://w3id.org/worldbibliotech/schemes/tlc/579> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማይክሮኦርጋኒዝም፣ ፈንገስ፣ ኣልጌ"@gez . # wire:9223361063971069231
+
+<https://w3id.org/worldbibliotech/schemes/tlc/580> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የዕፅዋት ሳይንስ"@gez . # wire:9223360366022305551
+
+<https://w3id.org/worldbibliotech/schemes/tlc/582> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣትክልቲ ብልዑል ቦታኒካዊ ባህርያት"@gez . # wire:9223354902836400139
+
+<https://w3id.org/worldbibliotech/schemes/tlc/583> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዳይኮቲሌዶን"@gez . # wire:9223370507448784156
+
+<https://w3id.org/worldbibliotech/schemes/tlc/584> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሞኖኮቲሌዶን"@gez . # wire:9223359059796337072
+
+<https://w3id.org/worldbibliotech/schemes/tlc/585> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጂምኖስፐርም፣ ጽጌረዳ"@gez . # wire:9223362805366788096
+
+<https://w3id.org/worldbibliotech/schemes/tlc/586> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣትክልቲ ዘይፍረ"@gez . # wire:9223363560113153178
+
+<https://w3id.org/worldbibliotech/schemes/tlc/590> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንስሳት ሳይንስ"@gez . # wire:9223361269487120914
+
+<https://w3id.org/worldbibliotech/schemes/tlc/592> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኢንቨርተብሬት"@gez . # wire:9223359637704421910
+
+<https://w3id.org/worldbibliotech/schemes/tlc/595> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣርትሮፖድ ነፍሳት"@gez . # wire:9223355735466479224
+
+<https://w3id.org/worldbibliotech/schemes/tlc/597> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቨርተብሬት ዝሑል ደም፣ ዓሳ"@gez . # wire:9223360651531219001
+
+<https://w3id.org/worldbibliotech/schemes/tlc/598> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ረፕታይል ኣዕዋፍ"@gez . # wire:9223364094516187147
+
+<https://w3id.org/worldbibliotech/schemes/tlc/599> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማሜል"@gez . # wire:9223359773383781746
+
+<https://w3id.org/worldbibliotech/schemes/tlc/600> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቴክኖሎጂ እና ተግባራዊ ሳይንሶች"@gez . # wire:9223362261748390144
+
+<https://w3id.org/worldbibliotech/schemes/tlc/610> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕክምና ሳይንሶች"@gez . # wire:9223361031118520251
+
+<https://w3id.org/worldbibliotech/schemes/tlc/611> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰብአዊ አናቶሚ"@gez . # wire:9223370910157100510
+
+<https://w3id.org/worldbibliotech/schemes/tlc/612> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰብአዊ ፊዚዮሎጂ"@gez . # wire:9223366841387491626
+
+<https://w3id.org/worldbibliotech/schemes/tlc/613> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የግል ጤና"@gez . # wire:9223355393218181482
+
+<https://w3id.org/worldbibliotech/schemes/tlc/615> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፋርማኮሎጂን ሕክምናን"@gez . # wire:9223363484756906760
+
+<https://w3id.org/worldbibliotech/schemes/tlc/616> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ደዌያት"@gez . # wire:9223363757445639093
+
+<https://w3id.org/worldbibliotech/schemes/tlc/617> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቀዶ ሕክምናን ተዛማጅ የሕክምና ልዩ ሙያዎችን"@gez . # wire:9223366951024965331
+
+<https://w3id.org/worldbibliotech/schemes/tlc/618> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የማህፀን ሕክምናን ሌሎች ልዩ መስኮችን"@gez . # wire:9223365729311024845
+
+<https://w3id.org/worldbibliotech/schemes/tlc/619> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንስሳት ሕክምና"@gez . # wire:9223356836682205646
+
+<https://w3id.org/worldbibliotech/schemes/tlc/620> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምህንድስና"@gez . # wire:9223359005005310079
+
+<https://w3id.org/worldbibliotech/schemes/tlc/621> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተግባራዊ ፊዚክስ"@gez . # wire:9223360055514039269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/622> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የማዕድን ምህንድስና"@gez . # wire:9223362335655063222
+
+<https://w3id.org/worldbibliotech/schemes/tlc/624> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምህንድስና ህንጻ"@gez . # wire:9223362983272121048
+
+<https://w3id.org/worldbibliotech/schemes/tlc/625> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የባቡርና የመንገድ ምህንድስና"@gez . # wire:9223361043180605371
+
+<https://w3id.org/worldbibliotech/schemes/tlc/627> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የንጽሕና ምህንድስና"@gez . # wire:9223364534880858296
+
+<https://w3id.org/worldbibliotech/schemes/tlc/628> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የአካባቢ ምህንድስና"@gez . # wire:9223354748954597203
+
+<https://w3id.org/worldbibliotech/schemes/tlc/629> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሌሎች የምህንድስና ቅርንጫፎች"@gez . # wire:9223367060835780861
+
+<https://w3id.org/worldbibliotech/schemes/tlc/630> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእርሻ ሳይንስ"@gez . # wire:9223364762075500689
+
+<https://w3id.org/worldbibliotech/schemes/tlc/631> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዘዴታት፣ መሳርሒታትን ኣቕሑትን ናይ ሕርሻ"@gez . # wire:9223354572444591000
+
+<https://w3id.org/worldbibliotech/schemes/tlc/632> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሕማማት ተኽሊ፣ ተባዕቲ ተኽሊ"@gez . # wire:9223362389467609602
+
+<https://w3id.org/worldbibliotech/schemes/tlc/633> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰብኣዊ ኣብቲ ቀረባ ዝርከቡ ተኽሊታትን ኣታኽልቲ ሕርሻን"@gez . # wire:9223366613715129785
+
+<https://w3id.org/worldbibliotech/schemes/tlc/634> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣታኽልቲ ፍረታትን ዱር ኣታኽልትን"@gez . # wire:9223356872678372040
+
+<https://w3id.org/worldbibliotech/schemes/tlc/635> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣታኽልቲ (ኣታኽልቲ ናይ ክሽነ)"@gez . # wire:9223365304272784001
+
+<https://w3id.org/worldbibliotech/schemes/tlc/636> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምግቢ እንስሳት"@gez . # wire:9223354713971658085
+
+<https://w3id.org/worldbibliotech/schemes/tlc/639> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሃድን፣ ምግቢ ዓሳ፣ ምክልኻል"@gez . # wire:9223354741740751173
+
+<https://w3id.org/worldbibliotech/schemes/tlc/640> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቤት ኢኮኖሚክስ"@gez . # wire:9223358932210807390
+
+<https://w3id.org/worldbibliotech/schemes/tlc/641> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምግብን መስተን"@gez . # wire:9223357861509372287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/642> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምግቢታትን ምድላው ገዛን"@gez . # wire:9223359595696504798
+
+<https://w3id.org/worldbibliotech/schemes/tlc/643> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ህንጻታት መንበሪን ኣቕሑት ገዛን"@gez . # wire:9223359662402141300
+
+<https://w3id.org/worldbibliotech/schemes/tlc/646> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ልብሲ ስፌትን ምሕደራ ገዛን"@gez . # wire:9223369633107984210
+
+<https://w3id.org/worldbibliotech/schemes/tlc/649> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምዕባይ ቆልዑ"@gez . # wire:9223358192299353219
+
+<https://w3id.org/worldbibliotech/schemes/tlc/650> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አስተዳደር"@gez . # wire:9223364110269775269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/651> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣገልግሎት ቤት ጽሕፈት"@gez . # wire:9223368013664464968
+
+<https://w3id.org/worldbibliotech/schemes/tlc/657> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሒሳብ"@gez . # wire:9223360898632472296
+
+<https://w3id.org/worldbibliotech/schemes/tlc/658> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሓፈሻዊ ምሕደራ"@gez . # wire:9223367175159535325
+
+<https://w3id.org/worldbibliotech/schemes/tlc/659> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማስታወቂያን ከሕዝባዊ ግንኙነት ጋር"@gez . # wire:9223368688377801140
+
+<https://w3id.org/worldbibliotech/schemes/tlc/660> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኬሚካል ምህንድስና"@gez . # wire:9223363256257825431
+
+<https://w3id.org/worldbibliotech/schemes/tlc/661> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኢንዱስትሪ ኬሚካሎች"@gez . # wire:9223369804575288528
+
+<https://w3id.org/worldbibliotech/schemes/tlc/662> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፈንጂዎችን ነዳጆችን"@gez . # wire:9223359248261917797
+
+<https://w3id.org/worldbibliotech/schemes/tlc/663> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የመጠጥ ቴክኖሎጂ"@gez . # wire:9223357654741325913
+
+<https://w3id.org/worldbibliotech/schemes/tlc/664> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የምግብ ቴክኖሎጂ"@gez . # wire:9223369197402216914
+
+<https://w3id.org/worldbibliotech/schemes/tlc/665> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኢንዱስትሪ ዘይቶች ስብ ሰምና ጋዞች"@gez . # wire:9223358609095091099
+
+<https://w3id.org/worldbibliotech/schemes/tlc/666> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሴራሚክ ኢንዱስትሪ"@gez . # wire:9223355404565501837
+
+<https://w3id.org/worldbibliotech/schemes/tlc/669> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሜታሎርጂ"@gez . # wire:9223363589614145053
+
+<https://w3id.org/worldbibliotech/schemes/tlc/670> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምርት"@gez . # wire:9223368718509097285
+
+<https://w3id.org/worldbibliotech/schemes/tlc/671> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥራ ብረት"@gez . # wire:9223357506106719825
+
+<https://w3id.org/worldbibliotech/schemes/tlc/674> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥራ ዕንጨት"@gez . # wire:9223360109054701202
+
+<https://w3id.org/worldbibliotech/schemes/tlc/676> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምርት ጽሕፈት ወረቀትን ከጭረት ጋር"@gez . # wire:9223358933567604423
+
+<https://w3id.org/worldbibliotech/schemes/tlc/677> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጨርቃ ጨርቅ"@gez . # wire:9223358318927752063
+
+<https://w3id.org/worldbibliotech/schemes/tlc/678> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኤላስቶመርን ከምርቶቹ ጋር"@gez . # wire:9223362878558663644
+
+<https://w3id.org/worldbibliotech/schemes/tlc/690> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ግንባታ"@gez . # wire:9223369519056557379
+
+<https://w3id.org/worldbibliotech/schemes/tlc/691> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕንጻ ቁሳቁሶች"@gez . # wire:9223368693843006675
+
+<https://w3id.org/worldbibliotech/schemes/tlc/694> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የዕንጨት ሕንጻ አናጢነት"@gez . # wire:9223355076154667475
+
+<https://w3id.org/worldbibliotech/schemes/tlc/696> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕዝብ አገልግሎቶች"@gez . # wire:9223367364270211131
+
+<https://w3id.org/worldbibliotech/schemes/tlc/697> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የማሞቅ፣ የአየር ማናፈሻ እና የአየር ማቀዝቀዣ ሥርዓቶች"@gez . # wire:9223355065946513869
+
+<https://w3id.org/worldbibliotech/schemes/tlc/700> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጥበባት፣ መዝናኛ እና ትርፍ ጊዜ"@gez . # wire:9223363404291817826
+
+<https://w3id.org/worldbibliotech/schemes/tlc/701> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የጥበብ ፍልስፍናና ንድፈ ሐሳብ"@gez . # wire:9223371379544593529
+
+<https://w3id.org/worldbibliotech/schemes/tlc/710> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የመሬት ገጽታ ጥበብና የመሬት ገጽታ አርክቴክቸር"@gez . # wire:9223362372990101501
+
+<https://w3id.org/worldbibliotech/schemes/tlc/711> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቦታ አቀማመጥ እቅድ"@gez . # wire:9223356371732505458
+
+<https://w3id.org/worldbibliotech/schemes/tlc/712> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የምስል ንድፍ"@gez . # wire:9223362180658172143
+
+<https://w3id.org/worldbibliotech/schemes/tlc/719> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተፈጥሯዊ ምስል"@gez . # wire:9223366594154752135
+
+<https://w3id.org/worldbibliotech/schemes/tlc/720> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አርክቴክቸር"@gez . # wire:9223357711706647166
+
+<https://w3id.org/worldbibliotech/schemes/tlc/721> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕንጻ አወቃቀርና አካላት"@gez . # wire:9223355023235404087
+
+<https://w3id.org/worldbibliotech/schemes/tlc/722> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጥንታዊ ሕንጻ"@gez . # wire:9223356252433391447
+
+<https://w3id.org/worldbibliotech/schemes/tlc/724> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዘመናዊ ሕንጻ"@gez . # wire:9223369429820988629
+
+<https://w3id.org/worldbibliotech/schemes/tlc/725> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕዝብ ሕንጻዎች"@gez . # wire:9223362239908108287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/726> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሃይማኖት ሕንጻዎች"@gez . # wire:9223365210865782293
+
+<https://w3id.org/worldbibliotech/schemes/tlc/728> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የመኖሪያ ሕንጻ"@gez . # wire:9223358523303335395
+
+<https://w3id.org/worldbibliotech/schemes/tlc/730> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቅርጻ ቅርጽ"@gez . # wire:9223360844340276847
+
+<https://w3id.org/worldbibliotech/schemes/tlc/731> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የቅርጻ ቅርጽ ሂደቶችና ቅርጾች"@gez . # wire:9223367758590572492
+
+<https://w3id.org/worldbibliotech/schemes/tlc/736> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የዕንጨት ቅርጻ ቅርጽ"@gez . # wire:9223367378207702861
+
+<https://w3id.org/worldbibliotech/schemes/tlc/738> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሸክላ ጥበብ"@gez . # wire:9223362352888289785
+
+<https://w3id.org/worldbibliotech/schemes/tlc/740> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተግባራዊ ጥበቦችና ንድፍ"@gez . # wire:9223360132676193291
+
+<https://w3id.org/worldbibliotech/schemes/tlc/741> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥዕል"@gez . # wire:9223364040085278603
+
+<https://w3id.org/worldbibliotech/schemes/tlc/745> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስነ-ጥበብ ማስዋብ"@gez . # wire:9223356638955468542
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስነ-ጥበብ ጨርቅ"@gez . # wire:9223358342950245232
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣልባስ"@gez . # wire:9223366327812437707
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የኣልባስ መሣሪያዎችና መጠበሻዎች"@gez . # wire:9223368411382328377
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዓይነታት ኢደ-መንጎር ዝተፈላለዩ"@gez . # wire:9223356510897668919
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንጎር ብኃይል"@gez . # wire:9223371283576481843
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.11.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምድላው ፈትልን ጽምብልን"@gez . # wire:9223368659515158743
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ነገራትን ፋይበራትን"@gez . # wire:9223355087134443301
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጽምብል ተፈጥሮ (ጥጥ፣ ሐር፣ ሱፍ፣ ክታን)"@gez . # wire:9223364180183943410
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጽምብል ሰው ዝሰርሖ"@gez . # wire:9223363486864252866
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፈትል ዝተቀላቀለ"@gez . # wire:9223355938348699953
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኢድ ኣሰራር"@gez . # wire:9223367324819662803
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሰረታዊ ቴክኒካት መንጎር"@gez . # wire:9223359079439244255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቀላል ኣሰራር"@gez . # wire:9223363445473754700
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ትዊል ኣሰራር"@gez . # wire:9223369096710571848
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሳቲን ኣሰራር"@gez . # wire:9223363968116807934
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተወሳኺ ወፍ"@gez . # wire:9223354517165044455
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንጎር ሐር"@gez . # wire:9223371817109077812
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሃር ሲልክ"@gez . # wire:9223365466906209305
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሙድሚ ሲልክ"@gez . # wire:9223359749027608951
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፍራ ኺ"@gez . # wire:9223357143450683347
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንጎር ጥጥ"@gez . # wire:9223366865258822174
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ብኢድ ዝተኣሰረ ጥጥ"@gez . # wire:9223366011891292641
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣካባቢያዊ ዝተኣሰረ ጨርቂ"@gez . # wire:9223359417448901217
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንጎር ከባቢያዊን ብሔራዊን ጨርቂ"@gez . # wire:9223356297634708839
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ናይ ኣኽራን ጎሳ ዝተኣሰረ ጨርቂ"@gez . # wire:9223370162048708067
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ናይ ሰሜን ዝተኣሰረ ጨርቂ"@gez . # wire:9223359921991477666
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ናይ ኢሳን ዝተኣሰረ ጨርቂ"@gez . # wire:9223365432780734201
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ናይ ደቡብ ዝተኣሰረ ጨርቂ"@gez . # wire:9223357698374442400
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣሰራር ምንጣፍን ታፔስትሪን"@gez . # wire:9223365431045066866
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንጎር ምንጣፍ ቱርኪ"@gez . # wire:9223366482846740497
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንጎር ታፔስትሪ"@gez . # wire:9223366238458271682
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.15.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንጎር ምንጣፍን ጫማን"@gez . # wire:9223368309813271815
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣሰራር ብማሽን"@gez . # wire:9223368992257330714
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.16.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንጎር ኢንዱስትሪያዊ"@gez . # wire:9223370315841241479
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.16.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምርት ጨርቂ"@gez . # wire:9223358108654578358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጥልፍ"@gez . # wire:9223360030334611021
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዝተፈላለዩ ዓይነታት ጥልፍ"@gez . # wire:9223360980042706622
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስፌት መስቀል"@gez . # wire:9223364779027204136
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስፌት ሰንሰለት"@gez . # wire:9223357420459365226
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.21.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስፌት ሳቲን"@gez . # wire:9223357117426871910
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስነ-ጥልፍ ታይ"@gez . # wire:9223368905369602578
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጥልፍ ህዝብታት"@gez . # wire:9223362968536159566
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.27> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጥልፍ ብማሽን"@gez . # wire:9223365228946681045
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስፌትን ሹራብን"@gez . # wire:9223367818455385435
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሽርሽር"@gez . # wire:9223355844149866489
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.32.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሽርሽር ብኢድ"@gez . # wire:9223357185007607475
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.32.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምሳሌ ናይ ሽርጣ ንድፊ"@gez . # wire:9223357163000211748
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ክሮሼ"@gez . # wire:9223363062459910664
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.34.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሰረታዊ ስልታት"@gez . # wire:9223370164025783607
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.34.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ክሮሼ ሌስ"@gez . # wire:9223355438451535120
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማክራሜ"@gez . # wire:9223368134947038998
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.35.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቅጽላትን ስልታት ሽርጣን"@gez . # wire:9223356748559377010
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.35.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስቀላትን ምስላትን"@gez . # wire:9223360041187093217
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰርግ ስራ"@gez . # wire:9223366324539516768
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስነ-ሌስ ቦቢን"@gez . # wire:9223356571612470968
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሌስ መርፍእ"@gez . # wire:9223370550665460678
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.46> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጥልፍን ስፌትን"@gez . # wire:9223370941553785108
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.46.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጨርቂ ፓችወርክ"@gez . # wire:9223363702026104002
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.46.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስራሕ ኩዊልት ታይ"@gez . # wire:9223364665974057864
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ህተትና ቀለም ማድረግ ጨርቅ"@gez . # wire:9223354976890313425
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምቅባእ"@gez . # wire:9223367129353792275
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ተፈጥሮኣዊ ሕብሪ"@gez . # wire:9223358573959323488
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሰንተቲክ ቀለማት"@gez . # wire:9223355547128636040
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስልታት ምቕማም"@gez . # wire:9223362372110018514
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ህባእ ባቲክ (ባቲክ)"@gez . # wire:9223361128748142822
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ባቲክ ልማዳዊ"@gez . # wire:9223356976922762216
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ባቲክ ታይ"@gez . # wire:9223356783917050976
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካልኦት ዓይነታት ህባእ ጨርቂ"@gez . # wire:9223364173659946903
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስክሪን ምሕታም"@gez . # wire:9223358689725565977
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዲጂታል ምሕታም"@gez . # wire:9223371719668919107
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስፌትና ክዳን"@gez . # wire:9223362688065823049
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.6.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስፌትን ንድፍን"@gez . # wire:9223363909233598709
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማጅራትና የእጅ ስራዎች"@gez . # wire:9223363156080786947
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣሰራር ቅርጫት"@gez . # wire:9223366768536098358
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስነ-ጥልፍ ታይ"@gez . # wire:9223363503694346090
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.9.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ኣሰራር ቅርጫትን ስነ-ጥበብ ህዝብን"@gez . # wire:9223356022317317810
+
+<https://w3id.org/worldbibliotech/schemes/tlc/747> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማስዋብ ውስጠ-ቤት"@gez . # wire:9223356620122751628
+
+<https://w3id.org/worldbibliotech/schemes/tlc/750> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥዕል"@gez . # wire:9223370014397925330
+
+<https://w3id.org/worldbibliotech/schemes/tlc/751> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቴክኒካትን ቁሳቁሳትን ስነ-ስዕል"@gez . # wire:9223363086066765180
+
+<https://w3id.org/worldbibliotech/schemes/tlc/754> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስነ-ስዕል ተራ"@gez . # wire:9223371554562633255
+
+<https://w3id.org/worldbibliotech/schemes/tlc/755> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስነ-ስዕል ሃይማኖታዊ"@gez . # wire:9223369409001028545
+
+<https://w3id.org/worldbibliotech/schemes/tlc/757> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስዕላት ሰብአዊ ገጽ"@gez . # wire:9223368618255617521
+
+<https://w3id.org/worldbibliotech/schemes/tlc/758> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስነ-ስዕል መልክዓ-ምድር"@gez . # wire:9223366692397461819
+
+<https://w3id.org/worldbibliotech/schemes/tlc/760> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሕትመት ጥበብ"@gez . # wire:9223363275926394881
+
+<https://w3id.org/worldbibliotech/schemes/tlc/761> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሂደት ሕትመት ትሑት ጽንፍ"@gez . # wire:9223368655920546584
+
+<https://w3id.org/worldbibliotech/schemes/tlc/763> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሂደት ሊቶግራፊ"@gez . # wire:9223371172059673493
+
+<https://w3id.org/worldbibliotech/schemes/tlc/767> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቅርጻ-ቅርጽ በመስመር"@gez . # wire:9223357107994307166
+
+<https://w3id.org/worldbibliotech/schemes/tlc/770> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፎቶግራፊ"@gez . # wire:9223355136053821453
+
+<https://w3id.org/worldbibliotech/schemes/tlc/771> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቴክኒካት፣ መሣሪያት፣ ቁሳቁሳት ፎቶግራፊ"@gez . # wire:9223366414024076368
+
+<https://w3id.org/worldbibliotech/schemes/tlc/775> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፎቶግራፊ ዲጂታል"@gez . # wire:9223361744074873034
+
+<https://w3id.org/worldbibliotech/schemes/tlc/778> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዓይነታትን ክፍልታትን ፎቶግራፊ"@gez . # wire:9223355883186032388
+
+<https://w3id.org/worldbibliotech/schemes/tlc/780> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሙዚቃ"@gez . # wire:9223367028536459923
+
+<https://w3id.org/worldbibliotech/schemes/tlc/781> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሠረታዊ ሕግታትን ቅርጽታትን ሙዚቃ"@gez . # wire:9223368089820171225
+
+<https://w3id.org/worldbibliotech/schemes/tlc/782> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሙዚቃ ድምጻዊ"@gez . # wire:9223362885518491879
+
+<https://w3id.org/worldbibliotech/schemes/tlc/784> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሣሪያት ሙዚቃን ሙዚቃ-ጉባኤታትን"@gez . # wire:9223368787646954350
+
+<https://w3id.org/worldbibliotech/schemes/tlc/786> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሣሪያት ቁልፍ"@gez . # wire:9223366168745249337
+
+<https://w3id.org/worldbibliotech/schemes/tlc/787> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሣሪያት ገመድ"@gez . # wire:9223371297244190375
+
+<https://w3id.org/worldbibliotech/schemes/tlc/788> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መሣሪያት ንፋስ"@gez . # wire:9223363327791259216
+
+<https://w3id.org/worldbibliotech/schemes/tlc/790> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስፖርትና መዝናኛ"@gez . # wire:9223359512060836065
+
+<https://w3id.org/worldbibliotech/schemes/tlc/791> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አፈጻጸም ሕዝባዊ"@gez . # wire:9223360454323273744
+
+<https://w3id.org/worldbibliotech/schemes/tlc/792> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አፈጻጸም ቲያትር"@gez . # wire:9223361049775433144
+
+<https://w3id.org/worldbibliotech/schemes/tlc/793> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጸወታታትን መዝናኛታትን ውስጠ-ቤት"@gez . # wire:9223368846093707230
+
+<https://w3id.org/worldbibliotech/schemes/tlc/796> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስፖርትን ጸወታታትን ደገ"@gez . # wire:9223363956955610258
+
+<https://w3id.org/worldbibliotech/schemes/tlc/797> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ስፖርት ማይን ስፖርት ኣየርን"@gez . # wire:9223370086494012680
+
+<https://w3id.org/worldbibliotech/schemes/tlc/799> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ማጥመቅ፣ ስለያ፣ ተኩስ"@gez . # wire:9223370570253382550
+
+<https://w3id.org/worldbibliotech/schemes/tlc/800> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነ ጽሑፍ"@gez . # wire:9223368956212174489
+
+<https://w3id.org/worldbibliotech/schemes/tlc/800g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጠቅላላ ሥነ ጽሑፍ"@gez . # wire:9223355994826796566
+
+<https://w3id.org/worldbibliotech/schemes/tlc/801> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የሥነ ጽሑፍ ፍልስፍናና ንድፈ ሐሳብ"@gez . # wire:9223369982538220921
+
+<https://w3id.org/worldbibliotech/schemes/tlc/810> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የአሜሪካ ሥነ ጽሑፍ"@gez . # wire:9223356837507762395
+
+<https://w3id.org/worldbibliotech/schemes/tlc/811> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የአሜሪካ ግጥም"@gez . # wire:9223364071851694769
+
+<https://w3id.org/worldbibliotech/schemes/tlc/812> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የአሜሪካ ድራማ"@gez . # wire:9223367678470728528
+
+<https://w3id.org/worldbibliotech/schemes/tlc/813> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የአሜሪካ ልብ ወለድ"@gez . # wire:9223361798392006257
+
+<https://w3id.org/worldbibliotech/schemes/tlc/820> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንግሊዝ ሥነ ጽሑፍ"@gez . # wire:9223356839118352731
+
+<https://w3id.org/worldbibliotech/schemes/tlc/821> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንግሊዝ ግጥም"@gez . # wire:9223369770513865452
+
+<https://w3id.org/worldbibliotech/schemes/tlc/822> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንግሊዝ ድራማ"@gez . # wire:9223360209769633439
+
+<https://w3id.org/worldbibliotech/schemes/tlc/823> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የእንግሊዝ ልብ ወለድ"@gez . # wire:9223355431696876174
+
+<https://w3id.org/worldbibliotech/schemes/tlc/830> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "የጀርመን ሥነ ጽሑፍ"@gez . # wire:9223361073037619793
+
+<https://w3id.org/worldbibliotech/schemes/tlc/840> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፈረንሳዊ ጽሑፍ"@gez . # wire:9223367657054450171
+
+<https://w3id.org/worldbibliotech/schemes/tlc/890> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካልእ ቋንቋ ጽሑፍ"@gez . # wire:9223357900986440844
+
+<https://w3id.org/worldbibliotech/schemes/tlc/891> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነጽሑፍ ኢንዶ-አውሮጳዊ"@gez . # wire:9223370718190496019
+
+<https://w3id.org/worldbibliotech/schemes/tlc/892> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነጽሑፍ ዓረብ"@gez . # wire:9223359344997090733
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነጽሑፍ ቻይና"@gez . # wire:9223369617345891626
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነጽሑፍ ጃፓን"@gez . # wire:9223355515276805867
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነጽሑፍ ታይ"@gez . # wire:9223356522251715867
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ግጥም ታይላንዳዊ"@gez . # wire:9223369956881824767
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጽሑፍ ቀላጽም ታይላንዳዊ"@gez . # wire:9223368192884683327
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ድራማ ታይላንዳዊ"@gez . # wire:9223365886839529287
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ልብ ወለድ ታይላንዳዊ"@gez . # wire:9223362373810020900
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ሥነ ጽሑፍ ታይላንዳዊ ጥንታዊ"@gez . # wire:9223357206765424623
+
+<https://w3id.org/worldbibliotech/schemes/tlc/900> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ እና መልክዓ ምድር"@gez . # wire:9223369371534074792
+
+<https://w3id.org/worldbibliotech/schemes/tlc/900g> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጠቅላላ ታሪኽ"@gez . # wire:9223361051544799962
+
+<https://w3id.org/worldbibliotech/schemes/tlc/901> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ፍልስፍናን ኣረኣእያ ታሪኽን"@gez . # wire:9223366153882590954
+
+<https://w3id.org/worldbibliotech/schemes/tlc/910> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መልክዓ ምድርን ቱሪዝምን"@gez . # wire:9223369707858861259
+
+<https://w3id.org/worldbibliotech/schemes/tlc/911> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጂዮግራፊ ታሪካዊት"@gez . # wire:9223363549163381785
+
+<https://w3id.org/worldbibliotech/schemes/tlc/912> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ካርታ"@gez . # wire:9223358200985747764
+
+<https://w3id.org/worldbibliotech/schemes/tlc/914> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጂዮግራፊን ቱሪዝምን ዓውሮፓ"@gez . # wire:9223369977191798886
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጂዮግራፊን ቱሪዝምን ኤስያ"@gez . # wire:9223357764853511264
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መልክአ ምድርን ቱሪዝምን ዘቻይና"@gez . # wire:9223362464058571782
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መልክአ ምድርን ቱሪዝምን ዘጃፓን"@gez . # wire:9223367229390219923
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መልክአ ምድርን ቱሪዝምን ዘታይላንድ"@gez . # wire:9223360519839711770
+
+<https://w3id.org/worldbibliotech/schemes/tlc/917> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጂዮግራፊን ቱሪዝምን ሰሜን አሜሪካ"@gez . # wire:9223355673425699303
+
+<https://w3id.org/worldbibliotech/schemes/tlc/919> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጂዮግራፊን ቱሪዝምን ኦሺያኒያ"@gez . # wire:9223360821911847960
+
+<https://w3id.org/worldbibliotech/schemes/tlc/920> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪኽ ህይወትን ዝርዝር ዘመድን"@gez . # wire:9223361784501759028
+
+<https://w3id.org/worldbibliotech/schemes/tlc/930> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ጥንታዊ ታሪኽ"@gez . # wire:9223355819725878237
+
+<https://w3id.org/worldbibliotech/schemes/tlc/931> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ጥንታዊ ቻይና"@gez . # wire:9223363428736605412
+
+<https://w3id.org/worldbibliotech/schemes/tlc/932> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ጥንታዊ ግብጽ"@gez . # wire:9223363811451555864
+
+<https://w3id.org/worldbibliotech/schemes/tlc/934> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ጥንታዊ ሕንድ"@gez . # wire:9223359353280796042
+
+<https://w3id.org/worldbibliotech/schemes/tlc/937> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ሮሜ"@gez . # wire:9223358140830914562
+
+<https://w3id.org/worldbibliotech/schemes/tlc/938> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ጥንታዊ ግሪክ"@gez . # wire:9223366616686351725
+
+<https://w3id.org/worldbibliotech/schemes/tlc/940> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪኽ ኤውሮጳ"@gez . # wire:9223371544383892044
+
+<https://w3id.org/worldbibliotech/schemes/tlc/941> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ብሪታንያ"@gez . # wire:9223366799433410813
+
+<https://w3id.org/worldbibliotech/schemes/tlc/943> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ጀርመን"@gez . # wire:9223367646631471884
+
+<https://w3id.org/worldbibliotech/schemes/tlc/944> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ፈረንሳ"@gez . # wire:9223369642367826004
+
+<https://w3id.org/worldbibliotech/schemes/tlc/945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ኢጣልያ"@gez . # wire:9223360264175814681
+
+<https://w3id.org/worldbibliotech/schemes/tlc/947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ሩሲያ"@gez . # wire:9223360886205207966
+
+<https://w3id.org/worldbibliotech/schemes/tlc/950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪኽ ኤስያ"@gez . # wire:9223372009508801269
+
+<https://w3id.org/worldbibliotech/schemes/tlc/951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ቻይና"@gez . # wire:9223360729889256718
+
+<https://w3id.org/worldbibliotech/schemes/tlc/952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ጃፓን"@gez . # wire:9223367609199371250
+
+<https://w3id.org/worldbibliotech/schemes/tlc/953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ኮሪያ"@gez . # wire:9223356337821852133
+
+<https://w3id.org/worldbibliotech/schemes/tlc/954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ሕንድ"@gez . # wire:9223361338880419837
+
+<https://w3id.org/worldbibliotech/schemes/tlc/955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ኢራን"@gez . # wire:9223362327012222512
+
+<https://w3id.org/worldbibliotech/schemes/tlc/956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ መካከለኛው ምሥራቅ"@gez . # wire:9223368085971092318
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ደቡብ ምሥራቅ እስያ"@gez . # wire:9223361164006319837
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ታይ"@gez . # wire:9223367122382661947
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንግሥቲ ሱኮታይ"@gez . # wire:9223371647216827805
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መንግሥቲ አዩትታያ"@gez . # wire:9223369645877373762
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ቶንቡሪ"@gez . # wire:9223364471292632160
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ዘመነ ራትታናኮሲን"@gez . # wire:9223369345076987732
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታይላንድ ዘመናዊ (ድሕሪ 1932)"@gez . # wire:9223370450232657585
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "አብዮት 2475ን ለውጥ አገዛዝን"@gez . # wire:9223358557341590151
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታይላንድ በዘመነ ካልእ ውግእ ዓለም"@gez . # wire:9223368362149942723
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ምዕባለ ዲሞክራሲ"@gez . # wire:9223367475744622330
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "መደብ ምዕባለ ቁጠባን ማኅበራዊን ሃገራዊ"@gez . # wire:9223371689936075121
+
+<https://w3id.org/worldbibliotech/schemes/tlc/959.305.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ፖለቲካ ዘመናዊ"@gez . # wire:9223356786405174288
+
+<https://w3id.org/worldbibliotech/schemes/tlc/960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪኽ ኣፍሪቃ"@gez . # wire:9223366244964168950
+
+<https://w3id.org/worldbibliotech/schemes/tlc/970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪኽ ሰሜን ኣሜሪካ"@gez . # wire:9223356922267421808
+
+<https://w3id.org/worldbibliotech/schemes/tlc/971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪኽ ካናዳ"@gez . # wire:9223364967959245211
+
+<https://w3id.org/worldbibliotech/schemes/tlc/973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪኽ ሕቡራት መንግስታት ኣመሪካ"@gez . # wire:9223371107133906008
+
+<https://w3id.org/worldbibliotech/schemes/tlc/980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪኽ ደቡብ ኣሜሪካ"@gez . # wire:9223356655900362495
+
+<https://w3id.org/worldbibliotech/schemes/tlc/981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ ብራዚል"@gez . # wire:9223367372905325660
+
+<https://w3id.org/worldbibliotech/schemes/tlc/982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/tlc/> ;
+    skos:prefLabel "ታሪክ አርጀንቲና"@gez . # wire:9223369732149567942

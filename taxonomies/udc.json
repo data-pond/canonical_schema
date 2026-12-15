@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.0",
+  "id": "udc",
+  "name": "Universal Decimal Classification",
+  "description": "UDC notation identifying this subject classification.",
+  "schemeUri": "https://w3id.org/worldbibliotech/schemes/udc/",
+  "uriScheme": "UDC:{{originalId}}",
+  "linkedDataUri": "https://udcsummary.info/php/index.php?c={{originalId}}",
+  "governingBody": "UDC Consortium",
+  "rightsHolder": null,
+  "licence": null,
+  "language": "en",
+  "origin": "official",
+  "status": "active",
+  "source": null,
+  "versions": [
+    {
+      "path": "files/udc/udc-2026-12-15-a6a42ffd.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "a6a42ffd5e52b17f70ff20179865ce23aefc95645c63a219e82315fb7db5392d",
+      "bytes": 197138,
+      "conceptCount": 579,
+      "origin": "official",
+      "versionLabel": "2026-12-15",
+      "originalName": "udc-2026-12-15-a6a42ffd.ttl",
+      "addedAt": "2026-12-15T21:35:49.912Z",
+      "arweaveTxId": null,
+      "publishedAt": null
+    }
+  ]
+}

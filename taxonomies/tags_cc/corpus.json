@@ -1,8 +1,8 @@
 {
   "kind": "TAG_ONLY",
   "system": "cc",
-  "contentSha256": "ac5acf2934906a1dd2c377cea77b2f5cc33f559a15670894c04314b777e963e6",
-  "createdAt": "2026-12-15T13:19:38.081Z",
+  "contentSha256": "5cc1bfaaccaab87296c126d743d24c1a9d4abe04eccdccec921b3a7ea36f5933",
+  "createdAt": "2026-12-15T14:00:18.829Z",
   "tagCount": 156,
   "languages": [
     "eng",
@@ -47,6 +47,145 @@
     "kept": 0,
     "rootCreated": true
   },
+  "linksets": [
+    {
+      "destSystem": "tlc",
+      "path": "packages/canonical-schemas/taxonomies/bridges/cc-tlc.ttl",
+      "count": 149
+    }
+  ],
+  "translations": [
+    {
+      "lang": "amh",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/amh.ttl",
+      "count": 155
+    },
+    {
+      "lang": "ara",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/ara.ttl",
+      "count": 155
+    },
+    {
+      "lang": "cat",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/cat.ttl",
+      "count": 154
+    },
+    {
+      "lang": "deu",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/deu.ttl",
+      "count": 148
+    },
+    {
+      "lang": "fas",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/fas.ttl",
+      "count": 155
+    },
+    {
+      "lang": "fra",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/fra.ttl",
+      "count": 144
+    },
+    {
+      "lang": "gez",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/gez.ttl",
+      "count": 155
+    },
+    {
+      "lang": "heb",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/heb.ttl",
+      "count": 155
+    },
+    {
+      "lang": "hin",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/hin.ttl",
+      "count": 155
+    },
+    {
+      "lang": "ind",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/ind.ttl",
+      "count": 152
+    },
+    {
+      "lang": "ita",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/ita.ttl",
+      "count": 153
+    },
+    {
+      "lang": "jpn",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/jpn.ttl",
+      "count": 155
+    },
+    {
+      "lang": "kor",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/kor.ttl",
+      "count": 155
+    },
+    {
+      "lang": "nld",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/nld.ttl",
+      "count": 151
+    },
+    {
+      "lang": "orm",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/orm.ttl",
+      "count": 155
+    },
+    {
+      "lang": "pol",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/pol.ttl",
+      "count": 153
+    },
+    {
+      "lang": "por",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/por.ttl",
+      "count": 155
+    },
+    {
+      "lang": "rus",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/rus.ttl",
+      "count": 155
+    },
+    {
+      "lang": "spa",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/spa.ttl",
+      "count": 152
+    },
+    {
+      "lang": "swe",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/swe.ttl",
+      "count": 149
+    },
+    {
+      "lang": "tha",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/tha.ttl",
+      "count": 155
+    },
+    {
+      "lang": "tir",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/tir.ttl",
+      "count": 155
+    },
+    {
+      "lang": "tur",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/tur.ttl",
+      "count": 155
+    },
+    {
+      "lang": "ukr",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/ukr.ttl",
+      "count": 155
+    },
+    {
+      "lang": "vie",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/vie.ttl",
+      "count": 155
+    },
+    {
+      "lang": "zho",
+      "path": "packages/canonical-schemas/taxonomies/translations/cc/zho.ttl",
+      "count": 155
+    }
+  ],
   "files": {
     "eng_TAG_slim_0.bin.gz": {
       "sha256": "d1d125f2b1562b4e6520699d707f38528fe6aa4937f87e43936ea6655488018b",
@@ -61,16 +200,16 @@
       "rawBytes": 3633
     },
     "eng_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "fra_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "b3f975026b1bb6e23b6d43d03579f8467f0634089d3bd7ae326d8f1013741737",
+      "bytes": 3063,
+      "rawSha256": "15a438e9a0a4d6af7636b27236e3803bf42cd778880b89e88e1eab8820c9ef15",
+      "rawBytes": 7284
     },
     "fra_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -79,16 +218,16 @@
       "rawBytes": 3633
     },
     "fra_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "spa_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "cbaa7ad22faf348cee32dedde952e4054ebf3203a6b495c70c70506d50b5e4e9",
+      "bytes": 3028,
+      "rawSha256": "2be6cd09016d2de26da8d8781c1279945fbfb7032bb820b874947f11fb04c1d7",
+      "rawBytes": 7260
     },
     "spa_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -97,16 +236,16 @@
       "rawBytes": 3633
     },
     "spa_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "por_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "304989cb2ae19faaf62c655dadcb31a347710bf2138722f0dca62261b0f1f96f",
+      "bytes": 3037,
+      "rawSha256": "4a7f6810b8a14e92e2617751a0b947cc58c7f520aef31853a7c084cfebb8a90b",
+      "rawBytes": 7184
     },
     "por_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -115,16 +254,16 @@
       "rawBytes": 3633
     },
     "por_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "deu_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "f99f58250bc6bb9ed6c0a7beba814ce6b3c625290d6a8ac3f344c693b3eeb215",
+      "bytes": 3046,
+      "rawSha256": "8e29d97bbe7c51fd5cc9e00c424ba800176c7f22d0b00117505286346fb2ef17",
+      "rawBytes": 7197
     },
     "deu_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -133,16 +272,16 @@
       "rawBytes": 3633
     },
     "deu_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "zho_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "a48ee18e4207b4f28ae6b7012e461cd93c4de4c76e31146f251c47906412c84a",
+      "bytes": 2826,
+      "rawSha256": "e5e45289ad889563478c1c7904146a7bbcbeced3f4c8e98be6f90e52a8a7bcfb",
+      "rawBytes": 6660
     },
     "zho_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -151,16 +290,16 @@
       "rawBytes": 3633
     },
     "zho_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "ara_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "2456e6453a4524a5875f41848b80410372483856d787e8defa47b41d7426176b",
+      "bytes": 3125,
+      "rawSha256": "a3f3fc13b1972e8282d4ca5869048ff40deefe49b4ee5f7b4db6cfa6204c3846",
+      "rawBytes": 8733
     },
     "ara_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -169,16 +308,16 @@
       "rawBytes": 3633
     },
     "ara_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "rus_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "563f64eddf96a7c40e68e50eb3745226c652a19214167c81de9708385061ef3b",
+      "bytes": 3385,
+      "rawSha256": "9839caf2460edd6e6d7e9be6d4a6aa32f6ebf6192ab8030820703a30c8774320",
+      "rawBytes": 9354
     },
     "rus_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -187,16 +326,16 @@
       "rawBytes": 3633
     },
     "rus_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "jpn_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "9af2d28bab097509dc5b4604f1c70c5f2b939ddcd08899e7519ccbf7ddc661db",
+      "bytes": 2872,
+      "rawSha256": "5b692ddac81272f9eb31eacbb2c0ad0a37bb585408a42ba4e5cc319f30f8bbd3",
+      "rawBytes": 6708
     },
     "jpn_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -205,16 +344,16 @@
       "rawBytes": 3633
     },
     "jpn_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "kor_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "a7651615acb80ca22b17fe1bde4963bde2be4460f79b237ce2a5ca9582bcd34c",
+      "bytes": 2768,
+      "rawSha256": "6a2737e86db8497418d65a2efabbd5fe250563bfadadbe4d71d03b770fd964f1",
+      "rawBytes": 6678
     },
     "kor_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -223,16 +362,16 @@
       "rawBytes": 3633
     },
     "kor_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "hin_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "63759bacb871d508c5497fb4d3a621b6d6a1f6c1383cfb50a06a1d33fbf8155f",
+      "bytes": 3281,
+      "rawSha256": "93a69f673b2cf1f8b115f33f6b21924dbf0a4ef621e20ce0f46ff3cd3fbdf88b",
+      "rawBytes": 10700
     },
     "hin_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -241,16 +380,16 @@
       "rawBytes": 3633
     },
     "hin_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "ita_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "dda7d8959e11850b8ed347c6b6cbe365df68e6198b07294898815aeec74d648e",
+      "bytes": 2965,
+      "rawSha256": "72f07ca8ce36bae08401c7acaf4f53e6e3af16da285e267c5505e43c7c471e99",
+      "rawBytes": 7148
     },
     "ita_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -259,16 +398,16 @@
       "rawBytes": 3633
     },
     "ita_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "nld_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "6c5ffc6193f9ca6eeb2eb66e76d29ef5bfae8477b55a449553ebf7191b75fe1a",
+      "bytes": 3064,
+      "rawSha256": "56d64b1f0d88c0fb94c85af8cbae02e4606f8b1135ae6283c78bea0be71bc20f",
+      "rawBytes": 7224
     },
     "nld_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -277,16 +416,16 @@
       "rawBytes": 3633
     },
     "nld_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "pol_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "76b7e9fc9d3dc63aae8a2eebebb0b20bd3669015200c4962b328967b48591cba",
+      "bytes": 3097,
+      "rawSha256": "cd4ec9234091ae2e0fb76b83455bf3e28d55114098c7976cdf8a8e462bae4b06",
+      "rawBytes": 7250
     },
     "pol_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -295,16 +434,16 @@
       "rawBytes": 3633
     },
     "pol_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "swe_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "9b48b3a47cf4cbd4466782471d8d135dbc29b614c99af15696b63466caa167ca",
+      "bytes": 2986,
+      "rawSha256": "a327f36151629c9d25b71e34d963a952651ab4ad36d39d5c342007365a28e738",
+      "rawBytes": 6927
     },
     "swe_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -313,16 +452,16 @@
       "rawBytes": 3633
     },
     "swe_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "tur_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "1c791c9dd2dbbd5d01f76923c9cb344d2af6a250fcbc207a3375ef51be139407",
+      "bytes": 3018,
+      "rawSha256": "830121fbf903e27ae84771794f8982682ecad43794cbb87237b523b10d932148",
+      "rawBytes": 6985
     },
     "tur_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -331,16 +470,16 @@
       "rawBytes": 3633
     },
     "tur_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "vie_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "51a05a9cdd850d71aa9d7153f19d6d99ac2942cd0e512b551f38d6a3a980b3a1",
+      "bytes": 3166,
+      "rawSha256": "e2322be78a5f77f77d292a137bf89fa24470f02716b2234580beca559f6c73ef",
+      "rawBytes": 7830
     },
     "vie_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -349,16 +488,16 @@
       "rawBytes": 3633
     },
     "vie_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "ind_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "9b5a087433d7fd8914637a78d8180216cf33fceebed2b5ced68fc8f1a2ad72a6",
+      "bytes": 2941,
+      "rawSha256": "4a03136d97a31c2347bce4ac346a9ccb16de96715aed93ae6e144d0279d74f7c",
+      "rawBytes": 6902
     },
     "ind_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -367,16 +506,16 @@
       "rawBytes": 3633
     },
     "ind_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "tha_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "dfface8c3093691b04d2ac169c8b120fd03c44334cf73d15f3074c329b696de1",
+      "bytes": 3357,
+      "rawSha256": "4e1ec87376fdcfb36c8aeb981e4e98f3f4b77c0f8e0b9d2da59a823128230fe7",
+      "rawBytes": 10738
     },
     "tha_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -385,16 +524,16 @@
       "rawBytes": 3633
     },
     "tha_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "fas_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "c5b846b41167597bd15662daa0806d2b2ce2d4c0a25d2dd6618b6f3e7f60dd1a",
+      "bytes": 3125,
+      "rawSha256": "3048fa03c89267fdd93db700e530ba6451d8e987b5b32cb3d6e6453b43ce9f39",
+      "rawBytes": 8156
     },
     "fas_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -403,16 +542,16 @@
       "rawBytes": 3633
     },
     "fas_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "heb_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "32b290deb5179443c0438b21955483ab468e24902713fa25df9eb8857190751c",
+      "bytes": 3036,
+      "rawSha256": "b2b829a3a467f3612c98d119b7995b63697010597fa72083f1fa80fbb5f9962b",
+      "rawBytes": 8289
     },
     "heb_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -421,16 +560,16 @@
       "rawBytes": 3633
     },
     "heb_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "ukr_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "edcf118459f0be6da026cd62f6760ddfc1be3e100fd223c44fe35c742ea5aab3",
+      "bytes": 3377,
+      "rawSha256": "f48edc8dbdd3e417acaabb4949e530a97949a47b242730e45641a51bcd8c40e8",
+      "rawBytes": 9076
     },
     "ukr_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -439,16 +578,16 @@
       "rawBytes": 3633
     },
     "ukr_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "amh_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "86e8f2220cee81ac48999dc31d184bae8d840c8adb6b77f9bd69d14c4dac41eb",
+      "bytes": 3316,
+      "rawSha256": "b8470965e7e1521f458a7e8fa35c1a76d3ec1595757371199c10179d0f307773",
+      "rawBytes": 8766
     },
     "amh_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -457,16 +596,16 @@
       "rawBytes": 3633
     },
     "amh_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "gez_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "6b1262e45cf4cb7e36dd3cbb5e19414f1e5cb6d10161e78650a59eefd54aedfe",
+      "bytes": 3328,
+      "rawSha256": "88b705b388833fae049e4da132c87d57b6c0c6298370c036bc53c13601f272e5",
+      "rawBytes": 8694
     },
     "gez_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -475,16 +614,16 @@
       "rawBytes": 3633
     },
     "gez_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "tir_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "5d1b0b57c5d63e38f3b6617c5d9fd3c18c9f3d7c9ab4668c8c88b5244199d472",
+      "bytes": 3276,
+      "rawSha256": "ddf135c219b198c1f0257ec5bf7e49664a5c13f0e6677e2042f8642970247233",
+      "rawBytes": 8596
     },
     "tir_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -493,16 +632,16 @@
       "rawBytes": 3633
     },
     "tir_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "orm_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "da266a7048e806295a1b1d9f3024b0580d9b27b13486003164111dbc01bc6d78",
+      "bytes": 3093,
+      "rawSha256": "0b9db383e4737f24ec259016c26cfea5d12c8799dbf9caacf3534745b3c8e25b",
+      "rawBytes": 7431
     },
     "orm_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -511,16 +650,16 @@
       "rawBytes": 3633
     },
     "orm_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     },
     "cat_TAG_slim_0.bin.gz": {
-      "sha256": "7bae9b56feb832c2e4a5cf9c182f245d3d3988ea4947af43538bdaf78dd18601",
-      "bytes": 1746,
-      "rawSha256": "f51ed664b3b1a0333a438aaf0e931b0de94f6dc7a477aa3f61a4d3a3fafb74f3",
-      "rawBytes": 4787
+      "sha256": "0f9edf99ac1add9a335521ddc3d2de8337302c76329a38c2043c8987d9f7dde9",
+      "bytes": 3042,
+      "rawSha256": "b9896f8fce2848e57439a1a5cd93e478f1d1ad84325cb3a925dbd7100561322e",
+      "rawBytes": 7206
     },
     "cat_TAG_extended_0.bin.gz": {
       "sha256": "5bfa4d5b90388d8e8a13d3e66790e7ceab0458d77a465183ee41c1718e42e723",
@@ -529,16 +668,16 @@
       "rawBytes": 3633
     },
     "cat_TAG_prov_0.bin.gz": {
-      "sha256": "96ab4529511c4a6c936c64e44c2ed1b86961e259a413164d853cca29ba28ddaf",
-      "bytes": 1173,
-      "rawSha256": "bd70100182f2d91de798743146f3dcdd67b6aa211c95ef740ad07e26404d8361",
-      "rawBytes": 1264
+      "sha256": "9d87f8635b6e8512e8170ccf61d31419036454a6f44c6072e53a0c0209700c83",
+      "bytes": 2743,
+      "rawSha256": "e3048e8579b0df60cf092c93d9cf22cdac7efd6a68e9a68b7d5bb92f7a9ee7ca",
+      "rawBytes": 5715
     }
   },
   "index": {
     "schemaVersion": 2,
     "layoutHash": "bafebd36189ad3688b7b3915ea55d461e0bfcfbdde11e54b0a123999fb6be50f",
-    "generatedAt": "2026-12-15T13:19:38.084Z",
+    "generatedAt": "2026-12-15T21:23:40.025Z",
     "objects": {
       "0": {
         "recordCount": 0,
@@ -1440,107 +1579,107 @@
             },
             {
               "file": "fra_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7284
             },
             {
               "file": "spa_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7260
             },
             {
               "file": "por_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7184
             },
             {
               "file": "deu_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7197
             },
             {
               "file": "zho_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 6660
             },
             {
               "file": "ara_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 8733
             },
             {
               "file": "rus_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 9354
             },
             {
               "file": "jpn_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 6708
             },
             {
               "file": "kor_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 6678
             },
             {
               "file": "hin_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 10700
             },
             {
               "file": "ita_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7148
             },
             {
               "file": "nld_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7224
             },
             {
               "file": "pol_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7250
             },
             {
               "file": "swe_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 6927
             },
             {
               "file": "tur_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 6985
             },
             {
               "file": "vie_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7830
             },
             {
               "file": "ind_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 6902
             },
             {
               "file": "tha_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 10738
             },
             {
               "file": "fas_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 8156
             },
             {
               "file": "heb_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 8289
             },
             {
               "file": "ukr_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 9076
             },
             {
               "file": "amh_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 8766
             },
             {
               "file": "gez_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 8694
             },
             {
               "file": "tir_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 8596
             },
             {
               "file": "orm_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7431
             },
             {
               "file": "cat_TAG_slim_0.bin",
-              "byteLength": 4787
+              "byteLength": 7206
             }
           ],
           "extended": [
@@ -1656,111 +1795,111 @@
           "prov": [
             {
               "file": "eng_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "fra_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "spa_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "por_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "deu_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "zho_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "ara_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "rus_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "jpn_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "kor_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "hin_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "ita_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "nld_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "pol_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "swe_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "tur_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "vie_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "ind_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "tha_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "fas_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "heb_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "ukr_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "amh_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "gez_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "tir_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "orm_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             },
             {
               "file": "cat_TAG_prov_0.bin",
-              "byteLength": 1264
+              "byteLength": 5715
             }
           ],
           "ai-for-D-safe": [

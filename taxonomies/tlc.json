@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
+  "id": "tlc",
+  "name": "Thai Library Classification",
+  "description": "TLC notation identifying this subject classification.",
+  "schemeUri": "https://w3id.org/worldbibliotech/schemes/tlc/",
+  "uriScheme": "TLC:{{originalId}}",
+  "linkedDataUri": "https://nlt.go.th/tlc/{{originalId}}",
+  "governingBody": "National Library of Thailand",
+  "rightsHolder": null,
+  "licence": null,
+  "language": "th",
+  "origin": "official",
+  "status": "active",
+  "source": null,
+  "versions": [
+    {
+      "path": "files/tlc/tlc-2026-12-15-4c111b04.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "4c111b048967d35ef273d941895fe5ddba875e7ad73dc4add304b67edaf74082",
+      "bytes": 284588,
+      "conceptCount": 713,
+      "origin": "official",
+      "versionLabel": "2026-12-15",
+      "originalName": "tlc-2026-12-15-4c111b04.ttl",
+      "addedAt": "2026-12-15T13:25:41.574Z",
+      "arweaveTxId": "bNVM4vi5Fkdur7G8cmdRQOGNap-sIDu7aP9vmMq7wHk",
+      "publishedAt": "2026-12-15T13:54:03.000Z"
+    }
+  ],
+  "tagCorpora": [
+    {
+      "path": "taxonomies/tags_tlc",
+      "contentSha256": "96c0c1610634514df71895f350e877670ba5a2d5937ed9615ad5a8e0caed0a47",
+      "tagCount": 714,
+      "languages": 27,
+      "createdAt": "2026-12-15T13:25:41.678Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "64b5d69974a3c772272814d6f9a8d3e562aa85f94edb2fd2e8d8d19e4b955cb5",
+      "arweaveTxId": "AakVqRs9xJoF8mxNe-cAuQvKiKxxLf-REQzE9zUa2ic",
+      "mappingArweaveTxId": "Rag6uYqPyHZUY-LFzPVZhmXP-bU16doRfu1d0aEG8u8"
+    },
+    {
+      "path": "taxonomies/tags_tlc",
+      "contentSha256": "85e9f7f3fa1d7db11c475366313cddc204bdef6fa524a4f1d66e827520234f8b",
+      "tagCount": 714,
+      "languages": 27,
+      "createdAt": "2026-12-15T13:25:41.678Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "64b5d69974a3c772272814d6f9a8d3e562aa85f94edb2fd2e8d8d19e4b955cb5",
+      "arweaveTxId": "Hku2kEcV41XMudgJ4f5oE9hbr9vnr_hV9nqvz0tazGw"
+    }
+  ]
+}

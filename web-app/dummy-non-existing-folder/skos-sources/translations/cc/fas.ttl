@@ -1,0 +1,630 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: cc (fas / fa)
+# Scheme: https://w3id.org/worldbibliotech/schemes/cc/
+# Concepts: 155
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-15T14:06:58.063Z
+
+<https://w3id.org/worldbibliotech/schemes/cc/A> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "کلیات"@fa . # wire:9223365173962404545
+
+<https://w3id.org/worldbibliotech/schemes/cc/A1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "کتابداری"@fa . # wire:9223362685480311195
+
+<https://w3id.org/worldbibliotech/schemes/cc/A2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "کتاب‌شناسی"@fa . # wire:9223364925653282404
+
+<https://w3id.org/worldbibliotech/schemes/cc/A3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "روزنامه‌نگاری"@fa . # wire:9223362157484815916
+
+<https://w3id.org/worldbibliotech/schemes/cc/A4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "دانشنامه"@fa . # wire:9223359312039628495
+
+<https://w3id.org/worldbibliotech/schemes/cc/A5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "کتاب‌شناسی"@fa . # wire:9223363576402283652
+
+<https://w3id.org/worldbibliotech/schemes/cc/A8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مستندسازی"@fa . # wire:9223371513254485760
+
+<https://w3id.org/worldbibliotech/schemes/cc/A9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "موزه‌ها و گالری‌های هنری"@fa . # wire:9223355552463388732
+
+<https://w3id.org/worldbibliotech/schemes/cc/B> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ریاضیات"@fa . # wire:9223367220462955531
+
+<https://w3id.org/worldbibliotech/schemes/cc/B2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "جبر"@fa . # wire:9223354885305083196
+
+<https://w3id.org/worldbibliotech/schemes/cc/B3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "آنالیز"@fa . # wire:9223360638754840108
+
+<https://w3id.org/worldbibliotech/schemes/cc/B4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "هندسه تحلیلی"@fa . # wire:9223369786099877341
+
+<https://w3id.org/worldbibliotech/schemes/cc/B5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نظریه اعداد"@fa . # wire:9223367886029647969
+
+<https://w3id.org/worldbibliotech/schemes/cc/B6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "هندسه"@fa . # wire:9223363907637052955
+
+<https://w3id.org/worldbibliotech/schemes/cc/B7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مکانیک"@fa . # wire:9223354868234007846
+
+<https://w3id.org/worldbibliotech/schemes/cc/B8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فیزیک سیالات"@fa . # wire:9223356682718618125
+
+<https://w3id.org/worldbibliotech/schemes/cc/B9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نجوم"@fa . # wire:9223356650340433887
+
+<https://w3id.org/worldbibliotech/schemes/cc/C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فیزیک"@fa . # wire:9223360211308543498
+
+<https://w3id.org/worldbibliotech/schemes/cc/C1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فیزیک مولکولی"@fa . # wire:9223363747689735221
+
+<https://w3id.org/worldbibliotech/schemes/cc/C2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "گرما"@fa . # wire:9223369596274873385
+
+<https://w3id.org/worldbibliotech/schemes/cc/C3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نور"@fa . # wire:9223363522936532138
+
+<https://w3id.org/worldbibliotech/schemes/cc/C4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "صوت"@fa . # wire:9223366342716893448
+
+<https://w3id.org/worldbibliotech/schemes/cc/C5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "الکتریسیته و مغناطیس"@fa . # wire:9223365832264043539
+
+<https://w3id.org/worldbibliotech/schemes/cc/C6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فیزیک اتمی و هسته‌ای"@fa . # wire:9223363604701448581
+
+<https://w3id.org/worldbibliotech/schemes/cc/D> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مهندسی"@fa . # wire:9223365211439277554
+
+<https://w3id.org/worldbibliotech/schemes/cc/D1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مهندسی مکانیک"@fa . # wire:9223360845997520931
+
+<https://w3id.org/worldbibliotech/schemes/cc/D2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مهندسی برق"@fa . # wire:9223366743976592127
+
+<https://w3id.org/worldbibliotech/schemes/cc/D3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مهندسی عمران"@fa . # wire:9223355912543319178
+
+<https://w3id.org/worldbibliotech/schemes/cc/D4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مهندسی صنایع"@fa . # wire:9223371892802295086
+
+<https://w3id.org/worldbibliotech/schemes/cc/D5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مهندسی معدن"@fa . # wire:9223361954625640352
+
+<https://w3id.org/worldbibliotech/schemes/cc/E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "شیمی"@fa . # wire:9223356534295007383
+
+<https://w3id.org/worldbibliotech/schemes/cc/E1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "شیمی فیزیک"@fa . # wire:9223363923707613370
+
+<https://w3id.org/worldbibliotech/schemes/cc/E2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "شیمی معدنی"@fa . # wire:9223371817731031959
+
+<https://w3id.org/worldbibliotech/schemes/cc/E3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "شیمی آلی"@fa . # wire:9223360446646793329
+
+<https://w3id.org/worldbibliotech/schemes/cc/E4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "شیمی تجزیه"@fa . # wire:9223370012927988243
+
+<https://w3id.org/worldbibliotech/schemes/cc/E5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "شیمی دارویی"@fa . # wire:9223359889211893159
+
+<https://w3id.org/worldbibliotech/schemes/cc/F> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فناوری"@fa . # wire:9223365250819675460
+
+<https://w3id.org/worldbibliotech/schemes/cc/F1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فناوری شیمیایی"@fa . # wire:9223365671771190573
+
+<https://w3id.org/worldbibliotech/schemes/cc/F2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فناوری مواد غذایی"@fa . # wire:9223358806391602709
+
+<https://w3id.org/worldbibliotech/schemes/cc/F3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فناوری کشاورزی"@fa . # wire:9223368819767052078
+
+<https://w3id.org/worldbibliotech/schemes/cc/F5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فناوری نساجی"@fa . # wire:9223365509296386008
+
+<https://w3id.org/worldbibliotech/schemes/cc/G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "زیست‌شناسی"@fa . # wire:9223355867838881034
+
+<https://w3id.org/worldbibliotech/schemes/cc/G1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "یاخته‌شناسی"@fa . # wire:9223355130523488958
+
+<https://w3id.org/worldbibliotech/schemes/cc/G2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فیزیولوژی"@fa . # wire:9223360533008910187
+
+<https://w3id.org/worldbibliotech/schemes/cc/G3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ژنتیک"@fa . # wire:9223366415493522121
+
+<https://w3id.org/worldbibliotech/schemes/cc/G4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "میکروبیولوژی"@fa . # wire:9223368625527423256
+
+<https://w3id.org/worldbibliotech/schemes/cc/H> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "زمین‌شناسی"@fa . # wire:9223360101847099257
+
+<https://w3id.org/worldbibliotech/schemes/cc/H1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "سنگ‌شناسی"@fa . # wire:9223369134233962516
+
+<https://w3id.org/worldbibliotech/schemes/cc/H2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "کانی‌شناسی"@fa . # wire:9223364424056673175
+
+<https://w3id.org/worldbibliotech/schemes/cc/H3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "بلورشناسی"@fa . # wire:9223363141264726111
+
+<https://w3id.org/worldbibliotech/schemes/cc/H4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ژئومورفولوژی"@fa . # wire:9223369780799495461
+
+<https://w3id.org/worldbibliotech/schemes/cc/I> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "گیاه‌شناسی"@fa . # wire:9223359453028241903
+
+<https://w3id.org/worldbibliotech/schemes/cc/I1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ریخت‌شناسی گیاهان"@fa . # wire:9223369704166150304
+
+<https://w3id.org/worldbibliotech/schemes/cc/I2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فیزیولوژی گیاهان"@fa . # wire:9223356373571325451
+
+<https://w3id.org/worldbibliotech/schemes/cc/I3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "بوم‌شناسی گیاهان"@fa . # wire:9223360781183848514
+
+<https://w3id.org/worldbibliotech/schemes/cc/I4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "رده‌بندی گیاهان"@fa . # wire:9223361912857208174
+
+<https://w3id.org/worldbibliotech/schemes/cc/J> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "کشاورزی"@fa . # wire:9223362653703254775
+
+<https://w3id.org/worldbibliotech/schemes/cc/J1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "علم زراعت"@fa . # wire:9223369252530552038
+
+<https://w3id.org/worldbibliotech/schemes/cc/J2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "باغبانی"@fa . # wire:9223367816571677497
+
+<https://w3id.org/worldbibliotech/schemes/cc/J3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "دامداری"@fa . # wire:9223362119733682760
+
+<https://w3id.org/worldbibliotech/schemes/cc/J4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "علم خاک"@fa . # wire:9223361846659689411
+
+<https://w3id.org/worldbibliotech/schemes/cc/J5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "آبیاری"@fa . # wire:9223362421965785053
+
+<https://w3id.org/worldbibliotech/schemes/cc/K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "جانورشناسی"@fa . # wire:9223358195881959362
+
+<https://w3id.org/worldbibliotech/schemes/cc/K1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ریخت‌شناسی جانوران"@fa . # wire:9223363291588688796
+
+<https://w3id.org/worldbibliotech/schemes/cc/K2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فیزیولوژی جانوران"@fa . # wire:9223364250565822663
+
+<https://w3id.org/worldbibliotech/schemes/cc/K3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "بوم‌شناسی جانوران"@fa . # wire:9223371185437777938
+
+<https://w3id.org/worldbibliotech/schemes/cc/K4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "رده‌بندی جانوران"@fa . # wire:9223362416733054554
+
+<https://w3id.org/worldbibliotech/schemes/cc/KZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "دامداری"@fa . # wire:9223363763619761986
+
+<https://w3id.org/worldbibliotech/schemes/cc/L> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "پزشکی"@fa . # wire:9223362744168926811
+
+<https://w3id.org/worldbibliotech/schemes/cc/L1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "کالبدشناسی"@fa . # wire:9223367481415494450
+
+<https://w3id.org/worldbibliotech/schemes/cc/L2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فیزیولوژی"@fa . # wire:9223368075933501095
+
+<https://w3id.org/worldbibliotech/schemes/cc/L3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "آسیب‌شناسی"@fa . # wire:9223358067013807553
+
+<https://w3id.org/worldbibliotech/schemes/cc/L4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "جراحی"@fa . # wire:9223368436804154485
+
+<https://w3id.org/worldbibliotech/schemes/cc/L5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "زنان‌زایمان"@fa . # wire:9223355246001130522
+
+<https://w3id.org/worldbibliotech/schemes/cc/L6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "کودکان‌پزشکی"@fa . # wire:9223357405226804494
+
+<https://w3id.org/worldbibliotech/schemes/cc/L7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "روان‌پزشکی"@fa . # wire:9223358111420517178
+
+<https://w3id.org/worldbibliotech/schemes/cc/LZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "داروشناسی"@fa . # wire:9223362565790478497
+
+<https://w3id.org/worldbibliotech/schemes/cc/M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "هنرهای سودمند"@fa . # wire:9223363183657286081
+
+<https://w3id.org/worldbibliotech/schemes/cc/M1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "معماری"@fa . # wire:9223367040539603377
+
+<https://w3id.org/worldbibliotech/schemes/cc/M2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مجسمه‌سازی"@fa . # wire:9223362622521344017
+
+<https://w3id.org/worldbibliotech/schemes/cc/M3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فناوری چرم"@fa . # wire:9223365701406936973
+
+<https://w3id.org/worldbibliotech/schemes/cc/M4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فناوری نساجی"@fa . # wire:9223370038591919666
+
+<https://w3id.org/worldbibliotech/schemes/cc/MZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فناوری نساجی (جزئیات)"@fa . # wire:9223358933236394570
+
+<https://w3id.org/worldbibliotech/schemes/cc/N> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "هنرهای زیبا"@fa . # wire:9223367402893714066
+
+<https://w3id.org/worldbibliotech/schemes/cc/NA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "معماری (هنرهای زیبا)"@fa . # wire:9223369206163089710
+
+<https://w3id.org/worldbibliotech/schemes/cc/NC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "سرامیک"@fa . # wire:9223367428631125340
+
+<https://w3id.org/worldbibliotech/schemes/cc/ND> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مجسمه‌سازی"@fa . # wire:9223358315105161777
+
+<https://w3id.org/worldbibliotech/schemes/cc/NE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نقاشی"@fa . # wire:9223361265751763936
+
+<https://w3id.org/worldbibliotech/schemes/cc/NF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "موسیقی"@fa . # wire:9223360738182111101
+
+<https://w3id.org/worldbibliotech/schemes/cc/NG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "رقص"@fa . # wire:9223358686856111317
+
+<https://w3id.org/worldbibliotech/schemes/cc/NK> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "درام"@fa . # wire:9223355821445201602
+
+<https://w3id.org/worldbibliotech/schemes/cc/O> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "ادبیات"@fa . # wire:9223362286426005901
+
+<https://w3id.org/worldbibliotech/schemes/cc/O1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "شعر"@fa . # wire:9223366028396493000
+
+<https://w3id.org/worldbibliotech/schemes/cc/O2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "درام"@fa . # wire:9223367486716000512
+
+<https://w3id.org/worldbibliotech/schemes/cc/O3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "داستان"@fa . # wire:9223365881315864777
+
+<https://w3id.org/worldbibliotech/schemes/cc/O4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "زندگی‌نامه"@fa . # wire:9223371197197895317
+
+<https://w3id.org/worldbibliotech/schemes/cc/P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "زبان‌شناسی"@fa . # wire:9223366158310172896
+
+<https://w3id.org/worldbibliotech/schemes/cc/P1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "واج‌شناسی"@fa . # wire:9223356982927878992
+
+<https://w3id.org/worldbibliotech/schemes/cc/P2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "صرف‌شناسی"@fa . # wire:9223361914260934123
+
+<https://w3id.org/worldbibliotech/schemes/cc/P3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نحو"@fa . # wire:9223371351237189720
+
+<https://w3id.org/worldbibliotech/schemes/cc/P4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "معناشناسی"@fa . # wire:9223371801114944105
+
+<https://w3id.org/worldbibliotech/schemes/cc/P5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فرهنگ‌نگاری"@fa . # wire:9223356732574020892
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "دین"@fa . # wire:9223363929928347350
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "هندوئیسم"@fa . # wire:9223358788271684142
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "بودیسم"@fa . # wire:9223362127849179740
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "اسلام"@fa . # wire:9223369519835332859
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مسیحیت"@fa . # wire:9223356411110107518
+
+<https://w3id.org/worldbibliotech/schemes/cc/Q5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "یهودیت"@fa . # wire:9223363244552088160
+
+<https://w3id.org/worldbibliotech/schemes/cc/R> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فلسفه"@fa . # wire:9223359192136439416
+
+<https://w3id.org/worldbibliotech/schemes/cc/R1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "تاریخ فلسفه"@fa . # wire:9223365626952281657
+
+<https://w3id.org/worldbibliotech/schemes/cc/R2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "منطق"@fa . # wire:9223363873724887192
+
+<https://w3id.org/worldbibliotech/schemes/cc/R3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "اخلاق"@fa . # wire:9223370727978918786
+
+<https://w3id.org/worldbibliotech/schemes/cc/R4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "زیبایی‌شناسی"@fa . # wire:9223364029010264170
+
+<https://w3id.org/worldbibliotech/schemes/cc/S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "روان‌شناسی"@fa . # wire:9223365695362245794
+
+<https://w3id.org/worldbibliotech/schemes/cc/S1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "روان‌شناسی عمومی"@fa . # wire:9223364464123272865
+
+<https://w3id.org/worldbibliotech/schemes/cc/S2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "روان‌شناسی تجربی"@fa . # wire:9223359199858959369
+
+<https://w3id.org/worldbibliotech/schemes/cc/S3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "روان‌شناسی کاربردی"@fa . # wire:9223355920391872955
+
+<https://w3id.org/worldbibliotech/schemes/cc/S4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "روان‌شناسی اجتماعی"@fa . # wire:9223365562093751936
+
+<https://w3id.org/worldbibliotech/schemes/cc/T> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "آموزش و پرورش"@fa . # wire:9223369693159415407
+
+<https://w3id.org/worldbibliotech/schemes/cc/T1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نظریه‌های آموزشی"@fa . # wire:9223368275054687015
+
+<https://w3id.org/worldbibliotech/schemes/cc/T2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "روش‌های تدریس"@fa . # wire:9223360540521263506
+
+<https://w3id.org/worldbibliotech/schemes/cc/T3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مدیریت مدرسه"@fa . # wire:9223367590730972522
+
+<https://w3id.org/worldbibliotech/schemes/cc/U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "جغرافیا"@fa . # wire:9223371302276666435
+
+<https://w3id.org/worldbibliotech/schemes/cc/U1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "جغرافیای طبیعی"@fa . # wire:9223358458742907196
+
+<https://w3id.org/worldbibliotech/schemes/cc/U2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "جغرافیای ریاضی"@fa . # wire:9223362223726572049
+
+<https://w3id.org/worldbibliotech/schemes/cc/U3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "اقلیم‌شناسی"@fa . # wire:9223369388709632821
+
+<https://w3id.org/worldbibliotech/schemes/cc/U4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "جغرافیای منطقه‌ای"@fa . # wire:9223358442324541456
+
+<https://w3id.org/worldbibliotech/schemes/cc/V> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "تاریخ"@fa . # wire:9223360185679817823
+
+<https://w3id.org/worldbibliotech/schemes/cc/V1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "تاریخ باستان"@fa . # wire:9223354462729154143
+
+<https://w3id.org/worldbibliotech/schemes/cc/V2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "تاریخ قرون وسطی"@fa . # wire:9223369212994148736
+
+<https://w3id.org/worldbibliotech/schemes/cc/V3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "تاریخ معاصر"@fa . # wire:9223356938249313232
+
+<https://w3id.org/worldbibliotech/schemes/cc/V4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "تاریخ هند"@fa . # wire:9223368214416459140
+
+<https://w3id.org/worldbibliotech/schemes/cc/W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "علوم سیاسی"@fa . # wire:9223362205299769943
+
+<https://w3id.org/worldbibliotech/schemes/cc/W1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نظریه سیاسی"@fa . # wire:9223359624521971003
+
+<https://w3id.org/worldbibliotech/schemes/cc/W2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "حکومت"@fa . # wire:9223360614761097043
+
+<https://w3id.org/worldbibliotech/schemes/cc/W3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مدیریت دولتی"@fa . # wire:9223360758103575543
+
+<https://w3id.org/worldbibliotech/schemes/cc/W4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "روابط بین‌الملل"@fa . # wire:9223361807713214102
+
+<https://w3id.org/worldbibliotech/schemes/cc/W5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "حقوق"@fa . # wire:9223371169713634320
+
+<https://w3id.org/worldbibliotech/schemes/cc/X> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "اقتصاد"@fa . # wire:9223362736473963203
+
+<https://w3id.org/worldbibliotech/schemes/cc/X1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نظریه اقتصادی"@fa . # wire:9223359508423594349
+
+<https://w3id.org/worldbibliotech/schemes/cc/X2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "بازرگانی"@fa . # wire:9223366560834650284
+
+<https://w3id.org/worldbibliotech/schemes/cc/X3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "صنعت"@fa . # wire:9223360852493151662
+
+<https://w3id.org/worldbibliotech/schemes/cc/X4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "اقتصاد کار"@fa . # wire:9223354748623487452
+
+<https://w3id.org/worldbibliotech/schemes/cc/X5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "مالیه"@fa . # wire:9223360044755907657
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "جامعه‌شناسی"@fa . # wire:9223356617429879873
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نظریه اجتماعی"@fa . # wire:9223370531489806773
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "نهادهای اجتماعی"@fa . # wire:9223366449494022722
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "آسیب‌شناسی اجتماعی"@fa . # wire:9223370306760655043
+
+<https://w3id.org/worldbibliotech/schemes/cc/Y4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "رفاه اجتماعی"@fa . # wire:9223358785392052717
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "حقوق"@fa . # wire:9223362186693280535
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "فقه و اصول حقوق"@fa . # wire:9223361757960712696
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "حقوق اساسی"@fa . # wire:9223368934422655323
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "حقوق کیفری"@fa . # wire:9223356505172342698
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "حقوق مدنی"@fa . # wire:9223355506016611947
+
+<https://w3id.org/worldbibliotech/schemes/cc/Z5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/cc/> ;
+    skos:prefLabel "حقوق بین‌الملل"@fa . # wire:9223362255140138042
