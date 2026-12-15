@@ -2,41 +2,43 @@
   "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
   "id": "cc",
   "name": "Colon Classification",
-  "description": "Colon Classification notation identifying this subject classification.",
+  "description": "Colon Classification classification scheme (imported from SKOS).",
   "schemeUri": "https://w3id.org/worldbibliotech/schemes/cc/",
   "uriScheme": "CC:{{originalId}}",
-  "linkedDataUri": "https://isko.org/cc/{{originalId}}",
-  "governingBody": "S.R. Ranganathan (historical)",
-  "rightsHolder": "S. R. Ranganathan (Sarada Ranganathan Endowment)",
+  "linkedDataUri": "https://w3id.org/worldbibliotech/schemes/cc/",
+  "governingBody": "unknown",
+  "rightsHolder": null,
   "licence": null,
   "language": "en",
-  "origin": "derived",
+  "origin": "official",
   "status": "active",
-  "source": "apps/book-manager/public/data/classification/cc.json",
+  "source": null,
   "versions": [
     {
-      "path": "files/cc/cc-derived.ttl",
+      "path": "files/cc/cc-2026-12-15-85f6da7e.ttl",
       "mediaType": "text/turtle",
       "sha256": "85f6da7e8996c5ff00a23488bcf2c14049425440ee10a9b06727b1aa7d008f94",
       "bytes": 50144,
       "conceptCount": 155,
-      "origin": "derived",
-      "versionLabel": null,
-      "originalName": null,
-      "addedAt": "2026-12-13T04:48:48.172Z",
-      "arweaveTxId": null,
-      "publishedAt": null
+      "origin": "official",
+      "versionLabel": "2026-12-15",
+      "originalName": "cc-derived.ttl",
+      "addedAt": "2026-12-15T13:19:38.070Z",
+      "arweaveTxId": "chws79WhjOP9n18iyDeJJnbREpECbjH5NKecfoWXp4A",
+      "publishedAt": "2026-12-15T13:19:42.137Z"
     }
   ],
   "tagCorpora": [
     {
       "path": "taxonomies/tags_cc",
-      "contentSha256": "f6206bfbcdf48936b8d806a2847ce6b1fb8733c5c43b21a46c5491a7cba2d7ec",
-      "tagCount": 68,
+      "contentSha256": "ac5acf2934906a1dd2c377cea77b2f5cc33f559a15670894c04314b777e963e6",
+      "tagCount": 156,
       "languages": 27,
-      "createdAt": "2026-12-13T16:39:13.854Z",
-      "sourcePointerArweaveTxId": "VYxuHygvYUfM31iDHc7YvJTs2YpSk7Ze82ympA6TiCU",
-      "arweaveTxId": null
+      "createdAt": "2026-12-15T13:19:38.081Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "30e5f5b004eeafada63b36380c6a7595c4aab50d55cc42eb894f1a9410d8a522",
+      "arweaveTxId": null,
+      "mappingArweaveTxId": "onOcKmE4sKUiVcFanixV0dYw-wjKFNwmPpOwzmyNXj8"
     }
   ]
 }

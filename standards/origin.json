@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.dsafe.ai/StandardDefinition/1.0",
+  "id": "origin",
+  "version": "1.0",
+  "label": "Custom original dataPond",
+  "description": "A testing classification system.",
+  "governingBody": "Data Pond",
+  "isoReference": null,
+  "revisionCycle": "continuous",
+  "status": "active",
+  "props": [
+    {
+      "name": "originalNotation",
+      "type": "string",
+      "nullable": true,
+      "normalize": "original-notation",
+      "display": "as-is",
+      "pattern": "^.*$",
+      "description": "notation."
+    }
+  ],
+  "pk": "originalNotation",
+  "uriScheme": "ORIGINAL:{{originalNotation}}",
+  "linkedDataUri": "missing",
+  "externalApis": []
+}
