@@ -3,18 +3,20 @@
   "typePrefix": "TG",
   "canonical": true,
   "isPrivate": true,
-  "uidStrategy": ["lcc", "ddc", "udc", "clc", "bbk", "tlc", "cc"],
+  "uidStrategy": "native-only",
+  "compositeUid": ["classificationSystem", "originalId"],
   "multipleInstances": false,
   "props": [
-    { "name": "title",              "type": "string" },
-    { "name": "description",        "type": "string" },
-    { "name": "originalLang",       "type": "string" },
-    { "name": "classificationSystem", "type": "string" },
-    { "name": "ageGradeBand",       "type": "number", "bits": 8 },
-    { "name": "previewTxId",        "type": "string" },
-    { "name": "safe",               "type": "boolean" },
-    { "name": "deleted",            "type": "boolean" },
-    { "name": "isRootContainer",    "type": "boolean", "source": "extended" }
+    { "name": "title",                "type": "string" },
+    { "name": "description",          "type": "string" },
+    { "name": "originalLang",         "type": "string" },
+    { "name": "classificationSystem", "alias": "systemId", "type": "string",  "source": "slim", "perLang": false, "nullable": true },
+    { "name": "originalId",           "type": "string",  "source": "slim", "perLang": false, "nullable": true },
+    { "name": "ageGradeBand",         "type": "number",  "bits": 8 },
+    { "name": "previewTxId",          "type": "string" },
+    { "name": "safe",                 "type": "boolean" },
+    { "name": "deleted",              "type": "boolean" },
+    { "name": "isRootContainer",      "type": "boolean", "source": "slim", "perLang": false }
   ],
   "instanceFields": [],
   "relations": [
@@ -26,16 +28,12 @@
     {
       "name": "byClassificationSystem",
       "keys": ["classificationSystem"],
-      "linkToUidStrategy": true,
-      "classifier": {
-        "type": "prefix",
-        "separator": "-",
-        "fallback": "standard",
-        "customMappings": {
-          "origin": "origin"
-        }
-      }
+      "perLang": false
+    },
+    {
+      "name": "byOriginalId",
+      "keys": ["classificationSystem", "originalId"],
+      "perLang": false
     }
   ]
 }
-

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://registry.worldbibliotech.com/schemas/settings/library.1.0.json",
+  "title": "Canonical library namespace settings (v1)",
+  "type": "object",
+  "properties": {
+    "language": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 16,
+      "description": "Preferred ISO 639-2/3 corpus language code (e.g. 'eng', 'fra')."
+    },
+    "classificationSystem": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "description": "Preferred classification system identifier or name."
+    }
+  },
+  "additionalProperties": false
+}

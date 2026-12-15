@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.dsafe.ai/TaxonomyDefinition/1.0",
+  "title": "TaxonomyDefinition",
+  "description": "Defines one subject classification taxonomy (standard, derived, or imported SKOS) without injecting ORM columns.",
+  "type": "object",
+  "required": ["$schema", "id", "name", "origin", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "const": "https://schemas.dsafe.ai/TaxonomyDefinition/1.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,63}$",
+      "description": "Stable classificationSystem key stored on Tag.classificationSystem."
+    },
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "schemeUri": { "type": ["string", "null"] },
+    "uriScheme": { "type": ["string", "null"] },
+    "linkedDataUri": { "type": ["string", "null"] },
+    "governingBody": { "type": ["string", "null"] },
+    "rightsHolder": { "type": ["string", "null"] },
+    "licence": { "type": ["string", "null"] },
+    "language": { "type": ["string", "null"] },
+    "origin": {
+      "type": "string",
+      "enum": ["official", "derived", "imported", "origin"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "withdrawn"]
+    },
+    "source": { "type": ["string", "null"] },
+    "versions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "mediaType", "sha256", "bytes", "origin", "addedAt"],
+        "additionalProperties": false,
+        "properties": {
+          "path": { "type": "string" },
+          "mediaType": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "bytes": { "type": "integer", "minimum": 0 },
+          "conceptCount": { "type": "integer", "minimum": 0 },
+          "origin": { "type": "string", "enum": ["official", "derived", "imported"] },
+          "versionLabel": { "type": ["string", "null"] },
+          "originalName": { "type": ["string", "null"] },
+          "addedAt": { "type": "string" },
+          "arweaveTxId": { "type": ["string", "null"] },
+          "publishedAt": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

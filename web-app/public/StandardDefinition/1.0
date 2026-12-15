@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.dsafe.ai/StandardDefinition/1.0",
+  "title": "StandardDefinition",
+  "description": "Defines one international identifier standard within the D-SAFE ORM.",
+  "type": "object",
+  "required": ["$schema", "id", "version", "label", "governingBody", "revisionCycle", "status", "props"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string", "const": "https://schemas.dsafe.ai/StandardDefinition/1.0" },
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$", "description": "Stable lowercase kebab-case identifier. Frozen once published." },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+$", "description": "Semver of the definition file (not the ISO standard version)." },
+    "label": { "type": "string" },
+    "description": { "type": "string" },
+    "governingBody": { "type": "string" },
+    "isoReference": { "type": ["string", "null"] },
+    "revisionCycle": {
+      "type": "string",
+      "enum": ["annual", "triennial", "decennial", "irregular", "continuous", "frozen"]
+    },
+    "status": {
+      "type": "string",
+      "pattern": "^(active|deprecated|superseded-by:[a-z][a-z0-9-]*)$"
+    },
+    "props": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "normalize"],
+        "additionalProperties": false,
+        "properties": {
+          "name":        { "type": "string" },
+          "type":        { "type": "string", "enum": ["string", "uint32", "uint64"] },
+          "nullable":    { "type": "boolean", "default": true },
+          "normalize":   { "type": "string" },
+          "display":     { "type": "string" },
+          "checkDigit": {
+            "type": "object",
+            "required": ["algorithm", "position"],
+            "additionalProperties": false,
+            "properties": {
+              "algorithm": { "type": "string" },
+              "position":  { "type": "string", "enum": ["last", "embedded"] }
+            }
+          },
+          "pattern":     { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "pk": {
+      "type": "string",
+      "description": "Name of the prop that serves as the primary key for crosswalk and LoadInstance(). Required when uriScheme is non-null."
+    },
+    "uriScheme":     { "type": ["string", "null"] },
+    "linkedDataUri": { "type": ["string", "null"] },
+    "externalApis": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind", "fieldMapping"],
+        "additionalProperties": false,
+        "properties": {
+          "id":             { "type": "string" },
+          "name":           { "type": "string" },
+          "kind":           { "type": "string", "enum": ["lookup", "search"] },
+          "maxResults":     { "type": "integer", "minimum": 1 },
+          "requiresApiKey": { "type": "boolean", "default": false },
+          "rateLimit": {
+            "oneOf": [
+              { "type": "null" },
+              {
+                "type": "object",
+                "required": ["requests", "windowSeconds"],
+                "additionalProperties": false,
+                "properties": {
+                  "requests":      { "type": "integer", "minimum": 1 },
+                  "windowSeconds": { "type": "integer", "minimum": 1 }
+                }
+              }
+            ]
+          },
+          "fieldMapping": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["source", "target", "overwrite"],
+              "additionalProperties": false,
+              "properties": {
+                "source":    { "type": "string" },
+                "target":    { "type": "string" },
+                "overwrite": { "type": "string", "enum": ["always", "if-empty", "never"] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "translations": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "props": {
+            "type": "object",
+            "additionalProperties": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

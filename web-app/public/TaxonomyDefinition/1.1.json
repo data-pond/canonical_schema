@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
+  "title": "TaxonomyDefinition",
+  "description": "Defines one subject classification taxonomy (standard, derived, or imported SKOS) without injecting ORM columns. 1.1 adds tagCorpora: the versions of this system's TAG_ONLY topic corpus (taxonomies/tags_<id>/), pinned by content hash and Arweave transaction.",
+  "type": "object",
+  "required": [
+    "$schema",
+    "id",
+    "name",
+    "origin",
+    "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "const": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,63}$",
+      "description": "Stable classificationSystem key stored on Tag.classificationSystem."
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "schemeUri": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "uriScheme": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "linkedDataUri": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "governingBody": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rightsHolder": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "licence": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "origin": {
+      "type": "string",
+      "enum": [
+        "official",
+        "derived",
+        "imported",
+        "origin"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "withdrawn"
+      ]
+    },
+    "source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "versions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "mediaType",
+          "sha256",
+          "bytes",
+          "origin",
+          "addedAt"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "mediaType": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "conceptCount": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "official",
+              "derived",
+              "imported"
+            ]
+          },
+          "versionLabel": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "originalName": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "addedAt": {
+            "type": "string"
+          },
+          "arweaveTxId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publishedAt": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "tagCorpora": {
+      "type": "array",
+      "description": "Versions of this system's TAG_ONLY topic corpus, oldest first. A books corpus pins one by contentSha256; loaders fetch it from Arweave.",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "contentSha256",
+          "tagCount",
+          "languages",
+          "createdAt"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Folder of this version, relative to the package (taxonomies/tags_<id>)."
+          },
+          "contentSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "sha256 over the sorted \"file\\tsha256\" lines of the corpus files."
+          },
+          "tagCount": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "languages": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "sourcePointerArweaveTxId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The published collection corpus pointer it was extracted from, if any."
+          },
+          "arweaveTxId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Arweave transaction of this version's file list, once uploaded."
+          },
+          "mappingSha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "sha256 of the compact Array<[originalId, wireId]> mapping file (<id>.mapping.json)."
+          },
+          "mappingArweaveTxId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Arweave transaction of <id>.mapping.json, anchored in AddressRegistry under TAXONOMY_MAPPING::<id>."
+          }
+        }
+      }
+    }
+  }
+}

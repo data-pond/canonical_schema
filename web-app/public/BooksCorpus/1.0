@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.dsafe.ai/BooksCorpus/1.0",
+  "title": "BooksCorpus",
+  "description": "Separate Books & Authors corpus schema: contains Book (0), Person (1), per-language BookTagRelations (<lang>_BOOKTAG_0.bin), and the list of required classification systems used to classify those books — with NO Tag definitions.",
+  "type": "object",
+  "required": [
+    "$schema",
+    "kind",
+    "schemaVersion",
+    "layoutHash",
+    "publishId",
+    "versionId",
+    "generatedAt",
+    "languages",
+    "classificationSystems",
+    "objects",
+    "bookTagRelations"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "const": "https://schemas.dsafe.ai/BooksCorpus/1.0"
+    },
+    "kind": {
+      "type": "string",
+      "const": "BOOKS"
+    },
+    "schemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "layoutHash": {
+      "type": "string"
+    },
+    "publishId": {
+      "type": "string"
+    },
+    "versionId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 2
+      }
+    },
+    "classificationSystems": {
+      "type": "array",
+      "description": "Classification systems used to classify books in this corpus (required systems plus any publisher-added systems).",
+      "items": {
+        "type": "object",
+        "required": [
+          "system",
+          "required",
+          "topicsReferenced"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "system": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "topicsReferenced": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "contentSha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "arweaveTxId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "objects": {
+      "type": "object",
+      "description": "Only Book (0) and Person (1) models; Tag (2) definitions are excluded by design.",
+      "required": [
+        "0",
+        "1"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "0": {
+          "$ref": "#/$defs/modelEntry"
+        },
+        "1": {
+          "$ref": "#/$defs/modelEntry"
+        }
+      }
+    },
+    "bookTagRelations": {
+      "type": "object",
+      "description": "Per-language BookTagRelations binary file (<lang>_BOOKTAG_0.bin) mapping book wireIds to topic wireIds.",
+      "additionalProperties": {
+        "$ref": "#/$defs/fileRef"
+      }
+    }
+  },
+  "$defs": {
+    "fileRef": {
+      "type": "object",
+      "required": [
+        "file",
+        "byteLength"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "byteLength": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "arweaveTxId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "modelEntry": {
+      "type": "object",
+      "required": [
+        "recordCount",
+        "tiers"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "recordCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tiers": {
+          "type": "object",
+          "required": [
+            "slim",
+            "extended",
+            "prov",
+            "ai-for-D-safe"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "slim": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/fileRef"
+              }
+            },
+            "extended": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/fileRef"
+              }
+            },
+            "prov": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/fileRef"
+              }
+            },
+            "ai-for-D-safe": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/fileRef"
+              }
+            },
+            "search": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/fileRef"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

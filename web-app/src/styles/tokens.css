@@ -1,0 +1,105 @@
+:root {
+  color-scheme: light;
+
+  /* Colour tokens matching apps/pondenterprise.com */
+  --color-bg: #f5f4f7;
+  --color-surface: #ebe9f0;
+  --color-card: #ffffff;
+  --color-text: #1e1c24;
+  --color-accent: #7c3aed;
+  --color-divider: color-mix(in srgb, #1e1c24 15%, transparent);
+  --color-accent-100: #ede9fe;
+  --color-accent-200: #ddd6fe;
+  --color-accent-300: #c4b5fd;
+  --color-accent-400: #a78bfa;
+  --color-accent-500: #8b5cf6;
+  --color-accent-600: #7c3aed;
+  --color-accent-700: #6d28d9;
+  --color-accent-800: #5b21b6;
+  --color-accent-900: #4c1d95;
+  --color-pass: #15803d;
+  --color-reject: #be123c;
+  --color-text-muted: color-mix(in srgb, var(--color-text) 80%, transparent);
+  --color-text-subtle: color-mix(in srgb, var(--color-text) 70%, transparent);
+  --color-text-quiet: #4a4752;
+  --color-code-bg: #1e1c24;
+  --color-code-text: #ebe9f0;
+
+  /* Bridge relationship semantic colours */
+  --rel-eq-bg: #ede9fe;
+  --rel-eq-text: #5b21b6;
+  --rel-eq-line: #a78bfa;
+  --rel-parent-bg: #e3f1e8;
+  --rel-parent-text: #15803d;
+  --rel-parent-line: #86efac;
+  --rel-child-bg: #f8ecd6;
+  --rel-child-text: #8a4b08;
+  --rel-child-line: #e7cf9f;
+
+  /* Status tokens */
+  --status-running: #15803d;
+  --status-running-bg: #e3f1e8;
+  --status-running-line: #b9dcc6;
+  --status-building: #8a4b08;
+  --status-building-bg: #f8ecd6;
+  --status-building-line: #e7cf9f;
+  --status-designed: #55525c;
+  --status-designed-bg: #e7e5eb;
+  --status-designed-line: #cfccd6;
+
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', 'Noto Serif Thai', Georgia, 'Times New Roman', serif;
+  --font-heading-weight: 600;
+  --font-body: 'Lora', 'Noto Serif Thai', Georgia, 'Times New Roman', serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  /* Radii & shadows */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 7px;
+  --shadow-sm: 0 1px 2px color-mix(in srgb, #2a2733 14%, transparent);
+  --shadow-md: 0 3px 10px color-mix(in srgb, #2a2733 16%, transparent);
+  --shadow-lg: 0 12px 32px color-mix(in srgb, #2a2733 22%, transparent);
+  --shadow-card: 0 4px 18px rgba(30, 28, 36, 0.06);
+  --shadow-lift: 0 14px 32px rgba(30, 28, 36, 0.12);
+
+  --page-pad: clamp(16px, 4vw, 24px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--color-accent-700);
+}
+a:hover {
+  color: var(--color-accent-900);
+}
+
+code {
+  font-family: var(--font-mono);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

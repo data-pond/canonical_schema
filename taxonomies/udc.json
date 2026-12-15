@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
+  "id": "udc",
+  "name": "Universal Decimal Classification",
+  "description": "UDC notation identifying this subject classification.",
+  "schemeUri": "https://w3id.org/worldbibliotech/schemes/udc/",
+  "uriScheme": "UDC:{{originalId}}",
+  "linkedDataUri": "https://udcsummary.info/php/index.php?c={{originalId}}",
+  "governingBody": "UDC Consortium",
+  "rightsHolder": "UDC Consortium",
+  "licence": null,
+  "language": "en",
+  "origin": "derived",
+  "status": "active",
+  "source": "apps/book-manager/public/data/classification/udc.json",
+  "versions": [
+    {
+      "path": "files/udc/udc-derived.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "a6a42ffd5e52b17f70ff20179865ce23aefc95645c63a219e82315fb7db5392d",
+      "bytes": 197138,
+      "conceptCount": 579,
+      "origin": "derived",
+      "versionLabel": null,
+      "originalName": null,
+      "addedAt": "2026-12-13T04:48:48.306Z",
+      "arweaveTxId": null,
+      "publishedAt": null
+    }
+  ],
+  "tagCorpora": [
+    {
+      "path": "taxonomies/tags_udc",
+      "contentSha256": "76d7f5302e3e429e055dd5a69bbead0085c7806034e2ddddb0191aad9a383e0f",
+      "tagCount": 91,
+      "languages": 27,
+      "createdAt": "2026-12-13T16:39:13.854Z",
+      "sourcePointerArweaveTxId": "VYxuHygvYUfM31iDHc7YvJTs2YpSk7Ze82ympA6TiCU",
+      "arweaveTxId": null
+    }
+  ]
+}

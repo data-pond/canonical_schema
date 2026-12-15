@@ -1,5 +1,7 @@
 # @the_library/canonical-schemas Governance
 
+> **GitFlow & Release CI:** See [GITFLOW.md](../../../GITFLOW.md) for branch naming, PR verification gates, multi-language & bridge checks, and automated npm publishing.
+
 ## Who may propose changes
 
 Any contributor to the The World Library project may open a PR. All PRs that touch

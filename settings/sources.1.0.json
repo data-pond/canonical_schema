@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://registry.worldbibliotech.com/schemas/settings/sources.1.0.json",
+  "title": "Canonical sources namespace settings (v1)",
+  "oneOf": [
+    {
+      "type": "boolean",
+      "description": "Value for key 'hidePaused'."
+    },
+    {
+      "type": "object",
+      "description": "Value for key '<collectionKey>'.",
+      "properties": {
+        "keepUpdated": { "type": "boolean" },
+        "pinned": { "type": "string" },
+        "releaseRef": {
+          "type": "object",
+          "properties": {
+            "anchorChainId": { "type": "number" },
+            "contractAddress": { "type": "string" },
+            "key": { "type": "string" },
+            "arweaveTxId": { "type": "string" },
+            "sha256Hash": { "type": "string" },
+            "blockNumber": { "type": "number" }
+          },
+          "required": ["anchorChainId", "contractAddress", "key", "arweaveTxId", "sha256Hash"],
+          "additionalProperties": true
+        }
+      },
+      "required": ["keepUpdated"],
+      "additionalProperties": false
+    }
+  ]
+}

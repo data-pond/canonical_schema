@@ -119,7 +119,7 @@ The two-character type prefix comes from each model's `typePrefix` in `definitio
 | `BK` | Book | A bibliographic Work. One Book may have many editions (its instances). |
 | `PR` | Person | An author, editor, illustrator, or other named contributor. |
 | `TG` | Tag | A subject classification, topic, or collection tag. |
-| `CS` | ClassificationSystem | A classification scheme a Tag belongs to. |
+| `CS` | *(Retired)* ClassificationSystem | Previously objectType `3` (reserved; superseded by `Tag.classificationSystem`). |
 | `PO` | Post | A discussion post. |
 | `ST` | Settings | A public reader setting record (per device or all-device). |
 
@@ -214,8 +214,8 @@ The Linked Data URIs are **not served yet**. The planned content negotiation is:
 | Book (Work) | `uidStrategy: "native-only"` | `DL:C:BK:BK{body}{check}` | — (Mode N always) |
 | Book edition (instance) | `instanceUidStrategy: ["isbn"]` | `isbn:9780262033848` | Mode DERIVED |
 | Person | `uidStrategy: ["isni", "orcid"]` | `isni:0000000121032683` | `DL:C:PR:PR{body}{check}` |
-| Tag | `uidStrategy: ["lcc", "ddc", "udc", "clc", "bbk", "tlc", "cc"]` | e.g. `ddc:510` | `DL:C:TG:TG{body}{check}` |
-| ClassificationSystem, Post | — / `"native-only"` | Mode N | — |
+| Tag | `compositeUid: ["classificationSystem", "originalId"]` | e.g. `ddc:510` | `DL:C:TG:TG{body}{check}` |
+| Post, Settings | `native-only` | Mode N | — |
 
 A Book is always Mode N — ISBN identifies an *edition*, not the Work itself. A single Work can have many editions, each with its own ISBN.
 
@@ -253,7 +253,7 @@ Every generated model class (`@the_library/public/models/models`) has these iden
 
 - **`toPID()` / `toNativePID()`** — always returns the Mode N SFCUID (`DL:C:BK:BK…`). Synchronous, no worker needed. Available on every entity regardless of `uidStrategy`.
 - **`static fromPID(pid)`** — the reverse: accepts a Mode N SFCUID or a bare PID (13-character or legacy 7-character body) and returns `{ wireId }`, or `null` if it doesn't match the model's prefix or its check character.
-- **`sfcuid()`** — returns Mode S when a standard prop is populated, otherwise falls back to Mode N. Only present on standards-first models (`uidStrategy: string[]`, e.g. Person and Tag). Not present on `native-only` models (Book at Work level, Post, ClassificationSystem).
+- **`sfcuid()`** — returns Mode S when a standard identifier (`uidStrategy: string[]`, e.g. `Person`) or `compositeUid` (`Tag`: `<classificationSystem>:<originalId>`) is populated, otherwise falls back to Mode N. On `native-only` models without `compositeUid` (`Book` at Work level, `Post`, `Settings`), it returns Mode N.
 - **`BookInstance.sfcuid()`** — a Book edition's own identifier: `isbn:…` when the edition has an ISBN, otherwise a Mode DERIVED ID built from the parent Book's `toPID()` (§4.3).
 
 ### 8.2 Priority for `sfcuid()`
@@ -298,8 +298,8 @@ Use the model classes: `toPID()` to encode and `fromPID()` to decode. The low-le
 
 The canonical definitions used throughout this system live in `@the_library/canonical-schemas`. This package:
 - Exports TypeScript interfaces (`StandardAdapter`, `StandardDefinition`)
-- Contains JSON definition files for each standard (`standards/isbn.json`, `standards/isni.json`, etc.)
-- Contains model definition files (`definitions/canonical/Book.json`, `Person.json`, `Tag.json`, `ClassificationSystem.json`, `Post.json`)
+- Contains JSON definition files for identifier standards (`standards/isbn.json`, `standards/isni.json`, etc.) and taxonomies (`taxonomies/lcc.json`, `taxonomies/ddc.json`, etc.)
+- Contains model definition files (`definitions/canonical/Book.json`, `Person.json`, `Tag.json`, `Post.json`, `Settings.json`)
 - Contains enum definitions (`definitions/canonical/enums/`)
 - Has **no runtime code** — it is types and definition data only
 

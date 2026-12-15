@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
+  "id": "tlc",
+  "name": "Thai Library Classification",
+  "description": "TLC notation identifying this subject classification.",
+  "schemeUri": "https://w3id.org/worldbibliotech/schemes/tlc/",
+  "uriScheme": "TLC:{{originalId}}",
+  "linkedDataUri": "https://nlt.go.th/tlc/{{originalId}}",
+  "governingBody": "National Library of Thailand",
+  "rightsHolder": "unknown (Thai-language schedule; origin not recorded in book-manager)",
+  "licence": null,
+  "language": "th",
+  "origin": "derived",
+  "status": "active",
+  "source": "apps/book-manager/public/data/classification/tlc.json",
+  "versions": [
+    {
+      "path": "files/tlc/tlc-derived.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "4c111b048967d35ef273d941895fe5ddba875e7ad73dc4add304b67edaf74082",
+      "bytes": 284588,
+      "conceptCount": 713,
+      "origin": "derived",
+      "versionLabel": null,
+      "originalName": null,
+      "addedAt": "2026-12-13T04:48:48.292Z",
+      "arweaveTxId": null,
+      "publishedAt": null
+    }
+  ],
+  "tagCorpora": [
+    {
+      "path": "taxonomies/tags_tlc",
+      "contentSha256": "6147fcf6f18ee7348b9ef5c07a01af05f5c1926f0c570f5efe6e6ea867e85bdf",
+      "tagCount": 180,
+      "languages": 27,
+      "createdAt": "2026-12-13T16:39:13.854Z",
+      "sourcePointerArweaveTxId": "VYxuHygvYUfM31iDHc7YvJTs2YpSk7Ze82ympA6TiCU",
+      "arweaveTxId": null
+    }
+  ]
+}

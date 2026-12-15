@@ -1,11 +1,15 @@
 {
   "name": "@the_library/canonical-schemas",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "prepare": "tsc -p tsconfig.json"
+    "prepare": "tsc -p tsconfig.json",
+    "copy:schemas": "pnpm --filter @the_library/canonical-schemas-web-app run copy:schemas"
   },
   "exports": {
     "./types/StandardAdapter": {
@@ -14,15 +18,39 @@
     "./types/StandardDefinition": {
       "types": "./dist/StandardDefinition.d.ts"
     },
+    "./types/TaxonomyDefinition": {
+      "types": "./dist/TaxonomyDefinition.d.ts"
+    },
+    "./types/BooksCorpus": {
+      "types": "./dist/BooksCorpus.d.ts"
+    },
     "./standards/*": "./standards/*.json",
+    "./taxonomies/*": "./taxonomies/*.json",
+    "./taxonomies/*.json": "./taxonomies/*.json",
+    "./taxonomies/tags_*/corpus.json": "./taxonomies/tags_*/corpus.json",
+    "./taxonomies/tags_*/mapping.json": "./taxonomies/tags_*/mapping.json",
+    "./taxonomies/files/*": "./taxonomies/files/*",
+    "./taxonomies/translations/*": "./taxonomies/translations/*",
+    "./taxonomies/bridges/*": "./taxonomies/bridges/*",
     "./settings/*": "./settings/*.json",
     "./definitions/*": "./definitions/*.json",
     "./schemas/StandardDefinition/1.0": "./schemas/StandardDefinition.1.0.json",
+    "./schemas/TaxonomyDefinition/1.0": "./schemas/TaxonomyDefinition.1.0.json",
+    "./schemas/TaxonomyDefinition/1.1": "./schemas/TaxonomyDefinition.1.1.json",
+    "./schemas/BooksCorpus/1.0": "./schemas/BooksCorpus.1.0.json",
     "./package.json": "./package.json"
   },
   "files": [
     "dist",
     "standards",
+    "taxonomies/*.json",
+    "taxonomies/*.md",
+    "taxonomies/tags_*/corpus.json",
+    "taxonomies/tags_*/mapping.json",
+    "taxonomies/files",
+    "taxonomies/translations",
+    "taxonomies/bridges",
+    "taxonomies/scripts",
     "settings",
     "definitions",
     "schemas",

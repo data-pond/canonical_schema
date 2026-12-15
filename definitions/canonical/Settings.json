@@ -1,0 +1,21 @@
+{
+  "name": "Settings",
+  "typePrefix": "ST",
+  "canonical": true,
+  "isPrivate": false,
+  "uidStrategy": "native-only",
+  "multipleInstances": false,
+  "props": [
+    { "name": "namespace",    "type": "string" },
+    { "name": "key",          "type": "string" },
+    { "name": "value",        "type": "string" },
+    { "name": "valueVersion", "type": "number" },
+    { "name": "deviceId",     "type": "string" },
+    { "name": "deviceClass",  "type": "string" },
+    { "name": "screenWidth",  "type": "number" },
+    { "name": "screenHeight", "type": "number" },
+    { "name": "deviceModel",  "type": "string" }
+  ],
+  "instanceFields": [],
+  "relations": []
+}

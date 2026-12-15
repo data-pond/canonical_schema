@@ -43,13 +43,20 @@ Most apps never install it directly. `@the_library/public` already ships the mod
 
 | Path | What it holds |
 |---|---|
-| `standards/*.json` | 11 standard definitions, one per identifier or classification standard (see [Standards](#standards)) |
-| `definitions/canonical/*.json` | 5 model definitions: `Book`, `Person`, `Tag`, `ClassificationSystem`, `Post` |
+| `standards/*.json` | 4 identifier standard definitions (`isbn`, `issn`, `isni`, `orcid`) and legacy reference metadata (see [Standards](#standards)) |
+| `taxonomies/*.json` | Declarative taxonomy definitions (`TaxonomyDefinition.1.0`), one per classification scheme (`origin`, `lcc`, `ddc`, `udc`, `clc`, `bbk`, `tlc`, `cc`, `sudocs`, …) |
+| `definitions/canonical/*.json` | 5 active model definitions: `Book`, `Person`, `Tag`, `Post`, `Settings` |
 | `definitions/canonical/enums/*.json` | 4 enums: `BookMethod`, `CopyrightStatus`, `QualityScore`, `RecordingStatus` |
 | `definitions/canonical/relationship-actions.json` | Numeric IDs of the relationship actions (`reply`, `postInTag`) |
 | `definitions/canonical/tags.json` | Built-in discussion tags (`100` general, `101` announcements, `102` introductions) |
 | `schemas/StandardDefinition.1.0.json` | JSON Schema that every `standards/*.json` file follows |
+| `schemas/TaxonomyDefinition.1.0.json` | JSON Schema that every `taxonomies/*.json` file follows |
+| `schemas/TaxonomyDefinition.1.1.json` | 1.0 plus `tagCorpora`: the versions of the system's TAG_ONLY topic corpus, pinned by `contentSha256` and Arweave tx |
+| `schemas/BooksCorpus.1.0.json` | Separate Books & Authors corpus schema: Book (`0`), Person (`1`), `BookTagRelations`, and required `classificationSystems` (no Tag definitions) |
+| `taxonomies/tags_<id>/` | TAG_ONLY topic corpus of a system: `<lang>_TAG_{slim,extended,prov}_0.bin.gz` (the bytes uploaded to Arweave) and `corpus.json` (source, file hashes, `contentSha256`). Only `corpus.json` ships in the npm package; the binaries live in the repo and on Arweave. Written by book-manager's `pnpm run tags:extract`. |
 | `types/StandardDefinition.ts` | TypeScript shape of a standard definition: `StandardDefinition`, `StandardProp`, `ExternalApiEntry`, `FieldMapping` |
+| `types/TaxonomyDefinition.ts` | TypeScript shape of a taxonomy definition: `TaxonomyDefinition`, `TaxonomyVersionEntry`, `TaxonomyOrigin`, `TaxonomyStatus` |
+| `types/BooksCorpus.ts` | TypeScript shape of the Books & Authors corpus schema: `BooksCorpusSchema`, `BooksCorpusSystemRequirement`, `BooksCorpusFileRef` |
 | `types/StandardAdapter.ts` | The interface each adapter implements: `StandardAdapter`, `StandardApiAdapter`, `ValidationResult` |
 | `governance/` | [`GOVERNANCE.md`](https://unpkg.com/@the_library/canonical-schemas/governance/GOVERNANCE.md) (how changes are approved) and [`changelog.md`](https://unpkg.com/@the_library/canonical-schemas/governance/changelog.md) |
 | `uid-documentation.md` | [How records are identified](https://unpkg.com/@the_library/canonical-schemas/uid-documentation.md): wire IDs, PIDs and SFCUIDs |
@@ -61,9 +68,12 @@ Everything is reachable through the package's `exports` map:
 | Import path | File |
 |---|---|
 | `@the_library/canonical-schemas/standards/<id>` | `standards/<id>.json` |
+| `@the_library/canonical-schemas/taxonomies/<id>` | `taxonomies/<id>.json` |
 | `@the_library/canonical-schemas/definitions/<path>` | `definitions/<path>.json`, e.g. `definitions/canonical/Book` |
 | `@the_library/canonical-schemas/schemas/StandardDefinition/1.0` | `schemas/StandardDefinition.1.0.json` |
+| `@the_library/canonical-schemas/schemas/TaxonomyDefinition/1.0` | `schemas/TaxonomyDefinition.1.0.json` |
 | `@the_library/canonical-schemas/types/StandardDefinition` | `types/StandardDefinition.ts` |
+| `@the_library/canonical-schemas/types/TaxonomyDefinition` | `types/TaxonomyDefinition.ts` |
 | `@the_library/canonical-schemas/types/StandardAdapter` | `types/StandardAdapter.ts` |
 
 JSON, in Node (the `with { type: 'json' }` attribute is required there; bundlers such as Vite don't need it):
@@ -100,7 +110,7 @@ The JSON Schema's `$id` (and every standard file's `$schema`) is `https://schema
         │   • gives every prop name a permanent numeric propId (binary.json)
         │   • records each layout version (versions.json)
         ▼
-@the_library/public                   generated model classes: Book, Person, Tag, ClassificationSystem, Post
+@the_library/public                   generated model classes: Book, Person, Tag, Post, Settings
                                       per-language getters/setters, validate<Standard>(), sfcuid()
 
 @the_library/standard-adapters        implements StandardAdapter for each standard:
@@ -122,10 +132,10 @@ The canonical model is compatible with UNIMARC by design: its records are built 
 | Title | 200 | 245 | Book: `title` |
 | Publication: publisher and date | 210 | 260 / 264 | Book edition: `publisher`, `publicationDate` |
 | Summary | 330 | 520 | Book: `description` |
-| Universal Decimal Classification | 675 | 080 | Tag: `udcNotation` |
-| Dewey Decimal Classification | 676 | 082 | Tag: `ddcNotation`; Book: `deweyDecimal` |
-| Library of Congress Classification | 680 | 050 | Tag: `lccNotation`; Book: `locCallNumber` |
-| Other classifications (CLC, BBK, Thai, Colon) | 686 | 084 | Tag: `clcNotation`, `bbkNotation`, `tlcNotation`, `ccNotation` |
+| Universal Decimal Classification | 675 | 080 | Tag: `classificationSystem: "udc"`, `originalId` |
+| Dewey Decimal Classification | 676 | 082 | Tag: `classificationSystem: "ddc"`, `originalId`; Book: `deweyDecimal` |
+| Library of Congress Classification | 680 | 050 | Tag: `classificationSystem: "lcc"`, `originalId`; Book: `locCallNumber` |
+| Other classifications (CLC, BBK, Thai, Colon, …) | 686 | 084 | Tag: `classificationSystem` + `originalId` |
 | Personal name, intellectual responsibility | 700 / 701 | 100 / 700 | Book: `authors` → Person |
 | Electronic location | 856 | 856 | Book edition: `downloadTxId` (the file on Arweave) |
 
@@ -148,23 +158,25 @@ Each file in `standards/` describes one standard: the props it adds to a model (
 | `isni` | International Standard Name Identifier (ISO 27729:2012) | ISNI International Agency | `isniId` | `compact-16` → `grouped-4x4` | `iso7064-mod11-2` | `isni-sru` (search) |
 | `orcid` | Open Researcher and Contributor ID | ORCID Inc. | `orcidId` | `hyphenated-4x4` → `hyphenated-4x4` | `iso7064-mod11-2` | `orcid-lookup`, `orcid-public-api` (search) |
 
-**Classifications**
+**Classifications** (`taxonomies/*.json`)
 
-| `id` | Standard | Governing body | Prop |
+Classification schemes are declared in `taxonomies/<id>.json` (`TaxonomyDefinition.1.0`), rather than injected as per-scheme props on `Tag`. `Tag` stores language-invariant (`perLang: false`) `classificationSystem` (aliased as `systemId`) and `originalId`, so any new taxonomy works without recompiling the binary schema:
+
+| `id` | Classification system | Governing body | Prop (`Tag`) |
 |---|---|---|---|
-| `ddc` | Dewey Decimal Classification | OCLC (licensed from Library of Congress) | `ddcNotation` |
-| `lcc` | Library of Congress Classification | Library of Congress | `lccNotation` |
-| `udc` | Universal Decimal Classification | UDC Consortium | `udcNotation` |
-| `clc` | Chinese Library Classification | National Library of China | `clcNotation` |
-| `bbk` | Library-Bibliographical Classification (ББК) | Russian State Library | `bbkNotation` |
-| `tlc` | Thai Library Classification | National Library of Thailand | `tlcNotation` |
-| `cc` | Colon Classification | S.R. Ranganathan (historical) | `ccNotation` |
-
-Each classification normalises with its own `<id>-notation` algorithm, displays the notation as stored, has no check digit and lists no external API: a notation is assigned from the content, not looked up.
+| `origin` | World Library Native Topic Tree | World Library | `classificationSystem: "origin"`, `originalId: null` |
+| `ddc` | Dewey Decimal Classification | OCLC (licensed from Library of Congress) | `classificationSystem: "ddc"`, `originalId` |
+| `lcc` | Library of Congress Classification | Library of Congress | `classificationSystem: "lcc"`, `originalId` |
+| `udc` | Universal Decimal Classification | UDC Consortium | `classificationSystem: "udc"`, `originalId` |
+| `clc` | Chinese Library Classification | National Library of China | `classificationSystem: "clc"`, `originalId` |
+| `bbk` | Library-Bibliographical Classification (ББК) | Russian State Library | `classificationSystem: "bbk"`, `originalId` |
+| `tlc` | Thai Library Classification | National Library of Thailand | `classificationSystem: "tlc"`, `originalId` |
+| `cc` | Colon Classification | S.R. Ranganathan (historical) | `classificationSystem: "cc"`, `originalId` |
+| `sudocs` | Superintendent of Documents Classification | US Government Publishing Office | `classificationSystem: "sudocs"`, `originalId` |
 
 The normalised form is the standard's own storage format, not a general rule: ORCID keeps its hyphens because the ORCID specification requires `NNNN-NNNN-NNNN-NNNX`, while ISBN drops them because library practice does.
 
-Every standard's URI scheme is `<ID>:{{<prop>}}`, for example `ISBN:{{isbn}}` or `DDC:{{ddcNotation}}`.
+Every identifier standard's URI scheme is `<ID>:{{<prop>}}` (for example `ISBN:{{isbn}}`); every taxonomy's URI scheme is `<ID>:{{originalId}}` (for example `DDC:{{originalId}}`).
 
 An external API entry declares its `kind` (`lookup`: fetch by a known identifier; `search`: find candidates from partial information), its rate limit, and how response fields map onto model props:
 
@@ -176,15 +188,17 @@ An external API entry declares its `kind` (`lookup`: fetch by a known identifier
 
 ## Model definitions
 
-| Model | `uidStrategy` | `multipleInstances` | `instanceUidStrategy` | Own props | Translations |
+| Model | `uidStrategy` / `compositeUid` | `multipleInstances` | `instanceUidStrategy` | Own props | Translations |
 |---|---|---|---|---|---|
 | `Book` | `native-only` | yes | `isbn` | 29 | `fra`, `zho`, `tha` |
 | `Person` | `isni`, `orcid` | no | — | 11 | `fra` |
-| `Tag` | `lcc`, `ddc`, `udc`, `clc`, `bbk`, `tlc`, `cc` | no | — | 9 | — |
-| `ClassificationSystem` | — | no | — | 8 | — |
+| `Tag` | `native-only` / `compositeUid: ["classificationSystem", "originalId"]` | no | — | 10 | — |
 | `Post` | `native-only` | no | — | 2 | — |
+| `Settings` | `native-only` | no | — | 5 | — |
 
-**`uidStrategy`** names the standards a model uses for its external identifiers:
+(`ClassificationSystem`, `objectId: 3`, is retired; `objectId: 3` and historical Tag notation property IDs `49..55` remain reserved in `@the_library/db_schemas`.)
+
+**`uidStrategy`** names the identifier standards a model uses for its external identifiers, while **`compositeUid`** derives an external compound key from model properties (on `Tag`: `<classificationSystem>:<originalId>`):
 
 - `native-only`, or no value: the record only has its native World Library ID.
 - A list of standard IDs: each standard's props are added to the model (a prop name that collides with the model's own props, or with another standard's, is a compile error), and the first standard must have a URI scheme. The generated `sfcuid()` returns `<standard>:<normalised value>` for the first standard in the list whose prop is set (for a `Person` with an ISNI: `isni:` followed by its 16 digits), and otherwise the native ID.
