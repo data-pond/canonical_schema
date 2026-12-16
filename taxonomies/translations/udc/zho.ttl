@@ -1,0 +1,2326 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: udc (zho / zh)
+# Scheme: https://w3id.org/worldbibliotech/schemes/udc/
+# Concepts: 579
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-15T22:01:04.115Z
+
+<https://w3id.org/worldbibliotech/schemes/udc/0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "科学与知识。组织。计算机科学。信息。文献学。图书馆学。机构。出版物"@zh . # wire:9223366829333431128
+
+<https://w3id.org/worldbibliotech/schemes/udc/00> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "绪论。知识与文化基础。入门学"@zh . # wire:9223359101853186461
+
+<https://w3id.org/worldbibliotech/schemes/udc/001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "科学与知识总论。智力工作的组织"@zh . # wire:9223357400848201120
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "科学——性质与范围"@zh . # wire:9223361591399387607
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "科学术语"@zh . # wire:9223370546327171795
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "科学间关系"@zh . # wire:9223370968124151289
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "研究方法论"@zh . # wire:9223368073322443334
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "思想传播"@zh . # wire:9223357994063813833
+
+<https://w3id.org/worldbibliotech/schemes/udc/002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "文献学。图书。著作。著述"@zh . # wire:9223363501644432844
+
+<https://w3id.org/worldbibliotech/schemes/udc/002.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "印刷文献"@zh . # wire:9223367633310305994
+
+<https://w3id.org/worldbibliotech/schemes/udc/002.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "电子文献"@zh . # wire:9223369452535625553
+
+<https://w3id.org/worldbibliotech/schemes/udc/002.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特殊形式文献"@zh . # wire:9223357539318982153
+
+<https://w3id.org/worldbibliotech/schemes/udc/003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "文字系统与书写体系"@zh . # wire:9223364253011325935
+
+<https://w3id.org/worldbibliotech/schemes/udc/003.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "表意文字"@zh . # wire:9223356730208611052
+
+<https://w3id.org/worldbibliotech/schemes/udc/003.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "表音文字系统"@zh . # wire:9223354845869171108
+
+<https://w3id.org/worldbibliotech/schemes/udc/003.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "密码学；秘密书写"@zh . # wire:9223369562539121421
+
+<https://w3id.org/worldbibliotech/schemes/udc/004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "计算机科学与技术。计算。数据处理"@zh . # wire:9223366470378232455
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "计算机体系结构"@zh . # wire:9223355255507450546
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "硬件"@zh . # wire:9223370028288707197
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "软件"@zh . # wire:9223364480111103777
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "人机交互"@zh . # wire:9223366963344476258
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "数据"@zh . # wire:9223360336681161058
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "计算机通信；计算机网络"@zh . # wire:9223364710450585061
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "人工智能"@zh . # wire:9223354681436922559
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "面向应用的计算机技术"@zh . # wire:9223369062390991540
+
+<https://w3id.org/worldbibliotech/schemes/udc/005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "管理科学"@zh . # wire:9223370491633564845
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "管理理论"@zh . # wire:9223366278224862152
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "管理活动与职能"@zh . # wire:9223365779634329634
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "管理业务"@zh . # wire:9223361938839333266
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "组织沟通"@zh . # wire:9223360449565182539
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "管理类型与领域"@zh . # wire:9223361414823245618
+
+<https://w3id.org/worldbibliotech/schemes/udc/006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "标准。标准化。合格性检验"@zh . # wire:9223365681243433355
+
+<https://w3id.org/worldbibliotech/schemes/udc/007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "活动与组织。人与自然的关系。控制论"@zh . # wire:9223364643819425031
+
+<https://w3id.org/worldbibliotech/schemes/udc/008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "文明。文化。进步"@zh . # wire:9223359563012345823
+
+<https://w3id.org/worldbibliotech/schemes/udc/01> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "书目与书目学"@zh . # wire:9223365466157119867
+
+<https://w3id.org/worldbibliotech/schemes/udc/012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "个人书目"@zh . # wire:9223354782702704787
+
+<https://w3id.org/worldbibliotech/schemes/udc/013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "按地点编排的书目"@zh . # wire:9223367060230007351
+
+<https://w3id.org/worldbibliotech/schemes/udc/014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "按主题编排的书目"@zh . # wire:9223357439737519285
+
+<https://w3id.org/worldbibliotech/schemes/udc/015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特定国家书目"@zh . # wire:9223354584432049561
+
+<https://w3id.org/worldbibliotech/schemes/udc/016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "专题书目"@zh . # wire:9223368822029649375
+
+<https://w3id.org/worldbibliotech/schemes/udc/017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "图书馆目录"@zh . # wire:9223355358859529353
+
+<https://w3id.org/worldbibliotech/schemes/udc/02> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "图书馆学"@zh . # wire:9223355165467417551
+
+<https://w3id.org/worldbibliotech/schemes/udc/021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "图书馆与社会的关系"@zh . # wire:9223368110646386457
+
+<https://w3id.org/worldbibliotech/schemes/udc/022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "图书馆建筑与设备"@zh . # wire:9223369191075611777
+
+<https://w3id.org/worldbibliotech/schemes/udc/024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "按用户类别划分的图书馆服务"@zh . # wire:9223360792282254721
+
+<https://w3id.org/worldbibliotech/schemes/udc/025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "图书馆业务与服务"@zh . # wire:9223364474346840101
+
+<https://w3id.org/worldbibliotech/schemes/udc/026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "专门图书馆"@zh . # wire:9223358097838480493
+
+<https://w3id.org/worldbibliotech/schemes/udc/027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "综合图书馆"@zh . # wire:9223359154203069712
+
+<https://w3id.org/worldbibliotech/schemes/udc/03> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "参考工具书"@zh . # wire:9223354682326675815
+
+<https://w3id.org/worldbibliotech/schemes/udc/05> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "连续出版物"@zh . # wire:9223367841601416029
+
+<https://w3id.org/worldbibliotech/schemes/udc/06> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "组织及其他类型的合作与组织"@zh . # wire:9223365549202621243
+
+<https://w3id.org/worldbibliotech/schemes/udc/061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "组织与协会"@zh . # wire:9223363567961075561
+
+<https://w3id.org/worldbibliotech/schemes/udc/062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "代表大会与会议"@zh . # wire:9223356221550224229
+
+<https://w3id.org/worldbibliotech/schemes/udc/063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "展览会与博览会"@zh . # wire:9223357155388766656
+
+<https://w3id.org/worldbibliotech/schemes/udc/064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "非专业活动"@zh . # wire:9223361164921876588
+
+<https://w3id.org/worldbibliotech/schemes/udc/069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "博物馆"@zh . # wire:9223363876916674303
+
+<https://w3id.org/worldbibliotech/schemes/udc/07> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "报纸。新闻界"@zh . # wire:9223357836054677948
+
+<https://w3id.org/worldbibliotech/schemes/udc/070.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "日报"@zh . # wire:9223361650666891346
+
+<https://w3id.org/worldbibliotech/schemes/udc/070.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "新闻学"@zh . # wire:9223371252547334281
+
+<https://w3id.org/worldbibliotech/schemes/udc/070.48> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "期刊报业"@zh . # wire:9223365436695097607
+
+<https://w3id.org/worldbibliotech/schemes/udc/08> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "文集。集体著作"@zh . # wire:9223366547598972904
+
+<https://w3id.org/worldbibliotech/schemes/udc/09> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "手稿。珍本与善本"@zh . # wire:9223369577817410098
+
+<https://w3id.org/worldbibliotech/schemes/udc/1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "哲学。心理学"@zh . # wire:9223354955443859165
+
+<https://w3id.org/worldbibliotech/schemes/udc/11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "形而上学"@zh . # wire:9223364903610249640
+
+<https://w3id.org/worldbibliotech/schemes/udc/111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "存在论。本体论"@zh . # wire:9223363717384241788
+
+<https://w3id.org/worldbibliotech/schemes/udc/113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "自然哲学。宇宙论"@zh . # wire:9223369051452286174
+
+<https://w3id.org/worldbibliotech/schemes/udc/114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "空间"@zh . # wire:9223357353182498085
+
+<https://w3id.org/worldbibliotech/schemes/udc/115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "时间"@zh . # wire:9223363386695751666
+
+<https://w3id.org/worldbibliotech/schemes/udc/116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "进化。发展。变化"@zh . # wire:9223370979773365634
+
+<https://w3id.org/worldbibliotech/schemes/udc/117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "结构"@zh . # wire:9223359248985394738
+
+<https://w3id.org/worldbibliotech/schemes/udc/12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特殊形而上学"@zh . # wire:9223357358020345520
+
+<https://w3id.org/worldbibliotech/schemes/udc/122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "因果性"@zh . # wire:9223368176589471556
+
+<https://w3id.org/worldbibliotech/schemes/udc/123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "决定论与非决定论。必然性。自由"@zh . # wire:9223371513240566658
+
+<https://w3id.org/worldbibliotech/schemes/udc/124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "目的论。目的。目标"@zh . # wire:9223367427537008890
+
+<https://w3id.org/worldbibliotech/schemes/udc/128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "人类"@zh . # wire:9223366072830031063
+
+<https://w3id.org/worldbibliotech/schemes/udc/129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "精神与物质"@zh . # wire:9223368375992178156
+
+<https://w3id.org/worldbibliotech/schemes/udc/13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "心灵与精神哲学。精神生活的形而上学"@zh . # wire:9223368741618036981
+
+<https://w3id.org/worldbibliotech/schemes/udc/130.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "秘术"@zh . # wire:9223362390588057678
+
+<https://w3id.org/worldbibliotech/schemes/udc/133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "超自然现象"@zh . # wire:9223361362367942111
+
+<https://w3id.org/worldbibliotech/schemes/udc/135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "梦。幻象。预感"@zh . # wire:9223358142994113760
+
+<https://w3id.org/worldbibliotech/schemes/udc/137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "笔迹学。面相学"@zh . # wire:9223368302260442672
+
+<https://w3id.org/worldbibliotech/schemes/udc/14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "哲学体系与观点"@zh . # wire:9223368133888971424
+
+<https://w3id.org/worldbibliotech/schemes/udc/140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "一般哲学体系"@zh . # wire:9223355334444030501
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "唯心主义"@zh . # wire:9223360170479269463
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "唯物主义"@zh . # wire:9223361063713666174
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "存在主义"@zh . # wire:9223369791147998395
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "现象学"@zh . # wire:9223365867552922894
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "结构主义"@zh . # wire:9223364786674955681
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "马克思主义"@zh . # wire:9223367677705423073
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "实用主义。工具主义"@zh . # wire:9223369928899393941
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "心理学"@zh . # wire:9223357136127541160
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "心理生理学"@zh . # wire:9223371436585118728
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "发展心理学"@zh . # wire:9223354999536586157
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "感觉知觉"@zh . # wire:9223355035293795285
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "情绪与情感"@zh . # wire:9223366382600570041
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "心理过程与智力"@zh . # wire:9223361479764635784
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.96> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特殊心理状态与过程"@zh . # wire:9223364004945470975
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.97> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "变态心理学"@zh . # wire:9223362222948184129
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.98> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "应用心理学"@zh . # wire:9223369884719019815
+
+<https://w3id.org/worldbibliotech/schemes/udc/16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "逻辑学。认识论。知识论"@zh . # wire:9223363019474458324
+
+<https://w3id.org/worldbibliotech/schemes/udc/161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "逻辑学前提"@zh . # wire:9223364800897215706
+
+<https://w3id.org/worldbibliotech/schemes/udc/162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特殊逻辑关系"@zh . # wire:9223362426650864789
+
+<https://w3id.org/worldbibliotech/schemes/udc/164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "符号逻辑。数理逻辑。逻辑斯蒂"@zh . # wire:9223356956171188191
+
+<https://w3id.org/worldbibliotech/schemes/udc/165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "认识论。知识论"@zh . # wire:9223367341060755160
+
+<https://w3id.org/worldbibliotech/schemes/udc/167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "方法论。科学方法"@zh . # wire:9223357193490115431
+
+<https://w3id.org/worldbibliotech/schemes/udc/168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "科学中的特殊方法"@zh . # wire:9223367938532218935
+
+<https://w3id.org/worldbibliotech/schemes/udc/17> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "伦理学。道德哲学"@zh . # wire:9223359417709866583
+
+<https://w3id.org/worldbibliotech/schemes/udc/17.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "伦理学的本质与起源"@zh . # wire:9223356364238143383
+
+<https://w3id.org/worldbibliotech/schemes/udc/172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "个人伦理与社会伦理"@zh . # wire:9223364933038318160
+
+<https://w3id.org/worldbibliotech/schemes/udc/173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "职业伦理与应用伦理"@zh . # wire:9223368783073754227
+
+<https://w3id.org/worldbibliotech/schemes/udc/174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特定社会群体的伦理"@zh . # wire:9223369946161110092
+
+<https://w3id.org/worldbibliotech/schemes/udc/176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "性伦理"@zh . # wire:9223370581391308505
+
+<https://w3id.org/worldbibliotech/schemes/udc/177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会关系伦理"@zh . # wire:9223360395009737888
+
+<https://w3id.org/worldbibliotech/schemes/udc/178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "个人生活伦理"@zh . # wire:9223355441535053741
+
+<https://w3id.org/worldbibliotech/schemes/udc/179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "美德与恶习。行为准则"@zh . # wire:9223363086240250707
+
+<https://w3id.org/worldbibliotech/schemes/udc/2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "宗教。神学"@zh . # wire:9223364992306048393
+
+<https://w3id.org/worldbibliotech/schemes/udc/21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "自然神学。神义论。理性神学"@zh . # wire:9223357257337900241
+
+<https://w3id.org/worldbibliotech/schemes/udc/211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "上帝的存在"@zh . # wire:9223355023380663173
+
+<https://w3id.org/worldbibliotech/schemes/udc/212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "神的属性"@zh . # wire:9223366524241196831
+
+<https://w3id.org/worldbibliotech/schemes/udc/213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "创造"@zh . # wire:9223365768021730179
+
+<https://w3id.org/worldbibliotech/schemes/udc/214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "神义论。恶的问题"@zh . # wire:9223369699908557359
+
+<https://w3id.org/worldbibliotech/schemes/udc/215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "科学与宗教"@zh . # wire:9223370861980604448
+
+<https://w3id.org/worldbibliotech/schemes/udc/22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "圣经"@zh . # wire:9223362768903965598
+
+<https://w3id.org/worldbibliotech/schemes/udc/221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "旧约"@zh . # wire:9223358502381142402
+
+<https://w3id.org/worldbibliotech/schemes/udc/225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "新约"@zh . # wire:9223355421960078361
+
+<https://w3id.org/worldbibliotech/schemes/udc/226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "福音书与使徒行传"@zh . # wire:9223358617879025399
+
+<https://w3id.org/worldbibliotech/schemes/udc/227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "书信"@zh . # wire:9223363905689873621
+
+<https://w3id.org/worldbibliotech/schemes/udc/228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "启示。启示录"@zh . # wire:9223361842791904662
+
+<https://w3id.org/worldbibliotech/schemes/udc/23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "基督教神学总论"@zh . # wire:9223361278719491794
+
+<https://w3id.org/worldbibliotech/schemes/udc/231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "教义神学。上帝论"@zh . # wire:9223362154648283675
+
+<https://w3id.org/worldbibliotech/schemes/udc/232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "基督论。耶稣基督"@zh . # wire:9223370272945188473
+
+<https://w3id.org/worldbibliotech/schemes/udc/233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "恩典与救赎神学"@zh . # wire:9223365312490836837
+
+<https://w3id.org/worldbibliotech/schemes/udc/234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "人类学神学"@zh . # wire:9223368164800836636
+
+<https://w3id.org/worldbibliotech/schemes/udc/235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "末世论。天堂与地狱"@zh . # wire:9223360963657851330
+
+<https://w3id.org/worldbibliotech/schemes/udc/236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "道德神学"@zh . # wire:9223361132482412862
+
+<https://w3id.org/worldbibliotech/schemes/udc/24> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "佛教"@zh . # wire:9223370607182963400
+
+<https://w3id.org/worldbibliotech/schemes/udc/243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "佛教典籍。巴利三藏"@zh . # wire:9223363553371422949
+
+<https://w3id.org/worldbibliotech/schemes/udc/244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "佛教教义"@zh . # wire:9223371499229349801
+
+<https://w3id.org/worldbibliotech/schemes/udc/245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "佛教崇拜"@zh . # wire:9223364806378769370
+
+<https://w3id.org/worldbibliotech/schemes/udc/246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "佛教史"@zh . # wire:9223362379779643183
+
+<https://w3id.org/worldbibliotech/schemes/udc/247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "佛教宗派"@zh . # wire:9223369784658671821
+
+<https://w3id.org/worldbibliotech/schemes/udc/25> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "基督教礼拜仪式。礼仪。基督教崇拜"@zh . # wire:9223359221468844612
+
+<https://w3id.org/worldbibliotech/schemes/udc/26> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "作为机构的基督教会"@zh . # wire:9223363683863393024
+
+<https://w3id.org/worldbibliotech/schemes/udc/27> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "基督教与基督教会史"@zh . # wire:9223371151956571220
+
+<https://w3id.org/worldbibliotech/schemes/udc/28> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "基督教教会、教派与宗派"@zh . # wire:9223367591731436397
+
+<https://w3id.org/worldbibliotech/schemes/udc/281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "早期基督教教会"@zh . # wire:9223362796530354445
+
+<https://w3id.org/worldbibliotech/schemes/udc/282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "罗马天主教会"@zh . # wire:9223370399320131509
+
+<https://w3id.org/worldbibliotech/schemes/udc/283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "圣公会"@zh . # wire:9223369751489467666
+
+<https://w3id.org/worldbibliotech/schemes/udc/284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "路德宗"@zh . # wire:9223362736791031540
+
+<https://w3id.org/worldbibliotech/schemes/udc/285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "归正宗（加尔文宗）"@zh . # wire:9223369961533276930
+
+<https://w3id.org/worldbibliotech/schemes/udc/286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "浸礼宗"@zh . # wire:9223358543117794838
+
+<https://w3id.org/worldbibliotech/schemes/udc/287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "循道宗"@zh . # wire:9223366830437710938
+
+<https://w3id.org/worldbibliotech/schemes/udc/289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "其他基督教教派"@zh . # wire:9223358448938669043
+
+<https://w3id.org/worldbibliotech/schemes/udc/29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "非基督教宗教"@zh . # wire:9223356625814014067
+
+<https://w3id.org/worldbibliotech/schemes/udc/291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "比较宗教学。宗教史"@zh . # wire:9223360687156302755
+
+<https://w3id.org/worldbibliotech/schemes/udc/292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "古典宗教。希腊罗马宗教"@zh . # wire:9223358538365921313
+
+<https://w3id.org/worldbibliotech/schemes/udc/293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "日耳曼宗教。北欧神话"@zh . # wire:9223365207204498121
+
+<https://w3id.org/worldbibliotech/schemes/udc/294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "印度教。耆那教。锡克教"@zh . # wire:9223367477071137731
+
+<https://w3id.org/worldbibliotech/schemes/udc/295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "琐罗亚斯德教。帕西人"@zh . # wire:9223371060001322497
+
+<https://w3id.org/worldbibliotech/schemes/udc/296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "犹太教"@zh . # wire:9223360966286658267
+
+<https://w3id.org/worldbibliotech/schemes/udc/297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "伊斯兰教"@zh . # wire:9223370845775794467
+
+<https://w3id.org/worldbibliotech/schemes/udc/299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "其他宗教"@zh . # wire:9223357041655177026
+
+<https://w3id.org/worldbibliotech/schemes/udc/3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会科学"@zh . # wire:9223364405660718556
+
+<https://w3id.org/worldbibliotech/schemes/udc/30> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会科学理论、方法论与方法。社会学"@zh . # wire:9223371098395284884
+
+<https://w3id.org/worldbibliotech/schemes/udc/301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会学"@zh . # wire:9223364685852463454
+
+<https://w3id.org/worldbibliotech/schemes/udc/303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会科学方法"@zh . # wire:9223361332179911136
+
+<https://w3id.org/worldbibliotech/schemes/udc/304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会问题与社会实践。社会关切"@zh . # wire:9223357548989221442
+
+<https://w3id.org/worldbibliotech/schemes/udc/305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "性别与社会科学"@zh . # wire:9223370345076356758
+
+<https://w3id.org/worldbibliotech/schemes/udc/308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会志"@zh . # wire:9223355853378082389
+
+<https://w3id.org/worldbibliotech/schemes/udc/31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "人口学。社会学。统计学"@zh . # wire:9223364912945525727
+
+<https://w3id.org/worldbibliotech/schemes/udc/311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "统计学。统计理论"@zh . # wire:9223369598919339590
+
+<https://w3id.org/worldbibliotech/schemes/udc/312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "人口学。人口研究"@zh . # wire:9223362829086922875
+
+<https://w3id.org/worldbibliotech/schemes/udc/313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "人口动态统计"@zh . # wire:9223367167338284310
+
+<https://w3id.org/worldbibliotech/schemes/udc/314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特定地区人口"@zh . # wire:9223357705209719545
+
+<https://w3id.org/worldbibliotech/schemes/udc/316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会学"@zh . # wire:9223363411208260933
+
+<https://w3id.org/worldbibliotech/schemes/udc/32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "政治"@zh . # wire:9223361823385846662
+
+<https://w3id.org/worldbibliotech/schemes/udc/321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "政治制度与政府类型"@zh . # wire:9223369387147058231
+
+<https://w3id.org/worldbibliotech/schemes/udc/322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "国家与社会群体关系"@zh . # wire:9223363386781624978
+
+<https://w3id.org/worldbibliotech/schemes/udc/323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "国内政策"@zh . # wire:9223354946058830953
+
+<https://w3id.org/worldbibliotech/schemes/udc/324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "选举。公民投票"@zh . # wire:9223370217325065862
+
+<https://w3id.org/worldbibliotech/schemes/udc/325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "国际移民"@zh . # wire:9223360694105393652
+
+<https://w3id.org/worldbibliotech/schemes/udc/326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "奴隶制"@zh . # wire:9223368265647680914
+
+<https://w3id.org/worldbibliotech/schemes/udc/327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "国际关系。世界政治"@zh . # wire:9223354705244572091
+
+<https://w3id.org/worldbibliotech/schemes/udc/328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "议会。政府"@zh . # wire:9223360166972021565
+
+<https://w3id.org/worldbibliotech/schemes/udc/329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "政党与政治运动"@zh . # wire:9223364614013485733
+
+<https://w3id.org/worldbibliotech/schemes/udc/33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "经济学。经济科学"@zh . # wire:9223362994111070193
+
+<https://w3id.org/worldbibliotech/schemes/udc/330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "经济学总论"@zh . # wire:9223371947644528432
+
+<https://w3id.org/worldbibliotech/schemes/udc/331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "劳动。就业。工作。劳动经济学"@zh . # wire:9223366002700728054
+
+<https://w3id.org/worldbibliotech/schemes/udc/332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "区域经济学。地域经济学。土地经济学。住房经济学"@zh . # wire:9223354850421300754
+
+<https://w3id.org/worldbibliotech/schemes/udc/334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "经济组织形式与合作"@zh . # wire:9223365045540242842
+
+<https://w3id.org/worldbibliotech/schemes/udc/336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "财政金融"@zh . # wire:9223360431169692896
+
+<https://w3id.org/worldbibliotech/schemes/udc/338> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "经济形势。经济发展"@zh . # wire:9223363925325001702
+
+<https://w3id.org/worldbibliotech/schemes/udc/339> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "贸易。商业。国际经济关系"@zh . # wire:9223369060561922499
+
+<https://w3id.org/worldbibliotech/schemes/udc/34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "法律。法学"@zh . # wire:9223359301254669437
+
+<https://w3id.org/worldbibliotech/schemes/udc/340> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "法学总论。法律方法与辅助科学"@zh . # wire:9223368567741664426
+
+<https://w3id.org/worldbibliotech/schemes/udc/341> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "国际法"@zh . # wire:9223363117871920294
+
+<https://w3id.org/worldbibliotech/schemes/udc/342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "公法。宪法。行政法"@zh . # wire:9223355676092817601
+
+<https://w3id.org/worldbibliotech/schemes/udc/343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "刑法。刑事犯罪"@zh . # wire:9223369408050824898
+
+<https://w3id.org/worldbibliotech/schemes/udc/344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "法律专门领域"@zh . # wire:9223366552647417864
+
+<https://w3id.org/worldbibliotech/schemes/udc/346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "经济法。政府经济管制法"@zh . # wire:9223371782817884650
+
+<https://w3id.org/worldbibliotech/schemes/udc/347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "民法"@zh . # wire:9223365936183831037
+
+<https://w3id.org/worldbibliotech/schemes/udc/348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "教会法。宗教法规"@zh . # wire:9223369809797362297
+
+<https://w3id.org/worldbibliotech/schemes/udc/349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "法律专门分支"@zh . # wire:9223365866337156320
+
+<https://w3id.org/worldbibliotech/schemes/udc/35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "公共行政。政府。军事"@zh . # wire:9223362146330548368
+
+<https://w3id.org/worldbibliotech/schemes/udc/351> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "公共行政的任务与职能"@zh . # wire:9223363242824511162
+
+<https://w3id.org/worldbibliotech/schemes/udc/352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "地方与市政行政"@zh . # wire:9223357153861275292
+
+<https://w3id.org/worldbibliotech/schemes/udc/353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "中央政府行政"@zh . # wire:9223368244687878100
+
+<https://w3id.org/worldbibliotech/schemes/udc/354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "按主题划分的中央政府行政"@zh . # wire:9223355265433700407
+
+<https://w3id.org/worldbibliotech/schemes/udc/355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "军事学总论。武装力量"@zh . # wire:9223370693867352215
+
+<https://w3id.org/worldbibliotech/schemes/udc/356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "陆军"@zh . # wire:9223366764605380132
+
+<https://w3id.org/worldbibliotech/schemes/udc/357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "骑兵。机械化部队与装甲部队"@zh . # wire:9223363734495828237
+
+<https://w3id.org/worldbibliotech/schemes/udc/358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "空军"@zh . # wire:9223359289921980503
+
+<https://w3id.org/worldbibliotech/schemes/udc/359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "海军"@zh . # wire:9223361720102308412
+
+<https://w3id.org/worldbibliotech/schemes/udc/36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "生活精神与物质必需品的保障"@zh . # wire:9223357100754095660
+
+<https://w3id.org/worldbibliotech/schemes/udc/364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会福利"@zh . # wire:9223363659601719521
+
+<https://w3id.org/worldbibliotech/schemes/udc/365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "住房"@zh . # wire:9223369359926581441
+
+<https://w3id.org/worldbibliotech/schemes/udc/366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "消费者事务与消费者服务"@zh . # wire:9223364645160894908
+
+<https://w3id.org/worldbibliotech/schemes/udc/368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "保险"@zh . # wire:9223369451009067688
+
+<https://w3id.org/worldbibliotech/schemes/udc/37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "教育"@zh . # wire:9223359847517664988
+
+<https://w3id.org/worldbibliotech/schemes/udc/371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "学校与班级组织"@zh . # wire:9223357149224420605
+
+<https://w3id.org/worldbibliotech/schemes/udc/372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "学前与初等教育"@zh . # wire:9223364968030159620
+
+<https://w3id.org/worldbibliotech/schemes/udc/373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "中等教育"@zh . # wire:9223367731434961493
+
+<https://w3id.org/worldbibliotech/schemes/udc/374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "成人教育与继续教育"@zh . # wire:9223364596529445333
+
+<https://w3id.org/worldbibliotech/schemes/udc/376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特殊群体教育"@zh . # wire:9223364204922769835
+
+<https://w3id.org/worldbibliotech/schemes/udc/377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "职业与技术教育"@zh . # wire:9223364248811920766
+
+<https://w3id.org/worldbibliotech/schemes/udc/378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "高等教育"@zh . # wire:9223370760292239863
+
+<https://w3id.org/worldbibliotech/schemes/udc/379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "教育政策"@zh . # wire:9223364863263443826
+
+<https://w3id.org/worldbibliotech/schemes/udc/38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "商业。通信。运输"@zh . # wire:9223357092584511355
+
+<https://w3id.org/worldbibliotech/schemes/udc/380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "商业与贸易总论"@zh . # wire:9223371765448054816
+
+<https://w3id.org/worldbibliotech/schemes/udc/381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "国内贸易"@zh . # wire:9223360591518221244
+
+<https://w3id.org/worldbibliotech/schemes/udc/382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "国际贸易与对外贸易"@zh . # wire:9223370545409985060
+
+<https://w3id.org/worldbibliotech/schemes/udc/383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "邮政服务"@zh . # wire:9223371050448568660
+
+<https://w3id.org/worldbibliotech/schemes/udc/384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "电信"@zh . # wire:9223358676311961386
+
+<https://w3id.org/worldbibliotech/schemes/udc/385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "铁路运输"@zh . # wire:9223362713414143007
+
+<https://w3id.org/worldbibliotech/schemes/udc/386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "内河运输"@zh . # wire:9223355248286671399
+
+<https://w3id.org/worldbibliotech/schemes/udc/387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "航运与商船"@zh . # wire:9223363141871151450
+
+<https://w3id.org/worldbibliotech/schemes/udc/388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "公路运输与高速公路"@zh . # wire:9223370592835872259
+
+<https://w3id.org/worldbibliotech/schemes/udc/389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "计量学与度量衡"@zh . # wire:9223354954384535450
+
+<https://w3id.org/worldbibliotech/schemes/udc/39> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "文化人类学。民族志。风俗。礼仪。传统。生活方式"@zh . # wire:9223369839085332047
+
+<https://w3id.org/worldbibliotech/schemes/udc/391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "服装、服饰与时尚"@zh . # wire:9223354585602945928
+
+<https://w3id.org/worldbibliotech/schemes/udc/392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "家庭与私人生活习俗"@zh . # wire:9223358120885794642
+
+<https://w3id.org/worldbibliotech/schemes/udc/393> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "死亡与丧葬习俗"@zh . # wire:9223370126541320625
+
+<https://w3id.org/worldbibliotech/schemes/udc/394> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "公共与社会生活、历法习俗"@zh . # wire:9223371634626417596
+
+<https://w3id.org/worldbibliotech/schemes/udc/395> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "礼仪、礼节与外交礼仪"@zh . # wire:9223356254627573716
+
+<https://w3id.org/worldbibliotech/schemes/udc/397> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "吉普赛人与游牧民"@zh . # wire:9223371369584823128
+
+<https://w3id.org/worldbibliotech/schemes/udc/398> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "民俗、传统与迷信"@zh . # wire:9223363770523343341
+
+<https://w3id.org/worldbibliotech/schemes/udc/4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "（空缺——原为语言学）"@zh . # wire:9223367239750437233
+
+<https://w3id.org/worldbibliotech/schemes/udc/5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "数学。自然科学"@zh . # wire:9223358100342530684
+
+<https://w3id.org/worldbibliotech/schemes/udc/50> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "数学与自然科学总论"@zh . # wire:9223362141870774906
+
+<https://w3id.org/worldbibliotech/schemes/udc/51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "数学"@zh . # wire:9223355134932496145
+
+<https://w3id.org/worldbibliotech/schemes/udc/510> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "数学基础与一般论述"@zh . # wire:9223371012268057329
+
+<https://w3id.org/worldbibliotech/schemes/udc/511> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "数论"@zh . # wire:9223365380116034017
+
+<https://w3id.org/worldbibliotech/schemes/udc/512> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "代数"@zh . # wire:9223364812944854773
+
+<https://w3id.org/worldbibliotech/schemes/udc/513> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "几何学"@zh . # wire:9223362081509680589
+
+<https://w3id.org/worldbibliotech/schemes/udc/514> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "拓扑学"@zh . # wire:9223370525534204381
+
+<https://w3id.org/worldbibliotech/schemes/udc/517> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "数学分析"@zh . # wire:9223363667337207298
+
+<https://w3id.org/worldbibliotech/schemes/udc/519> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "组合数学、数理统计与运筹学"@zh . # wire:9223370089421436573
+
+<https://w3id.org/worldbibliotech/schemes/udc/52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "天文学。天体物理学。空间研究。大地测量学"@zh . # wire:9223370748048916860
+
+<https://w3id.org/worldbibliotech/schemes/udc/521> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "理论天文学与天体力学"@zh . # wire:9223367998710428554
+
+<https://w3id.org/worldbibliotech/schemes/udc/522> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "实用天文学与球面天文学"@zh . # wire:9223354789739262040
+
+<https://w3id.org/worldbibliotech/schemes/udc/523> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "太阳系"@zh . # wire:9223358007044464077
+
+<https://w3id.org/worldbibliotech/schemes/udc/524> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "恒星与恒星系统"@zh . # wire:9223356672692531375
+
+<https://w3id.org/worldbibliotech/schemes/udc/525> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "地球——天文学与地球物理学研究"@zh . # wire:9223371132190315921
+
+<https://w3id.org/worldbibliotech/schemes/udc/527> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "航海与航海天文学"@zh . # wire:9223359630599400661
+
+<https://w3id.org/worldbibliotech/schemes/udc/528> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "大地测量学、测量学与摄影测量学"@zh . # wire:9223360947127475282
+
+<https://w3id.org/worldbibliotech/schemes/udc/529> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "时间与计时学"@zh . # wire:9223361024847755848
+
+<https://w3id.org/worldbibliotech/schemes/udc/53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "物理学"@zh . # wire:9223371449657031701
+
+<https://w3id.org/worldbibliotech/schemes/udc/531> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "普通力学与经典力学"@zh . # wire:9223364146711588436
+
+<https://w3id.org/worldbibliotech/schemes/udc/532> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "流体力学总论"@zh . # wire:9223366939710493799
+
+<https://w3id.org/worldbibliotech/schemes/udc/533> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "气体力学与空气动力学"@zh . # wire:9223366773695039300
+
+<https://w3id.org/worldbibliotech/schemes/udc/534> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "声学与振动"@zh . # wire:9223362042708654643
+
+<https://w3id.org/worldbibliotech/schemes/udc/535> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "光学与光物理学"@zh . # wire:9223365543391696182
+
+<https://w3id.org/worldbibliotech/schemes/udc/536> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "热学与热力学"@zh . # wire:9223360815939976511
+
+<https://w3id.org/worldbibliotech/schemes/udc/537> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "电学、磁学与电磁学"@zh . # wire:9223364635168465916
+
+<https://w3id.org/worldbibliotech/schemes/udc/538> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "凝聚态物理与固体物理"@zh . # wire:9223364912232523950
+
+<https://w3id.org/worldbibliotech/schemes/udc/539> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "物质的物理性质"@zh . # wire:9223356421362145510
+
+<https://w3id.org/worldbibliotech/schemes/udc/54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "化学。晶体学。矿物学"@zh . # wire:9223357405280225413
+
+<https://w3id.org/worldbibliotech/schemes/udc/541> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "普通化学与理论化学"@zh . # wire:9223359832709274879
+
+<https://w3id.org/worldbibliotech/schemes/udc/542> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "实用实验室化学"@zh . # wire:9223364307962280401
+
+<https://w3id.org/worldbibliotech/schemes/udc/543> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "分析化学"@zh . # wire:9223358884396689154
+
+<https://w3id.org/worldbibliotech/schemes/udc/544> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "物理化学"@zh . # wire:9223362213967736372
+
+<https://w3id.org/worldbibliotech/schemes/udc/545> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "化学方法"@zh . # wire:9223364385426210821
+
+<https://w3id.org/worldbibliotech/schemes/udc/546> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "无机化学"@zh . # wire:9223354566886122415
+
+<https://w3id.org/worldbibliotech/schemes/udc/547> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "有机化学"@zh . # wire:9223366383541597412
+
+<https://w3id.org/worldbibliotech/schemes/udc/548> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "晶体学"@zh . # wire:9223356331569590007
+
+<https://w3id.org/worldbibliotech/schemes/udc/549> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "矿物学"@zh . # wire:9223369954522985654
+
+<https://w3id.org/worldbibliotech/schemes/udc/55> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "地球科学。地质科学"@zh . # wire:9223363379402584125
+
+<https://w3id.org/worldbibliotech/schemes/udc/550> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "地球科学总论"@zh . # wire:9223368942111489640
+
+<https://w3id.org/worldbibliotech/schemes/udc/551> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "普通地质学. 气象学"@zh . # wire:9223359525517777292
+
+<https://w3id.org/worldbibliotech/schemes/udc/552> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "岩相学. 岩石学"@zh . # wire:9223358826570557224
+
+<https://w3id.org/worldbibliotech/schemes/udc/553> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "经济地质学. 矿床"@zh . # wire:9223370294933210949
+
+<https://w3id.org/worldbibliotech/schemes/udc/554> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "欧洲地质学"@zh . # wire:9223371758629495051
+
+<https://w3id.org/worldbibliotech/schemes/udc/555> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "亚洲地质学"@zh . # wire:9223359791649426935
+
+<https://w3id.org/worldbibliotech/schemes/udc/556> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "水文学. 水. 冰川学"@zh . # wire:9223362286285244871
+
+<https://w3id.org/worldbibliotech/schemes/udc/557> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "美洲地质学"@zh . # wire:9223362146536368501
+
+<https://w3id.org/worldbibliotech/schemes/udc/558> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "南半球地质学"@zh . # wire:9223371198648055303
+
+<https://w3id.org/worldbibliotech/schemes/udc/56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "古生物学"@zh . # wire:9223366507857575816
+
+<https://w3id.org/worldbibliotech/schemes/udc/561> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "古植物学. 植物化石"@zh . # wire:9223360362242985938
+
+<https://w3id.org/worldbibliotech/schemes/udc/562> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "无脊椎动物化石"@zh . # wire:9223369765648712559
+
+<https://w3id.org/worldbibliotech/schemes/udc/563> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "亲缘关系不明的原生动物化石和植物化石"@zh . # wire:9223362801333743895
+
+<https://w3id.org/worldbibliotech/schemes/udc/564> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "贝壳化石. 软体动物化石"@zh . # wire:9223366903865480204
+
+<https://w3id.org/worldbibliotech/schemes/udc/565> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "节肢动物化石"@zh . # wire:9223360828435130333
+
+<https://w3id.org/worldbibliotech/schemes/udc/567> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "脊椎动物化石"@zh . # wire:9223357620594220279
+
+<https://w3id.org/worldbibliotech/schemes/udc/569> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "哺乳动物化石"@zh . # wire:9223366902302684202
+
+<https://w3id.org/worldbibliotech/schemes/udc/57> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "生物学总论"@zh . # wire:9223370264630909972
+
+<https://w3id.org/worldbibliotech/schemes/udc/572> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "体质人类学. 人类生物学"@zh . # wire:9223366067704941833
+
+<https://w3id.org/worldbibliotech/schemes/udc/573> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "基础生物学"@zh . # wire:9223368831671762652
+
+<https://w3id.org/worldbibliotech/schemes/udc/574> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "普通生态学与生物多样性"@zh . # wire:9223366554781470120
+
+<https://w3id.org/worldbibliotech/schemes/udc/575> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "普通遗传学. 进化"@zh . # wire:9223366214679362202
+
+<https://w3id.org/worldbibliotech/schemes/udc/576> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "细胞生物学"@zh . # wire:9223360653241086782
+
+<https://w3id.org/worldbibliotech/schemes/udc/577> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "生命的物质基础. 生物化学. 分子生物学"@zh . # wire:9223357952966461947
+
+<https://w3id.org/worldbibliotech/schemes/udc/578> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "病毒学"@zh . # wire:9223360556854178064
+
+<https://w3id.org/worldbibliotech/schemes/udc/579> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "微生物学"@zh . # wire:9223362770902862538
+
+<https://w3id.org/worldbibliotech/schemes/udc/58> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "植物学"@zh . # wire:9223367438855285646
+
+<https://w3id.org/worldbibliotech/schemes/udc/580> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "普通植物学"@zh . # wire:9223365651271112736
+
+<https://w3id.org/worldbibliotech/schemes/udc/581> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "植物学总论"@zh . # wire:9223365512027508958
+
+<https://w3id.org/worldbibliotech/schemes/udc/582> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "系统植物学（植物分类学）"@zh . # wire:9223363967506463018
+
+<https://w3id.org/worldbibliotech/schemes/udc/583> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "高等有花植物. 被子植物"@zh . # wire:9223364241047190796
+
+<https://w3id.org/worldbibliotech/schemes/udc/584> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "低等植物"@zh . # wire:9223361517370435054
+
+<https://w3id.org/worldbibliotech/schemes/udc/59> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "动物学"@zh . # wire:9223356551189627698
+
+<https://w3id.org/worldbibliotech/schemes/udc/590> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "普通动物学"@zh . # wire:9223371789280177327
+
+<https://w3id.org/worldbibliotech/schemes/udc/591> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "动物学总论"@zh . # wire:9223365675336013431
+
+<https://w3id.org/worldbibliotech/schemes/udc/592> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "无脊椎动物系统动物学"@zh . # wire:9223364338796953212
+
+<https://w3id.org/worldbibliotech/schemes/udc/593> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "低等无脊椎动物. 原生动物"@zh . # wire:9223370296356538375
+
+<https://w3id.org/worldbibliotech/schemes/udc/595> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "节肢动物. 昆虫"@zh . # wire:9223354804307072039
+
+<https://w3id.org/worldbibliotech/schemes/udc/596> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "脊椎动物"@zh . # wire:9223361463708308529
+
+<https://w3id.org/worldbibliotech/schemes/udc/597> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "鱼纲. 鱼类"@zh . # wire:9223355177441633268
+
+<https://w3id.org/worldbibliotech/schemes/udc/598> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "爬行纲. 两栖纲. 鸟类"@zh . # wire:9223355132165388920
+
+<https://w3id.org/worldbibliotech/schemes/udc/599> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "哺乳纲. 哺乳动物"@zh . # wire:9223369309158648915
+
+<https://w3id.org/worldbibliotech/schemes/udc/6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "应用科学。医学。技术"@zh . # wire:9223354515987590303
+
+<https://w3id.org/worldbibliotech/schemes/udc/60> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "应用科学总论"@zh . # wire:9223357333027970385
+
+<https://w3id.org/worldbibliotech/schemes/udc/61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "医学科学"@zh . # wire:9223366860256434896
+
+<https://w3id.org/worldbibliotech/schemes/udc/611> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "解剖学. 人体形态学"@zh . # wire:9223364468328745185
+
+<https://w3id.org/worldbibliotech/schemes/udc/612> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "生理学"@zh . # wire:9223366304718346866
+
+<https://w3id.org/worldbibliotech/schemes/udc/613> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "卫生学. 个人保健"@zh . # wire:9223368398198441061
+
+<https://w3id.org/worldbibliotech/schemes/udc/614> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "公共卫生与卫生学"@zh . # wire:9223369572762482278
+
+<https://w3id.org/worldbibliotech/schemes/udc/615> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "药理学. 治疗学. 毒理学"@zh . # wire:9223361039869719534
+
+<https://w3id.org/worldbibliotech/schemes/udc/616> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "病理学. 临床医学"@zh . # wire:9223371866241148985
+
+<https://w3id.org/worldbibliotech/schemes/udc/617> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "外科学"@zh . # wire:9223370778961010245
+
+<https://w3id.org/worldbibliotech/schemes/udc/618> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "妇科学. 产科学. 儿科学"@zh . # wire:9223358918644632428
+
+<https://w3id.org/worldbibliotech/schemes/udc/619> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "兽医学"@zh . # wire:9223355223558067742
+
+<https://w3id.org/worldbibliotech/schemes/udc/62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "工程。技术总论"@zh . # wire:9223362734030549197
+
+<https://w3id.org/worldbibliotech/schemes/udc/620> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "材料试验. 商业能源"@zh . # wire:9223371263718624484
+
+<https://w3id.org/worldbibliotech/schemes/udc/621> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "机械工程"@zh . # wire:9223367180737504259
+
+<https://w3id.org/worldbibliotech/schemes/udc/622> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "采矿与冶金"@zh . # wire:9223362330356032874
+
+<https://w3id.org/worldbibliotech/schemes/udc/623> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "军事工程与海军工程"@zh . # wire:9223363805488869419
+
+<https://w3id.org/worldbibliotech/schemes/udc/624> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "土木工程"@zh . # wire:9223362008431049257
+
+<https://w3id.org/worldbibliotech/schemes/udc/625> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "铁路工程. 公路工程"@zh . # wire:9223357166625933462
+
+<https://w3id.org/worldbibliotech/schemes/udc/626> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "水利工程. 运河工程"@zh . # wire:9223358953739383809
+
+<https://w3id.org/worldbibliotech/schemes/udc/628> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "环境与公共卫生工程"@zh . # wire:9223370400306882966
+
+<https://w3id.org/worldbibliotech/schemes/udc/629> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "航空航天工程. 车辆工程"@zh . # wire:9223370006747005305
+
+<https://w3id.org/worldbibliotech/schemes/udc/63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "农业。林业。耕作。野生动物利用"@zh . # wire:9223361162318527835
+
+<https://w3id.org/worldbibliotech/schemes/udc/630> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "林业。森林开发"@zh . # wire:9223371212370300029
+
+<https://w3id.org/worldbibliotech/schemes/udc/631> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "农业技术"@zh . # wire:9223364196416160932
+
+<https://w3id.org/worldbibliotech/schemes/udc/632> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "植物病害。害虫"@zh . # wire:9223357012062546821
+
+<https://w3id.org/worldbibliotech/schemes/udc/633> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "大田作物"@zh . # wire:9223357370572387739
+
+<https://w3id.org/worldbibliotech/schemes/udc/634> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "园艺"@zh . # wire:9223369395678767398
+
+<https://w3id.org/worldbibliotech/schemes/udc/635> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "蔬菜栽培。蔬菜"@zh . # wire:9223355540684880691
+
+<https://w3id.org/worldbibliotech/schemes/udc/636> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "畜牧业。家畜饲养"@zh . # wire:9223366803449490373
+
+<https://w3id.org/worldbibliotech/schemes/udc/637> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "家畜产品"@zh . # wire:9223357734649208990
+
+<https://w3id.org/worldbibliotech/schemes/udc/639> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "狩猎。捕鱼。养鱼"@zh . # wire:9223366481007221900
+
+<https://w3id.org/worldbibliotech/schemes/udc/64> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "家政学。家庭科学。家务管理"@zh . # wire:9223354596724156972
+
+<https://w3id.org/worldbibliotech/schemes/udc/640> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "家政学——总论"@zh . # wire:9223370663144694302
+
+<https://w3id.org/worldbibliotech/schemes/udc/641> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "食品。烹饪"@zh . # wire:9223367153970441601
+
+<https://w3id.org/worldbibliotech/schemes/udc/642> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "膳食。餐桌摆设"@zh . # wire:9223362818110068719
+
+<https://w3id.org/worldbibliotech/schemes/udc/643> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "住宅。房屋"@zh . # wire:9223363030628973910
+
+<https://w3id.org/worldbibliotech/schemes/udc/644> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "家庭用品"@zh . # wire:9223355444168032920
+
+<https://w3id.org/worldbibliotech/schemes/udc/645> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "家具。陈设"@zh . # wire:9223370176850813929
+
+<https://w3id.org/worldbibliotech/schemes/udc/646> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "服装。衣着"@zh . # wire:9223357737484410377
+
+<https://w3id.org/worldbibliotech/schemes/udc/648> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "清洁"@zh . # wire:9223370480171397873
+
+<https://w3id.org/worldbibliotech/schemes/udc/65> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "通信与运输业。会计学。企业管理。公共关系"@zh . # wire:9223358241573133447
+
+<https://w3id.org/worldbibliotech/schemes/udc/651> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "办公室实务与管理"@zh . # wire:9223355318714937592
+
+<https://w3id.org/worldbibliotech/schemes/udc/653> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "速记。打字"@zh . # wire:9223363013278626631
+
+<https://w3id.org/worldbibliotech/schemes/udc/654> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "电信。无线电与电视通信"@zh . # wire:9223360601744267801
+
+<https://w3id.org/worldbibliotech/schemes/udc/655> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "印刷业。印刷。出版"@zh . # wire:9223357404682576906
+
+<https://w3id.org/worldbibliotech/schemes/udc/656> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "交通运输总论"@zh . # wire:9223357933252240495
+
+<https://w3id.org/worldbibliotech/schemes/udc/657> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "会计学"@zh . # wire:9223355437976524513
+
+<https://w3id.org/worldbibliotech/schemes/udc/658> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "企业组织与管理"@zh . # wire:9223359412174382607
+
+<https://w3id.org/worldbibliotech/schemes/udc/659> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "广告。公共关系。宣传"@zh . # wire:9223361016629399679
+
+<https://w3id.org/worldbibliotech/schemes/udc/66> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "化学工艺。化学及相关工业"@zh . # wire:9223367382941712546
+
+<https://w3id.org/worldbibliotech/schemes/udc/661> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "化学工业"@zh . # wire:9223364076792166269
+
+<https://w3id.org/worldbibliotech/schemes/udc/662> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "炸药。燃料"@zh . # wire:9223371737009769241
+
+<https://w3id.org/worldbibliotech/schemes/udc/663> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "食品工业。饮料。兴奋剂"@zh . # wire:9223364620662060252
+
+<https://w3id.org/worldbibliotech/schemes/udc/664> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "食品加工技术"@zh . # wire:9223365683621488469
+
+<https://w3id.org/worldbibliotech/schemes/udc/665> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "工业油脂、脂肪、蜡。石油工业"@zh . # wire:9223356485307630534
+
+<https://w3id.org/worldbibliotech/schemes/udc/666> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "陶瓷工业。硅酸盐技术"@zh . # wire:9223366348788897117
+
+<https://w3id.org/worldbibliotech/schemes/udc/667> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "染料工业。染料"@zh . # wire:9223356406371438469
+
+<https://w3id.org/worldbibliotech/schemes/udc/668> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "其他化学工业"@zh . # wire:9223360992387699322
+
+<https://w3id.org/worldbibliotech/schemes/udc/669> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "冶金学"@zh . # wire:9223364137510261568
+
+<https://w3id.org/worldbibliotech/schemes/udc/67> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "各类工业、行业与手工业"@zh . # wire:9223365521440638516
+
+<https://w3id.org/worldbibliotech/schemes/udc/671> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "金属加工工业"@zh . # wire:9223355794275976473
+
+<https://w3id.org/worldbibliotech/schemes/udc/672> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "钢铁工业"@zh . # wire:9223366376270331949
+
+<https://w3id.org/worldbibliotech/schemes/udc/673> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "有色金属工业"@zh . # wire:9223361340863095337
+
+<https://w3id.org/worldbibliotech/schemes/udc/674> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "木材与木工工业"@zh . # wire:9223365614103352240
+
+<https://w3id.org/worldbibliotech/schemes/udc/675> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "皮革工业"@zh . # wire:9223358133136757210
+
+<https://w3id.org/worldbibliotech/schemes/udc/676> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "制浆与造纸工业"@zh . # wire:9223367442610065283
+
+<https://w3id.org/worldbibliotech/schemes/udc/677> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "纺织工业"@zh . # wire:9223364504852952151
+
+<https://w3id.org/worldbibliotech/schemes/udc/678> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "橡胶与塑料工业"@zh . # wire:9223365216240327159
+
+<https://w3id.org/worldbibliotech/schemes/udc/679> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "其他非金属材料加工"@zh . # wire:9223368127515018194
+
+<https://w3id.org/worldbibliotech/schemes/udc/68> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "成品或组装制品工业、行业与手工业"@zh . # wire:9223371287914880036
+
+<https://w3id.org/worldbibliotech/schemes/udc/681> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "精密机械。科学仪器"@zh . # wire:9223371518701445556
+
+<https://w3id.org/worldbibliotech/schemes/udc/682> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "锻造。锁匠"@zh . # wire:9223354891596443936
+
+<https://w3id.org/worldbibliotech/schemes/udc/683> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "家用五金。家用器具"@zh . # wire:9223367189031058119
+
+<https://w3id.org/worldbibliotech/schemes/udc/684> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "家具工业。木工"@zh . # wire:9223356466067285488
+
+<https://w3id.org/worldbibliotech/schemes/udc/685> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "制鞋工业。手套。旅行用品"@zh . # wire:9223360974834554490
+
+<https://w3id.org/worldbibliotech/schemes/udc/686> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "装订。其他精加工行业"@zh . # wire:9223368473611218223
+
+<https://w3id.org/worldbibliotech/schemes/udc/687> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "服装工业。裁缝"@zh . # wire:9223360037747842478
+
+<https://w3id.org/worldbibliotech/schemes/udc/688> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "玩具。游戏。体育器材"@zh . # wire:9223358792835124893
+
+<https://w3id.org/worldbibliotech/schemes/udc/69> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "建筑业。建筑行业。建筑材料"@zh . # wire:9223355590484010236
+
+<https://w3id.org/worldbibliotech/schemes/udc/691> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "建筑材料"@zh . # wire:9223358078755893123
+
+<https://w3id.org/worldbibliotech/schemes/udc/692> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "辅助施工技术"@zh . # wire:9223362003216084279
+
+<https://w3id.org/worldbibliotech/schemes/udc/693> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "砌筑"@zh . # wire:9223362083741286907
+
+<https://w3id.org/worldbibliotech/schemes/udc/694> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "木工。细木工"@zh . # wire:9223363871158893916
+
+<https://w3id.org/worldbibliotech/schemes/udc/695> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "屋面工程"@zh . # wire:9223354539428738663
+
+<https://w3id.org/worldbibliotech/schemes/udc/696> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "管道工程"@zh . # wire:9223370947107915097
+
+<https://w3id.org/worldbibliotech/schemes/udc/697> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "供暖。通风"@zh . # wire:9223369778309753297
+
+<https://w3id.org/worldbibliotech/schemes/udc/699> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "建筑防护"@zh . # wire:9223368839975325259
+
+<https://w3id.org/worldbibliotech/schemes/udc/7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "艺术。休闲。娱乐。体育"@zh . # wire:9223358770211035071
+
+<https://w3id.org/worldbibliotech/schemes/udc/70> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "艺术总论"@zh . # wire:9223364214801488688
+
+<https://w3id.org/worldbibliotech/schemes/udc/701> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "艺术理论"@zh . # wire:9223362329810201646
+
+<https://w3id.org/worldbibliotech/schemes/udc/702> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "艺术史"@zh . # wire:9223364132551484055
+
+<https://w3id.org/worldbibliotech/schemes/udc/703> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "艺术教育"@zh . # wire:9223367110231782579
+
+<https://w3id.org/worldbibliotech/schemes/udc/704> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特殊社会群体的艺术"@zh . # wire:9223356085760505310
+
+<https://w3id.org/worldbibliotech/schemes/udc/705> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "艺术组织"@zh . # wire:9223366644810089806
+
+<https://w3id.org/worldbibliotech/schemes/udc/706> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "艺术期刊与连续出版物"@zh . # wire:9223368884326592054
+
+<https://w3id.org/worldbibliotech/schemes/udc/71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "国土规划。区域、城市与乡村规划。景观艺术、公园、园林"@zh . # wire:9223356941071573736
+
+<https://w3id.org/worldbibliotech/schemes/udc/711> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "城市规划"@zh . # wire:9223368219814324727
+
+<https://w3id.org/worldbibliotech/schemes/udc/712> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "景观设计. 公园"@zh . # wire:9223365784120142731
+
+<https://w3id.org/worldbibliotech/schemes/udc/713> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "区域规划"@zh . # wire:9223359962096452610
+
+<https://w3id.org/worldbibliotech/schemes/udc/714> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "乡村规划"@zh . # wire:9223356342951672214
+
+<https://w3id.org/worldbibliotech/schemes/udc/715> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "园林"@zh . # wire:9223365617711458440
+
+<https://w3id.org/worldbibliotech/schemes/udc/72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "建筑学"@zh . # wire:9223371242839042150
+
+<https://w3id.org/worldbibliotech/schemes/udc/721> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "结构构件"@zh . # wire:9223369146192837139
+
+<https://w3id.org/worldbibliotech/schemes/udc/722> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "古代与东方建筑"@zh . # wire:9223370586561953131
+
+<https://w3id.org/worldbibliotech/schemes/udc/723> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "中世纪建筑"@zh . # wire:9223366458668398081
+
+<https://w3id.org/worldbibliotech/schemes/udc/724> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "现代建筑"@zh . # wire:9223362436366095615
+
+<https://w3id.org/worldbibliotech/schemes/udc/725> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "公共建筑"@zh . # wire:9223363585908454715
+
+<https://w3id.org/worldbibliotech/schemes/udc/726> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "宗教建筑"@zh . # wire:9223357087160784950
+
+<https://w3id.org/worldbibliotech/schemes/udc/727> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "教育建筑"@zh . # wire:9223365792639144255
+
+<https://w3id.org/worldbibliotech/schemes/udc/728> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "居住建筑"@zh . # wire:9223361750320475430
+
+<https://w3id.org/worldbibliotech/schemes/udc/73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "造型艺术"@zh . # wire:9223355988922599582
+
+<https://w3id.org/worldbibliotech/schemes/udc/730> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "雕塑总论"@zh . # wire:9223354909977552458
+
+<https://w3id.org/worldbibliotech/schemes/udc/732> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "古代雕塑"@zh . # wire:9223358642170469103
+
+<https://w3id.org/worldbibliotech/schemes/udc/733> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "古典雕塑"@zh . # wire:9223362892662840611
+
+<https://w3id.org/worldbibliotech/schemes/udc/735> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "现代雕塑"@zh . # wire:9223366496857049266
+
+<https://w3id.org/worldbibliotech/schemes/udc/736> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "雕刻与版刻"@zh . # wire:9223365251304211796
+
+<https://w3id.org/worldbibliotech/schemes/udc/737> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "钱币学"@zh . # wire:9223361285441966557
+
+<https://w3id.org/worldbibliotech/schemes/udc/738> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "陶瓷艺术. 陶器"@zh . # wire:9223356761784713623
+
+<https://w3id.org/worldbibliotech/schemes/udc/739> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "金属工艺"@zh . # wire:9223364704602836079
+
+<https://w3id.org/worldbibliotech/schemes/udc/74> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "素描。设计。工艺美术"@zh . # wire:9223357604757915611
+
+<https://w3id.org/worldbibliotech/schemes/udc/741> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "素描"@zh . # wire:9223365497097319712
+
+<https://w3id.org/worldbibliotech/schemes/udc/742> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "透视"@zh . # wire:9223356924055455098
+
+<https://w3id.org/worldbibliotech/schemes/udc/744> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "技术制图. 制图术"@zh . # wire:9223364117077788232
+
+<https://w3id.org/worldbibliotech/schemes/udc/745> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "装饰艺术. 应用艺术. 设计"@zh . # wire:9223363101165253940
+
+<https://w3id.org/worldbibliotech/schemes/udc/746> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "刺绣. 纺织艺术"@zh . # wire:9223368017767214259
+
+<https://w3id.org/worldbibliotech/schemes/udc/747> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "室内装饰"@zh . # wire:9223362187232372802
+
+<https://w3id.org/worldbibliotech/schemes/udc/748> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "彩色玻璃. 镶嵌画"@zh . # wire:9223354613676070020
+
+<https://w3id.org/worldbibliotech/schemes/udc/749> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "家具"@zh . # wire:9223363011848128508
+
+<https://w3id.org/worldbibliotech/schemes/udc/75> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "绘画"@zh . # wire:9223371303328424508
+
+<https://w3id.org/worldbibliotech/schemes/udc/751> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "绘画技法"@zh . # wire:9223363373557676760
+
+<https://w3id.org/worldbibliotech/schemes/udc/753> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "象征性绘画"@zh . # wire:9223359954495685816
+
+<https://w3id.org/worldbibliotech/schemes/udc/754> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "风俗画"@zh . # wire:9223358329032677710
+
+<https://w3id.org/worldbibliotech/schemes/udc/755> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "宗教绘画"@zh . # wire:9223358718424703653
+
+<https://w3id.org/worldbibliotech/schemes/udc/757> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "肖像画"@zh . # wire:9223355841961529026
+
+<https://w3id.org/worldbibliotech/schemes/udc/758> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "风景画"@zh . # wire:9223363052189754999
+
+<https://w3id.org/worldbibliotech/schemes/udc/759> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特定地点与时期的绘画"@zh . # wire:9223361074502400190
+
+<https://w3id.org/worldbibliotech/schemes/udc/76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "版画艺术。图形艺术"@zh . # wire:9223355734490089990
+
+<https://w3id.org/worldbibliotech/schemes/udc/760> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "版画艺术总论"@zh . # wire:9223359013403928739
+
+<https://w3id.org/worldbibliotech/schemes/udc/761> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "凸版印刷"@zh . # wire:9223371050983139339
+
+<https://w3id.org/worldbibliotech/schemes/udc/763> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "石版印刷"@zh . # wire:9223366356865686974
+
+<https://w3id.org/worldbibliotech/schemes/udc/764> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "彩色石版印刷. 丝网印刷"@zh . # wire:9223355476571757956
+
+<https://w3id.org/worldbibliotech/schemes/udc/765> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "美柔汀与飞尘蚀刻"@zh . # wire:9223365765264849895
+
+<https://w3id.org/worldbibliotech/schemes/udc/767> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "蚀刻版画"@zh . # wire:9223361860458961168
+
+<https://w3id.org/worldbibliotech/schemes/udc/77> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "摄影及类似工艺"@zh . # wire:9223359695662554137
+
+<https://w3id.org/worldbibliotech/schemes/udc/771> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "摄影器材"@zh . # wire:9223364776071391481
+
+<https://w3id.org/worldbibliotech/schemes/udc/772> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "摄影化学工艺"@zh . # wire:9223371784120931283
+
+<https://w3id.org/worldbibliotech/schemes/udc/773> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "暗房工艺"@zh . # wire:9223366283026384036
+
+<https://w3id.org/worldbibliotech/schemes/udc/774> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "全息摄影"@zh . # wire:9223356215795020423
+
+<https://w3id.org/worldbibliotech/schemes/udc/778> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "摄影的种类与领域"@zh . # wire:9223357388492242243
+
+<https://w3id.org/worldbibliotech/schemes/udc/779> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "照片. 收藏品"@zh . # wire:9223363600435217233
+
+<https://w3id.org/worldbibliotech/schemes/udc/78> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "音乐"@zh . # wire:9223363891766755323
+
+<https://w3id.org/worldbibliotech/schemes/udc/780.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "音乐作品集. 选集"@zh . # wire:9223365272384042079
+
+<https://w3id.org/worldbibliotech/schemes/udc/781> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "音乐的一般原理与理论"@zh . # wire:9223369375434535337
+
+<https://w3id.org/worldbibliotech/schemes/udc/782> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "戏剧音乐. 歌剧"@zh . # wire:9223356700873923492
+
+<https://w3id.org/worldbibliotech/schemes/udc/783> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "宗教音乐. 教会音乐"@zh . # wire:9223355409685417944
+
+<https://w3id.org/worldbibliotech/schemes/udc/784> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "世俗声乐"@zh . # wire:9223365656827677038
+
+<https://w3id.org/worldbibliotech/schemes/udc/785> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "管弦乐"@zh . # wire:9223358034468872392
+
+<https://w3id.org/worldbibliotech/schemes/udc/786> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "键盘乐器"@zh . # wire:9223364783122130382
+
+<https://w3id.org/worldbibliotech/schemes/udc/787> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "弦乐器"@zh . # wire:9223370000089119353
+
+<https://w3id.org/worldbibliotech/schemes/udc/788> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "管乐器"@zh . # wire:9223354591994443995
+
+<https://w3id.org/worldbibliotech/schemes/udc/79> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "休闲。娱乐。游戏。体育"@zh . # wire:9223357345794448357
+
+<https://w3id.org/worldbibliotech/schemes/udc/791> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "娱乐。电影。戏剧"@zh . # wire:9223364593173539338
+
+<https://w3id.org/worldbibliotech/schemes/udc/792> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "戏剧。舞台娱乐"@zh . # wire:9223368836600769962
+
+<https://w3id.org/worldbibliotech/schemes/udc/793> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社交娱乐与消遣"@zh . # wire:9223371260635859586
+
+<https://w3id.org/worldbibliotech/schemes/udc/794> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "室内技巧游戏"@zh . # wire:9223362631156808640
+
+<https://w3id.org/worldbibliotech/schemes/udc/795> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "机会游戏"@zh . # wire:9223363907655300605
+
+<https://w3id.org/worldbibliotech/schemes/udc/796> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "体育。游戏。身体锻炼"@zh . # wire:9223371182727216657
+
+<https://w3id.org/worldbibliotech/schemes/udc/797> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "水上运动与空中运动"@zh . # wire:9223367750151439412
+
+<https://w3id.org/worldbibliotech/schemes/udc/798> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "马术运动"@zh . # wire:9223365196699780367
+
+<https://w3id.org/worldbibliotech/schemes/udc/799> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "钓鱼。狩猎"@zh . # wire:9223366781603057329
+
+<https://w3id.org/worldbibliotech/schemes/udc/8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "语言。语言学。文学"@zh . # wire:9223368334832491766
+
+<https://w3id.org/worldbibliotech/schemes/udc/80> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "语言学与文学总论"@zh . # wire:9223362414198206752
+
+<https://w3id.org/worldbibliotech/schemes/udc/81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "语言学与语言"@zh . # wire:9223355475759311294
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "语言史与语言传记研究"@zh . # wire:9223356465880852018
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "社会语言学"@zh . # wire:9223367767314052716
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "心理语言学"@zh . # wire:9223369900404507845
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "语言教学"@zh . # wire:9223357569556527042
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "计算语言学"@zh . # wire:9223357043475683261
+
+<https://w3id.org/worldbibliotech/schemes/udc/811> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "语言"@zh . # wire:9223362636290241214
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "英语"@zh . # wire:9223365451783174106
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.112.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "德语"@zh . # wire:9223358674119165902
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.133.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "法语"@zh . # wire:9223370523377598437
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.134.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "西班牙语"@zh . # wire:9223367241778800856
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.161.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "俄语"@zh . # wire:9223366133329306964
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.411.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "阿拉伯语"@zh . # wire:9223368103841583002
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.521> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "日语"@zh . # wire:9223364235620324037
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.581> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "汉语"@zh . # wire:9223355105269230484
+
+<https://w3id.org/worldbibliotech/schemes/udc/82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "文学"@zh . # wire:9223362371731260970
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "诗歌"@zh . # wire:9223358009160360403
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "戏剧"@zh . # wire:9223371756449232776
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "小说"@zh . # wire:9223369559388841379
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "散文"@zh . # wire:9223354851647711939
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "书信。通信"@zh . # wire:9223370233896310033
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "特定读者群文学"@zh . # wire:9223359134365293197
+
+<https://w3id.org/worldbibliotech/schemes/udc/821> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "各语种文学"@zh . # wire:9223362589180167791
+
+<https://w3id.org/worldbibliotech/schemes/udc/9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "地理学。传记。历史"@zh . # wire:9223370737237062213
+
+<https://w3id.org/worldbibliotech/schemes/udc/90> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "考古学。史前学。文化遗存。区域研究"@zh . # wire:9223371127997083762
+
+<https://w3id.org/worldbibliotech/schemes/udc/902> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "考古学"@zh . # wire:9223355387245378438
+
+<https://w3id.org/worldbibliotech/schemes/udc/903> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "史前遗物"@zh . # wire:9223358972649773706
+
+<https://w3id.org/worldbibliotech/schemes/udc/904> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "文化遗存"@zh . # wire:9223361247253547865
+
+<https://w3id.org/worldbibliotech/schemes/udc/908> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "区域研究"@zh . # wire:9223370579784099882
+
+<https://w3id.org/worldbibliotech/schemes/udc/909> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "世界史。通史"@zh . # wire:9223362521769777139
+
+<https://w3id.org/worldbibliotech/schemes/udc/91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "地理学。地球与各国考察"@zh . # wire:9223361197750738940
+
+<https://w3id.org/worldbibliotech/schemes/udc/910> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "地理学总论"@zh . # wire:9223362846241881500
+
+<https://w3id.org/worldbibliotech/schemes/udc/911> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "普通地理学"@zh . # wire:9223366562980388481
+
+<https://w3id.org/worldbibliotech/schemes/udc/912> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "地图学。地图"@zh . # wire:9223360580433062337
+
+<https://w3id.org/worldbibliotech/schemes/udc/913> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "区域地理学"@zh . # wire:9223371628755653778
+
+<https://w3id.org/worldbibliotech/schemes/udc/914> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "欧洲地理"@zh . # wire:9223370673568004575
+
+<https://w3id.org/worldbibliotech/schemes/udc/915> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "亚洲地理"@zh . # wire:9223359230061211314
+
+<https://w3id.org/worldbibliotech/schemes/udc/916> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "非洲地理"@zh . # wire:9223355199670363578
+
+<https://w3id.org/worldbibliotech/schemes/udc/917> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "北美洲地理"@zh . # wire:9223363699440455475
+
+<https://w3id.org/worldbibliotech/schemes/udc/918> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "南美洲地理"@zh . # wire:9223360999227584578
+
+<https://w3id.org/worldbibliotech/schemes/udc/919> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "大洋洲与极地地区地理"@zh . # wire:9223369017015953010
+
+<https://w3id.org/worldbibliotech/schemes/udc/92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "传记研究"@zh . # wire:9223358262015619057
+
+<https://w3id.org/worldbibliotech/schemes/udc/93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "历史"@zh . # wire:9223365355588323436
+
+<https://w3id.org/worldbibliotech/schemes/udc/930> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "历史学。历史辅助科学"@zh . # wire:9223355608196200689
+
+<https://w3id.org/worldbibliotech/schemes/udc/931> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "中国史"@zh . # wire:9223359190716083488
+
+<https://w3id.org/worldbibliotech/schemes/udc/932> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "埃及史"@zh . # wire:9223354967593240559
+
+<https://w3id.org/worldbibliotech/schemes/udc/933> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "古代巴勒斯坦史"@zh . # wire:9223369176623769567
+
+<https://w3id.org/worldbibliotech/schemes/udc/934> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "印度次大陆史"@zh . # wire:9223355509902283351
+
+<https://w3id.org/worldbibliotech/schemes/udc/935> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "美索不达米亚与伊朗高原史"@zh . # wire:9223366427001142778
+
+<https://w3id.org/worldbibliotech/schemes/udc/936> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "中欧、北欧与西欧史"@zh . # wire:9223362756076578530
+
+<https://w3id.org/worldbibliotech/schemes/udc/937> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "罗马史"@zh . # wire:9223367403712684191
+
+<https://w3id.org/worldbibliotech/schemes/udc/938> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "古希腊史"@zh . # wire:9223359600083224225
+
+<https://w3id.org/worldbibliotech/schemes/udc/939> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "古代世界其他地区史"@zh . # wire:9223359413018116797
+
+<https://w3id.org/worldbibliotech/schemes/udc/94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "欧洲史"@zh . # wire:9223365261497861061
+
+<https://w3id.org/worldbibliotech/schemes/udc/940> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "欧洲通史"@zh . # wire:9223364042279942926
+
+<https://w3id.org/worldbibliotech/schemes/udc/941> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "不列颠群岛史"@zh . # wire:9223366369854652277
+
+<https://w3id.org/worldbibliotech/schemes/udc/943> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "德国史"@zh . # wire:9223356473128856666
+
+<https://w3id.org/worldbibliotech/schemes/udc/944> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "法国史"@zh . # wire:9223358300662130869
+
+<https://w3id.org/worldbibliotech/schemes/udc/945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "意大利史"@zh . # wire:9223363404078436250
+
+<https://w3id.org/worldbibliotech/schemes/udc/946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "西班牙与葡萄牙史"@zh . # wire:9223366990879602721
+
+<https://w3id.org/worldbibliotech/schemes/udc/947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "俄罗斯史"@zh . # wire:9223363947765788022
+
+<https://w3id.org/worldbibliotech/schemes/udc/948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "斯堪的纳维亚史"@zh . # wire:9223367281108289030
+
+<https://w3id.org/worldbibliotech/schemes/udc/949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "其他欧洲国家史"@zh . # wire:9223370303005858785
+
+<https://w3id.org/worldbibliotech/schemes/udc/95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "亚洲史"@zh . # wire:9223366414488518340
+
+<https://w3id.org/worldbibliotech/schemes/udc/950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "亚洲通史"@zh . # wire:9223364966999385064
+
+<https://w3id.org/worldbibliotech/schemes/udc/951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "中国史"@zh . # wire:9223369086751118672
+
+<https://w3id.org/worldbibliotech/schemes/udc/952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "日本史"@zh . # wire:9223362978251432631
+
+<https://w3id.org/worldbibliotech/schemes/udc/953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "阿拉伯半岛史"@zh . # wire:9223360624494935175
+
+<https://w3id.org/worldbibliotech/schemes/udc/954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "印度史"@zh . # wire:9223360548237178302
+
+<https://w3id.org/worldbibliotech/schemes/udc/955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "伊朗史"@zh . # wire:9223356402519134139
+
+<https://w3id.org/worldbibliotech/schemes/udc/956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "中东史"@zh . # wire:9223370654372308465
+
+<https://w3id.org/worldbibliotech/schemes/udc/957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "中亚史"@zh . # wire:9223363018836074354
+
+<https://w3id.org/worldbibliotech/schemes/udc/959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "东南亚史"@zh . # wire:9223369331440228478
+
+<https://w3id.org/worldbibliotech/schemes/udc/96> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "非洲史"@zh . # wire:9223368996004281937
+
+<https://w3id.org/worldbibliotech/schemes/udc/97> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "北美洲史"@zh . # wire:9223363052161869970
+
+<https://w3id.org/worldbibliotech/schemes/udc/98> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "南美洲史"@zh . # wire:9223360080772789747
+
+<https://w3id.org/worldbibliotech/schemes/udc/99> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "世界其他地区史"@zh . # wire:9223358365058862568

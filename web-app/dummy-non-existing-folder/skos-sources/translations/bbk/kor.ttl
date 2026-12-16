@@ -1,0 +1,2574 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: bbk (kor / ko)
+# Scheme: https://w3id.org/worldbibliotech/schemes/bbk/
+# Concepts: 641
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-16T13:49:11.569Z
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반과학 및 학제적 지식"@ko . # wire:9223363326774787917
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "철학"@ko . # wire:9223369917412503624
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "철학. 총류"@ko . # wire:9223355715055209392
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "철학사"@ko . # wire:9223357156948776419
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반철학"@ko . # wire:9223361333698944778
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "존재론. 인식론. 변증법"@ko . # wire:9223366650474213162
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "철학적 인간학. 사회철학"@ko . # wire:9223357403383961126
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "윤리학"@ko . # wire:9223371185057078679
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "미학"@ko . # wire:9223363415932507262
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "논리학"@ko . # wire:9223364857305745295
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "철학적 윤리학"@ko . # wire:9223369191232016542
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "심리학"@ko . # wire:9223357655734667889
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반심리학"@ko . # wire:9223361054982931025
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "성격심리학"@ko . # wire:9223360363355628103
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "발달심리학"@ko . # wire:9223359181099842777
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사회심리학"@ko . # wire:9223368726648869644
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "임상심리학. 정신병리학"@ko . # wire:9223359211008129736
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "교육심리학"@ko . # wire:9223363964392348008
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "응용심리학"@ko . # wire:9223367865426973388
+
+<https://w3id.org/worldbibliotech/schemes/bbk/2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "자연과학"@ko . # wire:9223360729987947889
+
+<https://w3id.org/worldbibliotech/schemes/bbk/20> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지구 및 환경과학 총론"@ko . # wire:9223363925742296870
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "물리·수학"@ko . # wire:9223359334228305172
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수학"@ko . # wire:9223371610269147972
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정수론"@ko . # wire:9223368678697986418
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "대수학"@ko . # wire:9223370511770376370
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기하학"@ko . # wire:9223368683323919519
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "위상수학"@ko . # wire:9223367888407995714
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수학적 해석학"@ko . # wire:9223371538234348746
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.17> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "확률론 및 수리통계학"@ko . # wire:9223364927912980161
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.18> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수리 사이버네틱스"@ko . # wire:9223371649078901563
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.19> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "계산수학"@ko . # wire:9223369232562199458
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "역학"@ko . # wire:9223366297807355376
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이론역학"@ko . # wire:9223355052524843188
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유체역학. 공기역학"@ko . # wire:9223355387207079006
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.25> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "변형 고체 역학"@ko . # wire:9223370433815500522
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "물리학"@ko . # wire:9223368666914987582
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이론물리학"@ko . # wire:9223371698291785203
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "분자물리학 및 열역학"@ko . # wire:9223365039691847949
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "전기와 자기"@ko . # wire:9223356879133925088
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "광학"@ko . # wire:9223371042033324664
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "음향학"@ko . # wire:9223355506689380313
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "플라스마 물리학"@ko . # wire:9223365982962726933
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "핵물리학"@ko . # wire:9223366967215853522
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "천문학"@ko . # wire:9223357558331741643
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반천문학. 측천학"@ko . # wire:9223356058923322827
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이론천문학. 천체역학"@ko . # wire:9223355183160212418
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "천체물리학"@ko . # wire:9223355367893126819
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.65> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "항성천문학. 은하"@ko . # wire:9223366731501805877
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.67> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "우주론"@ko . # wire:9223360562837127814
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "화학"@ko . # wire:9223358167102620627
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반화학 및 무기화학"@ko . # wire:9223366037418819800
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유기화학"@ko . # wire:9223368186550951498
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "생화학"@ko . # wire:9223366180323963689
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지구화학"@ko . # wire:9223357874235101518
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "물리화학. 화학물리학"@ko . # wire:9223360614479547493
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "분석화학"@ko . # wire:9223355270890890467
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "핵화학. 방사화학"@ko . # wire:9223364088129183067
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지구과학"@ko . # wire:9223367807808358856
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "측지학. 지도학"@ko . # wire:9223358336568960115
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지구물리학"@ko . # wire:9223370001048677370
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지진학"@ko . # wire:9223367515148761770
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "중력측정학"@ko . # wire:9223371004629855659
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "대기전기"@ko . # wire:9223363373008286386
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.24> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지자기학"@ko . # wire:9223361504671782600
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지질학"@ko . # wire:9223360557567852445
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.30> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반지질학"@ko . # wire:9223370162907807278
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "광물학"@ko . # wire:9223358741886462410
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "암석학. 암석기재학"@ko . # wire:9223370285200623870
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "퇴적암석학. 퇴적암"@ko . # wire:9223368720291606501
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "구조지질학"@ko . # wire:9223365076394133635
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "역사지질학. 층서학"@ko . # wire:9223363678987726359
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "광물자원. 광상지질학"@ko . # wire:9223359053725408418
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지리학"@ko . # wire:9223362184928115372
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "자연지리학"@ko . # wire:9223356741889448797
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.89> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지역연구. 지역지리학"@ko . # wire:9223368742917292299
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "생물학"@ko . # wire:9223370729131731958
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반생물학"@ko . # wire:9223357670970825569
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.04> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "생화학. 분자생물학"@ko . # wire:9223369404812406063
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.05> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유전학"@ko . # wire:9223371529054287004
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.06> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "생태학"@ko . # wire:9223360555066634556
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.07> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "생물물리학"@ko . # wire:9223365223357968896
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "고생물학"@ko . # wire:9223357522173115266
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "미생물학"@ko . # wire:9223358891555040791
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "식물학"@ko . # wire:9223362631939970605
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.591> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "조류. 조류학"@ko . # wire:9223359241479028654
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.592> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "선태식물. 선태학"@ko . # wire:9223364309331180622
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.594> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "양치식물"@ko . # wire:9223370566914394485
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.596> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "속씨식물"@ko . # wire:9223369922045415864
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "동물학"@ko . # wire:9223368573245393095
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.691> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "무척추동물"@ko . # wire:9223358758718557072
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6912> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "곤충. 곤충학"@ko . # wire:9223367685063415482
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6913> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "거미류. 거미학"@ko . # wire:9223365253075595537
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.693> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "척추동물"@ko . # wire:9223366818348619800
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.693.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "포유류. 포유동물학"@ko . # wire:9223368629315999920
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6931> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "어류. 어류학"@ko . # wire:9223361783583976885
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6934> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "파충류. 양서류"@ko . # wire:9223354848818924497
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "조류. 조류학"@ko . # wire:9223370745282167127
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "인류학"@ko . # wire:9223369415977798404
+
+<https://w3id.org/worldbibliotech/schemes/bbk/3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "공학"@ko . # wire:9223356160439355157
+
+<https://w3id.org/worldbibliotech/schemes/bbk/30> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "공학 일반"@ko . # wire:9223369516030096858
+
+<https://w3id.org/worldbibliotech/schemes/bbk/30.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "공학. 역사 및 이론"@ko . # wire:9223359713302207784
+
+<https://w3id.org/worldbibliotech/schemes/bbk/30.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "나노기술"@ko . # wire:9223360483284561268
+
+<https://w3id.org/worldbibliotech/schemes/bbk/30.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "환경공학"@ko . # wire:9223371021787385074
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "에너지"@ko . # wire:9223362437831827629
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이론전기공학"@ko . # wire:9223369758613217809
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "전력 및 열에너지 생산"@ko . # wire:9223364880750155656
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "열에너지공학"@ko . # wire:9223363488267431109
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "원자력"@ko . # wire:9223355082479710342
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "재생에너지"@ko . # wire:9223355145839666929
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "전자공학"@ko . # wire:9223356273182177270
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "무선공학"@ko . # wire:9223361352370751462
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.84> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "텔레비전"@ko . # wire:9223369227730134675
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.85> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "전기통신"@ko . # wire:9223363541625586255
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.88> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "통신. 정보학"@ko . # wire:9223360394474880463
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.97> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "컴퓨터공학"@ko . # wire:9223369292832674558
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "하드웨어 (Hardware)"@ko . # wire:9223360542788903061
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "프로세서 및 마이크로프로세서"@ko . # wire:9223358643431521006
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "CPU 아키텍처"@ko . # wire:9223362305616751285
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "멀티코어 프로세서"@ko . # wire:9223356306299370273
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "GPU 및 전용 가속기"@ko . # wire:9223365689462719448
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "데이터 저장 장치"@ko . # wire:9223357653666821460
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "하드 디스크 드라이브 및 SSD"@ko . # wire:9223368670199553415
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "램(RAM)"@ko . # wire:9223365054048030609
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "클라우드 스토리지"@ko . # wire:9223367646343177751
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "입출력 장치"@ko . # wire:9223357991099076233
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "키보드 및 마우스"@ko . # wire:9223371027623916642
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "모니터 및 프린터"@ko . # wire:9223361538747200855
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "센서 및 IoT 기기"@ko . # wire:9223356490860403151
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "서버 및 슈퍼컴퓨터"@ko . # wire:9223358381468061477
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "서버 아키텍처"@ko . # wire:9223367308712812963
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "클러스터 컴퓨팅"@ko . # wire:9223354947439458067
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "양자 컴퓨터"@ko . # wire:9223361482821660978
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "소프트웨어 (Software)"@ko . # wire:9223361819207413485
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "운영 체제"@ko . # wire:9223358646615139841
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Linux 및 Unix"@ko . # wire:9223354664476518678
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "macOS 및 모바일 운영체제"@ko . # wire:9223357235160175644
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "응용 소프트웨어"@ko . # wire:9223366170922816565
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사무용 소프트웨어"@ko . # wire:9223369461020679544
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "그래픽 편집기"@ko . # wire:9223363399847088857
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "콘텐츠 관리 시스템"@ko . # wire:9223362261252746646
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "데이터베이스"@ko . # wire:9223362953410854817
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "관계형 데이터베이스(SQL)"@ko . # wire:9223362514896696420
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "비관계형 데이터베이스(NoSQL)"@ko . # wire:9223369105903096847
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "분산 데이터베이스"@ko . # wire:9223368422280179110
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "데이터베이스 설계"@ko . # wire:9223370713203684022
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "버전 관리 시스템"@ko . # wire:9223359344149682405
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Git 및 GitHub"@ko . # wire:9223369111871142282
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "컨테이너화(Docker, Kubernetes)"@ko . # wire:9223355075452686177
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "프로그래밍 (Programming)"@ko . # wire:9223367273163964787
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "알고리즘 및 자료 구조"@ko . # wire:9223366173046737480
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정렬 및 검색 알고리즘"@ko . # wire:9223362494679606630
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "그래프 및 트리"@ko . # wire:9223366514040107166
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "동적 프로그래밍"@ko . # wire:9223355890390532414
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "프로그래밍 패러다임"@ko . # wire:9223365610163795977
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "객체 지향 프로그래밍"@ko . # wire:9223362532737979605
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "함수형 프로그래밍"@ko . # wire:9223366016838613531
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "절차적 프로그래밍"@ko . # wire:9223360940825434096
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "프로그래밍 언어"@ko . # wire:9223357264007857878
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Java 및 Kotlin"@ko . # wire:9223371664148240885
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "C, C++ 및 Rust"@ko . # wire:9223371583825565208
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "JavaScript 및 TypeScript"@ko . # wire:9223362328747868454
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Go 및 Swift"@ko . # wire:9223354734221523671
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "과학 계산용 언어(R, Julia)"@ko . # wire:9223356401975030541
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "웹 프로그래밍"@ko . # wire:9223368425784738529
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "HTML, CSS 및 프레임워크"@ko . # wire:9223360843808706268
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "서버 측 개발(백엔드)"@ko . # wire:9223366205539799752
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "API 및 마이크로서비스"@ko . # wire:9223354651415317135
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "모바일 애플리케이션 개발"@ko . # wire:9223362054818331223
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Android 개발"@ko . # wire:9223354778542730159
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "iOS 개발"@ko . # wire:9223364401190710428
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "크로스 플랫폼 개발"@ko . # wire:9223357366919445801
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "컴퓨터 네트워크 (Networks)"@ko . # wire:9223354942109803759
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "근거리 통신망(LAN)"@ko . # wire:9223368233138733490
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이더넷 및 스위치"@ko . # wire:9223354671769100347
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "라우터"@ko . # wire:9223356791808259272
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "인터넷 및 광역 통신망"@ko . # wire:9223355984451443368
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "인터넷 프로토콜(TCP/IP)"@ko . # wire:9223369579354564486
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "DNS 및 HTTP/HTTPS"@ko . # wire:9223371190220610737
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "블록체인 및 탈중앙화 네트워크"@ko . # wire:9223363511958925918
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "네트워크 보안"@ko . # wire:9223365006309996551
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "방화벽(Firewall)"@ko . # wire:9223370959670694847
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "VPN 및 암호화"@ko . # wire:9223364886987367895
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "침입 탐지"@ko . # wire:9223367506721165163
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "무선 네트워크"@ko . # wire:9223366141381140000
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Wi-Fi(802.11)"@ko . # wire:9223360915486445870
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "4G/5G 네트워크"@ko . # wire:9223358474924173993
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사물인터넷(IoT)"@ko . # wire:9223364446324445265
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "인공지능 (AI)"@ko . # wire:9223367950409138158
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기계 학습"@ko . # wire:9223369097625768174
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지도 학습"@ko . # wire:9223364620210652772
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "비지도 학습"@ko . # wire:9223363579850405994
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "강화 학습"@ko . # wire:9223365895224545202
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "신경망 및 딥러닝"@ko . # wire:9223361902929351800
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "합성곱 신경망(CNN)"@ko . # wire:9223358972689685970
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "순환 신경망(RNN)"@ko . # wire:9223370233513361884
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "트랜스포머 및 대규모 언어 모델"@ko . # wire:9223356157590721876
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "자연어 처리(NLP)"@ko . # wire:9223363680631833504
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기계 번역"@ko . # wire:9223359718400232455
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "음성 인식"@ko . # wire:9223356863955675495
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "챗봇 및 대화 시스템"@ko . # wire:9223371352288089290
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "컴퓨터 비전"@ko . # wire:9223370059975619912
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "객체 인식"@ko . # wire:9223361213334072696
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이미지 생성"@ko . # wire:9223363788660828755
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "로봇 공학(Robotics)"@ko . # wire:9223365900384548475
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "산업용 로봇"@ko . # wire:9223369693352528451
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "자율주행 차량"@ko . # wire:9223362190058068521
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정보 보안"@ko . # wire:9223357272079641995
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "암호학"@ko . # wire:9223357396932416250
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "대칭 암호화"@ko . # wire:9223364453837801626
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "비대칭 암호화"@ko . # wire:9223358898207230062
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "디지털 서명"@ko . # wire:9223354871385482502
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "블록체인 및 암호화폐"@ko . # wire:9223360210066658964
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "데이터 보호"@ko . # wire:9223370795951853123
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "개인정보 보호"@ko . # wire:9223360533544685883
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "침투 테스트"@ko . # wire:9223363016625561661
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사이버 보안"@ko . # wire:9223356568990117235
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "악성 소프트웨어"@ko . # wire:9223358133401929422
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "공격 및 방어 기법"@ko . # wire:9223357542788843230
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "광업"@ko . # wire:9223357761070092159
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "광업. 이론"@ko . # wire:9223355829754171954
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "광산건설. 굴착"@ko . # wire:9223360582667539915
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "탄광 개발"@ko . # wire:9223358618883087100
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "석유 및 가스 채굴"@ko . # wire:9223365744744822435
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "금속공학. 기계공학. 계측공학"@ko . # wire:9223364041923904851
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "주조"@ko . # wire:9223356185577942348
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "금속 소성 가공"@ko . # wire:9223366119219525065
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "용접"@ko . # wire:9223364357870237041
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "금속 절삭. 공작기계 및 공구"@ko . # wire:9223362591374439116
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기계공학"@ko . # wire:9223367973873150575
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "계기 제조"@ko . # wire:9223363285243085052
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "화학공학. 화학생산"@ko . # wire:9223368150414568189
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반 화학 공학"@ko . # wire:9223362583946986918
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기초 화학 공업"@ko . # wire:9223366315422468818
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유기 합성 공업"@ko . # wire:9223365603195459663
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "석유 및 석유화학 공업"@ko . # wire:9223364889925012016
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "미생물 공업. 생명공학"@ko . # wire:9223361514185414389
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "식품생산"@ko . # wire:9223360079225765848
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "곡물 제품 생산"@ko . # wire:9223365617519884148
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "제당 공업"@ko . # wire:9223364083753059707
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.86> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "육류 가공업"@ko . # wire:9223363399666022827
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.87> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "낙농업"@ko . # wire:9223371682470624836
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.88> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수산 가공업"@ko . # wire:9223370734131676740
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "목재공학. 경공업 생산"@ko . # wire:9223367649704999582
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "임업 경영. 목재 뗏목 운반"@ko . # wire:9223367432698777925
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "목재 가공업"@ko . # wire:9223365635593662779
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "펄프 및 제지 공업"@ko . # wire:9223356536989325938
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "섬유 공업"@ko . # wire:9223370291306973585
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "의류 공업"@ko . # wire:9223357878753972747
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "피혁·모피·신발 공업"@ko . # wire:9223367126776879550
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "건설"@ko . # wire:9223364524832114902
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "건축 구조"@ko . # wire:9223370089116927340
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "건축 자재"@ko . # wire:9223366792998528351
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "건설 생산 기술"@ko . # wire:9223359360185269015
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수리 공사"@ko . # wire:9223363289835709528
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "건축학"@ko . # wire:9223360390004931612
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "교통"@ko . # wire:9223357115868314905
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "교통 일반"@ko . # wire:9223366756110545671
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "철도 교통"@ko . # wire:9223361584189144467
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "자동차 교통. 도시 교통"@ko . # wire:9223362125238768413
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "파이프라인 수송"@ko . # wire:9223365727984727466
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "해상 운송. 해운"@ko . # wire:9223366102084307511
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "내륙 수운"@ko . # wire:9223362201572670122
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "항공 운송. 항공"@ko . # wire:9223361013557959484
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.68> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "로켓 기술 및 우주 항공"@ko . # wire:9223366541798641957
+
+<https://w3id.org/worldbibliotech/schemes/bbk/4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "농업 및 임업"@ko . # wire:9223367020046419938
+
+<https://w3id.org/worldbibliotech/schemes/bbk/40> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "농업 및 임업 일반"@ko . # wire:9223357549019534460
+
+<https://w3id.org/worldbibliotech/schemes/bbk/41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "농학 일반. 농업화학. 토양학. 토지개량"@ko . # wire:9223367098822155190
+
+<https://w3id.org/worldbibliotech/schemes/bbk/41.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "토양학"@ko . # wire:9223370233011733150
+
+<https://w3id.org/worldbibliotech/schemes/bbk/41.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "토지 개량 및 관개"@ko . # wire:9223365922414067955
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "작물재배"@ko . # wire:9223371937987251666
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "밭작물 재배. 초지학"@ko . # wire:9223367501675100919
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "곡물 작물"@ko . # wire:9223371077952866304
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "밀"@ko . # wire:9223368898599323281
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "호밀 및 보리"@ko . # wire:9223369411466650273
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "벼"@ko . # wire:9223355127704114143
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "옥수수"@ko . # wire:9223362395958965846
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "메밀 및 기장"@ko . # wire:9223368717220318297
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "공예 작물"@ko . # wire:9223364479003513308
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "해바라기"@ko . # wire:9223355193224855110
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사탕무"@ko . # wire:9223368711731072669
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "아마 및 삼"@ko . # wire:9223360076919513769
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "목화"@ko . # wire:9223365898400619719
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사료용 목초 및 초지"@ko . # wire:9223356569541312012
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "채소 재배"@ko . # wire:9223364447026341106
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "채소류 뿌리채소"@ko . # wire:9223362388373908587
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.31.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "당근"@ko . # wire:9223365821324032113
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.31.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "비트"@ko . # wire:9223356823095787842
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.31.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "순무 및 무"@ko . # wire:9223366372580429181
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "괴경 작물"@ko . # wire:9223370842587601895
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.32.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "감자"@ko . # wire:9223361422115116032
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.32.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "고구마"@ko . # wire:9223363304192464064
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "양배추류 작물"@ko . # wire:9223357058876679304
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "엽채류 및 향신채류"@ko . # wire:9223369814848616859
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "박과 작물 재배. 감자 재배"@ko . # wire:9223367244247290157
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.35.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "박과 채소 (수박, 멜론)"@ko . # wire:9223365889757119043
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.35.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "호박 및 애호박"@ko . # wire:9223364483213534512
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "토마토 및 고추"@ko . # wire:9223367144649649874
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "두류 채소"@ko . # wire:9223361158791703132
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "원예"@ko . # wire:9223366146638873614
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "인과류"@ko . # wire:9223357793823884712
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.41.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사과나무"@ko . # wire:9223365313088919611
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.41.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "배나무"@ko . # wire:9223354454616807317
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.41.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "모과나무"@ko . # wire:9223366591571694611
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "핵과류"@ko . # wire:9223363352325285599
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.42.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "버찌 및 체리"@ko . # wire:9223367242323521939
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.42.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "자두"@ko . # wire:9223360534023971347
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.42.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "살구 및 복숭아"@ko . # wire:9223362981583314727
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "베리류"@ko . # wire:9223363838858610250
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.43.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "산딸기 및 딸기"@ko . # wire:9223360098774835778
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.43.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "라즈베리 및 까치밥나무"@ko . # wire:9223356888676324143
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.43.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "포도"@ko . # wire:9223354498176155948
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "아열대 및 열대 과일"@ko . # wire:9223362930339296508
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "포도 재배"@ko . # wire:9223364341071702198
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "화훼 재배. 관상 원예"@ko . # wire:9223359873267927642
+
+<https://w3id.org/worldbibliotech/schemes/bbk/43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "임업. 임학"@ko . # wire:9223362399284899484
+
+<https://w3id.org/worldbibliotech/schemes/bbk/44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "식물보호"@ko . # wire:9223361167135883530
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "축산"@ko . # wire:9223356721821426273
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "소 사육. 낙농"@ko . # wire:9223355845374364095
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.45> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "말 사육"@ko . # wire:9223357471608448659
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.46> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "양돈"@ko . # wire:9223357272174556755
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "가금 사육"@ko . # wire:9223368503449782783
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "토끼 사육. 모피 동물 사육"@ko . # wire:9223366976165871700
+
+<https://w3id.org/worldbibliotech/schemes/bbk/46> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수산업"@ko . # wire:9223362177666830918
+
+<https://w3id.org/worldbibliotech/schemes/bbk/47> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수렵. 수렵업"@ko . # wire:9223367105751171949
+
+<https://w3id.org/worldbibliotech/schemes/bbk/48> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수의학"@ko . # wire:9223359294842691537
+
+<https://w3id.org/worldbibliotech/schemes/bbk/48.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수의학 기초"@ko . # wire:9223360591237504757
+
+<https://w3id.org/worldbibliotech/schemes/bbk/48.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "가축 질병"@ko . # wire:9223355869183810393
+
+<https://w3id.org/worldbibliotech/schemes/bbk/5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "보건의료. 의학"@ko . # wire:9223360212770029038
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "위생. 역학. 공중위생"@ko . # wire:9223361989114054111
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사회 위생 및 보건 의료 조직"@ko . # wire:9223358609946467109
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "공중 위생"@ko . # wire:9223358739764489433
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "식품 위생"@ko . # wire:9223362208714895379
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "역학. 소독"@ko . # wire:9223368470981434159
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "병리학 일반. 임상의학"@ko . # wire:9223363852967054822
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정상 해부학"@ko . # wire:9223370307251086369
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정상 생리학"@ko . # wire:9223367837537221279
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "병리 해부학. 병리 생리학"@ko . # wire:9223367123728944199
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "약리학. 의약품"@ko . # wire:9223364632632358740
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "영상 진단"@ko . # wire:9223357671176897006
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "내과학"@ko . # wire:9223360720182410854
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "심장학 및 혈관학"@ko . # wire:9223358962715441510
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.10> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "심장학. 총론"@ko . # wire:9223371352292253838
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "허혈성 심장질환"@ko . # wire:9223354754374892895
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "협심증"@ko . # wire:9223367166472463355
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "심근경색"@ko . # wire:9223365174500963169
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "동맥성 고혈압"@ko . # wire:9223355458004771432
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "혈액 질환"@ko . # wire:9223358587502829944
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "부정맥 및 리듬 장애"@ko . # wire:9223367164388966903
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "심부전"@ko . # wire:9223366096885380116
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.17> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "동맥경화증 및 혈관 질환"@ko . # wire:9223365358521067394
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.18> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "소화기 질환"@ko . # wire:9223366883744918932
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.18.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "위염 및 소화성 궤양"@ko . # wire:9223371537419614702
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.18.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "간 및 담낭 질환"@ko . # wire:9223363574456333463
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.18.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "염증성 장질환"@ko . # wire:9223356754708088948
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.19> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "호흡기 질환"@ko . # wire:9223365843418921269
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.19.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기관지 천식"@ko . # wire:9223362961867601251
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.19.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "폐렴"@ko . # wire:9223361818210912093
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.19.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "COPD (만성 폐쇄성 폐질환)"@ko . # wire:9223363178796075766
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "종양학"@ko . # wire:9223370838781270333
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "종양학. 총론"@ko . # wire:9223365285539147416
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "폐암"@ko . # wire:9223366050236559189
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "위암 및 장암"@ko . # wire:9223359620622352277
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유방암"@ko . # wire:9223363370547807560
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.55> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "전립선암"@ko . # wire:9223355922672422168
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "백혈병 및 림프종"@ko . # wire:9223368096350110225
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.57> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "감염성 질환"@ko . # wire:9223361340929039197
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.57.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "바이러스 감염 (인플루엔자, COVID-19)"@ko . # wire:9223366694632471057
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.57.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "세균 감염 (결핵, 패혈증)"@ko . # wire:9223364812585955065
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.57.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "HIV/AIDS 감염"@ko . # wire:9223369178991907574
+
+<https://w3id.org/worldbibliotech/schemes/bbk/55> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "외과학"@ko . # wire:9223355643083842420
+
+<https://w3id.org/worldbibliotech/schemes/bbk/55.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반외과학"@ko . # wire:9223369210617321637
+
+<https://w3id.org/worldbibliotech/schemes/bbk/55.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "신경외과학"@ko . # wire:9223356318160721775
+
+<https://w3id.org/worldbibliotech/schemes/bbk/55.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정형외과학 및 외상학"@ko . # wire:9223370975376888948
+
+<https://w3id.org/worldbibliotech/schemes/bbk/56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "산부인과학. 소아과학"@ko . # wire:9223366236661343114
+
+<https://w3id.org/worldbibliotech/schemes/bbk/56.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "산부인과학"@ko . # wire:9223371263740675122
+
+<https://w3id.org/worldbibliotech/schemes/bbk/56.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "소아과학"@ko . # wire:9223370090103065130
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "의학 전문분야"@ko . # wire:9223363485145534844
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "안과학"@ko . # wire:9223356865438217847
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이비인후과학"@ko . # wire:9223357440073976346
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "치과학"@ko . # wire:9223370936427643150
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "신경학"@ko . # wire:9223371874069058684
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정신의학"@ko . # wire:9223364508955296753
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "피부과학 및 성병학"@ko . # wire:9223371983929149038
+
+<https://w3id.org/worldbibliotech/schemes/bbk/6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사회과학 및 인문학"@ko . # wire:9223361143857057385
+
+<https://w3id.org/worldbibliotech/schemes/bbk/60> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사회과학 총론"@ko . # wire:9223358843762679990
+
+<https://w3id.org/worldbibliotech/schemes/bbk/60.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사회학"@ko . # wire:9223361784631068889
+
+<https://w3id.org/worldbibliotech/schemes/bbk/60.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "인구학"@ko . # wire:9223356518205508319
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "역사. 보조역사학. 기록관리학"@ko . # wire:9223363723843682796
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사학사. 사료학. 역사 연구 방법론"@ko . # wire:9223359163689525574
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "보조 역사학"@ko . # wire:9223356005801606206
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "역사"@ko . # wire:9223362371380874141
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%280%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "세계사"@ko . # wire:9223356631821246286
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%282%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아사"@ko . # wire:9223364201463832856
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%284%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유럽사"@ko . # wire:9223366116095787202
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%285%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "아시아사"@ko . # wire:9223354935535201003
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%286%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "아프리카사"@ko . # wire:9223362645568394136
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%287%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "아메리카사"@ko . # wire:9223363898023853230
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "민족학. 민속학. 문화인류학"@ko . # wire:9223367349294163550
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "경제학. 경제과학"@ko . # wire:9223361641712033024
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.01> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "경제이론"@ko . # wire:9223358466271105741
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.04> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "경제지리학 및 지역경제학"@ko . # wire:9223360772486393583
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.05> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "경제 관리. 경제통계학"@ko . # wire:9223369917780192587
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "세계경제. 국제경제관계"@ko . # wire:9223362955871675623
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "국가재정. 예산"@ko . # wire:9223367798269608745
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "은행업"@ko . # wire:9223364540652275754
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "증권시장. 증권거래소"@ko . # wire:9223359951742751357
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "조세. 과세"@ko . # wire:9223371418280731961
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "산업경제학"@ko . # wire:9223360323828876937
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "농업경제학"@ko . # wire:9223354608011274736
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "건설경제학"@ko . # wire:9223371954429170075
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "교통경제학"@ko . # wire:9223369495104097981
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "무역. 상업"@ko . # wire:9223369138029271614
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "지역경제학. 도시 및 지역 경제"@ko . # wire:9223371347378894621
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "노동경제학"@ko . # wire:9223360335618796265
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기업의 경제, 조직 및 관리"@ko . # wire:9223366188121577418
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기업가정신. 경영학. 마케팅"@ko . # wire:9223356745161161171
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정치. 정치학"@ko . # wire:9223359633565750971
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정치학. 정치이론"@ko . # wire:9223357445339005866
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정치사상사"@ko . # wire:9223361557561164690
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정치 및 통치 일반"@ko . # wire:9223361808786674861
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "국내정책. 국내정치 상황"@ko . # wire:9223361032030132424
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "국제관계. 외교정책"@ko . # wire:9223370832755109742
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "민족정책. 민족관계"@ko . # wire:9223356726974699035
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정당 및 정치운동"@ko . # wire:9223370610763544267
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정치조직. 사회운동"@ko . # wire:9223367509772433130
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "법. 법학"@ko . # wire:9223355304866155107
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "법일반이론"@ko . # wire:9223369900017294698
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "법제사"@ko . # wire:9223368638996882274
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "헌법(국가법)"@ko . # wire:9223369291583152783
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "행정법"@ko . # wire:9223369725807054568
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "민법"@ko . # wire:9223355893465113257
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "형법. 범죄학"@ko . # wire:9223364411057219665
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "노동법"@ko . # wire:9223360663192451288
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사법제도. 검찰. 변호사제도. 공증제도"@ko . # wire:9223368377468714999
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "국제법"@ko . # wire:9223361911945004659
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "군사. 군사학"@ko . # wire:9223357520241582634
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "군사과학. 군사술"@ko . # wire:9223361718162716951
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "군사사"@ko . # wire:9223357548311850103
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "육군"@ko . # wire:9223360002390333482
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "해군"@ko . # wire:9223358146012068962
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "공군"@ko . # wire:9223363998644371330
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "군사 기술"@ko . # wire:9223355452051886776
+
+<https://w3id.org/worldbibliotech/schemes/bbk/7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문화. 과학. 계몽"@ko . # wire:9223355583154506665
+
+<https://w3id.org/worldbibliotech/schemes/bbk/71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문화. 문화학"@ko . # wire:9223355555091195001
+
+<https://w3id.org/worldbibliotech/schemes/bbk/71.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문화 이론"@ko . # wire:9223368344628584318
+
+<https://w3id.org/worldbibliotech/schemes/bbk/71.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문화사"@ko . # wire:9223366188079123966
+
+<https://w3id.org/worldbibliotech/schemes/bbk/71.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "응용 문화학"@ko . # wire:9223363308103039086
+
+<https://w3id.org/worldbibliotech/schemes/bbk/72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "과학. 과학학"@ko . # wire:9223355856135042194
+
+<https://w3id.org/worldbibliotech/schemes/bbk/72.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "과학학. 과학 이론"@ko . # wire:9223364842705723396
+
+<https://w3id.org/worldbibliotech/schemes/bbk/72.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "과학 조직"@ko . # wire:9223360180643435622
+
+<https://w3id.org/worldbibliotech/schemes/bbk/73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정보. 정보학. 정보기술"@ko . # wire:9223358014017092903
+
+<https://w3id.org/worldbibliotech/schemes/bbk/73.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정보 이론"@ko . # wire:9223367038597683784
+
+<https://w3id.org/worldbibliotech/schemes/bbk/73.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정보 시스템"@ko . # wire:9223368410094670366
+
+<https://w3id.org/worldbibliotech/schemes/bbk/73.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "인터넷"@ko . # wire:9223355563071408000
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "교육. 교육학"@ko . # wire:9223360802655904938
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반 교육학"@ko . # wire:9223369506007519718
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유아 교육학"@ko . # wire:9223357508226918106
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일반 교육 학교"@ko . # wire:9223367563878097876
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "특수 교육학. 특수 학교"@ko . # wire:9223363041955055851
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "직업 교육"@ko . # wire:9223357337615014490
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "고등 교육"@ko . # wire:9223363951395526416
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "체육 및 스포츠"@ko . # wire:9223365109681207185
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "체육 및 스포츠 일반"@ko . # wire:9223361561467461252
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "체육 및 스포츠 이론"@ko . # wire:9223366371042778206
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "육상"@ko . # wire:9223369018006128408
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "체조 및 곡예"@ko . # wire:9223360686079610389
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "구기 종목"@ko . # wire:9223365312786668407
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "레슬링. 복싱. 역도. 무술"@ko . # wire:9223361427336994955
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수영. 수상 스포츠"@ko . # wire:9223355749206524141
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "동계 스포츠"@ko . # wire:9223357123803975885
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "대중매체. 출판"@ko . # wire:9223357087513971114
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "매스미디어 이론"@ko . # wire:9223366072034597542
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "출판. 신문. 잡지"@ko . # wire:9223357717090262311
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "라디오 방송"@ko . # wire:9223370124335023069
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "텔레비전"@ko . # wire:9223371645403014014
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "인쇄술"@ko . # wire:9223366667273713364
+
+<https://w3id.org/worldbibliotech/schemes/bbk/77> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "여가. 게임. 취미"@ko . # wire:9223369633039702262
+
+<https://w3id.org/worldbibliotech/schemes/bbk/77.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문화 여가 시설"@ko . # wire:9223357982606734844
+
+<https://w3id.org/worldbibliotech/schemes/bbk/77.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "놀이"@ko . # wire:9223357194520238334
+
+<https://w3id.org/worldbibliotech/schemes/bbk/77.56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "관광"@ko . # wire:9223356502262850952
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "도서관학. 사서학"@ko . # wire:9223358654588457649
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "도서관학 이론"@ko . # wire:9223370170402379222
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "도서관 장서"@ko . # wire:9223362446935861192
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "도서관 봉사"@ko . # wire:9223357403967311557
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "서지 활동"@ko . # wire:9223362902922666020
+
+<https://w3id.org/worldbibliotech/schemes/bbk/79> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문화재 보호. 박물관학. 기록관리학"@ko . # wire:9223370142131167239
+
+<https://w3id.org/worldbibliotech/schemes/bbk/79.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "역사 및 문화 유적 보호"@ko . # wire:9223368234510353150
+
+<https://w3id.org/worldbibliotech/schemes/bbk/79.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "박물관학. 박물관 업무"@ko . # wire:9223359297224750813
+
+<https://w3id.org/worldbibliotech/schemes/bbk/79.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기록학. 기록 보관 업무"@ko . # wire:9223362169557871853
+
+<https://w3id.org/worldbibliotech/schemes/bbk/8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "언어학. 문학연구. 문학. 예술"@ko . # wire:9223369184948625056
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "언어학"@ko . # wire:9223356393005659723
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이론 언어학. 일반 언어학"@ko . # wire:9223368675897325923
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "비교역사 언어학"@ko . # wire:9223368919058452182
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "영어"@ko . # wire:9223365595309523645
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "영어 음성학"@ko . # wire:9223361335837217794
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문법"@ko . # wire:9223367577389043671
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "형태론"@ko . # wire:9223359188174579218
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "통사론"@ko . # wire:9223365309485467009
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "어휘론 및 어휘"@ko . # wire:9223369529092720362
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "영어 회화"@ko . # wire:9223360517243852927
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "영어 사전"@ko . # wire:9223358012843841279
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D1%80> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "아랍어"@ko . # wire:9223365029911840998
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%98%D1%81%D0%BF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "스페인어"@ko . # wire:9223364830957421450
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%9A%D0%B8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "중국어"@ko . # wire:9223369511901764466
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%9D%D0%B5%D0%BC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "독일어"@ko . # wire:9223369350246938840
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아어"@ko . # wire:9223355416389556777
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아어 음성학"@ko . # wire:9223360130386738712
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아어 음성 체계"@ko . # wire:9223357955015855691
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "강세 및 억양"@ko . # wire:9223363461235919156
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정음법"@ko . # wire:9223358159199124559
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아어 문법"@ko . # wire:9223364864855483802
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "형태론"@ko . # wire:9223370022891123152
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "명사"@ko . # wire:9223364432477983434
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "형용사"@ko . # wire:9223360159461126563
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "동사"@ko . # wire:9223355768196324787
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "부사"@ko . # wire:9223359022478807799
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "대명사"@ko . # wire:9223359314013767955
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수사"@ko . # wire:9223360832113330465
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기능어"@ko . # wire:9223356366561394362
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "통사론"@ko . # wire:9223365297792989899
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "어구"@ko . # wire:9223366514534175454
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "단문"@ko . # wire:9223358625833460289
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "복문"@ko . # wire:9223364830253318730
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문장 부호"@ko . # wire:9223367857702974411
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "어휘론"@ko . # wire:9223366748096369444
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "조어법"@ko . # wire:9223363126153653657
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "관용구 및 숙어"@ko . # wire:9223357599722615039
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "어원학"@ko . # wire:9223370092106262393
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정서법"@ko . # wire:9223360925266538159
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문체론 및 수사학"@ko . # wire:9223365619056292263
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문체"@ko . # wire:9223356122728729144
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "비즈니스 러시아어"@ko . # wire:9223359680614202472
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아어 사전"@ko . # wire:9223367652077117714
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "국어사전"@ko . # wire:9223355729802402823
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이중언어 사전"@ko . # wire:9223358473608211081
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유의어 및 반의어 사전"@ko . # wire:9223368474896116785
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-64> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "철자 사전"@ko . # wire:9223362029270581245
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아어사"@ko . # wire:9223358287971098745
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "고대 러시아어"@ko . # wire:9223363715218095340
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문어의 발전"@ko . # wire:9223360403738862142
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A4%D1%80> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "프랑스어"@ko . # wire:9223364255920438549
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%AF%D0%BF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일본어"@ko . # wire:9223357554876942452
+
+<https://w3id.org/worldbibliotech/schemes/bbk/82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "민속"@ko . # wire:9223370171763107464
+
+<https://w3id.org/worldbibliotech/schemes/bbk/83> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문학연구"@ko . # wire:9223367194429637608
+
+<https://w3id.org/worldbibliotech/schemes/bbk/83.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문학 이론"@ko . # wire:9223362899627316437
+
+<https://w3id.org/worldbibliotech/schemes/bbk/83.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문학사"@ko . # wire:9223359862858581030
+
+<https://w3id.org/worldbibliotech/schemes/bbk/83.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문학 비평"@ko . # wire:9223367302599329416
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "문학"@ko . # wire:9223357883595012485
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아 민족 문학"@ko . # wire:9223356720682174749
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아 문학"@ko . # wire:9223369023782729567
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "고대 러시아 문학(17세기까지)"@ko . # wire:9223363488704833455
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%292-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "연대기 및 역사 문헌"@ko . # wire:9223357068727689836
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%292-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "영적 및 종교 문학"@ko . # wire:9223364972318469865
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "18세기~20세기 초 러시아 문학"@ko . # wire:9223371344775814813
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "시"@ko . # wire:9223358941375930083
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "푸시킨과 낭만주의"@ko . # wire:9223357850731782321
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "은세기 시"@ko . # wire:9223371625063892740
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "산문"@ko . # wire:9223371310795982373
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "고골과 사실주의"@ko . # wire:9223367666014015702
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "톨스토이와 도스토옙스키"@ko . # wire:9223370370897743207
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "체호프와 단편 산문"@ko . # wire:9223362191519104603
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "희곡"@ko . # wire:9223371727751958546
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "소비에트 문학(1917~1991)"@ko . # wire:9223363138517948954
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "소련 시기 시"@ko . # wire:9223365070360208397
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "소련 산문"@ko . # wire:9223355269164469879
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사회주의 리얼리즘"@ko . # wire:9223369376984503223
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사미즈다트 및 금서 문학"@ko . # wire:9223358276163145914
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "전쟁 산문"@ko . # wire:9223361078605680068
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "현대 러시아 문학(1991년 이후)"@ko . # wire:9223366562363693731
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%297-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "현대 시"@ko . # wire:9223369196623705342
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%297-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "현대 산문"@ko . # wire:9223367821256599414
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "영국 문학"@ko . # wire:9223368034547036263
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "20세기 이전 영국 문학"@ko . # wire:9223361557758972148
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%293-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "시(셰익스피어, 낭만주의)"@ko . # wire:9223359205495867902
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%293-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "산문(디킨스, 오스틴, 브론테)"@ko . # wire:9223366896560917823
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "20~21세기 영국 문학"@ko . # wire:9223365273466307357
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%296-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "소설 및 산문"@ko . # wire:9223367670433362712
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%296-44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "과학 소설 및 판타지"@ko . # wire:9223369682582308928
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%9D%D0%B5%D0%BC%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "독일 문학"@ko . # wire:9223368577646272933
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%A4%D1%80%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "프랑스 문학"@ko . # wire:9223371884036216880
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%285%D0%9A%D0%B8%D1%82%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "중국 문학"@ko . # wire:9223358969678460834
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%285%D0%AF%D0%BF%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "일본 문학"@ko . # wire:9223365146017873533
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "미국 문학"@ko . # wire:9223354479323608809
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "20세기 이전 미국 문학"@ko . # wire:9223359670078613023
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "20~21세기 미국 문학"@ko . # wire:9223357984773811440
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%296-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "산문"@ko . # wire:9223360076282222748
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%296-44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "장르 문학"@ko . # wire:9223369304050999905
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "예술. 예술학"@ko . # wire:9223360162100624019
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "건축"@ko . # wire:9223364728170015212
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "공예"@ko . # wire:9223365513127497957
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "직조 및 섬유"@ko . # wire:9223363056113830020
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "수직물"@ko . # wire:9223361417103311467
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "자수"@ko . # wire:9223355696663489693
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "레이스"@ko . # wire:9223370081842144662
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "편물"@ko . # wire:9223370166434699156
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "도예 및 세라믹"@ko . # wire:9223364125801844719
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유리 및 크리스털"@ko . # wire:9223369005137529757
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "보석 공예"@ko . # wire:9223370859758033612
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "목공 및 목조각"@ko . # wire:9223362811377680313
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "러시아 민속 공예"@ko . # wire:9223368997940726567
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "호흘로마 및 그젤"@ko . # wire:9223367766398491500
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "조스토보 및 팔레흐"@ko . # wire:9223355671938864218
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "오렌부르크 숄"@ko . # wire:9223358422318154753
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "조각"@ko . # wire:9223364201488662769
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "회화"@ko . # wire:9223368827404269177
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "그래픽"@ko . # wire:9223368461207168338
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "사진예술"@ko . # wire:9223366907177962010
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "음악 이론"@ko . # wire:9223358947816815379
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "음악 이론 및 화성학"@ko . # wire:9223371195376122815
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "대위법 및 다성음악"@ko . # wire:9223362188805542506
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "음악사"@ko . # wire:9223356178343648061
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "바로크 및 고전주의"@ko . # wire:9223370410774022076
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "낭만주의"@ko . # wire:9223359587045807467
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "현대 및 아방가르드 음악"@ko . # wire:9223362722801212907
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "민속 및 민족 음악"@ko . # wire:9223371328111087461
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "음악 장르와 형식"@ko . # wire:9223362602505335401
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "교향곡 및 관현악"@ko . # wire:9223356700253708543
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "실내악"@ko . # wire:9223355958317937601
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "오페라 및 음악극"@ko . # wire:9223369414143683039
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "재즈 및 팝 음악"@ko . # wire:9223365242577628139
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "악기"@ko . # wire:9223365681553226267
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "피아노 및 건반 악기"@ko . # wire:9223364510101986780
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "현악기"@ko . # wire:9223355681306289773
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "관악기"@ko . # wire:9223363844749834943
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "민속 및 민족 악기"@ko . # wire:9223355205484651854
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "영화. 영화예술"@ko . # wire:9223364645731981145
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "연극. 연극학"@ko . # wire:9223354911687230161
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "안무. 무용"@ko . # wire:9223359162033458377
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "에스트라다. 서커스"@ko . # wire:9223363875966794316
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "종교. 신비주의. 자유사상"@ko . # wire:9223360696738440416
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "기독교"@ko . # wire:9223358435300658344
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "정교회"@ko . # wire:9223371323330144918
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.24> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "가톨릭교"@ko . # wire:9223358099571141728
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.26> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "개신교"@ko . # wire:9223361047956630700
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "이슬람교"@ko . # wire:9223366846908362778
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "불교"@ko . # wire:9223365393057427853
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "유대교"@ko . # wire:9223367327716077823
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.39> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "힌두교"@ko . # wire:9223369683987552966
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "비전통 종교. 신종교 운동"@ko . # wire:9223370893056829520
+
+<https://w3id.org/worldbibliotech/schemes/bbk/87> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "철학(중복 구분)"@ko . # wire:9223368825091821330
+
+<https://w3id.org/worldbibliotech/schemes/bbk/88> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "심리학(중복 구분)"@ko . # wire:9223361333179315093

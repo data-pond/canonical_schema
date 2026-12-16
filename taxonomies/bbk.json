@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
+  "id": "bbk",
+  "name": "Library-Bibliographical Classification (BBK)",
+  "description": "BBK notation identifying this subject classification.",
+  "schemeUri": "https://w3id.org/worldbibliotech/schemes/bbk/",
+  "uriScheme": "BBK:{{originalId}}",
+  "linkedDataUri": "https://bbk.rsl.ru/external/{{originalId}}",
+  "governingBody": "Russian State Library",
+  "rightsHolder": null,
+  "licence": null,
+  "language": "ru",
+  "origin": "official",
+  "status": "active",
+  "source": null,
+  "versions": [
+    {
+      "path": "files/bbk/bbk-2026-12-16-1223fb0e.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "1223fb0e0491a9867d4627cdd86509aa1fc9dc88c1979292dbbb5a1702870c20",
+      "bytes": 252206,
+      "conceptCount": 643,
+      "origin": "official",
+      "versionLabel": "2026-12-16",
+      "originalName": "bbk-2026-12-16-1223fb0e.ttl",
+      "addedAt": "2026-12-16T13:14:36.664Z",
+      "arweaveTxId": "1lXErGr_9Q0gCbPScBYGFk89E-e7m6oKDzrvS6Td3U0",
+      "publishedAt": "2026-12-16T13:54:10.515Z"
+    }
+  ],
+  "tagCorpora": [
+    {
+      "path": "taxonomies/tags_bbk",
+      "contentSha256": "a60c5cf573a7e4a11aad305fef71c5b8e541014545cfc69eb2d40da66d88be72",
+      "tagCount": 644,
+      "languages": 27,
+      "createdAt": "2026-12-16T13:14:36.944Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "7889c0ebbd254f6c1817167b848ab1b331dd9f5554d637ab3ab65da2bde854f6",
+      "arweaveTxId": "DpvAaFAnsmwnDa2ZzGcdzCRiOCqjCH7IbRIAxPzLlWQ",
+      "mappingArweaveTxId": "y7LE-_Wt5FQcHr6jbVgRV5sirg8Cn4wItEvyak4V-OA"
+    }
+  ]
+}

@@ -1,0 +1,2570 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: bbk (ukr / uk)
+# Scheme: https://w3id.org/worldbibliotech/schemes/bbk/
+# Concepts: 640
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-16T13:49:11.569Z
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальнонаукове та міждисциплінарне знання"@uk . # wire:9223363326774787917
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Філософія"@uk . # wire:9223369917412503624
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Філософія. Загальний відділ"@uk . # wire:9223355715055209392
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія філософії"@uk . # wire:9223357156948776419
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна філософія"@uk . # wire:9223361333698944778
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Онтологія. Теорія пізнання. Діалектика"@uk . # wire:9223366650474213162
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Філософська антропологія. Соціальна філософія"@uk . # wire:9223357403383961126
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Етика"@uk . # wire:9223371185057078679
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Естетика"@uk . # wire:9223363415932507262
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Логіка"@uk . # wire:9223364857305745295
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1f8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Філософська етика"@uk . # wire:9223369191232016542
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Психологія"@uk . # wire:9223357655734667889
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна психологія"@uk . # wire:9223361054982931025
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Психологія особистості"@uk . # wire:9223360363355628103
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Вікова психологія"@uk . # wire:9223359181099842777
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Соціальна психологія"@uk . # wire:9223368726648869644
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Клінічна психологія. Психопатологія"@uk . # wire:9223359211008129736
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Педагогічна психологія"@uk . # wire:9223363964392348008
+
+<https://w3id.org/worldbibliotech/schemes/bbk/1p8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Прикладна психологія"@uk . # wire:9223367865426973388
+
+<https://w3id.org/worldbibliotech/schemes/bbk/2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Природничі науки"@uk . # wire:9223360729987947889
+
+<https://w3id.org/worldbibliotech/schemes/bbk/20> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Науки про Землю та довкілля загалом"@uk . # wire:9223363925742296870
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фізико-математичні науки"@uk . # wire:9223359334228305172
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Математика"@uk . # wire:9223371610269147972
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія чисел"@uk . # wire:9223368678697986418
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Алгебра"@uk . # wire:9223370511770376370
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Геометрія"@uk . # wire:9223368683323919519
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Топологія"@uk . # wire:9223367888407995714
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Математичний аналіз"@uk . # wire:9223371538234348746
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.17> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія ймовірностей і математична статистика"@uk . # wire:9223364927912980161
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.18> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Математична кібернетика"@uk . # wire:9223371649078901563
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.19> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Обчислювальна математика"@uk . # wire:9223369232562199458
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Механіка"@uk . # wire:9223366297807355376
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теоретична механіка"@uk . # wire:9223355052524843188
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гідромеханіка. Аеромеханіка"@uk . # wire:9223355387207079006
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.25> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Механіка деформованого твердого тіла"@uk . # wire:9223370433815500522
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фізика"@uk . # wire:9223368666914987582
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теоретична фізика"@uk . # wire:9223371698291785203
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Молекулярна фізика і термодинаміка"@uk . # wire:9223365039691847949
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Електрика і магнетизм"@uk . # wire:9223356879133925088
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Оптика"@uk . # wire:9223371042033324664
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Акустика"@uk . # wire:9223355506689380313
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фізика плазми"@uk . # wire:9223365982962726933
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ядерна фізика"@uk . # wire:9223366967215853522
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Астрономія"@uk . # wire:9223357558331741643
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна астрономія. Астрометрія"@uk . # wire:9223356058923322827
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теоретична астрономія. Небесна механіка"@uk . # wire:9223355183160212418
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Астрофізика"@uk . # wire:9223355367893126819
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.65> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Зоряна астрономія. Галактики"@uk . # wire:9223366731501805877
+
+<https://w3id.org/worldbibliotech/schemes/bbk/22.67> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Космологія"@uk . # wire:9223360562837127814
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хімічні науки"@uk . # wire:9223358167102620627
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна та неорганічна хімія"@uk . # wire:9223366037418819800
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Органічна хімія"@uk . # wire:9223368186550951498
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Біохімія"@uk . # wire:9223366180323963689
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Геохімія"@uk . # wire:9223357874235101518
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фізична хімія. Хімічна фізика"@uk . # wire:9223360614479547493
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Аналітична хімія"@uk . # wire:9223355270890890467
+
+<https://w3id.org/worldbibliotech/schemes/bbk/24.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ядерна хімія. Радіохімія"@uk . # wire:9223364088129183067
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Науки про Землю"@uk . # wire:9223367807808358856
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Геодезія. Картографія"@uk . # wire:9223358336568960115
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Геофізика"@uk . # wire:9223370001048677370
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сейсмологія"@uk . # wire:9223367515148761770
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гравіметрія"@uk . # wire:9223371004629855659
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Атмосферна електрика"@uk . # wire:9223363373008286386
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.24> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Геомагнетизм"@uk . # wire:9223361504671782600
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Геологія"@uk . # wire:9223360557567852445
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.30> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна геологія"@uk . # wire:9223370162907807278
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мінералогія"@uk . # wire:9223358741886462410
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Петрологія. Петрографія"@uk . # wire:9223370285200623870
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Літологія. Осадові породи"@uk . # wire:9223368720291606501
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Структурна геологія"@uk . # wire:9223365076394133635
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історична геологія. Стратиграфія"@uk . # wire:9223363678987726359
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Корисні копалини. Геологія родовищ"@uk . # wire:9223359053725408418
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Географія"@uk . # wire:9223362184928115372
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фізична географія"@uk . # wire:9223356741889448797
+
+<https://w3id.org/worldbibliotech/schemes/bbk/26.89> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Країнознавство. Регіональна географія"@uk . # wire:9223368742917292299
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Біологічні науки"@uk . # wire:9223370729131731958
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна біологія"@uk . # wire:9223357670970825569
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.04> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Біохімія. Молекулярна біологія"@uk . # wire:9223369404812406063
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.05> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Генетика"@uk . # wire:9223371529054287004
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.06> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Екологія"@uk . # wire:9223360555066634556
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.07> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Біофізика"@uk . # wire:9223365223357968896
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Палеонтологія"@uk . # wire:9223357522173115266
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мікробіологія"@uk . # wire:9223358891555040791
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ботаніка"@uk . # wire:9223362631939970605
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.591> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Водорості. Альгологія"@uk . # wire:9223359241479028654
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.592> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мохоподібні. Бріологія"@uk . # wire:9223364309331180622
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.594> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Папоротеподібні"@uk . # wire:9223370566914394485
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.596> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Квіткові рослини"@uk . # wire:9223369922045415864
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Зоологія"@uk . # wire:9223368573245393095
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.691> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Безхребетні"@uk . # wire:9223358758718557072
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6912> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Комахи. Ентомологія"@uk . # wire:9223367685063415482
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6913> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Павукоподібні. Арахнологія"@uk . # wire:9223365253075595537
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.693> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хребетні тварини"@uk . # wire:9223366818348619800
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.693.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ссавці. Мамологія"@uk . # wire:9223368629315999920
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6931> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Риби. Іхтіологія"@uk . # wire:9223361783583976885
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6934> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Плазуни. Земноводні"@uk . # wire:9223354848818924497
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.6952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Птахи. Орнітологія"@uk . # wire:9223370745282167127
+
+<https://w3id.org/worldbibliotech/schemes/bbk/28.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Антропологія"@uk . # wire:9223369415977798404
+
+<https://w3id.org/worldbibliotech/schemes/bbk/3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Технічні науки"@uk . # wire:9223356160439355157
+
+<https://w3id.org/worldbibliotech/schemes/bbk/30> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальні питання техніки"@uk . # wire:9223369516030096858
+
+<https://w3id.org/worldbibliotech/schemes/bbk/30.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Техніка. Історія і теорія"@uk . # wire:9223359713302207784
+
+<https://w3id.org/worldbibliotech/schemes/bbk/30.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Нанотехнологія"@uk . # wire:9223360483284561268
+
+<https://w3id.org/worldbibliotech/schemes/bbk/30.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інженерна екологія"@uk . # wire:9223371021787385074
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Енергетика"@uk . # wire:9223362437831827629
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теоретична електротехніка"@uk . # wire:9223369758613217809
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Виробництво електричної та теплової енергії"@uk . # wire:9223364880750155656
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теплоенергетика"@uk . # wire:9223363488267431109
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ядерна енергетика"@uk . # wire:9223355082479710342
+
+<https://w3id.org/worldbibliotech/schemes/bbk/31.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Відновлювані джерела енергії"@uk . # wire:9223355145839666929
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Радіоелектроніка"@uk . # wire:9223356273182177270
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Радіотехніка"@uk . # wire:9223361352370751462
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.84> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Телебачення"@uk . # wire:9223369227730134675
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.85> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Електрозв'язок (електричний зв'язок)"@uk . # wire:9223363541625586255
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.88> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Зв'язок. Інформатика"@uk . # wire:9223360394474880463
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.97> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Обчислювальна техніка"@uk . # wire:9223369292832674558
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Апаратне забезпечення (Hardware)"@uk . # wire:9223360542788903061
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Процесори та мікропроцесори"@uk . # wire:9223358643431521006
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Архітектура CPU"@uk . # wire:9223362305616751285
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Багатоядерні процесори"@uk . # wire:9223356306299370273
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "GPU та спеціалізовані прискорювачі"@uk . # wire:9223365689462719448
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Пристрої зберігання даних"@uk . # wire:9223357653666821460
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Жорсткі диски та SSD"@uk . # wire:9223368670199553415
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Оперативна пам'ять"@uk . # wire:9223365054048030609
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хмарне сховище"@uk . # wire:9223367646343177751
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Пристрої введення-виведення"@uk . # wire:9223357991099076233
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Клавіатури та миші"@uk . # wire:9223371027623916642
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Монітори та принтери"@uk . # wire:9223361538747200855
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сенсори та IoT-пристрої"@uk . # wire:9223356490860403151
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сервери та суперкомп'ютери"@uk . # wire:9223358381468061477
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Серверна архітектура"@uk . # wire:9223367308712812963
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кластерні обчислення"@uk . # wire:9223354947439458067
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.971.73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Квантові комп'ютери"@uk . # wire:9223361482821660978
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Програмне забезпечення (Software)"@uk . # wire:9223361819207413485
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Операційні системи"@uk . # wire:9223358646615139841
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Linux і Unix"@uk . # wire:9223354664476518678
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "macOS і мобільні ОС"@uk . # wire:9223357235160175644
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Прикладне програмне забезпечення"@uk . # wire:9223366170922816565
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Офісне програмне забезпечення"@uk . # wire:9223369461020679544
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Графічні редактори"@uk . # wire:9223363399847088857
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Системи керування контентом"@uk . # wire:9223362261252746646
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бази даних"@uk . # wire:9223362953410854817
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Реляційні бази даних (SQL)"@uk . # wire:9223362514896696420
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Нереляційні бази даних (NoSQL)"@uk . # wire:9223369105903096847
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Розподілені бази даних"@uk . # wire:9223368422280179110
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Проєктування баз даних"@uk . # wire:9223370713203684022
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Системи керування версіями"@uk . # wire:9223359344149682405
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Git і GitHub"@uk . # wire:9223369111871142282
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.972.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Контейнеризація (Docker, Kubernetes)"@uk . # wire:9223355075452686177
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Програмування (Programming)"@uk . # wire:9223367273163964787
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Алгоритми та структури даних"@uk . # wire:9223366173046737480
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Алгоритми сортування та пошуку"@uk . # wire:9223362494679606630
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Графи та дерева"@uk . # wire:9223366514040107166
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Динамічне програмування"@uk . # wire:9223355890390532414
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Парадигми програмування"@uk . # wire:9223365610163795977
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Об'єктно-орієнтоване програмування"@uk . # wire:9223362532737979605
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Функціональне програмування"@uk . # wire:9223366016838613531
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Процедурне програмування"@uk . # wire:9223360940825434096
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мови програмування"@uk . # wire:9223357264007857878
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Java і Kotlin"@uk . # wire:9223371664148240885
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "C, C++ і Rust"@uk . # wire:9223371583825565208
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "JavaScript і TypeScript"@uk . # wire:9223362328747868454
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Go і Swift"@uk . # wire:9223354734221523671
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мови для наукових обчислень (R, Julia)"@uk . # wire:9223356401975030541
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Вебпрограмування"@uk . # wire:9223368425784738529
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "HTML, CSS і фреймворки"@uk . # wire:9223360843808706268
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Серверна розробка (Backend)"@uk . # wire:9223366205539799752
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "API та мікросервіси"@uk . # wire:9223354651415317135
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Розробка мобільних застосунків"@uk . # wire:9223362054818331223
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Android-розробка"@uk . # wire:9223354778542730159
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "iOS-розробка"@uk . # wire:9223364401190710428
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.973.73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кросплатформна розробка"@uk . # wire:9223357366919445801
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Комп'ютерні мережі (Networks)"@uk . # wire:9223354942109803759
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Локальні мережі (LAN)"@uk . # wire:9223368233138733490
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ethernet і комутатори"@uk . # wire:9223354671769100347
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Маршрутизатори"@uk . # wire:9223356791808259272
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інтернет і глобальні мережі"@uk . # wire:9223355984451443368
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Протоколи інтернету (TCP/IP)"@uk . # wire:9223369579354564486
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "DNS і HTTP/HTTPS"@uk . # wire:9223371190220610737
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Блокчейн і децентралізовані мережі"@uk . # wire:9223363511958925918
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Безпека мереж"@uk . # wire:9223365006309996551
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Міжмережеві екрани (Firewall)"@uk . # wire:9223370959670694847
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "VPN і шифрування"@uk . # wire:9223364886987367895
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Виявлення вторгнень"@uk . # wire:9223367506721165163
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бездротові мережі"@uk . # wire:9223366141381140000
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мережі 4G/5G"@uk . # wire:9223358474924173993
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.974.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інтернет речей (IoT)"@uk . # wire:9223364446324445265
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Штучний інтелект (AI)"@uk . # wire:9223367950409138158
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Машинне навчання"@uk . # wire:9223369097625768174
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Навчання з учителем"@uk . # wire:9223364620210652772
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Навчання без учителя"@uk . # wire:9223363579850405994
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Навчання з підкріпленням"@uk . # wire:9223365895224545202
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Нейронні мережі та глибоке навчання"@uk . # wire:9223361902929351800
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Згорткові нейронні мережі (CNN)"@uk . # wire:9223358972689685970
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Рекурентні нейронні мережі (RNN)"@uk . # wire:9223370233513361884
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Трансформери та великі мовні моделі"@uk . # wire:9223356157590721876
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Обробка природної мови (NLP)"@uk . # wire:9223363680631833504
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Машинний переклад"@uk . # wire:9223359718400232455
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Розпізнавання мовлення"@uk . # wire:9223356863955675495
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Чат-боти та діалогові системи"@uk . # wire:9223371352288089290
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Комп'ютерний зір"@uk . # wire:9223370059975619912
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Розпізнавання об'єктів"@uk . # wire:9223361213334072696
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Генерація зображень"@uk . # wire:9223363788660828755
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Робототехніка (Robotics)"@uk . # wire:9223365900384548475
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Промислові роботи"@uk . # wire:9223369693352528451
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.975.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Автономні транспортні засоби"@uk . # wire:9223362190058068521
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інформаційна безпека"@uk . # wire:9223357272079641995
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Криптографія"@uk . # wire:9223357396932416250
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Симетричне шифрування"@uk . # wire:9223364453837801626
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Асиметричне шифрування"@uk . # wire:9223358898207230062
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Цифрові підписи"@uk . # wire:9223354871385482502
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Блокчейн і криптовалюти"@uk . # wire:9223360210066658964
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Захист даних"@uk . # wire:9223370795951853123
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Захист персональних даних"@uk . # wire:9223360533544685883
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Тестування на проникнення"@uk . # wire:9223363016625561661
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кібербезпека"@uk . # wire:9223356568990117235
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Шкідливе програмне забезпечення"@uk . # wire:9223358133401929422
+
+<https://w3id.org/worldbibliotech/schemes/bbk/32.976.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Методи атак і захисту"@uk . # wire:9223357542788843230
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гірнича справа"@uk . # wire:9223357761070092159
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гірнича справа. Теорія"@uk . # wire:9223355829754171954
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Шахтне будівництво. Проходка"@uk . # wire:9223360582667539915
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Розробка вугільних родовищ"@uk . # wire:9223358618883087100
+
+<https://w3id.org/worldbibliotech/schemes/bbk/33.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Видобуток нафти і газу"@uk . # wire:9223365744744822435
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Технологія металів. Машинобудування. Приладобудування"@uk . # wire:9223364041923904851
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ливарне виробництво"@uk . # wire:9223356185577942348
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Обробка металів тиском"@uk . # wire:9223366119219525065
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Зварювальне виробництво"@uk . # wire:9223364357870237041
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Різання металів. Верстати та інструменти"@uk . # wire:9223362591374439116
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Машинобудування"@uk . # wire:9223367973873150575
+
+<https://w3id.org/worldbibliotech/schemes/bbk/34.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Приладобудування"@uk . # wire:9223363285243085052
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хімічна технологія. Хімічні виробництва"@uk . # wire:9223368150414568189
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна хімічна технологія"@uk . # wire:9223362583946986918
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Основна хімічна промисловість"@uk . # wire:9223366315422468818
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Промисловість органічного синтезу"@uk . # wire:9223365603195459663
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Нафтова та нафтохімічна промисловість"@uk . # wire:9223364889925012016
+
+<https://w3id.org/worldbibliotech/schemes/bbk/35.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мікробіологічна промисловість. Біотехнологія"@uk . # wire:9223361514185414389
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Харчові виробництва"@uk . # wire:9223360079225765848
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Виробництво зернових продуктів"@uk . # wire:9223365617519884148
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Цукрова промисловість"@uk . # wire:9223364083753059707
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.86> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "М'ясна промисловість"@uk . # wire:9223363399666022827
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.87> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Молочна промисловість"@uk . # wire:9223371682470624836
+
+<https://w3id.org/worldbibliotech/schemes/bbk/36.88> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Рибна промисловість"@uk . # wire:9223370734131676740
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Технологія деревини. Виробництва легкої промисловості"@uk . # wire:9223367649704999582
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Лісоексплуатація. Лісосплав"@uk . # wire:9223367432698777925
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Деревообробна промисловість"@uk . # wire:9223365635593662779
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Целюлозно-паперова промисловість"@uk . # wire:9223356536989325938
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Текстильна промисловість"@uk . # wire:9223370291306973585
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Швейна промисловість"@uk . # wire:9223357878753972747
+
+<https://w3id.org/worldbibliotech/schemes/bbk/37.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Шкіряна, хутряна та взуттєва промисловість"@uk . # wire:9223367126776879550
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Будівництво"@uk . # wire:9223364524832114902
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Будівельні конструкції"@uk . # wire:9223370089116927340
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Будівельні матеріали"@uk . # wire:9223366792998528351
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Техніка будівельного виробництва"@uk . # wire:9223359360185269015
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гідротехнічне будівництво"@uk . # wire:9223363289835709528
+
+<https://w3id.org/worldbibliotech/schemes/bbk/38.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Архітектура"@uk . # wire:9223360390004931612
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Транспорт"@uk . # wire:9223357115868314905
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Транспорт загалом"@uk . # wire:9223366756110545671
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Залізничний транспорт"@uk . # wire:9223361584189144467
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Автомобільний транспорт. Міський транспорт"@uk . # wire:9223362125238768413
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Трубопровідний транспорт"@uk . # wire:9223365727984727466
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Морський транспорт. Морське судноплавство"@uk . # wire:9223366102084307511
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Річковий транспорт"@uk . # wire:9223362201572670122
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Повітряний транспорт. Авіація"@uk . # wire:9223361013557959484
+
+<https://w3id.org/worldbibliotech/schemes/bbk/39.68> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ракетна техніка та космонавтика"@uk . # wire:9223366541798641957
+
+<https://w3id.org/worldbibliotech/schemes/bbk/4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сільське та лісове господарство"@uk . # wire:9223367020046419938
+
+<https://w3id.org/worldbibliotech/schemes/bbk/40> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальні питання сільського та лісового господарства"@uk . # wire:9223357549019534460
+
+<https://w3id.org/worldbibliotech/schemes/bbk/41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальне землеробство. Агрохімія. Ґрунтознавство. Меліорація"@uk . # wire:9223367098822155190
+
+<https://w3id.org/worldbibliotech/schemes/bbk/41.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ґрунтознавство"@uk . # wire:9223370233011733150
+
+<https://w3id.org/worldbibliotech/schemes/bbk/41.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Меліорація та зрошення"@uk . # wire:9223365922414067955
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Рослинництво"@uk . # wire:9223371937987251666
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Польове господарство. Луківництво"@uk . # wire:9223367501675100919
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Зернові культури"@uk . # wire:9223371077952866304
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Пшениця"@uk . # wire:9223368898599323281
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Жито та ячмінь"@uk . # wire:9223369411466650273
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Рис"@uk . # wire:9223355127704114143
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кукурудза"@uk . # wire:9223362395958965846
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.11.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гречка та просо"@uk . # wire:9223368717220318297
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Технічні культури"@uk . # wire:9223364479003513308
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Соняшник"@uk . # wire:9223355193224855110
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Цукровий буряк"@uk . # wire:9223368711731072669
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Льон і коноплі"@uk . # wire:9223360076919513769
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.12.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бавовна"@uk . # wire:9223365898400619719
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кормові трави та луки"@uk . # wire:9223356569541312012
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Овочівництво"@uk . # wire:9223364447026341106
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Овочі коренеплідні"@uk . # wire:9223362388373908587
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.31.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Морква"@uk . # wire:9223365821324032113
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.31.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Буряк"@uk . # wire:9223356823095787842
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.31.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ріпа та редька"@uk . # wire:9223366372580429181
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бульбоплоди"@uk . # wire:9223370842587601895
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.32.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Картопля"@uk . # wire:9223361422115116032
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.32.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Батат"@uk . # wire:9223363304192464064
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Капустяні культури"@uk . # wire:9223357058876679304
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Зеленні та пряні культури"@uk . # wire:9223369814848616859
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бахчівництво. Картоплярство"@uk . # wire:9223367244247290157
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.35.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бахчеві (кавун, диня)"@uk . # wire:9223365889757119043
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.35.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гарбуз і кабачок"@uk . # wire:9223364483213534512
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Томат і перець"@uk . # wire:9223367144649649874
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бобові овочі"@uk . # wire:9223361158791703132
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Садівництво"@uk . # wire:9223366146638873614
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сім'ячкові культури"@uk . # wire:9223357793823884712
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.41.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Яблуня"@uk . # wire:9223365313088919611
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.41.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Груша"@uk . # wire:9223354454616807317
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.41.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Айва"@uk . # wire:9223366591571694611
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кісточкові культури"@uk . # wire:9223363352325285599
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.42.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Вишня та черешня"@uk . # wire:9223367242323521939
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.42.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Слива"@uk . # wire:9223360534023971347
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.42.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Абрикос і персик"@uk . # wire:9223362981583314727
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ягідні культури"@uk . # wire:9223363838858610250
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.43.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Суниці та полуниці"@uk . # wire:9223360098774835778
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.43.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Малина та смородина"@uk . # wire:9223356888676324143
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.43.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Виноград"@uk . # wire:9223354498176155948
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Субтропічні та тропічні плоди"@uk . # wire:9223362930339296508
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Виноградарство"@uk . # wire:9223364341071702198
+
+<https://w3id.org/worldbibliotech/schemes/bbk/42.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Квітникарство. Декоративне садівництво"@uk . # wire:9223359873267927642
+
+<https://w3id.org/worldbibliotech/schemes/bbk/43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Лісове господарство. Лісогосподарські науки"@uk . # wire:9223362399284899484
+
+<https://w3id.org/worldbibliotech/schemes/bbk/44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Захист рослин"@uk . # wire:9223361167135883530
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Тваринництво"@uk . # wire:9223356721821426273
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Скотарство. Молочне скотарство"@uk . # wire:9223355845374364095
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.45> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Конярство"@uk . # wire:9223357471608448659
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.46> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Свинарство"@uk . # wire:9223357272174556755
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Птахівництво"@uk . # wire:9223368503449782783
+
+<https://w3id.org/worldbibliotech/schemes/bbk/45.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кролівництво. Хутрове звірівництво"@uk . # wire:9223366976165871700
+
+<https://w3id.org/worldbibliotech/schemes/bbk/46> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Рибне господарство"@uk . # wire:9223362177666830918
+
+<https://w3id.org/worldbibliotech/schemes/bbk/47> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Полювання. Мисливське господарство"@uk . # wire:9223367105751171949
+
+<https://w3id.org/worldbibliotech/schemes/bbk/48> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ветеринарія"@uk . # wire:9223359294842691537
+
+<https://w3id.org/worldbibliotech/schemes/bbk/48.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Основи ветеринарії"@uk . # wire:9223360591237504757
+
+<https://w3id.org/worldbibliotech/schemes/bbk/48.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ветеринарні хвороби"@uk . # wire:9223355869183810393
+
+<https://w3id.org/worldbibliotech/schemes/bbk/5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Охорона здоров'я. Медичні науки"@uk . # wire:9223360212770029038
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гігієна. Епідеміологія. Санітарія"@uk . # wire:9223361989114054111
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Соціальна гігієна та організація охорони здоров'я"@uk . # wire:9223358609946467109
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Комунальна гігієна"@uk . # wire:9223358739764489433
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51.23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гігієна харчування"@uk . # wire:9223362208714895379
+
+<https://w3id.org/worldbibliotech/schemes/bbk/51.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Епідеміологія. Дезінфекційна справа"@uk . # wire:9223368470981434159
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна патологія. Клінічна медицина"@uk . # wire:9223363852967054822
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Нормальна анатомія"@uk . # wire:9223370307251086369
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Нормальна фізіологія"@uk . # wire:9223367837537221279
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Патологічна анатомія. Патологічна фізіологія"@uk . # wire:9223367123728944199
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фармакологія. Лікарські засоби"@uk . # wire:9223364632632358740
+
+<https://w3id.org/worldbibliotech/schemes/bbk/52.54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Променева діагностика"@uk . # wire:9223357671176897006
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Внутрішні хвороби"@uk . # wire:9223360720182410854
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кардіологія та ангіологія"@uk . # wire:9223358962715441510
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.10> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кардіологія. Загальні питання"@uk . # wire:9223371352292253838
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ішемічна хвороба серця"@uk . # wire:9223354754374892895
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.11.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Стенокардія"@uk . # wire:9223367166472463355
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.11.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інфаркт міокарда"@uk . # wire:9223365174500963169
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Артеріальна гіпертензія"@uk . # wire:9223355458004771432
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хвороби крові"@uk . # wire:9223358587502829944
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Аритмії та порушення ритму"@uk . # wire:9223367164388966903
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Серцева недостатність"@uk . # wire:9223366096885380116
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.17> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Атеросклероз і хвороби судин"@uk . # wire:9223365358521067394
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.18> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хвороби органів травлення"@uk . # wire:9223366883744918932
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.18.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гастрит і виразкова хвороба"@uk . # wire:9223371537419614702
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.18.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хвороби печінки та жовчного міхура"@uk . # wire:9223363574456333463
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.18.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Запальні захворювання кишечника"@uk . # wire:9223356754708088948
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.19> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хвороби органів дихання"@uk . # wire:9223365843418921269
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.19.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бронхіальна астма"@uk . # wire:9223362961867601251
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.19.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Пневмонія"@uk . # wire:9223361818210912093
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.19.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "ХОЗЛ (Хронічне обструктивне захворювання легень)"@uk . # wire:9223363178796075766
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Онкологія"@uk . # wire:9223370838781270333
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Онкологія. Загальні питання"@uk . # wire:9223365285539147416
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Рак легень"@uk . # wire:9223366050236559189
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Рак шлунка та кишечника"@uk . # wire:9223359620622352277
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Рак молочної залози"@uk . # wire:9223363370547807560
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.55> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Рак простати"@uk . # wire:9223355922672422168
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Лейкемія та лімфома"@uk . # wire:9223368096350110225
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.57> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інфекційні хвороби"@uk . # wire:9223361340929039197
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.57.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Вірусні інфекції (грип, COVID-19)"@uk . # wire:9223366694632471057
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.57.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бактеріальні інфекції (туберкульоз, сепсис)"@uk . # wire:9223364812585955065
+
+<https://w3id.org/worldbibliotech/schemes/bbk/54.57.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інфекції ВІЛ/СНІД"@uk . # wire:9223369178991907574
+
+<https://w3id.org/worldbibliotech/schemes/bbk/55> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хірургія"@uk . # wire:9223355643083842420
+
+<https://w3id.org/worldbibliotech/schemes/bbk/55.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна хірургія"@uk . # wire:9223369210617321637
+
+<https://w3id.org/worldbibliotech/schemes/bbk/55.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Нейрохірургія"@uk . # wire:9223356318160721775
+
+<https://w3id.org/worldbibliotech/schemes/bbk/55.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ортопедія та травматологія"@uk . # wire:9223370975376888948
+
+<https://w3id.org/worldbibliotech/schemes/bbk/56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Акушерство. Гінекологія. Педіатрія"@uk . # wire:9223366236661343114
+
+<https://w3id.org/worldbibliotech/schemes/bbk/56.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Акушерство та гінекологія"@uk . # wire:9223371263740675122
+
+<https://w3id.org/worldbibliotech/schemes/bbk/56.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Педіатрія"@uk . # wire:9223370090103065130
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Медичні спеціальності"@uk . # wire:9223363485145534844
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Офтальмологія"@uk . # wire:9223356865438217847
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Оториноларингологія"@uk . # wire:9223357440073976346
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Стоматологія"@uk . # wire:9223370936427643150
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Неврологія"@uk . # wire:9223371874069058684
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Психіатрія"@uk . # wire:9223364508955296753
+
+<https://w3id.org/worldbibliotech/schemes/bbk/57.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Дерматологія та венерологія"@uk . # wire:9223371983929149038
+
+<https://w3id.org/worldbibliotech/schemes/bbk/6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Суспільні та гуманітарні науки"@uk . # wire:9223361143857057385
+
+<https://w3id.org/worldbibliotech/schemes/bbk/60> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Суспільні науки загалом"@uk . # wire:9223358843762679990
+
+<https://w3id.org/worldbibliotech/schemes/bbk/60.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Соціологія"@uk . # wire:9223361784631068889
+
+<https://w3id.org/worldbibliotech/schemes/bbk/60.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Демографія"@uk . # wire:9223356518205508319
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія. Допоміжні історичні дисципліни. Архівознавство"@uk . # wire:9223363723843682796
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історіографія. Джерелознавство. Методи історичного дослідження"@uk . # wire:9223359163689525574
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Спеціальні (допоміжні) історичні дисципліни"@uk . # wire:9223356005801606206
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія"@uk . # wire:9223362371380874141
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%280%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Всесвітня історія"@uk . # wire:9223356631821246286
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%282%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія Росії"@uk . # wire:9223364201463832856
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%284%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія Європи"@uk . # wire:9223366116095787202
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%285%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія Азії"@uk . # wire:9223354935535201003
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%286%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія Африки"@uk . # wire:9223362645568394136
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.3%287%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія Америки"@uk . # wire:9223363898023853230
+
+<https://w3id.org/worldbibliotech/schemes/bbk/63.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Етнологія. Народознавство. Культурна антропологія"@uk . # wire:9223367349294163550
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Економіка. Економічні науки"@uk . # wire:9223361641712033024
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.01> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Економічна теорія"@uk . # wire:9223358466271105741
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.04> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Економічна географія та регіональна економіка"@uk . # wire:9223360772486393583
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.05> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Управління економікою. Економічна статистика"@uk . # wire:9223369917780192587
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Світова економіка. Міжнародні економічні відносини"@uk . # wire:9223362955871675623
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Державні фінанси. Бюджет"@uk . # wire:9223367798269608745
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Банківська справа"@uk . # wire:9223364540652275754
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ринок цінних паперів. Біржі"@uk . # wire:9223359951742751357
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Податки. Оподаткування"@uk . # wire:9223371418280731961
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Економіка промисловості"@uk . # wire:9223360323828876937
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Економіка сільського господарства"@uk . # wire:9223354608011274736
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Економіка будівництва"@uk . # wire:9223371954429170075
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Економіка транспорту"@uk . # wire:9223369495104097981
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Торгівля. Комерція"@uk . # wire:9223369138029271614
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Регіональна економіка. Економіка міст і районів"@uk . # wire:9223371347378894621
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Економіка праці"@uk . # wire:9223360335618796265
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Економіка, організація та управління підприємствами"@uk . # wire:9223366188121577418
+
+<https://w3id.org/worldbibliotech/schemes/bbk/65.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Підприємництво. Менеджмент. Маркетинг"@uk . # wire:9223356745161161171
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Політика. Політичні науки"@uk . # wire:9223359633565750971
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Політологія. Політична теорія"@uk . # wire:9223357445339005866
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія політичної думки"@uk . # wire:9223361557561164690
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Політика та управління в цілому"@uk . # wire:9223361808786674861
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Внутрішня політика. Внутрішньополітичне становище"@uk . # wire:9223361032030132424
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Міжнародні відносини. Зовнішня політика"@uk . # wire:9223370832755109742
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Національна політика. Міжнаціональні відносини"@uk . # wire:9223356726974699035
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Політичні партії та рухи"@uk . # wire:9223370610763544267
+
+<https://w3id.org/worldbibliotech/schemes/bbk/66.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Політичні організації. Громадські рухи"@uk . # wire:9223367509772433130
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Право. Юридичні науки"@uk . # wire:9223355304866155107
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна теорія права"@uk . # wire:9223369900017294698
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія права"@uk . # wire:9223368638996882274
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Конституційне (державне) право"@uk . # wire:9223369291583152783
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Адміністративне право"@uk . # wire:9223369725807054568
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Цивільне право"@uk . # wire:9223355893465113257
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кримінальне право. Кримінологія"@uk . # wire:9223364411057219665
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Трудове право"@uk . # wire:9223360663192451288
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Судоустрій. Прокуратура. Адвокатура. Нотаріат"@uk . # wire:9223368377468714999
+
+<https://w3id.org/worldbibliotech/schemes/bbk/67.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Міжнародне право"@uk . # wire:9223361911945004659
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Військова справа. Військова наука"@uk . # wire:9223357520241582634
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Воєнна наука. Воєнне мистецтво"@uk . # wire:9223361718162716951
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Воєнна історія"@uk . # wire:9223357548311850103
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сухопутні війська"@uk . # wire:9223360002390333482
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Військово-морський флот"@uk . # wire:9223358146012068962
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Військово-повітряні сили"@uk . # wire:9223363998644371330
+
+<https://w3id.org/worldbibliotech/schemes/bbk/68.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Військова техніка"@uk . # wire:9223355452051886776
+
+<https://w3id.org/worldbibliotech/schemes/bbk/7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Культура. Наука. Освіта"@uk . # wire:9223355583154506665
+
+<https://w3id.org/worldbibliotech/schemes/bbk/71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Культура. Культурологія"@uk . # wire:9223355555091195001
+
+<https://w3id.org/worldbibliotech/schemes/bbk/71.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія культури"@uk . # wire:9223368344628584318
+
+<https://w3id.org/worldbibliotech/schemes/bbk/71.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія культури"@uk . # wire:9223366188079123966
+
+<https://w3id.org/worldbibliotech/schemes/bbk/71.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Прикладна культурологія"@uk . # wire:9223363308103039086
+
+<https://w3id.org/worldbibliotech/schemes/bbk/72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Наука. Наукознавство"@uk . # wire:9223355856135042194
+
+<https://w3id.org/worldbibliotech/schemes/bbk/72.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Наукознавство. Теорія науки"@uk . # wire:9223364842705723396
+
+<https://w3id.org/worldbibliotech/schemes/bbk/72.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Організація науки"@uk . # wire:9223360180643435622
+
+<https://w3id.org/worldbibliotech/schemes/bbk/73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інформація. Інформатика. Інформаційні технології"@uk . # wire:9223358014017092903
+
+<https://w3id.org/worldbibliotech/schemes/bbk/73.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія інформації"@uk . # wire:9223367038597683784
+
+<https://w3id.org/worldbibliotech/schemes/bbk/73.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інформаційні системи"@uk . # wire:9223368410094670366
+
+<https://w3id.org/worldbibliotech/schemes/bbk/73.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Інтернет"@uk . # wire:9223355563071408000
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Освіта. Педагогіка"@uk . # wire:9223360802655904938
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальна педагогіка"@uk . # wire:9223369506007519718
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Дошкільна педагогіка"@uk . # wire:9223357508226918106
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальноосвітня школа"@uk . # wire:9223367563878097876
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Дефектологія. Спеціальні школи"@uk . # wire:9223363041955055851
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Професійна освіта"@uk . # wire:9223357337615014490
+
+<https://w3id.org/worldbibliotech/schemes/bbk/74.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Вища освіта"@uk . # wire:9223363951395526416
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фізична культура і спорт"@uk . # wire:9223365109681207185
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Загальні питання фізичної культури і спорту"@uk . # wire:9223361561467461252
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія фізичного виховання і спорту"@uk . # wire:9223366371042778206
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Легка атлетика"@uk . # wire:9223369018006128408
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гімнастика та акробатика"@uk . # wire:9223360686079610389
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Спортивні ігри"@uk . # wire:9223365312786668407
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Боротьба. Бокс. Важка атлетика. Бойові мистецтва"@uk . # wire:9223361427336994955
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Плавання. Водний спорт"@uk . # wire:9223355749206524141
+
+<https://w3id.org/worldbibliotech/schemes/bbk/75.72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Зимові види спорту"@uk . # wire:9223357123803975885
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Засоби масової інформації. Книжкова справа"@uk . # wire:9223357087513971114
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія ЗМІ"@uk . # wire:9223366072034597542
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Друк. Газети. Журнали"@uk . # wire:9223357717090262311
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Радіомовлення"@uk . # wire:9223370124335023069
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Телебачення"@uk . # wire:9223371645403014014
+
+<https://w3id.org/worldbibliotech/schemes/bbk/76.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Поліграфія"@uk . # wire:9223366667273713364
+
+<https://w3id.org/worldbibliotech/schemes/bbk/77> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Дозвілля. Ігри. Хобі"@uk . # wire:9223369633039702262
+
+<https://w3id.org/worldbibliotech/schemes/bbk/77.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Культурно-дозвіллєві заклади"@uk . # wire:9223357982606734844
+
+<https://w3id.org/worldbibliotech/schemes/bbk/77.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ігри"@uk . # wire:9223357194520238334
+
+<https://w3id.org/worldbibliotech/schemes/bbk/77.56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Туризм"@uk . # wire:9223356502262850952
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бібліотечна справа. Бібліотекознавство"@uk . # wire:9223358654588457649
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія бібліотекознавства"@uk . # wire:9223370170402379222
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бібліотечні фонди"@uk . # wire:9223362446935861192
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бібліотечне обслуговування"@uk . # wire:9223357403967311557
+
+<https://w3id.org/worldbibliotech/schemes/bbk/78.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бібліографічна діяльність"@uk . # wire:9223362902922666020
+
+<https://w3id.org/worldbibliotech/schemes/bbk/79> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Охорона пам'яток. Музейна справа. Архівознавство"@uk . # wire:9223370142131167239
+
+<https://w3id.org/worldbibliotech/schemes/bbk/79.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Охорона пам'яток історії та культури"@uk . # wire:9223368234510353150
+
+<https://w3id.org/worldbibliotech/schemes/bbk/79.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Музеєзнавство. Музейна справа"@uk . # wire:9223359297224750813
+
+<https://w3id.org/worldbibliotech/schemes/bbk/79.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Архівознавство. Архівна справа"@uk . # wire:9223362169557871853
+
+<https://w3id.org/worldbibliotech/schemes/bbk/8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мовознавство. Літературознавство. Художня література. Мистецтво"@uk . # wire:9223369184948625056
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мовознавство"@uk . # wire:9223356393005659723
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теоретичне мовознавство. Загальне мовознавство"@uk . # wire:9223368675897325923
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Порівняльно-історичне мовознавство"@uk . # wire:9223368919058452182
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Англійська мова"@uk . # wire:9223365595309523645
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фонетика англійської мови"@uk . # wire:9223361335837217794
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Граматика"@uk . # wire:9223367577389043671
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Морфологія"@uk . # wire:9223359188174579218
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Синтаксис"@uk . # wire:9223365309485467009
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Лексикологія та словниковий запас"@uk . # wire:9223369529092720362
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Розмовна англійська мова"@uk . # wire:9223360517243852927
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D0%BD%D0%B3%D0%BB-6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Словники англійської мови"@uk . # wire:9223358012843841279
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%90%D1%80> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Арабська мова"@uk . # wire:9223365029911840998
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%98%D1%81%D0%BF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Іспанська мова"@uk . # wire:9223364830957421450
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%9A%D0%B8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Китайська мова"@uk . # wire:9223369511901764466
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%9D%D0%B5%D0%BC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Німецька мова"@uk . # wire:9223369350246938840
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Російська мова"@uk . # wire:9223355416389556777
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фонетика російської мови"@uk . # wire:9223360130386738712
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Звуковий лад російської мови"@uk . # wire:9223357955015855691
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Наголос та інтонація"@uk . # wire:9223363461235919156
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Орфоепія"@uk . # wire:9223358159199124559
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Граматика російської мови"@uk . # wire:9223364864855483802
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Морфологія"@uk . # wire:9223370022891123152
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Іменник"@uk . # wire:9223364432477983434
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Прикметник"@uk . # wire:9223360159461126563
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Дієслово"@uk . # wire:9223355768196324787
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Прислівник"@uk . # wire:9223359022478807799
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Займенник"@uk . # wire:9223359314013767955
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Числівник"@uk . # wire:9223360832113330465
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Службові частини мови"@uk . # wire:9223356366561394362
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Синтаксис"@uk . # wire:9223365297792989899
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Словосполучення"@uk . # wire:9223366514534175454
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Просте речення"@uk . # wire:9223358625833460289
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Складне речення"@uk . # wire:9223364830253318730
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Пунктуація"@uk . # wire:9223367857702974411
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Лексикологія"@uk . # wire:9223366748096369444
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Словотвір"@uk . # wire:9223363126153653657
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фразеологія та ідіоми"@uk . # wire:9223357599722615039
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Етимологія"@uk . # wire:9223370092106262393
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Орфографія"@uk . # wire:9223360925266538159
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Стилістика та риторика"@uk . # wire:9223365619056292263
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Стилі мовлення"@uk . # wire:9223356122728729144
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ділова російська мова"@uk . # wire:9223359680614202472
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Словники російської мови"@uk . # wire:9223367652077117714
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Тлумачні словники"@uk . # wire:9223355729802402823
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Двомовні словники"@uk . # wire:9223358473608211081
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Словники синонімів та антонімів"@uk . # wire:9223368474896116785
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-64> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Орфографічні словники"@uk . # wire:9223362029270581245
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія російської мови"@uk . # wire:9223358287971098745
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Давньоруська мова"@uk . # wire:9223363715218095340
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A0%D1%83%D1%81-72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Розвиток літературної мови"@uk . # wire:9223360403738862142
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%A4%D1%80> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Французька мова"@uk . # wire:9223364255920438549
+
+<https://w3id.org/worldbibliotech/schemes/bbk/81.2%D0%AF%D0%BF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Японська мова"@uk . # wire:9223357554876942452
+
+<https://w3id.org/worldbibliotech/schemes/bbk/82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фольклор"@uk . # wire:9223370171763107464
+
+<https://w3id.org/worldbibliotech/schemes/bbk/83> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Літературознавство"@uk . # wire:9223367194429637608
+
+<https://w3id.org/worldbibliotech/schemes/bbk/83.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія літератури"@uk . # wire:9223362899627316437
+
+<https://w3id.org/worldbibliotech/schemes/bbk/83.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія літератури"@uk . # wire:9223359862858581030
+
+<https://w3id.org/worldbibliotech/schemes/bbk/83.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Літературна критика"@uk . # wire:9223367302599329416
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Художня література"@uk . # wire:9223357883595012485
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Література народів Росії"@uk . # wire:9223356720682174749
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Російська література"@uk . # wire:9223369023782729567
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Давньоруська література (до XVII століття)"@uk . # wire:9223363488704833455
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%292-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Літописи та історичні тексти"@uk . # wire:9223357068727689836
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%292-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Духовна та релігійна література"@uk . # wire:9223364972318469865
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Російська література XVIII — поч. XX століття"@uk . # wire:9223371344775814813
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Поезія"@uk . # wire:9223358941375930083
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Пушкін і романтизм"@uk . # wire:9223357850731782321
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Поезія Срібного віку"@uk . # wire:9223371625063892740
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Проза"@uk . # wire:9223371310795982373
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гоголь і реалізм"@uk . # wire:9223367666014015702
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Толстой і Достоєвський"@uk . # wire:9223370370897743207
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Чехов і мала проза"@uk . # wire:9223362191519104603
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%293-5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Драматургія"@uk . # wire:9223371727751958546
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Радянська література (1917–1991)"@uk . # wire:9223363138517948954
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Поезія радянського періоду"@uk . # wire:9223365070360208397
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Радянська проза"@uk . # wire:9223355269164469879
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-41> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Соціалістичний реалізм"@uk . # wire:9223369376984503223
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-42> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Самвидав і заборонена література"@uk . # wire:9223358276163145914
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%296-43> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Воєнна проза"@uk . # wire:9223361078605680068
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сучасна російська література (після 1991)"@uk . # wire:9223366562363693731
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%297-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сучасна поезія"@uk . # wire:9223369196623705342
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%282%D0%A0%D0%BE%D1%81%3D%D0%A0%D1%83%D1%81%297-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сучасна проза"@uk . # wire:9223367821256599414
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Література Великої Британії"@uk . # wire:9223368034547036263
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Англійська література до XX століття"@uk . # wire:9223361557758972148
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%293-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Поезія (Шекспір, романтики)"@uk . # wire:9223359205495867902
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%293-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Проза (Діккенс, Остін, Бронте)"@uk . # wire:9223366896560917823
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Англійська література XX–XXI століть"@uk . # wire:9223365273466307357
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%296-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Романи та проза"@uk . # wire:9223367670433362712
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%92%D0%B5%D0%BB%296-44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Наукова фантастика та фентезі"@uk . # wire:9223369682582308928
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%9D%D0%B5%D0%BC%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Література Німеччини"@uk . # wire:9223368577646272933
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%284%D0%A4%D1%80%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Література Франції"@uk . # wire:9223371884036216880
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%285%D0%9A%D0%B8%D1%82%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Література Китаю"@uk . # wire:9223358969678460834
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%285%D0%AF%D0%BF%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Література Японії"@uk . # wire:9223365146017873533
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Література США"@uk . # wire:9223354479323608809
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Американська література до XX століття"@uk . # wire:9223359670078613023
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Американська література XX–XXI століть"@uk . # wire:9223357984773811440
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%296-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Проза"@uk . # wire:9223360076282222748
+
+<https://w3id.org/worldbibliotech/schemes/bbk/84%287%D0%A1%D0%A8%D0%90%296-44> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Жанрова література"@uk . # wire:9223369304050999905
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мистецтво. Мистецтвознавство"@uk . # wire:9223360162100624019
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Архітектура"@uk . # wire:9223364728170015212
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Декоративно-ужиткове мистецтво"@uk . # wire:9223365513127497957
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ткацтво та текстиль"@uk . # wire:9223363056113830020
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ручне ткацтво"@uk . # wire:9223361417103311467
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Вишивка"@uk . # wire:9223355696663489693
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Мереживо"@uk . # wire:9223370081842144662
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "В'язання"@uk . # wire:9223370166434699156
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Гончарство та кераміка"@uk . # wire:9223364125801844719
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Скло та кришталь"@uk . # wire:9223369005137529757
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Ювелірне мистецтво"@uk . # wire:9223370859758033612
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Дерев'яні та різьблені вироби"@uk . # wire:9223362811377680313
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Народні промисли Росії"@uk . # wire:9223368997940726567
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хохлома та Гжель"@uk . # wire:9223367766398491500
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Жостово та Палех"@uk . # wire:9223355671938864218
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.12.63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Оренбурзька хустка"@uk . # wire:9223358422318154753
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Скульптура"@uk . # wire:9223364201488662769
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Живопис"@uk . # wire:9223368827404269177
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.15> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Графіка"@uk . # wire:9223368461207168338
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фотомистецтво"@uk . # wire:9223366907177962010
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія музики"@uk . # wire:9223358947816815379
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Теорія музики та гармонія"@uk . # wire:9223371195376122815
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Контрапункт і поліфонія"@uk . # wire:9223362188805542506
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Історія музики"@uk . # wire:9223356178343648061
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Бароко та класицизм"@uk . # wire:9223370410774022076
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Романтизм"@uk . # wire:9223359587045807467
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Сучасна та авангардна музика"@uk . # wire:9223362722801212907
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.313.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Народна та етнічна музика"@uk . # wire:9223371328111087461
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Музичні жанри і форми"@uk . # wire:9223362602505335401
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Симфонічна та оркестрова музика"@uk . # wire:9223356700253708543
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Камерна музика"@uk . # wire:9223355958317937601
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Опера та музичний театр"@uk . # wire:9223369414143683039
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.315.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Джаз і попмузика"@uk . # wire:9223365242577628139
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Музичні інструменти"@uk . # wire:9223365681553226267
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Фортепіано та клавішні інструменти"@uk . # wire:9223364510101986780
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Струнні інструменти"@uk . # wire:9223355681306289773
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Духові інструменти"@uk . # wire:9223363844749834943
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.318.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Народні та етнічні інструменти"@uk . # wire:9223355205484651854
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Кіно. Кіномистецтво"@uk . # wire:9223364645731981145
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Театр. Театрознавство"@uk . # wire:9223354911687230161
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Хореографія. Танець"@uk . # wire:9223359162033458377
+
+<https://w3id.org/worldbibliotech/schemes/bbk/85.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Естрада. Цирк"@uk . # wire:9223363875966794316
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Релігія. Містика. Вільнодумство"@uk . # wire:9223360696738440416
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Християнство"@uk . # wire:9223358435300658344
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Православ'я"@uk . # wire:9223371323330144918
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.24> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Католицизм"@uk . # wire:9223358099571141728
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.26> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Протестантизм"@uk . # wire:9223361047956630700
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Іслам"@uk . # wire:9223366846908362778
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Буддизм"@uk . # wire:9223365393057427853
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Іудаїзм"@uk . # wire:9223367327716077823
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.39> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Індуїзм"@uk . # wire:9223369683987552966
+
+<https://w3id.org/worldbibliotech/schemes/bbk/86.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Нетрадиційні релігії. Нові релігійні рухи"@uk . # wire:9223370893056829520
+
+<https://w3id.org/worldbibliotech/schemes/bbk/87> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Філософія (дублікатний розділ)"@uk . # wire:9223368825091821330
+
+<https://w3id.org/worldbibliotech/schemes/bbk/88> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/bbk/> ;
+    skos:prefLabel "Психологія (дублікатний розділ)"@uk . # wire:9223361333179315093

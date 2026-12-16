@@ -1,3 +1,4 @@
+import type { LinksetManifestEntry, SkosManifest, TaxonomyManifestEntry } from './src/lib/arweaveSource';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -9,49 +10,6 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(HERE, '../../..');
 const CANONICAL_TAXONOMIES_DIR = path.join(REPO_ROOT, 'packages/canonical-schemas/taxonomies');
 const POND_TAXONOMY_TTL = path.join(REPO_ROOT, 'packages/regenerative-taxonomy/generated/taxonomy.ttl');
-
-interface TaxonomyManifestEntry {
-  id: string;
-  name: string;
-  description: string | null;
-  schemeUri: string | null;
-  uriScheme: string | null;
-  linkedDataUri: string | null;
-  governingBody: string | null;
-  rightsHolder: string | null;
-  licence: string | null;
-  language: string | null;
-  origin: string;
-  status: string;
-  skosPath: string | null;
-  localUrl: string | null;
-  arweaveTxId: string | null;
-  sha256: string | null;
-  bytes: number | null;
-  conceptCount: number | null;
-  translations: Array<{
-    lang: string;
-    localUrl: string;
-    arweaveTxId: string | null;
-  }>;
-}
-
-interface LinksetManifestEntry {
-  id: string;
-  fileName: string;
-  sourceSystem: string | null;
-  targetSystem: string | null;
-  localUrl: string;
-  arweaveTxId: string | null;
-  sha256: string;
-  bytes: number;
-}
-
-interface SkosManifest {
-  generatedAt: string;
-  taxonomies: TaxonomyManifestEntry[];
-  linksets: LinksetManifestEntry[];
-}
 
 function sha256File(filePath: string): { sha256: string; bytes: number } {
   const buf = fs.readFileSync(filePath);

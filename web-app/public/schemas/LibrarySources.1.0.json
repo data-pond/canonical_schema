@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.dsafe.ai/LibrarySources/1.0",
+  "title": "LibrarySources",
+  "description": "Ordered source directory stored under LIBRARY_SOURCES in AddressRegistry. Collection keys are unique after trimming.",
+  "type": "object",
+  "required": ["version", "sources"],
+  "properties": {
+    "version": { "const": 1 },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["collectionKey", "name"],
+        "properties": {
+          "collectionKey": { "type": "string", "pattern": "\\S" },
+          "name": { "type": "string", "pattern": "\\S" }
+        }
+      }
+    }
+  }
+}

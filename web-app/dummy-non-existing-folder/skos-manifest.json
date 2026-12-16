@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:27:54.924Z",
+  "generatedAt": "2026-12-16T14:58:33.127Z",
   "taxonomies": [
     {
       "id": "pond",
@@ -21,6 +21,158 @@
       "bytes": 592435,
       "conceptCount": null,
       "translations": []
+    },
+    {
+      "id": "bbk",
+      "name": "Library-Bibliographical Classification (BBK)",
+      "description": "BBK notation identifying this subject classification.",
+      "schemeUri": "https://w3id.org/worldbibliotech/schemes/bbk/",
+      "uriScheme": "BBK:{{originalId}}",
+      "linkedDataUri": "https://bbk.rsl.ru/external/{{originalId}}",
+      "governingBody": "Russian State Library",
+      "rightsHolder": null,
+      "licence": null,
+      "language": "ru",
+      "origin": "official",
+      "status": "active",
+      "skosPath": "files/bbk/bbk-2026-12-16-1223fb0e.ttl",
+      "localUrl": "/skos-sources/files/bbk/bbk-2026-12-16-1223fb0e.ttl",
+      "arweaveTxId": "1lXErGr_9Q0gCbPScBYGFk89E-e7m6oKDzrvS6Td3U0",
+      "sha256": "1223fb0e0491a9867d4627cdd86509aa1fc9dc88c1979292dbbb5a1702870c20",
+      "bytes": 252206,
+      "conceptCount": 643,
+      "translations": [
+        {
+          "lang": "amh",
+          "localUrl": "/skos-sources/translations/bbk/amh.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ara",
+          "localUrl": "/skos-sources/translations/bbk/ara.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "cat",
+          "localUrl": "/skos-sources/translations/bbk/cat.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "deu",
+          "localUrl": "/skos-sources/translations/bbk/deu.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "eng",
+          "localUrl": "/skos-sources/translations/bbk/eng.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "fas",
+          "localUrl": "/skos-sources/translations/bbk/fas.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "fra",
+          "localUrl": "/skos-sources/translations/bbk/fra.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "gez",
+          "localUrl": "/skos-sources/translations/bbk/gez.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "heb",
+          "localUrl": "/skos-sources/translations/bbk/heb.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "hin",
+          "localUrl": "/skos-sources/translations/bbk/hin.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ind",
+          "localUrl": "/skos-sources/translations/bbk/ind.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ita",
+          "localUrl": "/skos-sources/translations/bbk/ita.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "jpn",
+          "localUrl": "/skos-sources/translations/bbk/jpn.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "kor",
+          "localUrl": "/skos-sources/translations/bbk/kor.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "nld",
+          "localUrl": "/skos-sources/translations/bbk/nld.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "orm",
+          "localUrl": "/skos-sources/translations/bbk/orm.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "pol",
+          "localUrl": "/skos-sources/translations/bbk/pol.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "por",
+          "localUrl": "/skos-sources/translations/bbk/por.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "spa",
+          "localUrl": "/skos-sources/translations/bbk/spa.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "swe",
+          "localUrl": "/skos-sources/translations/bbk/swe.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "tha",
+          "localUrl": "/skos-sources/translations/bbk/tha.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "tir",
+          "localUrl": "/skos-sources/translations/bbk/tir.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "tur",
+          "localUrl": "/skos-sources/translations/bbk/tur.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ukr",
+          "localUrl": "/skos-sources/translations/bbk/ukr.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "vie",
+          "localUrl": "/skos-sources/translations/bbk/vie.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "zho",
+          "localUrl": "/skos-sources/translations/bbk/zho.ttl",
+          "arweaveTxId": null
+        }
+      ]
     },
     {
       "id": "cc",
@@ -325,9 +477,201 @@
           "arweaveTxId": null
         }
       ]
+    },
+    {
+      "id": "udc",
+      "name": "Universal Decimal Classification",
+      "description": "UDC notation identifying this subject classification.",
+      "schemeUri": "https://w3id.org/worldbibliotech/schemes/udc/",
+      "uriScheme": "UDC:{{originalId}}",
+      "linkedDataUri": "https://udcsummary.info/php/index.php?c={{originalId}}",
+      "governingBody": "UDC Consortium",
+      "rightsHolder": null,
+      "licence": null,
+      "language": "en",
+      "origin": "official",
+      "status": "active",
+      "skosPath": "files/udc/udc-2026-12-15-a6a42ffd.ttl",
+      "localUrl": "/skos-sources/files/udc/udc-2026-12-15-a6a42ffd.ttl",
+      "arweaveTxId": "Q3mZBBJQavnJSFPR11nAE8PPPjKyKdS6jdINFsVewHE",
+      "sha256": "a6a42ffd5e52b17f70ff20179865ce23aefc95645c63a219e82315fb7db5392d",
+      "bytes": 197138,
+      "conceptCount": 579,
+      "translations": [
+        {
+          "lang": "amh",
+          "localUrl": "/skos-sources/translations/udc/amh.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ara",
+          "localUrl": "/skos-sources/translations/udc/ara.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "cat",
+          "localUrl": "/skos-sources/translations/udc/cat.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "deu",
+          "localUrl": "/skos-sources/translations/udc/deu.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "fas",
+          "localUrl": "/skos-sources/translations/udc/fas.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "fra",
+          "localUrl": "/skos-sources/translations/udc/fra.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "gez",
+          "localUrl": "/skos-sources/translations/udc/gez.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "heb",
+          "localUrl": "/skos-sources/translations/udc/heb.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "hin",
+          "localUrl": "/skos-sources/translations/udc/hin.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ind",
+          "localUrl": "/skos-sources/translations/udc/ind.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ita",
+          "localUrl": "/skos-sources/translations/udc/ita.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "jpn",
+          "localUrl": "/skos-sources/translations/udc/jpn.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "kor",
+          "localUrl": "/skos-sources/translations/udc/kor.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "nld",
+          "localUrl": "/skos-sources/translations/udc/nld.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "orm",
+          "localUrl": "/skos-sources/translations/udc/orm.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "pol",
+          "localUrl": "/skos-sources/translations/udc/pol.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "por",
+          "localUrl": "/skos-sources/translations/udc/por.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "rus",
+          "localUrl": "/skos-sources/translations/udc/rus.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "spa",
+          "localUrl": "/skos-sources/translations/udc/spa.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "swe",
+          "localUrl": "/skos-sources/translations/udc/swe.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "tha",
+          "localUrl": "/skos-sources/translations/udc/tha.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "tir",
+          "localUrl": "/skos-sources/translations/udc/tir.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "tur",
+          "localUrl": "/skos-sources/translations/udc/tur.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ukr",
+          "localUrl": "/skos-sources/translations/udc/ukr.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "vie",
+          "localUrl": "/skos-sources/translations/udc/vie.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "zho",
+          "localUrl": "/skos-sources/translations/udc/zho.ttl",
+          "arweaveTxId": null
+        }
+      ]
     }
   ],
   "linksets": [
+    {
+      "id": "bbk-cc",
+      "fileName": "bbk-cc.ttl",
+      "sourceSystem": "bbk",
+      "targetSystem": "cc",
+      "localUrl": "/skos-sources/bridges/bbk-cc.ttl",
+      "arweaveTxId": null,
+      "sha256": "ad262909e1ba258a76fa66cfe6fc2b7b4ee35a7be473f3798d29443fc7c09824",
+      "bytes": 22702
+    },
+    {
+      "id": "bbk-tlc",
+      "fileName": "bbk-tlc.ttl",
+      "sourceSystem": "bbk",
+      "targetSystem": "tlc",
+      "localUrl": "/skos-sources/bridges/bbk-tlc.ttl",
+      "arweaveTxId": null,
+      "sha256": "e96a1a9953769d2e10b956140fb6ecf6e89d1ace37a714e338b30c90bc03b558",
+      "bytes": 51862
+    },
+    {
+      "id": "bbk-udc",
+      "fileName": "bbk-udc.ttl",
+      "sourceSystem": "bbk",
+      "targetSystem": "udc",
+      "localUrl": "/skos-sources/bridges/bbk-udc.ttl",
+      "arweaveTxId": null,
+      "sha256": "8f4db7ee6a39fae4fd4fda859e1a1be298666a6db3378b8b6182af3fe31c6896",
+      "bytes": 44861
+    },
+    {
+      "id": "cc-bbk",
+      "fileName": "cc-bbk.ttl",
+      "sourceSystem": "cc",
+      "targetSystem": "bbk",
+      "localUrl": "/skos-sources/bridges/cc-bbk.ttl",
+      "arweaveTxId": null,
+      "sha256": "7411dd932743dfccaab0ac085b98e91525d5a5f49196de4ed27bc92fd6fed1d0",
+      "bytes": 22128
+    },
     {
       "id": "cc-tlc",
       "fileName": "cc-tlc.ttl",
@@ -337,6 +681,66 @@
       "arweaveTxId": null,
       "sha256": "35d180c701447f0b7fa815a0c18cb64c373b55a7147eb878a091855271e01c27",
       "bytes": 25083
+    },
+    {
+      "id": "cc-udc",
+      "fileName": "cc-udc.ttl",
+      "sourceSystem": "cc",
+      "targetSystem": "udc",
+      "localUrl": "/skos-sources/bridges/cc-udc.ttl",
+      "arweaveTxId": null,
+      "sha256": "05db38c169abb308468eb0020914a2e7f5b82404f329c0e506132ba9902557ee",
+      "bytes": 25170
+    },
+    {
+      "id": "tlc-bbk",
+      "fileName": "tlc-bbk.ttl",
+      "sourceSystem": "tlc",
+      "targetSystem": "bbk",
+      "localUrl": "/skos-sources/bridges/tlc-bbk.ttl",
+      "arweaveTxId": null,
+      "sha256": "a07d00345407dedc8e86436d2e1c4c1db12dd6efa854647fcf56b953f37c22da",
+      "bytes": 50395
+    },
+    {
+      "id": "tlc-udc",
+      "fileName": "tlc-udc.ttl",
+      "sourceSystem": "tlc",
+      "targetSystem": "udc",
+      "localUrl": "/skos-sources/bridges/tlc-udc.ttl",
+      "arweaveTxId": null,
+      "sha256": "1105357527b01cfe2758a43a50b5f6b286feb52c55ccf96954db572934536c37",
+      "bytes": 59401
+    },
+    {
+      "id": "udc-bbk",
+      "fileName": "udc-bbk.ttl",
+      "sourceSystem": "udc",
+      "targetSystem": "bbk",
+      "localUrl": "/skos-sources/bridges/udc-bbk.ttl",
+      "arweaveTxId": null,
+      "sha256": "b655305c0e666a1ac8d31bb4a92357b409d5e042fdf489979abb8ccb4fc8e740",
+      "bytes": 43006
+    },
+    {
+      "id": "udc-cc",
+      "fileName": "udc-cc.ttl",
+      "sourceSystem": "udc",
+      "targetSystem": "cc",
+      "localUrl": "/skos-sources/bridges/udc-cc.ttl",
+      "arweaveTxId": null,
+      "sha256": "0c3f16932bc94b829eb113bea3182348e5e4eed9a8f77c3a022395c9f294310e",
+      "bytes": 26654
+    },
+    {
+      "id": "udc-tlc",
+      "fileName": "udc-tlc.ttl",
+      "sourceSystem": "udc",
+      "targetSystem": "tlc",
+      "localUrl": "/skos-sources/bridges/udc-tlc.ttl",
+      "arweaveTxId": null,
+      "sha256": "519e55598b8e6440231eda23d9d6964d9e1bc9d69169e77ee09622a712c06998",
+      "bytes": 60937
     }
   ]
 }

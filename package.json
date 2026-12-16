@@ -25,6 +25,7 @@
       "types": "./dist/BooksCorpus.d.ts"
     },
     "./standards/*": "./standards/*.json",
+    "./taxonomy/search-text": "./taxonomies/scripts/search-text.mjs",
     "./taxonomies/*": "./taxonomies/*.json",
     "./taxonomies/*.json": "./taxonomies/*.json",
     "./taxonomies/tags_*/corpus.json": "./taxonomies/tags_*/corpus.json",
@@ -34,6 +35,11 @@
     "./taxonomies/bridges/*": "./taxonomies/bridges/*",
     "./settings/*": "./settings/*.json",
     "./definitions/*": "./definitions/*.json",
+    "./library-sources": {
+      "types": "./schemas/LibrarySources.1.0.d.cts",
+      "default": "./schemas/LibrarySources.1.0.cjs"
+    },
+    "./schemas/LibrarySources/1.0": "./schemas/LibrarySources.1.0.json",
     "./schemas/StandardDefinition/1.0": "./schemas/StandardDefinition.1.0.json",
     "./schemas/TaxonomyDefinition/1.0": "./schemas/TaxonomyDefinition.1.0.json",
     "./schemas/TaxonomyDefinition/1.1": "./schemas/TaxonomyDefinition.1.1.json",
@@ -55,6 +61,7 @@
     "definitions",
     "schemas",
     "governance",
+    "ROADMAP.md",
     "uid-documentation.md",
     "THIRD_PARTY_NOTICES"
   ],

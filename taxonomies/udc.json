@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.0",
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
   "id": "udc",
   "name": "Universal Decimal Classification",
   "description": "UDC notation identifying this subject classification.",
@@ -24,8 +24,31 @@
       "versionLabel": "2026-12-15",
       "originalName": "udc-2026-12-15-a6a42ffd.ttl",
       "addedAt": "2026-12-15T21:35:49.912Z",
-      "arweaveTxId": null,
-      "publishedAt": null
+      "arweaveTxId": "Q3mZBBJQavnJSFPR11nAE8PPPjKyKdS6jdINFsVewHE",
+      "publishedAt": "2026-12-15T22:13:29.521Z"
+    }
+  ],
+  "tagCorpora": [
+    {
+      "path": "taxonomies/tags_udc",
+      "contentSha256": "8d39250c5d56a2bf5a1430b81422794088fb20d97954b48d4206a26e8f692e2e",
+      "tagCount": 580,
+      "languages": 27,
+      "createdAt": "2026-12-15T21:35:50.025Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "7b484359b1c84b939b2b3771982f7d2017079a7d8ccc1053613dc2e4ebffec9e",
+      "arweaveTxId": "dWIgLJqiUdLCn1GZwkHf0QrFWLggXZnLAgmVzfglIgY",
+      "mappingArweaveTxId": "SWwDZ11Rl_QQwrRfUSN1vgCXqxtSICKVQfzDfWtpzHs"
+    },
+    {
+      "path": "taxonomies/tags_udc",
+      "contentSha256": "d1cbfe9224e1d0e961fe4204ff2f31a89f0f25195daf1dd005d28e2b9c2a12a4",
+      "tagCount": 580,
+      "languages": 27,
+      "createdAt": "2026-12-16T13:53:27.325Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "7b484359b1c84b939b2b3771982f7d2017079a7d8ccc1053613dc2e4ebffec9e",
+      "arweaveTxId": "SLxguwvFXP07tpQ7dObY7pfI9huEzHR7RGw5-iTCtuE"
     }
   ]
 }

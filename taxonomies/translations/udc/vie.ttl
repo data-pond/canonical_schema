@@ -1,0 +1,2326 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: udc (vie / vi)
+# Scheme: https://w3id.org/worldbibliotech/schemes/udc/
+# Concepts: 579
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-15T22:01:04.115Z
+
+<https://w3id.org/worldbibliotech/schemes/udc/0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học và Tri thức. Tổ chức. Khoa học máy tính. Thông tin. Tài liệu. Thư viện học. Các thiết chế. Ấn phẩm"@vi . # wire:9223366829333431128
+
+<https://w3id.org/worldbibliotech/schemes/udc/00> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lời nói đầu. Cơ sở của tri thức và văn hóa. Nhập môn"@vi . # wire:9223359101853186461
+
+<https://w3id.org/worldbibliotech/schemes/udc/001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học và tri thức nói chung. Tổ chức lao động trí tuệ"@vi . # wire:9223357400848201120
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học — bản chất và phạm vi"@vi . # wire:9223361591399387607
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thuật ngữ khoa học"@vi . # wire:9223370546327171795
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quan hệ giữa các ngành khoa học"@vi . # wire:9223370968124151289
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phương pháp luận nghiên cứu"@vi . # wire:9223368073322443334
+
+<https://w3id.org/worldbibliotech/schemes/udc/001.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phổ biến tư tưởng"@vi . # wire:9223357994063813833
+
+<https://w3id.org/worldbibliotech/schemes/udc/002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tài liệu. Sách. Tác phẩm. Quyền tác giả"@vi . # wire:9223363501644432844
+
+<https://w3id.org/worldbibliotech/schemes/udc/002.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tài liệu in"@vi . # wire:9223367633310305994
+
+<https://w3id.org/worldbibliotech/schemes/udc/002.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tài liệu điện tử"@vi . # wire:9223369452535625553
+
+<https://w3id.org/worldbibliotech/schemes/udc/002.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các hình thức tài liệu đặc biệt"@vi . # wire:9223357539318982153
+
+<https://w3id.org/worldbibliotech/schemes/udc/003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hệ thống chữ viết và chữ viết"@vi . # wire:9223364253011325935
+
+<https://w3id.org/worldbibliotech/schemes/udc/003.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Chữ viết tượng ý"@vi . # wire:9223356730208611052
+
+<https://w3id.org/worldbibliotech/schemes/udc/003.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hệ thống chữ viết ngữ âm"@vi . # wire:9223354845869171108
+
+<https://w3id.org/worldbibliotech/schemes/udc/003.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Mật mã học. Chữ viết bí mật"@vi . # wire:9223369562539121421
+
+<https://w3id.org/worldbibliotech/schemes/udc/004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học và công nghệ máy tính. Điện toán. Xử lý dữ liệu"@vi . # wire:9223366470378232455
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kiến trúc máy tính"@vi . # wire:9223355255507450546
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phần cứng"@vi . # wire:9223370028288707197
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phần mềm"@vi . # wire:9223364480111103777
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tương tác người – máy tính"@vi . # wire:9223366963344476258
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Dữ liệu"@vi . # wire:9223360336681161058
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Truyền thông máy tính. Mạng máy tính"@vi . # wire:9223364710450585061
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Trí tuệ nhân tạo"@vi . # wire:9223354681436922559
+
+<https://w3id.org/worldbibliotech/schemes/udc/004.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật máy tính ứng dụng"@vi . # wire:9223369062390991540
+
+<https://w3id.org/worldbibliotech/schemes/udc/005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học quản lý"@vi . # wire:9223370491633564845
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lý thuyết quản lý"@vi . # wire:9223366278224862152
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hoạt động và chức năng quản lý"@vi . # wire:9223365779634329634
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tác nghiệp quản lý"@vi . # wire:9223361938839333266
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Truyền thông trong tổ chức"@vi . # wire:9223360449565182539
+
+<https://w3id.org/worldbibliotech/schemes/udc/005.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các loại hình và lĩnh vực quản lý"@vi . # wire:9223361414823245618
+
+<https://w3id.org/worldbibliotech/schemes/udc/006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiêu chuẩn. Tiêu chuẩn hóa. Kiểm tra sự phù hợp"@vi . # wire:9223365681243433355
+
+<https://w3id.org/worldbibliotech/schemes/udc/007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hoạt động và tổ chức. Quan hệ giữa con người và tự nhiên. Điều khiển học"@vi . # wire:9223364643819425031
+
+<https://w3id.org/worldbibliotech/schemes/udc/008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Văn minh. Văn hóa. Tiến bộ"@vi . # wire:9223359563012345823
+
+<https://w3id.org/worldbibliotech/schemes/udc/01> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư mục và thư mục học"@vi . # wire:9223365466157119867
+
+<https://w3id.org/worldbibliotech/schemes/udc/012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư mục cá nhân"@vi . # wire:9223354782702704787
+
+<https://w3id.org/worldbibliotech/schemes/udc/013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư mục theo địa điểm"@vi . # wire:9223367060230007351
+
+<https://w3id.org/worldbibliotech/schemes/udc/014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư mục theo chủ đề"@vi . # wire:9223357439737519285
+
+<https://w3id.org/worldbibliotech/schemes/udc/015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư mục của các quốc gia cụ thể"@vi . # wire:9223354584432049561
+
+<https://w3id.org/worldbibliotech/schemes/udc/016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư mục chuyên đề"@vi . # wire:9223368822029649375
+
+<https://w3id.org/worldbibliotech/schemes/udc/017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Mục lục thư viện"@vi . # wire:9223355358859529353
+
+<https://w3id.org/worldbibliotech/schemes/udc/02> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư viện học"@vi . # wire:9223355165467417551
+
+<https://w3id.org/worldbibliotech/schemes/udc/021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quan hệ của thư viện với xã hội"@vi . # wire:9223368110646386457
+
+<https://w3id.org/worldbibliotech/schemes/udc/022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tòa nhà và trang thiết bị thư viện"@vi . # wire:9223369191075611777
+
+<https://w3id.org/worldbibliotech/schemes/udc/024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Dịch vụ thư viện theo loại người dùng"@vi . # wire:9223360792282254721
+
+<https://w3id.org/worldbibliotech/schemes/udc/025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hoạt động và dịch vụ thư viện"@vi . # wire:9223364474346840101
+
+<https://w3id.org/worldbibliotech/schemes/udc/026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư viện chuyên ngành"@vi . # wire:9223358097838480493
+
+<https://w3id.org/worldbibliotech/schemes/udc/027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư viện tổng hợp"@vi . # wire:9223359154203069712
+
+<https://w3id.org/worldbibliotech/schemes/udc/03> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tác phẩm tra cứu"@vi . # wire:9223354682326675815
+
+<https://w3id.org/worldbibliotech/schemes/udc/05> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ấn phẩm định kỳ"@vi . # wire:9223367841601416029
+
+<https://w3id.org/worldbibliotech/schemes/udc/06> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các tổ chức và các hình thức hợp tác, tổ chức khác"@vi . # wire:9223365549202621243
+
+<https://w3id.org/worldbibliotech/schemes/udc/061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tổ chức và hiệp hội"@vi . # wire:9223363567961075561
+
+<https://w3id.org/worldbibliotech/schemes/udc/062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đại hội và hội nghị"@vi . # wire:9223356221550224229
+
+<https://w3id.org/worldbibliotech/schemes/udc/063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Triển lãm và hội chợ"@vi . # wire:9223357155388766656
+
+<https://w3id.org/worldbibliotech/schemes/udc/064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hoạt động phi chuyên nghiệp"@vi . # wire:9223361164921876588
+
+<https://w3id.org/worldbibliotech/schemes/udc/069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bảo tàng"@vi . # wire:9223363876916674303
+
+<https://w3id.org/worldbibliotech/schemes/udc/07> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Báo chí. Báo in"@vi . # wire:9223357836054677948
+
+<https://w3id.org/worldbibliotech/schemes/udc/070.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Báo chí hằng ngày"@vi . # wire:9223361650666891346
+
+<https://w3id.org/worldbibliotech/schemes/udc/070.4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Báo chí"@vi . # wire:9223371252547334281
+
+<https://w3id.org/worldbibliotech/schemes/udc/070.48> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Báo chí định kỳ"@vi . # wire:9223365436695097607
+
+<https://w3id.org/worldbibliotech/schemes/udc/08> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tuyển tập. Tác phẩm tập thể"@vi . # wire:9223366547598972904
+
+<https://w3id.org/worldbibliotech/schemes/udc/09> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bản thảo. Tác phẩm quý hiếm và đặc sắc"@vi . # wire:9223369577817410098
+
+<https://w3id.org/worldbibliotech/schemes/udc/1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Triết học. Tâm lý học"@vi . # wire:9223354955443859165
+
+<https://w3id.org/worldbibliotech/schemes/udc/11> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Siêu hình học"@vi . # wire:9223364903610249640
+
+<https://w3id.org/worldbibliotech/schemes/udc/111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các lý thuyết về tồn tại. Bản thể luận"@vi . # wire:9223363717384241788
+
+<https://w3id.org/worldbibliotech/schemes/udc/113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Triết học tự nhiên. Vũ trụ học"@vi . # wire:9223369051452286174
+
+<https://w3id.org/worldbibliotech/schemes/udc/114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Không gian"@vi . # wire:9223357353182498085
+
+<https://w3id.org/worldbibliotech/schemes/udc/115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thời gian"@vi . # wire:9223363386695751666
+
+<https://w3id.org/worldbibliotech/schemes/udc/116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiến hóa. Phát triển. Biến đổi"@vi . # wire:9223370979773365634
+
+<https://w3id.org/worldbibliotech/schemes/udc/117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cấu trúc"@vi . # wire:9223359248985394738
+
+<https://w3id.org/worldbibliotech/schemes/udc/12> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Siêu hình học chuyên biệt"@vi . # wire:9223357358020345520
+
+<https://w3id.org/worldbibliotech/schemes/udc/122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhân quả"@vi . # wire:9223368176589471556
+
+<https://w3id.org/worldbibliotech/schemes/udc/123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thuyết quyết định và thuyết bất định. Tất yếu. Tự do"@vi . # wire:9223371513240566658
+
+<https://w3id.org/worldbibliotech/schemes/udc/124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Mục đích luận. Mục đích. Mục tiêu"@vi . # wire:9223367427537008890
+
+<https://w3id.org/worldbibliotech/schemes/udc/128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Loài người"@vi . # wire:9223366072830031063
+
+<https://w3id.org/worldbibliotech/schemes/udc/129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tinh thần và vật chất"@vi . # wire:9223368375992178156
+
+<https://w3id.org/worldbibliotech/schemes/udc/13> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Triết học về tâm trí và tinh thần. Siêu hình học của đời sống tinh thần"@vi . # wire:9223368741618036981
+
+<https://w3id.org/worldbibliotech/schemes/udc/130.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bí truyền học"@vi . # wire:9223362390588057678
+
+<https://w3id.org/worldbibliotech/schemes/udc/133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hiện tượng siêu nhiên"@vi . # wire:9223361362367942111
+
+<https://w3id.org/worldbibliotech/schemes/udc/135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giấc mơ. Thị kiến. Điềm báo"@vi . # wire:9223358142994113760
+
+<https://w3id.org/worldbibliotech/schemes/udc/137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bút tích học. Tướng mạo học"@vi . # wire:9223368302260442672
+
+<https://w3id.org/worldbibliotech/schemes/udc/14> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các hệ thống và quan điểm triết học"@vi . # wire:9223368133888971424
+
+<https://w3id.org/worldbibliotech/schemes/udc/140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các hệ thống triết học đại cương"@vi . # wire:9223355334444030501
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Duy tâm luận"@vi . # wire:9223360170479269463
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Duy vật luận"@vi . # wire:9223361063713666174
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thuyết hiện sinh"@vi . # wire:9223369791147998395
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hiện tượng luận"@vi . # wire:9223365867552922894
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cấu trúc luận"@vi . # wire:9223364786674955681
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Chủ nghĩa Marx"@vi . # wire:9223367677705423073
+
+<https://w3id.org/worldbibliotech/schemes/udc/141.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thuyết thực dụng. Thuyết công cụ"@vi . # wire:9223369928899393941
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tâm lý học"@vi . # wire:9223357136127541160
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tâm sinh lý học"@vi . # wire:9223371436585118728
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tâm lý học phát triển"@vi . # wire:9223354999536586157
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tri giác cảm giác"@vi . # wire:9223355035293795285
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cảm xúc và tình cảm"@vi . # wire:9223366382600570041
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các quá trình tâm thần và trí tuệ"@vi . # wire:9223361479764635784
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.96> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các trạng thái và quá trình tâm thần đặc biệt"@vi . # wire:9223364004945470975
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.97> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tâm lý học bất thường"@vi . # wire:9223362222948184129
+
+<https://w3id.org/worldbibliotech/schemes/udc/159.98> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tâm lý học ứng dụng"@vi . # wire:9223369884719019815
+
+<https://w3id.org/worldbibliotech/schemes/udc/16> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Logic học. Nhận thức luận. Lý thuyết tri thức"@vi . # wire:9223363019474458324
+
+<https://w3id.org/worldbibliotech/schemes/udc/161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiền đề của logic học"@vi . # wire:9223364800897215706
+
+<https://w3id.org/worldbibliotech/schemes/udc/162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các quan hệ logic đặc biệt"@vi . # wire:9223362426650864789
+
+<https://w3id.org/worldbibliotech/schemes/udc/164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Logic ký hiệu. Logic toán. Logic học ký hiệu"@vi . # wire:9223356956171188191
+
+<https://w3id.org/worldbibliotech/schemes/udc/165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhận thức luận. Lý thuyết nhận thức"@vi . # wire:9223367341060755160
+
+<https://w3id.org/worldbibliotech/schemes/udc/167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phương pháp luận. Phương pháp khoa học"@vi . # wire:9223357193490115431
+
+<https://w3id.org/worldbibliotech/schemes/udc/168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các phương pháp đặc biệt trong khoa học"@vi . # wire:9223367938532218935
+
+<https://w3id.org/worldbibliotech/schemes/udc/17> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đạo đức học. Triết học đạo đức"@vi . # wire:9223359417709866583
+
+<https://w3id.org/worldbibliotech/schemes/udc/17.0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bản chất và nguồn gốc của đạo đức học"@vi . # wire:9223356364238143383
+
+<https://w3id.org/worldbibliotech/schemes/udc/172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đạo đức học cá nhân và xã hội"@vi . # wire:9223364933038318160
+
+<https://w3id.org/worldbibliotech/schemes/udc/173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đạo đức học nghề nghiệp và ứng dụng"@vi . # wire:9223368783073754227
+
+<https://w3id.org/worldbibliotech/schemes/udc/174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đạo đức học của các nhóm xã hội đặc thù"@vi . # wire:9223369946161110092
+
+<https://w3id.org/worldbibliotech/schemes/udc/176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đạo đức học tình dục"@vi . # wire:9223370581391308505
+
+<https://w3id.org/worldbibliotech/schemes/udc/177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đạo đức học các quan hệ xã hội"@vi . # wire:9223360395009737888
+
+<https://w3id.org/worldbibliotech/schemes/udc/178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đạo đức học đời sống cá nhân"@vi . # wire:9223355441535053741
+
+<https://w3id.org/worldbibliotech/schemes/udc/179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đức hạnh và thói xấu. Quy tắc ứng xử"@vi . # wire:9223363086240250707
+
+<https://w3id.org/worldbibliotech/schemes/udc/2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tôn giáo. Thần học"@vi . # wire:9223364992306048393
+
+<https://w3id.org/worldbibliotech/schemes/udc/21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thần học tự nhiên. Thần chính luận. Thần học lý tính"@vi . # wire:9223357257337900241
+
+<https://w3id.org/worldbibliotech/schemes/udc/211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Sự hiện hữu của Thượng đế"@vi . # wire:9223355023380663173
+
+<https://w3id.org/worldbibliotech/schemes/udc/212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các thuộc tính của Thượng đế"@vi . # wire:9223366524241196831
+
+<https://w3id.org/worldbibliotech/schemes/udc/213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Sáng thế"@vi . # wire:9223365768021730179
+
+<https://w3id.org/worldbibliotech/schemes/udc/214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thần chính luận. Vấn đề sự ác"@vi . # wire:9223369699908557359
+
+<https://w3id.org/worldbibliotech/schemes/udc/215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học và tôn giáo"@vi . # wire:9223370861980604448
+
+<https://w3id.org/worldbibliotech/schemes/udc/22> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kinh Thánh"@vi . # wire:9223362768903965598
+
+<https://w3id.org/worldbibliotech/schemes/udc/221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cựu Ước"@vi . # wire:9223358502381142402
+
+<https://w3id.org/worldbibliotech/schemes/udc/225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tân Ước"@vi . # wire:9223355421960078361
+
+<https://w3id.org/worldbibliotech/schemes/udc/226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các Phúc âm và Công vụ Tông đồ"@vi . # wire:9223358617879025399
+
+<https://w3id.org/worldbibliotech/schemes/udc/227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các Thư"@vi . # wire:9223363905689873621
+
+<https://w3id.org/worldbibliotech/schemes/udc/228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khải huyền. Mặc khải"@vi . # wire:9223361842791904662
+
+<https://w3id.org/worldbibliotech/schemes/udc/23> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thần học Kitô giáo nói chung"@vi . # wire:9223361278719491794
+
+<https://w3id.org/worldbibliotech/schemes/udc/231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thần học giáo điều. Giáo lý về Thượng đế"@vi . # wire:9223362154648283675
+
+<https://w3id.org/worldbibliotech/schemes/udc/232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kitô học. Chúa Giêsu Kitô"@vi . # wire:9223370272945188473
+
+<https://w3id.org/worldbibliotech/schemes/udc/233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thần học về ân sủng và cứu rỗi"@vi . # wire:9223365312490836837
+
+<https://w3id.org/worldbibliotech/schemes/udc/234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thần học nhân học"@vi . # wire:9223368164800836636
+
+<https://w3id.org/worldbibliotech/schemes/udc/235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thần học mạt thế. Thiên đàng và địa ngục"@vi . # wire:9223360963657851330
+
+<https://w3id.org/worldbibliotech/schemes/udc/236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thần học luân lý"@vi . # wire:9223361132482412862
+
+<https://w3id.org/worldbibliotech/schemes/udc/24> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phật giáo"@vi . # wire:9223370607182963400
+
+<https://w3id.org/worldbibliotech/schemes/udc/243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kinh điển Phật giáo. Tam tạng Pali"@vi . # wire:9223363553371422949
+
+<https://w3id.org/worldbibliotech/schemes/udc/244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo lý Phật giáo"@vi . # wire:9223371499229349801
+
+<https://w3id.org/worldbibliotech/schemes/udc/245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghi lễ Phật giáo"@vi . # wire:9223364806378769370
+
+<https://w3id.org/worldbibliotech/schemes/udc/246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Phật giáo"@vi . # wire:9223362379779643183
+
+<https://w3id.org/worldbibliotech/schemes/udc/247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các trường phái và tông phái Phật giáo"@vi . # wire:9223369784658671821
+
+<https://w3id.org/worldbibliotech/schemes/udc/25> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghi lễ nhà thờ Kitô giáo. Phụng vụ. Thờ phượng Kitô giáo"@vi . # wire:9223359221468844612
+
+<https://w3id.org/worldbibliotech/schemes/udc/26> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo hội Kitô giáo với tư cách thiết chế"@vi . # wire:9223363683863393024
+
+<https://w3id.org/worldbibliotech/schemes/udc/27> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Kitô giáo và Giáo hội Kitô giáo"@vi . # wire:9223371151956571220
+
+<https://w3id.org/worldbibliotech/schemes/udc/28> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các Giáo hội, giáo phái và hệ phái Kitô giáo"@vi . # wire:9223367591731436397
+
+<https://w3id.org/worldbibliotech/schemes/udc/281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các Giáo hội Kitô giáo sơ kỳ"@vi . # wire:9223362796530354445
+
+<https://w3id.org/worldbibliotech/schemes/udc/282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo hội Công giáo Rôma"@vi . # wire:9223370399320131509
+
+<https://w3id.org/worldbibliotech/schemes/udc/283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các Giáo hội Anh giáo"@vi . # wire:9223369751489467666
+
+<https://w3id.org/worldbibliotech/schemes/udc/284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các Giáo hội Luther"@vi . # wire:9223362736791031540
+
+<https://w3id.org/worldbibliotech/schemes/udc/285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các Giáo hội Cải cách (Calvin)"@vi . # wire:9223369961533276930
+
+<https://w3id.org/worldbibliotech/schemes/udc/286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các Giáo hội Baptist"@vi . # wire:9223358543117794838
+
+<https://w3id.org/worldbibliotech/schemes/udc/287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các Giáo hội Giám lý"@vi . # wire:9223366830437710938
+
+<https://w3id.org/worldbibliotech/schemes/udc/289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các hệ phái Kitô giáo khác"@vi . # wire:9223358448938669043
+
+<https://w3id.org/worldbibliotech/schemes/udc/29> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các tôn giáo phi Kitô giáo"@vi . # wire:9223356625814014067
+
+<https://w3id.org/worldbibliotech/schemes/udc/291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tôn giáo so sánh. Lịch sử tôn giáo"@vi . # wire:9223360687156302755
+
+<https://w3id.org/worldbibliotech/schemes/udc/292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tôn giáo cổ điển. Tôn giáo Hy Lạp và La Mã"@vi . # wire:9223358538365921313
+
+<https://w3id.org/worldbibliotech/schemes/udc/293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tôn giáo German. Thần thoại Bắc Âu"@vi . # wire:9223365207204498121
+
+<https://w3id.org/worldbibliotech/schemes/udc/294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ấn Độ giáo. Kỳ Na giáo. Sikh giáo"@vi . # wire:9223367477071137731
+
+<https://w3id.org/worldbibliotech/schemes/udc/295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hỏa giáo. Người Parsi"@vi . # wire:9223371060001322497
+
+<https://w3id.org/worldbibliotech/schemes/udc/296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Do Thái giáo"@vi . # wire:9223360966286658267
+
+<https://w3id.org/worldbibliotech/schemes/udc/297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hồi giáo"@vi . # wire:9223370845775794467
+
+<https://w3id.org/worldbibliotech/schemes/udc/299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các tôn giáo khác"@vi . # wire:9223357041655177026
+
+<https://w3id.org/worldbibliotech/schemes/udc/3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học xã hội"@vi . # wire:9223364405660718556
+
+<https://w3id.org/worldbibliotech/schemes/udc/30> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lý thuyết, phương pháp luận và phương pháp trong khoa học xã hội. Xã hội học"@vi . # wire:9223371098395284884
+
+<https://w3id.org/worldbibliotech/schemes/udc/301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Xã hội học"@vi . # wire:9223364685852463454
+
+<https://w3id.org/worldbibliotech/schemes/udc/303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các phương pháp khoa học xã hội"@vi . # wire:9223361332179911136
+
+<https://w3id.org/worldbibliotech/schemes/udc/304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vấn đề xã hội và thực tiễn. Những quan tâm xã hội"@vi . # wire:9223357548989221442
+
+<https://w3id.org/worldbibliotech/schemes/udc/305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giới và khoa học xã hội"@vi . # wire:9223370345076356758
+
+<https://w3id.org/worldbibliotech/schemes/udc/308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Xã hội học mô tả"@vi . # wire:9223355853378082389
+
+<https://w3id.org/worldbibliotech/schemes/udc/31> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhân khẩu học. Xã hội học. Thống kê"@vi . # wire:9223364912945525727
+
+<https://w3id.org/worldbibliotech/schemes/udc/311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thống kê học. Lý thuyết thống kê"@vi . # wire:9223369598919339590
+
+<https://w3id.org/worldbibliotech/schemes/udc/312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhân khẩu học. Nghiên cứu dân số"@vi . # wire:9223362829086922875
+
+<https://w3id.org/worldbibliotech/schemes/udc/313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thống kê sinh tử"@vi . # wire:9223367167338284310
+
+<https://w3id.org/worldbibliotech/schemes/udc/314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Dân số các địa phương"@vi . # wire:9223357705209719545
+
+<https://w3id.org/worldbibliotech/schemes/udc/316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Xã hội học"@vi . # wire:9223363411208260933
+
+<https://w3id.org/worldbibliotech/schemes/udc/32> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Chính trị"@vi . # wire:9223361823385846662
+
+<https://w3id.org/worldbibliotech/schemes/udc/321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các loại hình hệ thống chính trị và chính phủ"@vi . # wire:9223369387147058231
+
+<https://w3id.org/worldbibliotech/schemes/udc/322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quan hệ giữa nhà nước và các nhóm xã hội"@vi . # wire:9223363386781624978
+
+<https://w3id.org/worldbibliotech/schemes/udc/323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Chính sách đối nội"@vi . # wire:9223354946058830953
+
+<https://w3id.org/worldbibliotech/schemes/udc/324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bầu cử. Trưng cầu dân ý"@vi . # wire:9223370217325065862
+
+<https://w3id.org/worldbibliotech/schemes/udc/325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Di cư quốc tế"@vi . # wire:9223360694105393652
+
+<https://w3id.org/worldbibliotech/schemes/udc/326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Chế độ nô lệ"@vi . # wire:9223368265647680914
+
+<https://w3id.org/worldbibliotech/schemes/udc/327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quan hệ quốc tế. Chính trị thế giới"@vi . # wire:9223354705244572091
+
+<https://w3id.org/worldbibliotech/schemes/udc/328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghị viện. Chính phủ"@vi . # wire:9223360166972021565
+
+<https://w3id.org/worldbibliotech/schemes/udc/329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các đảng phái và phong trào chính trị"@vi . # wire:9223364614013485733
+
+<https://w3id.org/worldbibliotech/schemes/udc/33> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kinh tế học. Khoa học kinh tế"@vi . # wire:9223362994111070193
+
+<https://w3id.org/worldbibliotech/schemes/udc/330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kinh tế học đại cương"@vi . # wire:9223371947644528432
+
+<https://w3id.org/worldbibliotech/schemes/udc/331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lao động. Việc làm. Công việc. Kinh tế học lao động"@vi . # wire:9223366002700728054
+
+<https://w3id.org/worldbibliotech/schemes/udc/332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kinh tế học vùng. Kinh tế học lãnh thổ. Kinh tế học đất đai. Kinh tế học nhà ở"@vi . # wire:9223354850421300754
+
+<https://w3id.org/worldbibliotech/schemes/udc/334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các hình thức tổ chức và hợp tác trong kinh tế"@vi . # wire:9223365045540242842
+
+<https://w3id.org/worldbibliotech/schemes/udc/336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tài chính"@vi . # wire:9223360431169692896
+
+<https://w3id.org/worldbibliotech/schemes/udc/338> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tình hình kinh tế. Phát triển kinh tế"@vi . # wire:9223363925325001702
+
+<https://w3id.org/worldbibliotech/schemes/udc/339> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thương mại. Quan hệ kinh tế quốc tế"@vi . # wire:9223369060561922499
+
+<https://w3id.org/worldbibliotech/schemes/udc/34> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Luật. Pháp học"@vi . # wire:9223359301254669437
+
+<https://w3id.org/worldbibliotech/schemes/udc/340> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Luật học đại cương. Phương pháp luật học và các khoa học bổ trợ"@vi . # wire:9223368567741664426
+
+<https://w3id.org/worldbibliotech/schemes/udc/341> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Luật quốc tế"@vi . # wire:9223363117871920294
+
+<https://w3id.org/worldbibliotech/schemes/udc/342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công pháp. Luật hiến pháp. Luật hành chính"@vi . # wire:9223355676092817601
+
+<https://w3id.org/worldbibliotech/schemes/udc/343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Luật hình sự. Tội phạm"@vi . # wire:9223369408050824898
+
+<https://w3id.org/worldbibliotech/schemes/udc/344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các lĩnh vực luật chuyên ngành"@vi . # wire:9223366552647417864
+
+<https://w3id.org/worldbibliotech/schemes/udc/346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Luật kinh tế. Luật kiểm soát kinh tế của nhà nước"@vi . # wire:9223371782817884650
+
+<https://w3id.org/worldbibliotech/schemes/udc/347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Luật dân sự"@vi . # wire:9223365936183831037
+
+<https://w3id.org/worldbibliotech/schemes/udc/348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Luật giáo hội. Giáo luật"@vi . # wire:9223369809797362297
+
+<https://w3id.org/worldbibliotech/schemes/udc/349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các ngành luật chuyên biệt"@vi . # wire:9223365866337156320
+
+<https://w3id.org/worldbibliotech/schemes/udc/35> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hành chính công. Chính phủ. Quân sự"@vi . # wire:9223362146330548368
+
+<https://w3id.org/worldbibliotech/schemes/udc/351> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhiệm vụ và chức năng của hành chính công"@vi . # wire:9223363242824511162
+
+<https://w3id.org/worldbibliotech/schemes/udc/352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hành chính địa phương và hành chính đô thị"@vi . # wire:9223357153861275292
+
+<https://w3id.org/worldbibliotech/schemes/udc/353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hành chính chính phủ trung ương"@vi . # wire:9223368244687878100
+
+<https://w3id.org/worldbibliotech/schemes/udc/354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hành chính chính phủ trung ương theo lĩnh vực"@vi . # wire:9223355265433700407
+
+<https://w3id.org/worldbibliotech/schemes/udc/355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học quân sự đại cương. Lực lượng vũ trang"@vi . # wire:9223370693867352215
+
+<https://w3id.org/worldbibliotech/schemes/udc/356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lục quân"@vi . # wire:9223366764605380132
+
+<https://w3id.org/worldbibliotech/schemes/udc/357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỵ binh. Binh chủng cơ giới và thiết giáp"@vi . # wire:9223363734495828237
+
+<https://w3id.org/worldbibliotech/schemes/udc/358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Không quân"@vi . # wire:9223359289921980503
+
+<https://w3id.org/worldbibliotech/schemes/udc/359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hải quân"@vi . # wire:9223361720102308412
+
+<https://w3id.org/worldbibliotech/schemes/udc/36> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bảo đảm các nhu cầu tinh thần và vật chất của đời sống"@vi . # wire:9223357100754095660
+
+<https://w3id.org/worldbibliotech/schemes/udc/364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phúc lợi xã hội"@vi . # wire:9223363659601719521
+
+<https://w3id.org/worldbibliotech/schemes/udc/365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhà ở"@vi . # wire:9223369359926581441
+
+<https://w3id.org/worldbibliotech/schemes/udc/366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công tác người tiêu dùng. Dịch vụ người tiêu dùng"@vi . # wire:9223364645160894908
+
+<https://w3id.org/worldbibliotech/schemes/udc/368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bảo hiểm"@vi . # wire:9223369451009067688
+
+<https://w3id.org/worldbibliotech/schemes/udc/37> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo dục"@vi . # wire:9223359847517664988
+
+<https://w3id.org/worldbibliotech/schemes/udc/371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tổ chức trường học và lớp học"@vi . # wire:9223357149224420605
+
+<https://w3id.org/worldbibliotech/schemes/udc/372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo dục mầm non và giáo dục tiểu học"@vi . # wire:9223364968030159620
+
+<https://w3id.org/worldbibliotech/schemes/udc/373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo dục trung học"@vi . # wire:9223367731434961493
+
+<https://w3id.org/worldbibliotech/schemes/udc/374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo dục người lớn và giáo dục thường xuyên"@vi . # wire:9223364596529445333
+
+<https://w3id.org/worldbibliotech/schemes/udc/376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo dục các nhóm đặc biệt"@vi . # wire:9223364204922769835
+
+<https://w3id.org/worldbibliotech/schemes/udc/377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo dục nghề nghiệp và kỹ thuật"@vi . # wire:9223364248811920766
+
+<https://w3id.org/worldbibliotech/schemes/udc/378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo dục đại học"@vi . # wire:9223370760292239863
+
+<https://w3id.org/worldbibliotech/schemes/udc/379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Chính sách giáo dục"@vi . # wire:9223364863263443826
+
+<https://w3id.org/worldbibliotech/schemes/udc/38> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thương mại. Truyền thông. Giao thông vận tải"@vi . # wire:9223357092584511355
+
+<https://w3id.org/worldbibliotech/schemes/udc/380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thương mại. Thương mại nói chung"@vi . # wire:9223371765448054816
+
+<https://w3id.org/worldbibliotech/schemes/udc/381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thương mại nội địa. Thương mại trong nước"@vi . # wire:9223360591518221244
+
+<https://w3id.org/worldbibliotech/schemes/udc/382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thương mại quốc tế. Ngoại thương"@vi . # wire:9223370545409985060
+
+<https://w3id.org/worldbibliotech/schemes/udc/383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Dịch vụ bưu chính"@vi . # wire:9223371050448568660
+
+<https://w3id.org/worldbibliotech/schemes/udc/384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Viễn thông"@vi . # wire:9223358676311961386
+
+<https://w3id.org/worldbibliotech/schemes/udc/385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giao thông đường sắt"@vi . # wire:9223362713414143007
+
+<https://w3id.org/worldbibliotech/schemes/udc/386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giao thông đường thủy nội địa"@vi . # wire:9223355248286671399
+
+<https://w3id.org/worldbibliotech/schemes/udc/387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vận tải biển. Hàng hải thương mại"@vi . # wire:9223363141871151450
+
+<https://w3id.org/worldbibliotech/schemes/udc/388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giao thông đường bộ. Đường cao tốc"@vi . # wire:9223370592835872259
+
+<https://w3id.org/worldbibliotech/schemes/udc/389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đo lường. Trọng lượng và đơn vị đo"@vi . # wire:9223354954384535450
+
+<https://w3id.org/worldbibliotech/schemes/udc/39> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhân học văn hóa. Dân tộc học. Phong tục. Tập quán. Truyền thống. Lối sống"@vi . # wire:9223369839085332047
+
+<https://w3id.org/worldbibliotech/schemes/udc/391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Trang phục. Y phục. Thời trang"@vi . # wire:9223354585602945928
+
+<https://w3id.org/worldbibliotech/schemes/udc/392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phong tục liên quan đến đời sống gia đình và riêng tư"@vi . # wire:9223358120885794642
+
+<https://w3id.org/worldbibliotech/schemes/udc/393> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cái chết. Phong tục tang lễ"@vi . # wire:9223370126541320625
+
+<https://w3id.org/worldbibliotech/schemes/udc/394> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đời sống công cộng và xã hội. Phong tục theo lịch"@vi . # wire:9223371634626417596
+
+<https://w3id.org/worldbibliotech/schemes/udc/395> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghi thức xã giao. Cách ứng xử. Lễ nghi"@vi . # wire:9223356254627573716
+
+<https://w3id.org/worldbibliotech/schemes/udc/397> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Người Di-gan. Dân du mục"@vi . # wire:9223371369584823128
+
+<https://w3id.org/worldbibliotech/schemes/udc/398> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Văn hóa dân gian. Truyền thống. Mê tín"@vi . # wire:9223363770523343341
+
+<https://w3id.org/worldbibliotech/schemes/udc/4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "(Để trống — trước đây là Ngôn ngữ học)"@vi . # wire:9223367239750437233
+
+<https://w3id.org/worldbibliotech/schemes/udc/5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Toán học. Khoa học tự nhiên"@vi . # wire:9223358100342530684
+
+<https://w3id.org/worldbibliotech/schemes/udc/50> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các vấn đề chung của khoa học toán học và khoa học tự nhiên"@vi . # wire:9223362141870774906
+
+<https://w3id.org/worldbibliotech/schemes/udc/51> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Toán học"@vi . # wire:9223355134932496145
+
+<https://w3id.org/worldbibliotech/schemes/udc/510> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Những vấn đề cơ bản và tổng quát của toán học"@vi . # wire:9223371012268057329
+
+<https://w3id.org/worldbibliotech/schemes/udc/511> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lý thuyết số"@vi . # wire:9223365380116034017
+
+<https://w3id.org/worldbibliotech/schemes/udc/512> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đại số"@vi . # wire:9223364812944854773
+
+<https://w3id.org/worldbibliotech/schemes/udc/513> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hình học"@vi . # wire:9223362081509680589
+
+<https://w3id.org/worldbibliotech/schemes/udc/514> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tôpô học"@vi . # wire:9223370525534204381
+
+<https://w3id.org/worldbibliotech/schemes/udc/517> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giải tích toán học"@vi . # wire:9223363667337207298
+
+<https://w3id.org/worldbibliotech/schemes/udc/519> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tổ hợp. Thống kê toán học. Nghiên cứu vận trù"@vi . # wire:9223370089421436573
+
+<https://w3id.org/worldbibliotech/schemes/udc/52> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thiên văn học. Vật lý thiên văn. Nghiên cứu vũ trụ. Trắc địa"@vi . # wire:9223370748048916860
+
+<https://w3id.org/worldbibliotech/schemes/udc/521> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thiên văn học lý thuyết. Cơ học thiên thể"@vi . # wire:9223367998710428554
+
+<https://w3id.org/worldbibliotech/schemes/udc/522> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thiên văn học thực hành và thiên văn học cầu"@vi . # wire:9223354789739262040
+
+<https://w3id.org/worldbibliotech/schemes/udc/523> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hệ Mặt Trời"@vi . # wire:9223358007044464077
+
+<https://w3id.org/worldbibliotech/schemes/udc/524> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các ngôi sao và hệ sao"@vi . # wire:9223356672692531375
+
+<https://w3id.org/worldbibliotech/schemes/udc/525> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Trái Đất — nghiên cứu thiên văn và địa vật lý"@vi . # wire:9223371132190315921
+
+<https://w3id.org/worldbibliotech/schemes/udc/527> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hàng hải. Thiên văn học hàng hải"@vi . # wire:9223359630599400661
+
+<https://w3id.org/worldbibliotech/schemes/udc/528> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Trắc địa. Đo đạc. Đo ảnh"@vi . # wire:9223360947127475282
+
+<https://w3id.org/worldbibliotech/schemes/udc/529> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thời gian. Đo thời gian"@vi . # wire:9223361024847755848
+
+<https://w3id.org/worldbibliotech/schemes/udc/53> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vật lý học"@vi . # wire:9223371449657031701
+
+<https://w3id.org/worldbibliotech/schemes/udc/531> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cơ học tổng quát. Cơ học cổ điển"@vi . # wire:9223364146711588436
+
+<https://w3id.org/worldbibliotech/schemes/udc/532> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cơ học chất lỏng nói chung. Cơ học chất lưu"@vi . # wire:9223366939710493799
+
+<https://w3id.org/worldbibliotech/schemes/udc/533> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cơ học chất khí. Cơ học không khí"@vi . # wire:9223366773695039300
+
+<https://w3id.org/worldbibliotech/schemes/udc/534> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Âm học. Dao động"@vi . # wire:9223362042708654643
+
+<https://w3id.org/worldbibliotech/schemes/udc/535> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quang học. Vật lý ánh sáng"@vi . # wire:9223365543391696182
+
+<https://w3id.org/worldbibliotech/schemes/udc/536> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhiệt. Nhiệt động lực học"@vi . # wire:9223360815939976511
+
+<https://w3id.org/worldbibliotech/schemes/udc/537> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Điện. Từ. Điện từ học"@vi . # wire:9223364635168465916
+
+<https://w3id.org/worldbibliotech/schemes/udc/538> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vật lý vật chất ngưng tụ. Vật lý trạng thái rắn"@vi . # wire:9223364912232523950
+
+<https://w3id.org/worldbibliotech/schemes/udc/539> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bản chất vật lý của vật chất"@vi . # wire:9223356421362145510
+
+<https://w3id.org/worldbibliotech/schemes/udc/54> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hóa học. Tinh thể học. Khoáng vật học"@vi . # wire:9223357405280225413
+
+<https://w3id.org/worldbibliotech/schemes/udc/541> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hóa học tổng quát và lý thuyết"@vi . # wire:9223359832709274879
+
+<https://w3id.org/worldbibliotech/schemes/udc/542> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hóa học thực hành trong phòng thí nghiệm"@vi . # wire:9223364307962280401
+
+<https://w3id.org/worldbibliotech/schemes/udc/543> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hóa học phân tích"@vi . # wire:9223358884396689154
+
+<https://w3id.org/worldbibliotech/schemes/udc/544> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hóa lý"@vi . # wire:9223362213967736372
+
+<https://w3id.org/worldbibliotech/schemes/udc/545> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các phương pháp hóa học"@vi . # wire:9223364385426210821
+
+<https://w3id.org/worldbibliotech/schemes/udc/546> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hóa học vô cơ"@vi . # wire:9223354566886122415
+
+<https://w3id.org/worldbibliotech/schemes/udc/547> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hóa học hữu cơ"@vi . # wire:9223366383541597412
+
+<https://w3id.org/worldbibliotech/schemes/udc/548> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tinh thể học"@vi . # wire:9223356331569590007
+
+<https://w3id.org/worldbibliotech/schemes/udc/549> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoáng vật học"@vi . # wire:9223369954522985654
+
+<https://w3id.org/worldbibliotech/schemes/udc/55> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học Trái Đất. Khoa học địa chất"@vi . # wire:9223363379402584125
+
+<https://w3id.org/worldbibliotech/schemes/udc/550> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học Trái Đất nói chung"@vi . # wire:9223368942111489640
+
+<https://w3id.org/worldbibliotech/schemes/udc/551> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa chất học đại cương. Khí tượng học"@vi . # wire:9223359525517777292
+
+<https://w3id.org/worldbibliotech/schemes/udc/552> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thạch học. Thạch học (Petrology)"@vi . # wire:9223358826570557224
+
+<https://w3id.org/worldbibliotech/schemes/udc/553> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa chất kinh tế. Mỏ khoáng sản"@vi . # wire:9223370294933210949
+
+<https://w3id.org/worldbibliotech/schemes/udc/554> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa chất châu Âu"@vi . # wire:9223371758629495051
+
+<https://w3id.org/worldbibliotech/schemes/udc/555> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa chất châu Á"@vi . # wire:9223359791649426935
+
+<https://w3id.org/worldbibliotech/schemes/udc/556> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thủy văn học. Nước. Băng hà học"@vi . # wire:9223362286285244871
+
+<https://w3id.org/worldbibliotech/schemes/udc/557> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa chất châu Mỹ"@vi . # wire:9223362146536368501
+
+<https://w3id.org/worldbibliotech/schemes/udc/558> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa chất Nam bán cầu"@vi . # wire:9223371198648055303
+
+<https://w3id.org/worldbibliotech/schemes/udc/56> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cổ sinh vật học"@vi . # wire:9223366507857575816
+
+<https://w3id.org/worldbibliotech/schemes/udc/561> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cổ thực vật học. Thực vật hóa thạch"@vi . # wire:9223360362242985938
+
+<https://w3id.org/worldbibliotech/schemes/udc/562> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật không xương sống hóa thạch"@vi . # wire:9223369765648712559
+
+<https://w3id.org/worldbibliotech/schemes/udc/563> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật nguyên sinh và thực vật hóa thạch có quan hệ chưa rõ"@vi . # wire:9223362801333743895
+
+<https://w3id.org/worldbibliotech/schemes/udc/564> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vỏ hóa thạch. Động vật thân mềm hóa thạch"@vi . # wire:9223366903865480204
+
+<https://w3id.org/worldbibliotech/schemes/udc/565> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật chân khớp hóa thạch"@vi . # wire:9223360828435130333
+
+<https://w3id.org/worldbibliotech/schemes/udc/567> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật có xương sống hóa thạch"@vi . # wire:9223357620594220279
+
+<https://w3id.org/worldbibliotech/schemes/udc/569> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật có vú hóa thạch"@vi . # wire:9223366902302684202
+
+<https://w3id.org/worldbibliotech/schemes/udc/57> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học sinh học nói chung"@vi . # wire:9223370264630909972
+
+<https://w3id.org/worldbibliotech/schemes/udc/572> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhân học thể chất. Sinh học người"@vi . # wire:9223366067704941833
+
+<https://w3id.org/worldbibliotech/schemes/udc/573> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Sinh học cơ bản"@vi . # wire:9223368831671762652
+
+<https://w3id.org/worldbibliotech/schemes/udc/574> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Sinh thái học đại cương và đa dạng sinh học"@vi . # wire:9223366554781470120
+
+<https://w3id.org/worldbibliotech/schemes/udc/575> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Di truyền học đại cương. Tiến hóa"@vi . # wire:9223366214679362202
+
+<https://w3id.org/worldbibliotech/schemes/udc/576> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Sinh học tế bào"@vi . # wire:9223360653241086782
+
+<https://w3id.org/worldbibliotech/schemes/udc/577> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cơ sở vật chất của sự sống. Hóa sinh. Sinh học phân tử"@vi . # wire:9223357952966461947
+
+<https://w3id.org/worldbibliotech/schemes/udc/578> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Virus học"@vi . # wire:9223360556854178064
+
+<https://w3id.org/worldbibliotech/schemes/udc/579> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vi sinh vật học"@vi . # wire:9223362770902862538
+
+<https://w3id.org/worldbibliotech/schemes/udc/58> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thực vật học"@vi . # wire:9223367438855285646
+
+<https://w3id.org/worldbibliotech/schemes/udc/580> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thực vật học đại cương"@vi . # wire:9223365651271112736
+
+<https://w3id.org/worldbibliotech/schemes/udc/581> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các khía cạnh chung của thực vật học"@vi . # wire:9223365512027508958
+
+<https://w3id.org/worldbibliotech/schemes/udc/582> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thực vật học hệ thống (Phân loại thực vật)"@vi . # wire:9223363967506463018
+
+<https://w3id.org/worldbibliotech/schemes/udc/583> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thực vật có hoa bậc cao. Thực vật hạt kín"@vi . # wire:9223364241047190796
+
+<https://w3id.org/worldbibliotech/schemes/udc/584> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thực vật bậc thấp"@vi . # wire:9223361517370435054
+
+<https://w3id.org/worldbibliotech/schemes/udc/59> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật học"@vi . # wire:9223356551189627698
+
+<https://w3id.org/worldbibliotech/schemes/udc/590> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật học đại cương"@vi . # wire:9223371789280177327
+
+<https://w3id.org/worldbibliotech/schemes/udc/591> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các khía cạnh chung của động vật học"@vi . # wire:9223365675336013431
+
+<https://w3id.org/worldbibliotech/schemes/udc/592> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật học hệ thống về động vật không xương sống"@vi . # wire:9223364338796953212
+
+<https://w3id.org/worldbibliotech/schemes/udc/593> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật không xương sống bậc thấp. Động vật nguyên sinh"@vi . # wire:9223370296356538375
+
+<https://w3id.org/worldbibliotech/schemes/udc/595> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật chân khớp. Côn trùng"@vi . # wire:9223354804307072039
+
+<https://w3id.org/worldbibliotech/schemes/udc/596> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Động vật có xương sống"@vi . # wire:9223361463708308529
+
+<https://w3id.org/worldbibliotech/schemes/udc/597> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cá"@vi . # wire:9223355177441633268
+
+<https://w3id.org/worldbibliotech/schemes/udc/598> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bò sát. Lưỡng cư. Chim"@vi . # wire:9223355132165388920
+
+<https://w3id.org/worldbibliotech/schemes/udc/599> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lớp Thú. Động vật có vú"@vi . # wire:9223369309158648915
+
+<https://w3id.org/worldbibliotech/schemes/udc/6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học ứng dụng. Y học. Công nghệ"@vi . # wire:9223354515987590303
+
+<https://w3id.org/worldbibliotech/schemes/udc/60> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các vấn đề chung của khoa học ứng dụng"@vi . # wire:9223357333027970385
+
+<https://w3id.org/worldbibliotech/schemes/udc/61> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học y học"@vi . # wire:9223366860256434896
+
+<https://w3id.org/worldbibliotech/schemes/udc/611> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giải phẫu học. Hình thái học người"@vi . # wire:9223364468328745185
+
+<https://w3id.org/worldbibliotech/schemes/udc/612> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Sinh lý học"@vi . # wire:9223366304718346866
+
+<https://w3id.org/worldbibliotech/schemes/udc/613> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vệ sinh. Sức khỏe cá nhân"@vi . # wire:9223368398198441061
+
+<https://w3id.org/worldbibliotech/schemes/udc/614> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Y tế công cộng và vệ sinh"@vi . # wire:9223369572762482278
+
+<https://w3id.org/worldbibliotech/schemes/udc/615> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Dược lý học. Điều trị học. Độc chất học"@vi . # wire:9223361039869719534
+
+<https://w3id.org/worldbibliotech/schemes/udc/616> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bệnh học. Y học lâm sàng"@vi . # wire:9223371866241148985
+
+<https://w3id.org/worldbibliotech/schemes/udc/617> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ngoại khoa"@vi . # wire:9223370778961010245
+
+<https://w3id.org/worldbibliotech/schemes/udc/618> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phụ khoa. Sản khoa. Nhi khoa"@vi . # wire:9223358918644632428
+
+<https://w3id.org/worldbibliotech/schemes/udc/619> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thú y"@vi . # wire:9223355223558067742
+
+<https://w3id.org/worldbibliotech/schemes/udc/62> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật. Công nghệ nói chung"@vi . # wire:9223362734030549197
+
+<https://w3id.org/worldbibliotech/schemes/udc/620> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thử nghiệm vật liệu. Nguồn năng lượng thương mại"@vi . # wire:9223371263718624484
+
+<https://w3id.org/worldbibliotech/schemes/udc/621> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cơ khí"@vi . # wire:9223367180737504259
+
+<https://w3id.org/worldbibliotech/schemes/udc/622> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khai khoáng và luyện kim"@vi . # wire:9223362330356032874
+
+<https://w3id.org/worldbibliotech/schemes/udc/623> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật quân sự và hải quân"@vi . # wire:9223363805488869419
+
+<https://w3id.org/worldbibliotech/schemes/udc/624> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật xây dựng"@vi . # wire:9223362008431049257
+
+<https://w3id.org/worldbibliotech/schemes/udc/625> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật đường sắt. Kỹ thuật đường bộ"@vi . # wire:9223357166625933462
+
+<https://w3id.org/worldbibliotech/schemes/udc/626> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật thủy lợi. Kỹ thuật kênh đào"@vi . # wire:9223358953739383809
+
+<https://w3id.org/worldbibliotech/schemes/udc/628> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật môi trường và y tế công cộng"@vi . # wire:9223370400306882966
+
+<https://w3id.org/worldbibliotech/schemes/udc/629> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật hàng không vũ trụ. Kỹ thuật phương tiện"@vi . # wire:9223370006747005305
+
+<https://w3id.org/worldbibliotech/schemes/udc/63> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nông nghiệp. Lâm nghiệp. Nông trại. Khai thác động vật hoang dã"@vi . # wire:9223361162318527835
+
+<https://w3id.org/worldbibliotech/schemes/udc/630> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lâm nghiệp. Khai thác rừng"@vi . # wire:9223371212370300029
+
+<https://w3id.org/worldbibliotech/schemes/udc/631> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật canh tác"@vi . # wire:9223364196416160932
+
+<https://w3id.org/worldbibliotech/schemes/udc/632> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bệnh cây. Sâu hại"@vi . # wire:9223357012062546821
+
+<https://w3id.org/worldbibliotech/schemes/udc/633> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cây trồng đồng ruộng"@vi . # wire:9223357370572387739
+
+<https://w3id.org/worldbibliotech/schemes/udc/634> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghề làm vườn"@vi . # wire:9223369395678767398
+
+<https://w3id.org/worldbibliotech/schemes/udc/635> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Trồng rau. Rau"@vi . # wire:9223355540684880691
+
+<https://w3id.org/worldbibliotech/schemes/udc/636> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Chăn nuôi. Nuôi gia súc"@vi . # wire:9223366803449490373
+
+<https://w3id.org/worldbibliotech/schemes/udc/637> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Sản phẩm từ động vật nuôi"@vi . # wire:9223357734649208990
+
+<https://w3id.org/worldbibliotech/schemes/udc/639> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Săn bắn. Đánh cá. Nuôi cá"@vi . # wire:9223366481007221900
+
+<https://w3id.org/worldbibliotech/schemes/udc/64> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kinh tế gia đình. Khoa học gia dụng. Quản lý gia đình"@vi . # wire:9223354596724156972
+
+<https://w3id.org/worldbibliotech/schemes/udc/640> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kinh tế gia đình — đại cương"@vi . # wire:9223370663144694302
+
+<https://w3id.org/worldbibliotech/schemes/udc/641> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thực phẩm. Nấu ăn"@vi . # wire:9223367153970441601
+
+<https://w3id.org/worldbibliotech/schemes/udc/642> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bữa ăn. Bày biện bàn ăn"@vi . # wire:9223362818110068719
+
+<https://w3id.org/worldbibliotech/schemes/udc/643> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhà ở. Ngôi nhà"@vi . # wire:9223363030628973910
+
+<https://w3id.org/worldbibliotech/schemes/udc/644> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vật dụng gia đình"@vi . # wire:9223355444168032920
+
+<https://w3id.org/worldbibliotech/schemes/udc/645> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đồ nội thất. Trang trí nội thất"@vi . # wire:9223370176850813929
+
+<https://w3id.org/worldbibliotech/schemes/udc/646> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quần áo. Trang phục"@vi . # wire:9223357737484410377
+
+<https://w3id.org/worldbibliotech/schemes/udc/648> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lau chùi, vệ sinh"@vi . # wire:9223370480171397873
+
+<https://w3id.org/worldbibliotech/schemes/udc/65> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp truyền thông và vận tải. Kế toán. Quản trị kinh doanh. Quan hệ công chúng"@vi . # wire:9223358241573133447
+
+<https://w3id.org/worldbibliotech/schemes/udc/651> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghiệp vụ và quản lý văn phòng"@vi . # wire:9223355318714937592
+
+<https://w3id.org/worldbibliotech/schemes/udc/653> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tốc ký. Ghi nhanh. Đánh máy"@vi . # wire:9223363013278626631
+
+<https://w3id.org/worldbibliotech/schemes/udc/654> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Viễn thông. Truyền thông phát thanh và truyền hình"@vi . # wire:9223360601744267801
+
+<https://w3id.org/worldbibliotech/schemes/udc/655> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp đồ họa. In ấn. Xuất bản"@vi . # wire:9223357404682576906
+
+<https://w3id.org/worldbibliotech/schemes/udc/656> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giao thông vận tải nói chung"@vi . # wire:9223357933252240495
+
+<https://w3id.org/worldbibliotech/schemes/udc/657> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kế toán"@vi . # wire:9223355437976524513
+
+<https://w3id.org/worldbibliotech/schemes/udc/658> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tổ chức và quản lý kinh doanh"@vi . # wire:9223359412174382607
+
+<https://w3id.org/worldbibliotech/schemes/udc/659> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quảng cáo. Quan hệ công chúng. Tuyên truyền"@vi . # wire:9223361016629399679
+
+<https://w3id.org/worldbibliotech/schemes/udc/66> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghệ hóa học. Công nghiệp hóa học và các ngành liên quan"@vi . # wire:9223367382941712546
+
+<https://w3id.org/worldbibliotech/schemes/udc/661> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp hóa chất"@vi . # wire:9223364076792166269
+
+<https://w3id.org/worldbibliotech/schemes/udc/662> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thuốc nổ. Nhiên liệu"@vi . # wire:9223371737009769241
+
+<https://w3id.org/worldbibliotech/schemes/udc/663> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp thực phẩm. Đồ uống. Chất kích thích"@vi . # wire:9223364620662060252
+
+<https://w3id.org/worldbibliotech/schemes/udc/664> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghệ chế biến thực phẩm"@vi . # wire:9223365683621488469
+
+<https://w3id.org/worldbibliotech/schemes/udc/665> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Dầu, mỡ, sáp công nghiệp. Công nghiệp dầu mỏ"@vi . # wire:9223356485307630534
+
+<https://w3id.org/worldbibliotech/schemes/udc/666> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp gốm sứ. Công nghệ silicat"@vi . # wire:9223366348788897117
+
+<https://w3id.org/worldbibliotech/schemes/udc/667> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp màu. Thuốc nhuộm"@vi . # wire:9223356406371438469
+
+<https://w3id.org/worldbibliotech/schemes/udc/668> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các ngành công nghiệp hóa chất khác"@vi . # wire:9223360992387699322
+
+<https://w3id.org/worldbibliotech/schemes/udc/669> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Luyện kim"@vi . # wire:9223364137510261568
+
+<https://w3id.org/worldbibliotech/schemes/udc/67> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các ngành công nghiệp, nghề thủ công và nghề nghiệp khác"@vi . # wire:9223365521440638516
+
+<https://w3id.org/worldbibliotech/schemes/udc/671> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp gia công kim loại"@vi . # wire:9223355794275976473
+
+<https://w3id.org/worldbibliotech/schemes/udc/672> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp sắt và thép"@vi . # wire:9223366376270331949
+
+<https://w3id.org/worldbibliotech/schemes/udc/673> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp kim loại màu"@vi . # wire:9223361340863095337
+
+<https://w3id.org/worldbibliotech/schemes/udc/674> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp gỗ và chế biến gỗ"@vi . # wire:9223365614103352240
+
+<https://w3id.org/worldbibliotech/schemes/udc/675> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp da"@vi . # wire:9223358133136757210
+
+<https://w3id.org/worldbibliotech/schemes/udc/676> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp bột giấy và giấy"@vi . # wire:9223367442610065283
+
+<https://w3id.org/worldbibliotech/schemes/udc/677> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp dệt"@vi . # wire:9223364504852952151
+
+<https://w3id.org/worldbibliotech/schemes/udc/678> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp cao su và nhựa"@vi . # wire:9223365216240327159
+
+<https://w3id.org/worldbibliotech/schemes/udc/679> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Gia công các vật liệu phi kim loại khác"@vi . # wire:9223368127515018194
+
+<https://w3id.org/worldbibliotech/schemes/udc/68> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp, thủ công nghiệp và nghề nghiệp sản xuất sản phẩm hoàn chỉnh hoặc lắp ráp"@vi . # wire:9223371287914880036
+
+<https://w3id.org/worldbibliotech/schemes/udc/681> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cơ khí chính xác. Dụng cụ khoa học"@vi . # wire:9223371518701445556
+
+<https://w3id.org/worldbibliotech/schemes/udc/682> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghề rèn. Nghề khóa"@vi . # wire:9223354891596443936
+
+<https://w3id.org/worldbibliotech/schemes/udc/683> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đồ kim khí gia dụng. Thiết bị gia dụng"@vi . # wire:9223367189031058119
+
+<https://w3id.org/worldbibliotech/schemes/udc/684> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp đồ nội thất. Nghề mộc"@vi . # wire:9223356466067285488
+
+<https://w3id.org/worldbibliotech/schemes/udc/685> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp giày dép. Găng tay. Hành lý"@vi . # wire:9223360974834554490
+
+<https://w3id.org/worldbibliotech/schemes/udc/686> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đóng sách. Các nghề hoàn thiện khác"@vi . # wire:9223368473611218223
+
+<https://w3id.org/worldbibliotech/schemes/udc/687> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp may mặc. Nghề may"@vi . # wire:9223360037747842478
+
+<https://w3id.org/worldbibliotech/schemes/udc/688> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đồ chơi. Trò chơi. Dụng cụ thể thao"@vi . # wire:9223358792835124893
+
+<https://w3id.org/worldbibliotech/schemes/udc/69> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công nghiệp xây dựng. Nghề xây dựng. Vật liệu xây dựng"@vi . # wire:9223355590484010236
+
+<https://w3id.org/worldbibliotech/schemes/udc/691> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vật liệu xây dựng"@vi . # wire:9223358078755893123
+
+<https://w3id.org/worldbibliotech/schemes/udc/692> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các công tác xây dựng phụ trợ"@vi . # wire:9223362003216084279
+
+<https://w3id.org/worldbibliotech/schemes/udc/693> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Xây dựng bằng gạch đá"@vi . # wire:9223362083741286907
+
+<https://w3id.org/worldbibliotech/schemes/udc/694> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghề mộc. Nghề làm đồ gỗ"@vi . # wire:9223363871158893916
+
+<https://w3id.org/worldbibliotech/schemes/udc/695> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lợp mái"@vi . # wire:9223354539428738663
+
+<https://w3id.org/worldbibliotech/schemes/udc/696> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lắp đặt đường ống nước"@vi . # wire:9223370947107915097
+
+<https://w3id.org/worldbibliotech/schemes/udc/697> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Sưởi ấm. Thông gió"@vi . # wire:9223369778309753297
+
+<https://w3id.org/worldbibliotech/schemes/udc/699> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bảo vệ công trình"@vi . # wire:9223368839975325259
+
+<https://w3id.org/worldbibliotech/schemes/udc/7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghệ thuật. Giải trí. Vui chơi. Thể thao"@vi . # wire:9223358770211035071
+
+<https://w3id.org/worldbibliotech/schemes/udc/70> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các khía cạnh chung của nghệ thuật"@vi . # wire:9223364214801488688
+
+<https://w3id.org/worldbibliotech/schemes/udc/701> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lý luận nghệ thuật"@vi . # wire:9223362329810201646
+
+<https://w3id.org/worldbibliotech/schemes/udc/702> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử nghệ thuật"@vi . # wire:9223364132551484055
+
+<https://w3id.org/worldbibliotech/schemes/udc/703> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giáo dục nghệ thuật"@vi . # wire:9223367110231782579
+
+<https://w3id.org/worldbibliotech/schemes/udc/704> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghệ thuật của các nhóm xã hội đặc thù"@vi . # wire:9223356085760505310
+
+<https://w3id.org/worldbibliotech/schemes/udc/705> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tổ chức nghệ thuật"@vi . # wire:9223366644810089806
+
+<https://w3id.org/worldbibliotech/schemes/udc/706> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tạp chí và ấn phẩm định kỳ về nghệ thuật"@vi . # wire:9223368884326592054
+
+<https://w3id.org/worldbibliotech/schemes/udc/71> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quy hoạch không gian. Quy hoạch vùng, đô thị và nông thôn. Nghệ thuật cảnh quan, công viên, vườn"@vi . # wire:9223356941071573736
+
+<https://w3id.org/worldbibliotech/schemes/udc/711> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quy hoạch đô thị. Quy hoạch thành phố"@vi . # wire:9223368219814324727
+
+<https://w3id.org/worldbibliotech/schemes/udc/712> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thiết kế cảnh quan. Công viên"@vi . # wire:9223365784120142731
+
+<https://w3id.org/worldbibliotech/schemes/udc/713> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quy hoạch vùng"@vi . # wire:9223359962096452610
+
+<https://w3id.org/worldbibliotech/schemes/udc/714> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quy hoạch nông thôn"@vi . # wire:9223356342951672214
+
+<https://w3id.org/worldbibliotech/schemes/udc/715> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vườn"@vi . # wire:9223365617711458440
+
+<https://w3id.org/worldbibliotech/schemes/udc/72> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kiến trúc"@vi . # wire:9223371242839042150
+
+<https://w3id.org/worldbibliotech/schemes/udc/721> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Cấu kiện kết cấu"@vi . # wire:9223369146192837139
+
+<https://w3id.org/worldbibliotech/schemes/udc/722> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kiến trúc cổ đại và phương Đông"@vi . # wire:9223370586561953131
+
+<https://w3id.org/worldbibliotech/schemes/udc/723> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kiến trúc trung đại"@vi . # wire:9223366458668398081
+
+<https://w3id.org/worldbibliotech/schemes/udc/724> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kiến trúc hiện đại"@vi . # wire:9223362436366095615
+
+<https://w3id.org/worldbibliotech/schemes/udc/725> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công trình công cộng"@vi . # wire:9223363585908454715
+
+<https://w3id.org/worldbibliotech/schemes/udc/726> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kiến trúc tôn giáo"@vi . # wire:9223357087160784950
+
+<https://w3id.org/worldbibliotech/schemes/udc/727> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công trình giáo dục"@vi . # wire:9223365792639144255
+
+<https://w3id.org/worldbibliotech/schemes/udc/728> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Công trình nhà ở"@vi . # wire:9223361750320475430
+
+<https://w3id.org/worldbibliotech/schemes/udc/73> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghệ thuật tạo hình"@vi . # wire:9223355988922599582
+
+<https://w3id.org/worldbibliotech/schemes/udc/730> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Điêu khắc nói chung"@vi . # wire:9223354909977552458
+
+<https://w3id.org/worldbibliotech/schemes/udc/732> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Điêu khắc cổ đại"@vi . # wire:9223358642170469103
+
+<https://w3id.org/worldbibliotech/schemes/udc/733> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Điêu khắc cổ điển"@vi . # wire:9223362892662840611
+
+<https://w3id.org/worldbibliotech/schemes/udc/735> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Điêu khắc hiện đại"@vi . # wire:9223366496857049266
+
+<https://w3id.org/worldbibliotech/schemes/udc/736> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Chạm khắc và khắc"@vi . # wire:9223365251304211796
+
+<https://w3id.org/worldbibliotech/schemes/udc/737> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiền tệ học"@vi . # wire:9223361285441966557
+
+<https://w3id.org/worldbibliotech/schemes/udc/738> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghệ thuật gốm sứ. Đồ gốm"@vi . # wire:9223356761784713623
+
+<https://w3id.org/worldbibliotech/schemes/udc/739> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghệ thuật kim loại"@vi . # wire:9223364704602836079
+
+<https://w3id.org/worldbibliotech/schemes/udc/74> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vẽ. Thiết kế. Nghệ thuật và thủ công"@vi . # wire:9223357604757915611
+
+<https://w3id.org/worldbibliotech/schemes/udc/741> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vẽ"@vi . # wire:9223365497097319712
+
+<https://w3id.org/worldbibliotech/schemes/udc/742> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phối cảnh"@vi . # wire:9223356924055455098
+
+<https://w3id.org/worldbibliotech/schemes/udc/744> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Vẽ kỹ thuật. Kỹ thuật vẽ"@vi . # wire:9223364117077788232
+
+<https://w3id.org/worldbibliotech/schemes/udc/745> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghệ thuật trang trí. Nghệ thuật ứng dụng. Thiết kế"@vi . # wire:9223363101165253940
+
+<https://w3id.org/worldbibliotech/schemes/udc/746> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghệ thuật thêu may. Nghệ thuật dệt"@vi . # wire:9223368017767214259
+
+<https://w3id.org/worldbibliotech/schemes/udc/747> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Trang trí nội thất"@vi . # wire:9223362187232372802
+
+<https://w3id.org/worldbibliotech/schemes/udc/748> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kính màu. Khảm"@vi . # wire:9223354613676070020
+
+<https://w3id.org/worldbibliotech/schemes/udc/749> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Đồ nội thất"@vi . # wire:9223363011848128508
+
+<https://w3id.org/worldbibliotech/schemes/udc/75> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hội họa"@vi . # wire:9223371303328424508
+
+<https://w3id.org/worldbibliotech/schemes/udc/751> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật hội họa"@vi . # wire:9223363373557676760
+
+<https://w3id.org/worldbibliotech/schemes/udc/753> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hội họa biểu tượng"@vi . # wire:9223359954495685816
+
+<https://w3id.org/worldbibliotech/schemes/udc/754> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tranh thể loại"@vi . # wire:9223358329032677710
+
+<https://w3id.org/worldbibliotech/schemes/udc/755> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hội họa tôn giáo"@vi . # wire:9223358718424703653
+
+<https://w3id.org/worldbibliotech/schemes/udc/757> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Chân dung"@vi . # wire:9223355841961529026
+
+<https://w3id.org/worldbibliotech/schemes/udc/758> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Phong cảnh"@vi . # wire:9223363052189754999
+
+<https://w3id.org/worldbibliotech/schemes/udc/759> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tranh về những địa điểm và thời kỳ cụ thể"@vi . # wire:9223361074502400190
+
+<https://w3id.org/worldbibliotech/schemes/udc/76> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghệ thuật đồ họa. Đồ họa"@vi . # wire:9223355734490089990
+
+<https://w3id.org/worldbibliotech/schemes/udc/760> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghệ thuật đồ họa nói chung"@vi . # wire:9223359013403928739
+
+<https://w3id.org/worldbibliotech/schemes/udc/761> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "In nổi"@vi . # wire:9223371050983139339
+
+<https://w3id.org/worldbibliotech/schemes/udc/763> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "In thạch bản"@vi . # wire:9223366356865686974
+
+<https://w3id.org/worldbibliotech/schemes/udc/764> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "In màu thạch bản. In lụa"@vi . # wire:9223355476571757956
+
+<https://w3id.org/worldbibliotech/schemes/udc/765> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật in mezzotint và aquatint"@vi . # wire:9223365765264849895
+
+<https://w3id.org/worldbibliotech/schemes/udc/767> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kỹ thuật khắc axit"@vi . # wire:9223361860458961168
+
+<https://w3id.org/worldbibliotech/schemes/udc/77> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhiếp ảnh và các quy trình tương tự"@vi . # wire:9223359695662554137
+
+<https://w3id.org/worldbibliotech/schemes/udc/771> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thiết bị nhiếp ảnh"@vi . # wire:9223364776071391481
+
+<https://w3id.org/worldbibliotech/schemes/udc/772> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quá trình hóa học trong nhiếp ảnh"@vi . # wire:9223371784120931283
+
+<https://w3id.org/worldbibliotech/schemes/udc/773> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Quá trình phòng tối"@vi . # wire:9223366283026384036
+
+<https://w3id.org/worldbibliotech/schemes/udc/774> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ảnh ba chiều"@vi . # wire:9223356215795020423
+
+<https://w3id.org/worldbibliotech/schemes/udc/778> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các loại và lĩnh vực nhiếp ảnh"@vi . # wire:9223357388492242243
+
+<https://w3id.org/worldbibliotech/schemes/udc/779> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ảnh. Bộ sưu tập"@vi . # wire:9223363600435217233
+
+<https://w3id.org/worldbibliotech/schemes/udc/78> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Âm nhạc"@vi . # wire:9223363891766755323
+
+<https://w3id.org/worldbibliotech/schemes/udc/780.8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tuyển tập âm nhạc. Hợp tuyển"@vi . # wire:9223365272384042079
+
+<https://w3id.org/worldbibliotech/schemes/udc/781> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nguyên lý chung và lý thuyết âm nhạc"@vi . # wire:9223369375434535337
+
+<https://w3id.org/worldbibliotech/schemes/udc/782> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhạc kịch. Opera"@vi . # wire:9223356700873923492
+
+<https://w3id.org/worldbibliotech/schemes/udc/783> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhạc thánh. Nhạc nhà thờ"@vi . # wire:9223355409685417944
+
+<https://w3id.org/worldbibliotech/schemes/udc/784> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thanh nhạc thế tục"@vi . # wire:9223365656827677038
+
+<https://w3id.org/worldbibliotech/schemes/udc/785> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhạc giao hưởng"@vi . # wire:9223358034468872392
+
+<https://w3id.org/worldbibliotech/schemes/udc/786> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhạc cụ bàn phím"@vi . # wire:9223364783122130382
+
+<https://w3id.org/worldbibliotech/schemes/udc/787> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhạc cụ dây"@vi . # wire:9223370000089119353
+
+<https://w3id.org/worldbibliotech/schemes/udc/788> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nhạc cụ hơi"@vi . # wire:9223354591994443995
+
+<https://w3id.org/worldbibliotech/schemes/udc/79> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giải trí. Vui chơi. Trò chơi. Thể thao"@vi . # wire:9223357345794448357
+
+<https://w3id.org/worldbibliotech/schemes/udc/791> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giải trí. Điện ảnh. Sân khấu"@vi . # wire:9223364593173539338
+
+<https://w3id.org/worldbibliotech/schemes/udc/792> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Sân khấu. Nghệ thuật biểu diễn"@vi . # wire:9223368836600769962
+
+<https://w3id.org/worldbibliotech/schemes/udc/793> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giải trí xã hội và trò tiêu khiển"@vi . # wire:9223371260635859586
+
+<https://w3id.org/worldbibliotech/schemes/udc/794> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Trò chơi trí tuệ trong nhà"@vi . # wire:9223362631156808640
+
+<https://w3id.org/worldbibliotech/schemes/udc/795> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Trò chơi may rủi"@vi . # wire:9223363907655300605
+
+<https://w3id.org/worldbibliotech/schemes/udc/796> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thể thao. Trò chơi. Thể dục"@vi . # wire:9223371182727216657
+
+<https://w3id.org/worldbibliotech/schemes/udc/797> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thể thao dưới nước và trên không"@vi . # wire:9223367750151439412
+
+<https://w3id.org/worldbibliotech/schemes/udc/798> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thể thao cưỡi ngựa"@vi . # wire:9223365196699780367
+
+<https://w3id.org/worldbibliotech/schemes/udc/799> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Câu cá. Săn bắn"@vi . # wire:9223366781603057329
+
+<https://w3id.org/worldbibliotech/schemes/udc/8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ngôn ngữ. Ngôn ngữ học. Văn học"@vi . # wire:9223368334832491766
+
+<https://w3id.org/worldbibliotech/schemes/udc/80> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các vấn đề chung của ngôn ngữ học và văn học"@vi . # wire:9223362414198206752
+
+<https://w3id.org/worldbibliotech/schemes/udc/81> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ngôn ngữ học và các ngôn ngữ"@vi . # wire:9223355475759311294
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử và nghiên cứu tiểu sử ngôn ngữ"@vi . # wire:9223356465880852018
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ngôn ngữ học xã hội"@vi . # wire:9223367767314052716
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ngôn ngữ học tâm lý"@vi . # wire:9223369900404507845
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Giảng dạy ngôn ngữ"@vi . # wire:9223357569556527042
+
+<https://w3id.org/worldbibliotech/schemes/udc/81%275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Ngôn ngữ học tính toán"@vi . # wire:9223357043475683261
+
+<https://w3id.org/worldbibliotech/schemes/udc/811> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các ngôn ngữ"@vi . # wire:9223362636290241214
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiếng Anh"@vi . # wire:9223365451783174106
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.112.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiếng Đức"@vi . # wire:9223358674119165902
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.133.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiếng Pháp"@vi . # wire:9223370523377598437
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.134.2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiếng Tây Ban Nha"@vi . # wire:9223367241778800856
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.161.1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiếng Nga"@vi . # wire:9223366133329306964
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.411.21> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiếng Ả Rập"@vi . # wire:9223368103841583002
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.521> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiếng Nhật"@vi . # wire:9223364235620324037
+
+<https://w3id.org/worldbibliotech/schemes/udc/811.581> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiếng Trung Quốc"@vi . # wire:9223355105269230484
+
+<https://w3id.org/worldbibliotech/schemes/udc/82> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Văn học"@vi . # wire:9223362371731260970
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thơ"@vi . # wire:9223358009160360403
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Kịch"@vi . # wire:9223371756449232776
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tiểu thuyết. Truyện dài"@vi . # wire:9223369559388841379
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Tản văn"@vi . # wire:9223354851647711939
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Thư từ. Thư tín"@vi . # wire:9223370233896310033
+
+<https://w3id.org/worldbibliotech/schemes/udc/82-9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Văn học cho đối tượng độc giả đặc thù"@vi . # wire:9223359134365293197
+
+<https://w3id.org/worldbibliotech/schemes/udc/821> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Văn học bằng các ngôn ngữ riêng"@vi . # wire:9223362589180167791
+
+<https://w3id.org/worldbibliotech/schemes/udc/9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý. Tiểu sử. Lịch sử"@vi . # wire:9223370737237062213
+
+<https://w3id.org/worldbibliotech/schemes/udc/90> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khảo cổ học. Tiền sử. Di tích văn hóa. Nghiên cứu khu vực"@vi . # wire:9223371127997083762
+
+<https://w3id.org/worldbibliotech/schemes/udc/902> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khảo cổ học"@vi . # wire:9223355387245378438
+
+<https://w3id.org/worldbibliotech/schemes/udc/903> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Hiện vật thời tiền sử"@vi . # wire:9223358972649773706
+
+<https://w3id.org/worldbibliotech/schemes/udc/904> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Di tích văn hóa"@vi . # wire:9223361247253547865
+
+<https://w3id.org/worldbibliotech/schemes/udc/908> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghiên cứu khu vực"@vi . # wire:9223370579784099882
+
+<https://w3id.org/worldbibliotech/schemes/udc/909> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử thế giới. Lịch sử toàn cầu"@vi . # wire:9223362521769777139
+
+<https://w3id.org/worldbibliotech/schemes/udc/91> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý. Khám phá Trái Đất và các quốc gia"@vi . # wire:9223361197750738940
+
+<https://w3id.org/worldbibliotech/schemes/udc/910> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Các vấn đề chung của địa lý"@vi . # wire:9223362846241881500
+
+<https://w3id.org/worldbibliotech/schemes/udc/911> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý đại cương"@vi . # wire:9223366562980388481
+
+<https://w3id.org/worldbibliotech/schemes/udc/912> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Bản đồ học. Bản đồ"@vi . # wire:9223360580433062337
+
+<https://w3id.org/worldbibliotech/schemes/udc/913> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý khu vực"@vi . # wire:9223371628755653778
+
+<https://w3id.org/worldbibliotech/schemes/udc/914> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý châu Âu"@vi . # wire:9223370673568004575
+
+<https://w3id.org/worldbibliotech/schemes/udc/915> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý châu Á"@vi . # wire:9223359230061211314
+
+<https://w3id.org/worldbibliotech/schemes/udc/916> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý châu Phi"@vi . # wire:9223355199670363578
+
+<https://w3id.org/worldbibliotech/schemes/udc/917> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý Bắc Mỹ"@vi . # wire:9223363699440455475
+
+<https://w3id.org/worldbibliotech/schemes/udc/918> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý Nam Mỹ"@vi . # wire:9223360999227584578
+
+<https://w3id.org/worldbibliotech/schemes/udc/919> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Địa lý châu Đại Dương và các vùng cực"@vi . # wire:9223369017015953010
+
+<https://w3id.org/worldbibliotech/schemes/udc/92> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Nghiên cứu tiểu sử"@vi . # wire:9223358262015619057
+
+<https://w3id.org/worldbibliotech/schemes/udc/93> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử"@vi . # wire:9223365355588323436
+
+<https://w3id.org/worldbibliotech/schemes/udc/930> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Khoa học lịch sử. Các khoa học bổ trợ lịch sử"@vi . # wire:9223355608196200689
+
+<https://w3id.org/worldbibliotech/schemes/udc/931> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Trung Quốc"@vi . # wire:9223359190716083488
+
+<https://w3id.org/worldbibliotech/schemes/udc/932> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Ai Cập"@vi . # wire:9223354967593240559
+
+<https://w3id.org/worldbibliotech/schemes/udc/933> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Palestine cổ đại"@vi . # wire:9223369176623769567
+
+<https://w3id.org/worldbibliotech/schemes/udc/934> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử tiểu lục địa Ấn Độ"@vi . # wire:9223355509902283351
+
+<https://w3id.org/worldbibliotech/schemes/udc/935> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Lưỡng Hà và cao nguyên Iran"@vi . # wire:9223366427001142778
+
+<https://w3id.org/worldbibliotech/schemes/udc/936> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Trung Âu, Bắc Âu và Tây Âu"@vi . # wire:9223362756076578530
+
+<https://w3id.org/worldbibliotech/schemes/udc/937> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử La Mã"@vi . # wire:9223367403712684191
+
+<https://w3id.org/worldbibliotech/schemes/udc/938> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Hy Lạp cổ đại"@vi . # wire:9223359600083224225
+
+<https://w3id.org/worldbibliotech/schemes/udc/939> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử các vùng còn lại của thế giới cổ đại"@vi . # wire:9223359413018116797
+
+<https://w3id.org/worldbibliotech/schemes/udc/94> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử châu Âu"@vi . # wire:9223365261497861061
+
+<https://w3id.org/worldbibliotech/schemes/udc/940> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử châu Âu nói chung"@vi . # wire:9223364042279942926
+
+<https://w3id.org/worldbibliotech/schemes/udc/941> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Quần đảo Anh"@vi . # wire:9223366369854652277
+
+<https://w3id.org/worldbibliotech/schemes/udc/943> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Đức"@vi . # wire:9223356473128856666
+
+<https://w3id.org/worldbibliotech/schemes/udc/944> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Pháp"@vi . # wire:9223358300662130869
+
+<https://w3id.org/worldbibliotech/schemes/udc/945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Ý"@vi . # wire:9223363404078436250
+
+<https://w3id.org/worldbibliotech/schemes/udc/946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Tây Ban Nha và Bồ Đào Nha"@vi . # wire:9223366990879602721
+
+<https://w3id.org/worldbibliotech/schemes/udc/947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Nga"@vi . # wire:9223363947765788022
+
+<https://w3id.org/worldbibliotech/schemes/udc/948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Scandinavia"@vi . # wire:9223367281108289030
+
+<https://w3id.org/worldbibliotech/schemes/udc/949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử các nước châu Âu khác"@vi . # wire:9223370303005858785
+
+<https://w3id.org/worldbibliotech/schemes/udc/95> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử châu Á"@vi . # wire:9223366414488518340
+
+<https://w3id.org/worldbibliotech/schemes/udc/950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử châu Á nói chung"@vi . # wire:9223364966999385064
+
+<https://w3id.org/worldbibliotech/schemes/udc/951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Trung Quốc"@vi . # wire:9223369086751118672
+
+<https://w3id.org/worldbibliotech/schemes/udc/952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Nhật Bản"@vi . # wire:9223362978251432631
+
+<https://w3id.org/worldbibliotech/schemes/udc/953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Bán đảo Ả Rập"@vi . # wire:9223360624494935175
+
+<https://w3id.org/worldbibliotech/schemes/udc/954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Ấn Độ"@vi . # wire:9223360548237178302
+
+<https://w3id.org/worldbibliotech/schemes/udc/955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Iran"@vi . # wire:9223356402519134139
+
+<https://w3id.org/worldbibliotech/schemes/udc/956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Trung Đông"@vi . # wire:9223370654372308465
+
+<https://w3id.org/worldbibliotech/schemes/udc/957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Trung Á"@vi . # wire:9223363018836074354
+
+<https://w3id.org/worldbibliotech/schemes/udc/959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Đông Nam Á"@vi . # wire:9223369331440228478
+
+<https://w3id.org/worldbibliotech/schemes/udc/96> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử châu Phi"@vi . # wire:9223368996004281937
+
+<https://w3id.org/worldbibliotech/schemes/udc/97> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Bắc Mỹ"@vi . # wire:9223363052161869970
+
+<https://w3id.org/worldbibliotech/schemes/udc/98> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử Nam Mỹ"@vi . # wire:9223360080772789747
+
+<https://w3id.org/worldbibliotech/schemes/udc/99> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/udc/> ;
+    skos:prefLabel "Lịch sử các khu vực còn lại của thế giới"@vi . # wire:9223358365058862568

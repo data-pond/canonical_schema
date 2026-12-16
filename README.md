@@ -28,6 +28,7 @@ Libraries already share their records across institutions and borders, because t
 - [Standards](#standards)
 - [Model definitions](#model-definitions)
 - [Changing a definition](#changing-a-definition)
+- [Roadmap](ROADMAP.md)
 - [Related packages](#related-packages)
 - [Licences in detail](#licences-in-detail)
 

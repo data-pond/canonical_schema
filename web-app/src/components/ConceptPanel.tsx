@@ -10,10 +10,10 @@ import {
   type SkosScheme,
 } from '../lib/skosParser';
 import { summarizeBridgedSystems, type ResolvedBridge } from '../lib/bridges';
-import { textDirForLang } from '../lib/languages';
-import { TranslationBar } from './TranslationBar';
+import { formatLangLabel, textDirForLang } from '../lib/languages';
+import { TranslationBar, type ComparisonProps } from './TranslationBar';
 
-export interface ConceptPanelProps {
+export interface ConceptPanelProps extends ComparisonProps {
   scheme: SkosScheme;
   concept: SkosConcept;
   lang: string;
@@ -145,26 +145,54 @@ export const ConceptPanel: Component<ConceptPanelProps> = (props) => {
         </p>
       </Show>
 
-      <TranslationBar activeLang={props.lang} />
+      <TranslationBar activeLang={props.lang} comparisonLang={props.comparisonLang}
+        comparisonOptions={props.comparisonOptions} onCompare={props.onCompare} />
 
-      <Show when={altList().length > 0}>
-        <div class="alt-labels" aria-label="Alternative labels">
-          <For each={altList()}>
-            {(alt) => <span class="alt-chip">{alt}</span>}
+      <Show when={props.comparisonLang} fallback={<>
+
+        <Show when={altList().length > 0}>
+          <div class="alt-labels" aria-label="Alternative labels">
+            <For each={altList()}>
+              {(alt) => <span class="alt-chip">{alt}</span>}
+            </For>
+          </div>
+        </Show>
+
+        <Show
+          when={definition()}
+          fallback={<p class="missing">No definition recorded for this entry yet.</p>}
+        >
+          {(def) => <p class="def">{def()}</p>}
+        </Show>
+
+        <For each={notes()}>
+          {(note) => <p class="note">{note}</p>}
+        </For>
+      </>}>
+        <div class="language-comparison">
+          <For each={[props.lang, props.comparisonLang]}>
+            {(lang) => (
+              <section dir={textDirForLang(lang)} aria-label={formatLangLabel(lang)}>
+                <p class="kicker">{formatLangLabel(lang)}</p>
+                <Show when={props.concept.prefLabels[lang]} fallback={<p class="missing">No label in this language.</p>}>
+                  {(text) => <h2 lang={lang}>{text()}</h2>}
+                </Show>
+                <div class="alt-labels">
+                  <For each={props.concept.altLabels[lang]}>
+                    {(alt) => <span lang={lang} class="alt-chip">{alt}</span>}
+                  </For>
+                </div>
+                <Show when={props.concept.definitions[lang]} fallback={<p class="missing">No definition in this language.</p>}>
+                  {(text) => <p lang={lang} class="def">{text()}</p>}
+                </Show>
+                <For each={props.concept.editorialNotes[lang]}>
+                  {(note) => <p lang={lang} class="note">{note}</p>}
+                </For>
+              </section>
+            )}
           </For>
         </div>
       </Show>
-
-      <Show
-        when={definition()}
-        fallback={<p class="missing">No definition recorded for this entry yet.</p>}
-      >
-        {(def) => <p class="def">{def()}</p>}
-      </Show>
-
-      <For each={notes()}>
-        {(note) => <p class="note">{note}</p>}
-      </For>
 
       <Show when={props.concept.children.length > 0}>
         <ol class="children">

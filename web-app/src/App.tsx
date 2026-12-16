@@ -23,10 +23,11 @@ import {
   type ResolvedBridge,
   type TaxonomySystemMeta,
 } from './lib/bridges';
-import { CORPUS_LANGUAGES, formatLangLabel } from './lib/languages';
+import { formatLangLabel } from './lib/languages';
 import { SearchBar } from './components/SearchBar';
 import { ConceptTree } from './components/ConceptTree';
 import { SchemeHome } from './components/SchemeHome';
+import { ComparisonSelect } from './components/TranslationBar';
 import { ConceptPanel } from './components/ConceptPanel';
 import { BridgesView } from './components/BridgesView';
 
@@ -216,6 +217,12 @@ export const App: Component = () => {
     if (scheme.languages.includes('en')) return 'en';
     return scheme.languages[0] ?? 'en';
   });
+
+  const [requestedComparison, setRequestedComparison] = createSignal('');
+  const comparisonOptions = createMemo(() =>
+    (activeLoaded()?.scheme.languages ?? []).filter((lang) => lang && lang !== activeLang())
+  );
+  const comparisonLang = () => comparisonOptions().includes(requestedComparison()) ? requestedComparison() : '';
 
   createEffect(() => {
     const sys = activeSystemId();
@@ -420,24 +427,12 @@ export const App: Component = () => {
                   </For>
                 </select>
 
-                <span class="lang-group-label" title="Side-by-side comparison — disabled for now">
-                  vs
-                </span>
-                <select
-                  class="lang-select"
-                  disabled
-                  aria-disabled="true"
-                  title="Side-by-side multilanguage comparison (disabled — coming soon)"
-                >
-                  <option value="">Compare language… (soon)</option>
-                  <For each={CORPUS_LANGUAGES}>
-                    {(lang) => (
-                      <option value={lang.bcp47}>
-                        {lang.nativeName} ({lang.bcp47})
-                      </option>
-                    )}
-                  </For>
-                </select>
+                <span class="lang-group-label">vs</span>
+                <ComparisonSelect
+                  comparisonOptions={comparisonOptions()}
+                  comparisonLang={comparisonLang()}
+                  onCompare={setRequestedComparison}
+                />
               </div>
             )}
           </Show>
@@ -585,6 +580,9 @@ export const App: Component = () => {
                           scheme={state().scheme}
                           concept={concept()}
                           lang={activeLang()}
+                          comparisonOptions={comparisonOptions()}
+                          comparisonLang={comparisonLang()}
+                          onCompare={setRequestedComparison}
                           quads={state().quads}
                           sourceUrl={state().resource.sourceUrl}
                           bridges={activeConceptBridges()}
@@ -600,6 +598,12 @@ export const App: Component = () => {
           )}
         </Show>
       </section>
+
+      <footer class="project-footer">
+        <a href="https://github.com/data-pond/World-Library-Mono-Repo/tree/main/packages/canonical-schemas">
+          View @the_library/canonical-schemas on GitHub
+        </a>
+      </footer>
     </main>
   );
 };

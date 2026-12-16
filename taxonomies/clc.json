@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.0",
+  "id": "clc",
+  "name": "Chinese Library Classification",
+  "description": "CLC notation identifying this subject classification.",
+  "schemeUri": "https://w3id.org/worldbibliotech/schemes/clc/",
+  "uriScheme": "CLC:{{originalId}}",
+  "linkedDataUri": "https://clc.nlc.cn/{{originalId}}",
+  "governingBody": "National Library of China",
+  "rightsHolder": null,
+  "licence": null,
+  "language": "zh",
+  "origin": "official",
+  "status": "active",
+  "source": null,
+  "versions": [
+    {
+      "path": "files/clc/clc-2026-12-16-5db08877.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "5db0887788666759a7baa24bcb4148eecc6bd2d9da54abe8ba73f319fcf26ae0",
+      "bytes": 364293,
+      "conceptCount": 1045,
+      "origin": "official",
+      "versionLabel": "2026-12-16",
+      "originalName": "clc-2026-12-16-5db08877.ttl",
+      "addedAt": "2026-12-16T15:12:18.338Z",
+      "arweaveTxId": null,
+      "publishedAt": null
+    }
+  ]
+}
