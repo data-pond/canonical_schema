@@ -1,0 +1,890 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Linkset: tlc -> clc
+# Assertions: 335
+# Source Model: deepseek-chat
+# Generated At: 2026-12-16T17:52:34.685Z
+
+<https://w3id.org/worldbibliotech/schemes/tlc/001.4>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G32> . # wire:9223363640457759895->9223357853607244113 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP3> . # wire:9223371505126966469->9223355037303192236 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP32> . # wire:9223369579634572999->9223357256418672654 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.12.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.5> . # wire:9223362537429945026->9223367340074119678 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.28.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP315.4> . # wire:9223357645925739926->9223356854814590342 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.21> . # wire:9223358216048370944->9223362828919750668 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.62.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.22> . # wire:9223358533879107938->9223367627292018282 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.2> . # wire:9223361784457229048->9223363298068134463 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.64.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.7> ; # wire:9223360197771406252->9223370912533255333 conf=0.88
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.71> . # wire:9223360197771406252->9223362236684010347 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.7>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393> . # wire:9223361780171529556->9223364395475083670 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.1> . # wire:9223359406648920582->9223356055919517540 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.11> . # wire:9223369169262522728->9223362901730284044 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.72.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.12> . # wire:9223370259168291581->9223363313060260774 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.3> . # wire:9223371990307335061->9223369546092953877 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.31> . # wire:9223362537228244683->9223361076682958112 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.32> . # wire:9223361336497325553->9223363164431996542 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.73.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.33> . # wire:9223359575449630451->9223358114433247151 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.6> . # wire:9223363104639829862->9223356868266884689 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.61> . # wire:9223361511374957338->9223361250085637650 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.62> . # wire:9223354944127458441->9223365344142817928 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.76.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.63> . # wire:9223368341748677688->9223367522077840669 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.4> . # wire:9223357117013293265->9223355505053175554 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.41> . # wire:9223356549239883633->9223356678805147733 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.42> . # wire:9223364905902787454->9223366009759972288 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.77.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.43> . # wire:9223367037313482412->9223360026943687373 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.8>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP13> . # wire:9223356694629982681->9223363419982128797 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP181> . # wire:9223361988832556355->9223356785587360011 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP181.1> . # wire:9223368568807772829->9223371532455591886 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP181.2> . # wire:9223362082754185523->9223369147492828100 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.81.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP181.3> . # wire:9223359793270396635->9223367790253826618 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP182> . # wire:9223360957019150792->9223370357050147015 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP182.1> . # wire:9223365197746570677->9223370611241233260 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.82.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP182.3> ; # wire:9223364539791560894->9223368589534280479 conf=0.85
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP182.4> . # wire:9223364539791560894->9223367981957307183 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP183> . # wire:9223371311510089235->9223356283222646286 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP183.1> . # wire:9223366766688824034->9223366084681887772 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP183.3> . # wire:9223367302836423905->9223363609787085380 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.83.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP183.4> . # wire:9223365812325360788->9223365726895518927 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP185> ; # wire:9223371761973794211->9223360160317222548 conf=0.90
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP391.22> . # wire:9223371761973794211->9223371177254978132 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP185.1> . # wire:9223369390995065428->9223367621592432140 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.85.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP185.1> . # wire:9223358725998482430->9223367621592432140 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/004.89.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP186> . # wire:9223361399534059597->9223359767921687546 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP311> . # wire:9223361037890443125->9223362104469027104 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP312> . # wire:9223364684830311637->9223368486021150256 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.11>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP312.3> . # wire:9223360761761832447->9223370725668567540 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.12>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP312.4> . # wire:9223358804895687635->9223364443928014789 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP311.5> . # wire:9223363612689763444->9223357792087422564 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP311.56> . # wire:9223359965259719232->9223364553333136808 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP311.563> . # wire:9223359814355367358->9223356257856004984 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP311.561> . # wire:9223365609369645299->9223367529515371713 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.4>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP311.562> ; # wire:9223364910671120193->9223355061009357017 conf=0.90
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TP311.565> . # wire:9223364910671120193->9223367940425961686 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.13.5>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP311.564> . # wire:9223357448950848469->9223371769865413861 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP312.1> . # wire:9223371274687929242->9223362161902292675 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP312.12> . # wire:9223362142716961057->9223358264503417684 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP312.11> . # wire:9223369204528082008->9223360023028217527 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.14.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP312.2> . # wire:9223358198151707003->9223360900225764256 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP316> . # wire:9223364768357372838->9223370357257950818 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP316.1> ; # wire:9223370121452240920->9223368447140040199 conf=0.90
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TP316.11> ; # wire:9223370121452240920->9223359230406821624 conf=0.80
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TP316.12> ; # wire:9223370121452240920->9223361075095276415 conf=0.80
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TP316.13> . # wire:9223370121452240920->9223356793236946481 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP316.2> ; # wire:9223368494486094987->9223367016713480840 conf=0.90
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TP316.22> . # wire:9223368494486094987->9223358694328185526 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.74.4>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP316.3> . # wire:9223362446205135288->9223370859964322129 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.76.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP316.4> . # wire:9223365623621210225->9223358298321589081 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.82.4>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.72> . # wire:9223361913935333147->9223365772472935442 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/005.84.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TP393.41> . # wire:9223361081283474329->9223356678805147733 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/010>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/Z8> . # wire:9223366156535473545->9223370298090641922 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/020>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G25> . # wire:9223354837734656624->9223355959492753285 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/030>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/Z2> . # wire:9223361591815922581->9223369141553204129 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/050>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/Z6> . # wire:9223359141637246414->9223365476418572552 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/060>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G26> . # wire:9223359389615474500->9223356453111867358 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.4>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G21> . # wire:9223365696527913019->9223359582355871663 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/070.5>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G23> . # wire:9223356721990217623->9223367776565296673 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/100>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B> . # wire:9223367684934378251->9223358065155507374 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/100g>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B0> ; # wire:9223354915109978295->9223364699632625813 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B1> . # wire:9223354915109978295->9223359849271330080 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/121>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B04> . # wire:9223356282838494342->9223367355611309989 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/150>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B84> . # wire:9223365864549263055->9223361713071029295 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/152>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B842> . # wire:9223354979876265367->9223370181591914114 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/153>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B842> . # wire:9223359162302145083->9223370181591914114 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/155>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B844> . # wire:9223365480670658400->9223358461831635109 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/157>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B846> . # wire:9223355368661326269->9223371270959776662 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/158>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B848> . # wire:9223361660468985948->9223370921814268807 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/160>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B05> ; # wire:9223355318448868584->9223368186540753648 conf=0.85
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B81> . # wire:9223355318448868584->9223361127193694043 conf=0.86
+
+<https://w3id.org/worldbibliotech/schemes/tlc/170>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B82> . # wire:9223367121748582156->9223361743686470746 conf=0.86
+
+<https://w3id.org/worldbibliotech/schemes/tlc/180>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B12> ; # wire:9223368406352250676->9223358880548039139 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B51> . # wire:9223368406352250676->9223372034583742602 conf=0.84
+
+<https://w3id.org/worldbibliotech/schemes/tlc/181>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B2> ; # wire:9223357216521100810->9223365485908571612 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B3> . # wire:9223357216521100810->9223365144766344928 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/189>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B13> ; # wire:9223367958030299967->9223369481168932725 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B52> . # wire:9223367958030299967->9223356741203706005 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/190>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B15> ; # wire:9223365528252241847->9223356432950567683 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B5> ; # wire:9223365528252241847->9223366392928272844 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B55> . # wire:9223365528252241847->9223355667940980697 conf=0.84
+
+<https://w3id.org/worldbibliotech/schemes/tlc/200>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B9> . # wire:9223370345509336530->9223356888385398855 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/200g>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B91> . # wire:9223357367120775022->9223358264373791562 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/280>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B93> . # wire:9223363019045617399->9223368500862739981 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/282>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B94> . # wire:9223362861689910227->9223369680224031340 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B95> . # wire:9223367309706336320->9223364646325900245 conf=0.92
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.31>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B951> . # wire:9223369789939305848->9223358717854732334 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.32>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B953> ; # wire:9223356866546601812->9223356086756674305 conf=0.85
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B953.1> . # wire:9223356866546601812->9223365580578878821 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.321>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B953.11> . # wire:9223368877175660906->9223357580569666152 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.322>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B953.12> . # wire:9223360834006582701->9223367864032165752 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.323>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B953.13> . # wire:9223355175687873523->9223355794631882970 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.33>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B952> . # wire:9223368234986047045->9223365778210922480 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.331>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B952.1> . # wire:9223366206815351471->9223360043026114223 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.332>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B952.2> . # wire:9223356517593361691->9223354744802909754 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.333>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B952.3> . # wire:9223364345700232488->9223355095615516859 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.335>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B952.5> . # wire:9223358922754765756->9223355915857654414 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.336>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B952.4> . # wire:9223366796297261090->9223361287093281277 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.34>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B954> . # wire:9223355209398415595->9223369487036800723 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B954.1> . # wire:9223360170463695224->9223368143533517872 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B954.11> . # wire:9223367875624283797->9223363043871024768 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B954.13> . # wire:9223363689364287161->9223364444021912877 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.341.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B954.12> . # wire:9223365445388949656->9223361806808851003 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B953.2> ; # wire:9223357326131432366->9223365368468050277 conf=0.80
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B954.2> . # wire:9223357326131432366->9223359315923070227 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.342.2>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B954.4> . # wire:9223365420363780111->9223370347745247970 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B954.3> . # wire:9223356618616113794->9223367390381206589 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.344.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B954.3> . # wire:9223366861512254539->9223367390381206589 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B954.21> . # wire:9223370632457069539->9223368299740145612 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.349.2>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B955.12> . # wire:9223364904399616715->9223370325046143063 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.35>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B955.3> . # wire:9223365128092722627->9223356360965812208 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.352>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B955.2> . # wire:9223371175908210898->9223364653015784670 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.36>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B955> ; # wire:9223359196934203046->9223370649374561819 conf=0.88
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B955.4> . # wire:9223359196934203046->9223357705984995752 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.362>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B955.1> ; # wire:9223371366714301952->9223355649708996574 conf=0.88
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B955.11> . # wire:9223371366714301952->9223366824701799961 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.365>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B955.41> ; # wire:9223357055495385463->9223362375571331198 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/B955.42> . # wire:9223357055495385463->9223358851884682999 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.38>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B956> . # wire:9223359965017071644->9223359041760481686 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.382>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B956.2> . # wire:9223370922245522955->9223361146471166150 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/294.383>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B956.1> . # wire:9223359520685968757->9223368364965458684 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/296>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B97> . # wire:9223358474705067152->9223368882197286306 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/297>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/B92> . # wire:9223365002914157422->9223369104445499312 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/300g>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/C> . # wire:9223358549815750111->9223360004216629008 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/310>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/C8> ; # wire:9223360338669065771->9223355556171760482 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/C92> . # wire:9223360338669065771->9223357421674060505 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/320>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/D0> ; # wire:9223357255118885263->9223355726399343898 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/D01> . # wire:9223357255118885263->9223355083568618688 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/321>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/D52> ; # wire:9223357474915916799->9223368737395499636 conf=0.86
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/D62> . # wire:9223357474915916799->9223360992819237035 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/327>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/D51> ; # wire:9223356525852048596->9223363550866431209 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/D55> ; # wire:9223356525852048596->9223360264789082214 conf=0.88
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/D8> ; # wire:9223356525852048596->9223366079632553236 conf=0.88
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/D81> . # wire:9223356525852048596->9223367080061687472 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/330>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F> ; # wire:9223355831032455722->9223361220672775507 conf=0.88
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F0> . # wire:9223355831032455722->9223365931130829930 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/331>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F24> . # wire:9223355750122550304->9223364160284808533 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/332>
+    skos:broadMatch <https://w3id.org/worldbibliotech/schemes/clc/F8> . # wire:9223370742022160117->9223359571002081582 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/336>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F81> . # wire:9223371860747596514->9223356286204592627 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/340>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/D9> . # wire:9223370038257424418->9223359909726242293 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/341>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/D91> . # wire:9223362028640635287->9223371683218613744 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/342>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/D921> ; # wire:9223363776335509945->9223370327897972773 conf=0.80
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/D922> . # wire:9223363776335509945->9223354773652798594 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/345>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/D924> . # wire:9223356543630177706->9223356322865965033 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/346>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/D923> . # wire:9223366717619824903->9223363525441065211 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/347>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/D925> . # wire:9223354719178669175->9223354671233719461 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/368>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F84> . # wire:9223370030452359033->9223370200369997570 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/370>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G4> ; # wire:9223362658121085138->9223366902774309980 conf=0.90
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/G40> . # wire:9223362658121085138->9223366571586381972 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/371>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/G46> . # wire:9223363309208342831->9223361616790258475 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/372>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G48> . # wire:9223363920370799089->9223371478538170422 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/373>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G51> . # wire:9223364635081971434->9223363734285905034 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/378>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G64> . # wire:9223371276509345672->9223356456148066236 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/380>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/F7> ; # wire:9223355346321456334->9223362252633238159 conf=0.80
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/U> . # wire:9223355346321456334->9223355280680463826 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/381>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F71> . # wire:9223361251778509418->9223364245168253652 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/382>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F72> . # wire:9223365347923144612->9223359731356970239 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/384>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TN> . # wire:9223355214830315432->9223369233559411855 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/385>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/F51> ; # wire:9223367690104463129->9223360944876417806 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/U2> . # wire:9223367690104463129->9223370735275910707 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/387>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/F52> ; # wire:9223364274920289242->9223354465013141703 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/F54> . # wire:9223364274920289242->9223366954180224497 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/388>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/F53> ; # wire:9223359770382502053->9223367774626923541 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/U4> . # wire:9223359770382502053->9223360110078037616 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/400>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H> . # wire:9223364955485801310->9223366985998310202 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/410>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H0> . # wire:9223357436589184180->9223370433127361021 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/411>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H03> . # wire:9223363879006650335->9223364172396771884 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/415>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H04> . # wire:9223365675363491238->9223367325854965724 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/420>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H31> . # wire:9223358029466865374->9223361891048299994 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/430>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H33> . # wire:9223360442268590136->9223366009027760653 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/440>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H34> . # wire:9223363670300322980->9223366924302190460 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/460>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H35> . # wire:9223357539495188568->9223355731175503546 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H1> . # wire:9223365342120607871->9223358255106193331 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.11>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H12> . # wire:9223359081629850533->9223362427669107352 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.12>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H14> . # wire:9223356176025059160->9223357480882995040 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.15>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H11> ; # wire:9223361562475029745->9223358604960919486 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H17> . # wire:9223361562475029745->9223357553401734755 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.6>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H37> . # wire:9223356230020440099->9223361744370178368 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/495.92.4>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/H162> . # wire:9223366056383304636->9223355385843874912 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/500>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/O> . # wire:9223360287035051974->9223356223474737534 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/510>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O1> . # wire:9223356059089172693->9223367641634142124 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/512>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O11> ; # wire:9223370385277045330->9223366613140135654 conf=0.85
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/O12> . # wire:9223370385277045330->9223356079656852144 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/515>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O13> . # wire:9223358033519592403->9223365680985401222 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/516>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O15> . # wire:9223368997286176320->9223358458935010725 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/519>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O17> . # wire:9223370131479903768->9223362112108473568 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/520>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/P1> . # wire:9223354668404795854->9223366954004843567 conf=0.92
+
+<https://w3id.org/worldbibliotech/schemes/tlc/521>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/P13> . # wire:9223355755962365456->9223359839733940923 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/524>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/P18> . # wire:9223366025445105592->9223366497257477814 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/530>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O4> . # wire:9223364915385164550->9223368752321421532 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/531>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O21> . # wire:9223358057902110936->9223361762073885824 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/532>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O24> . # wire:9223366024617980683->9223364188576207211 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/534>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O42> . # wire:9223359014617689834->9223367581438290343 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/535>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O43> . # wire:9223368274335094788->9223356003428200586 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/536>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O44> . # wire:9223369727515901763->9223355504183933889 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/537>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/O45> . # wire:9223359394133567395->9223356916242503860 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/539>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O41> . # wire:9223358987593909165->9223366579635674949 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/540>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O6> . # wire:9223362956398387701->9223371351962524417 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/541>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O64> . # wire:9223367190310235549->9223364379837989854 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/543>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O65> . # wire:9223369286617312741->9223363073192784203 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/546>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O61> . # wire:9223364154269392388->9223357787034974878 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/547>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/O62> . # wire:9223358873210002230->9223371467476817034 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/549>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/O7> ; # wire:9223357867175032103->9223362871460447546 conf=0.80
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/P57> . # wire:9223357867175032103->9223369249105181319 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/550>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/P> ; # wire:9223360418196182258->9223364731658088217 conf=0.80
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/P3> . # wire:9223360418196182258->9223359991769303294 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/551>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/P4> ; # wire:9223356522066958387->9223355646565191753 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/P5> ; # wire:9223356522066958387->9223362008367444543 conf=0.85
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/P51> . # wire:9223356522066958387->9223359735894634825 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/552>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/P58> . # wire:9223360416281875914->9223357823362734088 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/570>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/Q> ; # wire:9223358967394844840->9223366658137799101 conf=0.85
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/Q1> ; # wire:9223358967394844840->9223359523355659394 conf=0.90
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/Q2> ; # wire:9223358967394844840->9223364487892971006 conf=0.80
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/Q7> . # wire:9223358967394844840->9223359099314959045 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/571>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/Q4> . # wire:9223370952437141443->9223361245203920178 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/572>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/Q5> ; # wire:9223367071861825791->9223357428194981056 conf=0.90
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/R34> . # wire:9223367071861825791->9223361847652630875 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/576>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/Q3> . # wire:9223355117332048321->9223356177795060868 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/580>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/Q94> ; # wire:9223360366022305551->9223364595604171779 conf=0.90
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/Q941> ; # wire:9223360366022305551->9223370020639654170 conf=0.80
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/Q945> ; # wire:9223360366022305551->9223369513992928364 conf=0.80
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/Q949> . # wire:9223360366022305551->9223361476509133992 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/590>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/Q95> ; # wire:9223361269487120914->9223364316852973705 conf=0.90
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/Q951> ; # wire:9223361269487120914->9223369982584636462 conf=0.80
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/Q959> . # wire:9223361269487120914->9223359849730304537 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/600>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/T> . # wire:9223362261748390144->9223360674092858414 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/610>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/R> ; # wire:9223361031118520251->9223356626084292045 conf=0.90
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/R3> ; # wire:9223361031118520251->9223360288636784303 conf=0.85
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/R4> . # wire:9223361031118520251->9223368114033792318 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/611>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/R31> . # wire:9223370910157100510->9223370288925775818 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/612>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/R33> . # wire:9223366841387491626->9223367135553325628 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/615>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/R9> . # wire:9223363484756906760->9223367758010573999 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/617>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/R6> . # wire:9223366951024965331->9223363820486196552 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/619>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S84> . # wire:9223356836682205646->9223370635186796981 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/622>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TD> . # wire:9223362335655063222->9223355178637791170 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/627>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/X9> . # wire:9223364534880858296->9223363456243299695 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/630>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S> . # wire:9223364762075500689->9223361489426904871 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/632>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S41> . # wire:9223362389467609602->9223358735749423635 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/633>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S5> ; # wire:9223366613715129785->9223358220179501752 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/S51> . # wire:9223366613715129785->9223357765920531697 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/635>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S63> . # wire:9223365304272784001->9223372023193626326 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/636>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S8> ; # wire:9223354713971658085->9223362181473558503 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S81> . # wire:9223354713971658085->9223371458257399605 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/639>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S9> . # wire:9223354741740751173->9223364689614112932 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/657>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F23> . # wire:9223360898632472296->9223364822052192436 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/658>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/C93> . # wire:9223367175159535325->9223368524425502969 conf=0.86
+
+<https://w3id.org/worldbibliotech/schemes/tlc/660>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TQ> . # wire:9223363256257825431->9223355686812332388 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/662>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TQ4> . # wire:9223359248261917797->9223360344179024444 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/664>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS2> . # wire:9223369197402216914->9223367211241553746 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/669>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TF1> ; # wire:9223363589614145053->9223356805659861552 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TF8> . # wire:9223363589614145053->9223369232040335032 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/676>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS5> . # wire:9223358933567604423->9223355427731136690 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/677>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS1> . # wire:9223358318927752063->9223357136992795680 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/690>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TU> ; # wire:9223369519056557379->9223356551480517246 conf=0.80
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TU7> . # wire:9223369519056557379->9223355134691685687 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/691>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TU5> . # wire:9223368693843006675->9223358398008234576 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/700>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/J> . # wire:9223363404291817826->9223363841795181228 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/701>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J0> ; # wire:9223371379544593529->9223368987955740231 conf=0.85
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J01> . # wire:9223371379544593529->9223355563773871036 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/720>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TU2> . # wire:9223357711706647166->9223365316269516998 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/721>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TU3> . # wire:9223355023235404087->9223366362804227666 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/730>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J3> . # wire:9223360844340276847->9223357202169592868 conf=0.92
+
+<https://w3id.org/worldbibliotech/schemes/tlc/738>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J52> . # wire:9223362352888289785->9223356938256192069 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/740>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/J5> . # wire:9223360132676193291->9223356758667201063 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/741>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J26> . # wire:9223364040085278603->9223354666000005679 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/745>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J51> . # wire:9223356638955468542->9223368168257061843 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J53> . # wire:9223358342950245232->9223363580570400770 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS103.1> . # wire:9223366327812437707->9223359265630064246 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.12>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS101.1> . # wire:9223355087134443301->9223369844035159011 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS103.4> ; # wire:9223367324819662803->9223371921737772592 conf=0.88
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS103.41> . # wire:9223367324819662803->9223355814655776552 conf=0.86
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.14.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS103.42> . # wire:9223371817109077812->9223356052436803896 conf=0.84
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS103.2> . # wire:9223367818455385435->9223359693110054491 conf=0.86
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.5>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS104> . # wire:9223354976890313425->9223370186345079835 conf=0.86
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS104.1> . # wire:9223367129353792275->9223358726196313077 conf=0.86
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.55.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS104.13> . # wire:9223358573959323488->9223366234741061920 conf=0.84
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.56>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS104.22> . # wire:9223361128748142822->9223372023001539059 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS104.21> . # wire:9223358689725565977->9223370727599737285 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/746.57.2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TS104.24> . # wire:9223371719668919107->9223366211607742328 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/750>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J2> . # wire:9223370014397925330->9223360650262167757 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/751>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J20> . # wire:9223363086066765180->9223362440660600374 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/757>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J216> . # wire:9223368618255617521->9223364657579323069 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/758>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J215> . # wire:9223366692397461819->9223354622904584640 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/760>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J23> . # wire:9223363275926394881->9223360986733791636 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/770>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J4> . # wire:9223355136053821453->9223368637413868591 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/771>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J40> . # wire:9223366414024076368->9223359154769837982 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/778>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/J42> . # wire:9223355883186032388->9223357246238430180 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/780>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J6> . # wire:9223367028536459923->9223367830020194463 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/781>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/J60> . # wire:9223368089820171225->9223357694082257986 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/782>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J63> . # wire:9223362885518491879->9223359912578246252 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/784>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/J64> . # wire:9223368787646954350->9223357075839683488 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/790>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G8> . # wire:9223359512060836065->9223362005047728940 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/792>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J8> . # wire:9223361049775433144->9223355495203534448 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/797>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/G86> . # wire:9223370086494012680->9223363811376694172 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/800>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/I> . # wire:9223368956212174489->9223364828210101947 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/800g>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/I1> . # wire:9223355994826796566->9223360586425912371 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/801>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/I0> ; # wire:9223369982538220921->9223369650882659297 conf=0.85
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/I01> . # wire:9223369982538220921->9223359258386075028 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/895.1>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/I2> . # wire:9223369617345891626->9223371483207870646 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/900>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K> . # wire:9223369371534074792->9223368452876432454 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/900g>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K1> ; # wire:9223361051544799962->9223366750045119105 conf=0.85
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K10> . # wire:9223361051544799962->9223363181108935528 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/901>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K0> . # wire:9223366153882590954->9223359190817627744 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/910>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/K9> ; # wire:9223369707858861259->9223360895612546409 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/K90> ; # wire:9223369707858861259->9223354946064869824 conf=0.80
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/K91> . # wire:9223369707858861259->9223365221180764439 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/915.1>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/K92> . # wire:9223362464058571782->9223355502175287705 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/tlc/919>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K7> . # wire:9223360821911847960->9223354561688290572 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/920>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K8> . # wire:9223361784501759028->9223372014946234074 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/930>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K11> . # wire:9223355819725878237->9223357695553938915 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/tlc/940>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K5> . # wire:9223371544383892044->9223358666854429959 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/950>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K3> . # wire:9223372009508801269->9223361568618025380 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/951>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K2> ; # wire:9223360729889256718->9223356037620442630 conf=0.90
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/K20> . # wire:9223360729889256718->9223365973151466140 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/tlc/960>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K4> . # wire:9223366244964168950->9223364730195097097 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/tlc/970>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K6> . # wire:9223356922267421808->9223370385363230392 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/tlc/980>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/K6> . # wire:9223356655900362495->9223370385363230392 conf=0.80

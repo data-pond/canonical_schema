@@ -1,0 +1,34 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Linkset: origin -> clc
+# Assertions: 11
+# Source Model: deepseek-chat
+# Generated At: 2026-12-16T17:52:34.685Z
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000002Y>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J5> . # wire:9223371370304907040->9223356758667201063 conf=0.90
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000006Q>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J53> ; # wire:9223367401770962740->9223363580570400770 conf=0.85
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TS104.1> ; # wire:9223367401770962740->9223358726196313077 conf=0.82
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/TS104.22> . # wire:9223367401770962740->9223372023001539059 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000BG>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/J52> . # wire:9223360676435632956->9223356938256192069 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000G6>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F> . # wire:9223354887964006894->9223361220672775507 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000TH>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/F0> ; # wire:9223365784249684677->9223365931130829930 conf=0.85
+    skos:narrowMatch <https://w3id.org/worldbibliotech/schemes/clc/F8> . # wire:9223365784249684677->9223359571002081582 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000043G>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S> . # wire:9223368677314378592->9223361489426904871 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000046A>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/S8> . # wire:9223360921594571810->9223362181473558503 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000662>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/clc/TG4> . # wire:9223367661481730667->9223369237123158921 conf=0.88

@@ -7,7 +7,7 @@
 # Source Model: deepseek-chat
 # Model Version: 73542ed2c8053d571c85d712aa4ac397
 # Effort: standard
-# Generated At: 2026-12-16T15:47:25.407Z
+# Generated At: 2026-12-16T17:47:02.375Z
 
 <https://w3id.org/worldbibliotech/schemes/clc/A> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -47,7 +47,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/A25> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Kumpulan tulisan tematik Lenin"@id . # wire:9223356362222200389
+    skos:prefLabel "Kumpulan tematik tulisan Lenin"@id . # wire:9223356362222200389
 
 <https://w3id.org/worldbibliotech/schemes/clc/A3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -67,7 +67,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/A45> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Kumpulan tulisan tematik Mao Zedong"@id . # wire:9223369524357173262
+    skos:prefLabel "Kumpulan tematik tulisan Mao Zedong"@id . # wire:9223369524357173262
 
 <https://w3id.org/worldbibliotech/schemes/clc/A49> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -79,7 +79,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/A492> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Kumpulan tulisan tematik Deng Xiaoping"@id . # wire:9223363116043927348
+    skos:prefLabel "Kumpulan tematik tulisan Deng Xiaoping"@id . # wire:9223363116043927348
 
 <https://w3id.org/worldbibliotech/schemes/clc/A5> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -147,19 +147,19 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/B22> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Filsafat dari Dinasti Qin-Han hingga Song-Yuan"@id . # wire:9223358939217788390
+    skos:prefLabel "Filsafat dari Dinasti Qin dan Han hingga Song dan Yuan"@id . # wire:9223358939217788390
 
 <https://w3id.org/worldbibliotech/schemes/clc/B24> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Filsafat Dinasti Ming-Qing"@id . # wire:9223368250303524789
+    skos:prefLabel "Filsafat Dinasti Ming dan Qing"@id . # wire:9223368250303524789
 
 <https://w3id.org/worldbibliotech/schemes/clc/B25> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Filsafat Tiongkok modern"@id . # wire:9223361438570251682
+    skos:prefLabel "Filsafat modern Tiongkok"@id . # wire:9223361438570251682
 
 <https://w3id.org/worldbibliotech/schemes/clc/B26> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Filsafat Tiongkok kontemporer"@id . # wire:9223361063237288219
+    skos:prefLabel "Filsafat kontemporer Tiongkok"@id . # wire:9223361063237288219
 
 <https://w3id.org/worldbibliotech/schemes/clc/B3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -295,7 +295,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/B952> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Ajaran dasar agama Buddha"@id . # wire:9223365778210922480
+    skos:prefLabel "Ajaran pokok agama Buddha"@id . # wire:9223365778210922480
 
 <https://w3id.org/worldbibliotech/schemes/clc/B952.1> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -307,15 +307,15 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/B952.3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Tiga Ciri Keberadaan"@id . # wire:9223355095615516859
+    skos:prefLabel "Tiga Segel Dharma"@id . # wire:9223355095615516859
 
 <https://w3id.org/worldbibliotech/schemes/clc/B952.4> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Teori Kemunculan Bersebab"@id . # wire:9223361287093281277
+    skos:prefLabel "Teori kemunculan bergantungan"@id . # wire:9223361287093281277
 
 <https://w3id.org/worldbibliotech/schemes/clc/B952.5> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Teori Nirwana"@id . # wire:9223355915857654414
+    skos:prefLabel "Teori nirwana"@id . # wire:9223355915857654414
 
 <https://w3id.org/worldbibliotech/schemes/clc/B953> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -327,15 +327,15 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/B953.11> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Vinaya"@id . # wire:9223357580569666152
+    skos:prefLabel "Vinaya (Vinaya)"@id . # wire:9223357580569666152
 
 <https://w3id.org/worldbibliotech/schemes/clc/B953.12> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Sutta"@id . # wire:9223367864032165752
+    skos:prefLabel "Sutta (Sutta)"@id . # wire:9223367864032165752
 
 <https://w3id.org/worldbibliotech/schemes/clc/B953.13> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Abhidhamma"@id . # wire:9223355794631882970
+    skos:prefLabel "Abhidhamma (Abhidhamma)"@id . # wire:9223355794631882970
 
 <https://w3id.org/worldbibliotech/schemes/clc/B953.2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -359,11 +359,11 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/B953.3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Kitab suci Buddhisme Tibet (Kangyur dan Tengyur)"@id . # wire:9223367320593311077
+    skos:prefLabel "Kanon Buddhisme Tibet (Kangyur dan Tengyur)"@id . # wire:9223367320593311077
 
 <https://w3id.org/worldbibliotech/schemes/clc/B953.4> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Tripitaka berbahasa Tionghoa"@id . # wire:9223358410714204226
+    skos:prefLabel "Kanon Buddhis berbahasa Tionghoa"@id . # wire:9223358410714204226
 
 <https://w3id.org/worldbibliotech/schemes/clc/B954> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -439,7 +439,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/B955.11> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Samatha dan Vipassana"@id . # wire:9223366824701799961
+    skos:prefLabel "Shamatha dan vipashyana"@id . # wire:9223366824701799961
 
 <https://w3id.org/worldbibliotech/schemes/clc/B955.12> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -451,19 +451,19 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/B955.2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Disiplin monastik dan sangha"@id . # wire:9223364653015784670
+    skos:prefLabel "Disiplin monastik dan Sangha"@id . # wire:9223364653015784670
 
 <https://w3id.org/worldbibliotech/schemes/clc/B955.21> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Peraturan Bhiksu"@id . # wire:9223361645359753979
+    skos:prefLabel "Aturan monastik untuk bhikkhu"@id . # wire:9223361645359753979
 
 <https://w3id.org/worldbibliotech/schemes/clc/B955.22> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Peraturan Bhiksuni"@id . # wire:9223355595226479708
+    skos:prefLabel "Aturan monastik untuk bhikkhuni"@id . # wire:9223355595226479708
 
 <https://w3id.org/worldbibliotech/schemes/clc/B955.23> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Peraturan umat awam"@id . # wire:9223366373835320501
+    skos:prefLabel "Aturan untuk umat awam"@id . # wire:9223366373835320501
 
 <https://w3id.org/worldbibliotech/schemes/clc/B955.3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -535,7 +535,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/C4> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Pendidikan dan Penyuluhan Ilmu Sosial"@id . # wire:9223369818775049106
+    skos:prefLabel "Pendidikan dan Pemasyarakatan Ilmu Sosial"@id . # wire:9223369818775049106
 
 <https://w3id.org/worldbibliotech/schemes/clc/C5> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -559,11 +559,11 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/C82> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Statistika Tiongkok"@id . # wire:9223358283621865506
+    skos:prefLabel "Statistik Tiongkok"@id . # wire:9223358283621865506
 
 <https://w3id.org/worldbibliotech/schemes/clc/C83> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Statistika dunia"@id . # wire:9223360484458006164
+    skos:prefLabel "Statistik dunia"@id . # wire:9223360484458006164
 
 <https://w3id.org/worldbibliotech/schemes/clc/C91> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -707,7 +707,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/D65> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Pembangunan peradaban spiritual sosialis"@id . # wire:9223366447798625139
+    skos:prefLabel "Pembangunan spiritualisme sosialis"@id . # wire:9223366447798625139
 
 <https://w3id.org/worldbibliotech/schemes/clc/D7> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -723,11 +723,11 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/D82> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Politik luar negeri Tiongkok"@id . # wire:9223361856372548797
+    skos:prefLabel "Diplomasi Tiongkok"@id . # wire:9223361856372548797
 
 <https://w3id.org/worldbibliotech/schemes/clc/D83> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Politik luar negeri negara-negara"@id . # wire:9223367000939741039
+    skos:prefLabel "Diplomasi negara-negara lain"@id . # wire:9223367000939741039
 
 <https://w3id.org/worldbibliotech/schemes/clc/D9> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -747,7 +747,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/D921> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Hukum konstitusi"@id . # wire:9223370327897972773
+    skos:prefLabel "Hukum tata negara"@id . # wire:9223370327897972773
 
 <https://w3id.org/worldbibliotech/schemes/clc/D922> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -771,7 +771,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/D97> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Hukum negara-negara"@id . # wire:9223365056311247530
+    skos:prefLabel "Hukum negara-negara lain"@id . # wire:9223365056311247530
 
 <https://w3id.org/worldbibliotech/schemes/clc/E> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -799,7 +799,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/E21> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Pedoman dan kebijakan militer"@id . # wire:9223355013082578304
+    skos:prefLabel "Kebijakan militer"@id . # wire:9223355013082578304
 
 <https://w3id.org/worldbibliotech/schemes/clc/E22> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -811,11 +811,11 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/E3-E7> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Urusan Militer Berbagai Negara"@id . # wire:9223356575323762076
+    skos:prefLabel "Urusan Militer Negara-Negara Tertentu"@id . # wire:9223356575323762076
 
 <https://w3id.org/worldbibliotech/schemes/clc/E8> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Strategi, Ilmu Kampanye, dan Taktik"@id . # wire:9223363599891456143
+    skos:prefLabel "Ilmu Strategi, Ilmu Kampanye, Ilmu Taktik"@id . # wire:9223363599891456143
 
 <https://w3id.org/worldbibliotech/schemes/clc/E81> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -835,7 +835,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/E91> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Persenjataan dan perlengkapan"@id . # wire:9223360124791923164
+    skos:prefLabel "Persenjataan dan perlengkapan militer"@id . # wire:9223360124791923164
 
 <https://w3id.org/worldbibliotech/schemes/clc/E92> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -871,7 +871,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/F11> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Ekonomi dunia dan ekonomi internasional"@id . # wire:9223367051492342358
+    skos:prefLabel "Ekonomi dunia, ekonomi internasional"@id . # wire:9223367051492342358
 
 <https://w3id.org/worldbibliotech/schemes/clc/F12> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1019,7 +1019,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/G1> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Kebudayaan dan Usaha Kebudayaan Berbagai Negara di Dunia"@id . # wire:9223359952136421212
+    skos:prefLabel "Kebudayaan dan Usaha Kebudayaan Negara-Negara di Dunia"@id . # wire:9223359952136421212
 
 <https://w3id.org/worldbibliotech/schemes/clc/G2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1059,7 +1059,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/G32> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Kegiatan penelitian ilmiah"@id . # wire:9223357853607244113
+    skos:prefLabel "Penelitian ilmiah"@id . # wire:9223357853607244113
 
 <https://w3id.org/worldbibliotech/schemes/clc/G35> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1267,7 +1267,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/H161.6> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Kata penggolong (kata bilangan bantu)"@id . # wire:9223361775771633800
+    skos:prefLabel "Kata penggolong"@id . # wire:9223361775771633800
 
 <https://w3id.org/worldbibliotech/schemes/clc/H162> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1435,15 +1435,15 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/I21.21> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Puisi Tang awal"@id . # wire:9223358686654700228
+    skos:prefLabel "Puisi Dinasti Tang awal"@id . # wire:9223358686654700228
 
 <https://w3id.org/worldbibliotech/schemes/clc/I21.22> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Puisi Tang puncak (Li Bai, Du Fu)"@id . # wire:9223358508407235672
+    skos:prefLabel "Puisi Dinasti Tang puncak (Li Bai, Du Fu)"@id . # wire:9223358508407235672
 
 <https://w3id.org/worldbibliotech/schemes/clc/I21.23> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Puisi Tang tengah dan akhir"@id . # wire:9223371650473191389
+    skos:prefLabel "Puisi Dinasti Tang pertengahan dan akhir"@id . # wire:9223371650473191389
 
 <https://w3id.org/worldbibliotech/schemes/clc/I21.3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1451,11 +1451,11 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/I21.31> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Aliran Wanyue (ci halus dan terkendali)"@id . # wire:9223365253238363310
+    skos:prefLabel "Aliran Wanyue"@id . # wire:9223365253238363310
 
 <https://w3id.org/worldbibliotech/schemes/clc/I21.32> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Aliran Haofang (ci gagah dan bebas)"@id . # wire:9223366314063771424
+    skos:prefLabel "Aliran Haofang"@id . # wire:9223366314063771424
 
 <https://w3id.org/worldbibliotech/schemes/clc/I21.4> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1503,7 +1503,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/I24.214> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Mimpi di Paviliun Merah"@id . # wire:9223360793758736590
+    skos:prefLabel "Mimpi di Kamar Merah"@id . # wire:9223360793758736590
 
 <https://w3id.org/worldbibliotech/schemes/clc/I24.22> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1539,11 +1539,11 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/I27> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Sastra rakyat (sastra Tionghoa)"@id . # wire:9223365985811767817
+    skos:prefLabel "Sastra rakyat (Tionghoa)"@id . # wire:9223365985811767817
 
 <https://w3id.org/worldbibliotech/schemes/clc/I28> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Sastra anak (sastra Tionghoa)"@id . # wire:9223371341089020256
+    skos:prefLabel "Sastra anak (Tionghoa)"@id . # wire:9223371341089020256
 
 <https://w3id.org/worldbibliotech/schemes/clc/I3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1591,7 +1591,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/J1> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Gambaran Umum Seni Berbagai Negara di Dunia"@id . # wire:9223370222108735560
+    skos:prefLabel "Gambaran Umum Seni Negara-Negara di Dunia"@id . # wire:9223370222108735560
 
 <https://w3id.org/worldbibliotech/schemes/clc/J2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1627,7 +1627,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/J26> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Sketsa dan gambar cepat"@id . # wire:9223354666000005679
+    skos:prefLabel "Gambar sketsa dan sketsa cepat"@id . # wire:9223354666000005679
 
 <https://w3id.org/worldbibliotech/schemes/clc/J3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1711,7 +1711,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/J7> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Tari"@id . # wire:9223360983873264574
+    skos:prefLabel "Seni Tari"@id . # wire:9223360983873264574
 
 <https://w3id.org/worldbibliotech/schemes/clc/J70> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1747,7 +1747,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/J84> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Pertunjukan boneka dan wayang kulit"@id . # wire:9223356446970391145
+    skos:prefLabel "Wayang boneka dan wayang kulit"@id . # wire:9223356446970391145
 
 <https://w3id.org/worldbibliotech/schemes/clc/J9> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -1855,7 +1855,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/K273> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Keadaan sosial-ekonomi Dinasti Ming"@id . # wire:9223358955711994589
+    skos:prefLabel "Sosial ekonomi Dinasti Ming"@id . # wire:9223358955711994589
 
 <https://w3id.org/worldbibliotech/schemes/clc/K274> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2043,7 +2043,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/O44> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Termologi"@id . # wire:9223355504183933889
+    skos:prefLabel "Termika"@id . # wire:9223355504183933889
 
 <https://w3id.org/worldbibliotech/schemes/clc/O45> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2127,7 +2127,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/P18> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Bintang dan Galaksi Bima Sakti"@id . # wire:9223366497257477814
+    skos:prefLabel "Bintang dan Bima Sakti"@id . # wire:9223366497257477814
 
 <https://w3id.org/worldbibliotech/schemes/clc/P2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2183,7 +2183,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/P52> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Geologi dinamis"@id . # wire:9223356399868017414
+    skos:prefLabel "Geologi dinamik"@id . # wire:9223356399868017414
 
 <https://w3id.org/worldbibliotech/schemes/clc/P53> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2375,7 +2375,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/R22> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Pengobatan klinis tradisional Tiongkok"@id . # wire:9223366340338592324
+    skos:prefLabel "Klinik pengobatan tradisional Tiongkok"@id . # wire:9223366340338592324
 
 <https://w3id.org/worldbibliotech/schemes/clc/R24> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2427,7 +2427,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/R45> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Terapeutika"@id . # wire:9223357055185675526
+    skos:prefLabel "Terapi"@id . # wire:9223357055185675526
 
 <https://w3id.org/worldbibliotech/schemes/clc/R47> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2463,7 +2463,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/R511.4> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "COVID-19 (Infeksi Koronavirus Baru)"@id . # wire:9223357216330858202
+    skos:prefLabel "Infeksi virus korona baru (COVID-19)"@id . # wire:9223357216330858202
 
 <https://w3id.org/worldbibliotech/schemes/clc/R511.5> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2479,7 +2479,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/R512.2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Tifus dan paratifus"@id . # wire:9223359419946083837
+    skos:prefLabel "Demam tifoid dan paratifoid"@id . # wire:9223359419946083837
 
 <https://w3id.org/worldbibliotech/schemes/clc/R512.3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2583,7 +2583,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/R6> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Ilmu bedah"@id . # wire:9223363820486196552
+    skos:prefLabel "Bedah"@id . # wire:9223363820486196552
 
 <https://w3id.org/worldbibliotech/schemes/clc/R61> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2711,7 +2711,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/S27> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Pengairan Lahan Pertanian"@id . # wire:9223369241676907360
+    skos:prefLabel "Irigasi dan Pengairan Lahan Pertanian"@id . # wire:9223369241676907360
 
 <https://w3id.org/worldbibliotech/schemes/clc/S3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2879,7 +2879,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/S57> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Tanaman Pakan Ternak"@id . # wire:9223365859776523062
+    skos:prefLabel "Tanaman Pakan"@id . # wire:9223365859776523062
 
 <https://w3id.org/worldbibliotech/schemes/clc/S6> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2891,7 +2891,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/S62> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Hortikultura Tanaman Buah"@id . # wire:9223362088135113267
+    skos:prefLabel "Hortikultura Buah"@id . # wire:9223362088135113267
 
 <https://w3id.org/worldbibliotech/schemes/clc/S63> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2899,7 +2899,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/S68> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Hortikultura Tanaman Hias"@id . # wire:9223355845596583090
+    skos:prefLabel "Hortikultura Bunga"@id . # wire:9223355845596583090
 
 <https://w3id.org/worldbibliotech/schemes/clc/S7> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2927,7 +2927,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/S82> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Manajemen Pakan dan Pemeliharaan Ternak"@id . # wire:9223367621716925461
+    skos:prefLabel "Manajemen Pakan Ternak"@id . # wire:9223367621716925461
 
 <https://w3id.org/worldbibliotech/schemes/clc/S83> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -2959,7 +2959,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/S96> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Ilmu budi daya perairan"@id . # wire:9223361261605699342
+    skos:prefLabel "Budidaya perairan"@id . # wire:9223361261605699342
 
 <https://w3id.org/worldbibliotech/schemes/clc/T> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3063,15 +3063,15 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TH3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Mesin gas dan cairan"@id . # wire:9223357085138424601
+    skos:prefLabel "Mesin gas dan cair"@id . # wire:9223357085138424601
 
 <https://w3id.org/worldbibliotech/schemes/clc/TH4> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Instrumen dan alat ukur"@id . # wire:9223360230799446672
+    skos:prefLabel "Instrumen dan instrumentasi"@id . # wire:9223360230799446672
 
 <https://w3id.org/worldbibliotech/schemes/clc/TH7> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Alat ukur dan instrumen ukur"@id . # wire:9223356540233450028
+    skos:prefLabel "Alat dan instrumen ukur"@id . # wire:9223356540233450028
 
 <https://w3id.org/worldbibliotech/schemes/clc/TJ> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3107,7 +3107,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TL3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Fisika dan rekayasa reaktor"@id . # wire:9223367386553224803
+    skos:prefLabel "Fisika dan teknik reaktor"@id . # wire:9223367386553224803
 
 <https://w3id.org/worldbibliotech/schemes/clc/TL9> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3119,7 +3119,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TM1> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Dasar teori teknik elektro"@id . # wire:9223359439379127551
+    skos:prefLabel "Dasar-dasar teori teknik listrik"@id . # wire:9223359439379127551
 
 <https://w3id.org/worldbibliotech/schemes/clc/TM3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3227,7 +3227,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TP183.3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Pengenalan suara"@id . # wire:9223363609787085380
+    skos:prefLabel "Pengenalan ucapan"@id . # wire:9223363609787085380
 
 <https://w3id.org/worldbibliotech/schemes/clc/TP183.4> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3443,7 +3443,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TP391.1> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Dasar-dasar grafika komputer"@id . # wire:9223360593870657555
+    skos:prefLabel "Dasar-dasar grafik komputer"@id . # wire:9223360593870657555
 
 <https://w3id.org/worldbibliotech/schemes/clc/TP391.2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3539,7 +3539,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TP393.52> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Cloud privat dan hibrida"@id . # wire:9223354987239483526
+    skos:prefLabel "Cloud privat dan cloud hibrida"@id . # wire:9223354987239483526
 
 <https://w3id.org/worldbibliotech/schemes/clc/TP393.53> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3547,7 +3547,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TP393.6> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Internet untuk Segala (IoT)"@id . # wire:9223356868266884689
+    skos:prefLabel "Internet of Things (IoT)"@id . # wire:9223356868266884689
 
 <https://w3id.org/worldbibliotech/schemes/clc/TP393.61> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3663,7 +3663,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS103.2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Teknologi perajutan"@id . # wire:9223359693110054491
+    skos:prefLabel "Teknologi rajut"@id . # wire:9223359693110054491
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS103.21> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3699,7 +3699,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS103.43> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Tenun brokat daerah seperti brokat Zhuang dan brokat Shu"@id . # wire:9223362633554173929
+    skos:prefLabel "Songket daerah (songket Zhuang, songket Shu, dll.)"@id . # wire:9223362633554173929
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS104> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3735,7 +3735,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS104.23> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Ikat celup (pewarnaan rintang ikatan)"@id . # wire:9223359468951332167
+    skos:prefLabel "Ikat celup (shibori)"@id . # wire:9223359468951332167
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS104.24> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3743,7 +3743,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS104.3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Proses penyempurnaan"@id . # wire:9223370361285472394
+    skos:prefLabel "Proses penyelesaian akhir"@id . # wire:9223370361285472394
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS105> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3759,7 +3759,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS105.3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Desain kain pakaian"@id . # wire:9223364048986959873
+    skos:prefLabel "Desain bahan pakaian"@id . # wire:9223364048986959873
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS106> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3791,15 +3791,15 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS107.12> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Brokat Shu"@id . # wire:9223362295035447908
+    skos:prefLabel "Songket Shu"@id . # wire:9223362295035447908
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS107.13> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Brokat Song"@id . # wire:9223370971636076305
+    skos:prefLabel "Songket Song"@id . # wire:9223370971636076305
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS107.2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Kain tradisional kapas dan rami"@id . # wire:9223356056984790871
+    skos:prefLabel "Kain tradisional katun dan rami"@id . # wire:9223356056984790871
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS107.3> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3807,15 +3807,15 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS107.31> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Brokat Zhuang"@id . # wire:9223368244067742760
+    skos:prefLabel "Songket Zhuang"@id . # wire:9223368244067742760
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS107.32> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Brokat Miao"@id . # wire:9223365999683225380
+    skos:prefLabel "Songket Miao"@id . # wire:9223365999683225380
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS107.33> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Brokat Xilankapu Tujia"@id . # wire:9223371263980650460
+    skos:prefLabel "Xilankapu Tujia"@id . # wire:9223371263980650460
 
 <https://w3id.org/worldbibliotech/schemes/clc/TS2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3847,7 +3847,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TU1> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Dasar ilmu bangunan"@id . # wire:9223365683192425922
+    skos:prefLabel "Dasar-dasar ilmu bangunan"@id . # wire:9223365683192425922
 
 <https://w3id.org/worldbibliotech/schemes/clc/TU2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3875,11 +3875,11 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TV> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Teknik hidrolik"@id . # wire:9223356912519397144
+    skos:prefLabel "Teknik hidrolika"@id . # wire:9223356912519397144
 
 <https://w3id.org/worldbibliotech/schemes/clc/TV1> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Dasar ilmu hidrolika"@id . # wire:9223363813701864063
+    skos:prefLabel "Dasar-dasar ilmu teknik pengairan"@id . # wire:9223363813701864063
 
 <https://w3id.org/worldbibliotech/schemes/clc/TV2> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -3891,7 +3891,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/TV6> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Konstruksi teknik hidrolik"@id . # wire:9223361314161613694
+    skos:prefLabel "Konstruksi teknik pengairan"@id . # wire:9223361314161613694
 
 <https://w3id.org/worldbibliotech/schemes/clc/U> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -4035,7 +4035,7 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/X4> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Bencana serta pencegahan dan penanggulangannya"@id . # wire:9223363898606775005
+    skos:prefLabel "Bencana dan pencegahannya"@id . # wire:9223363898606775005
 
 <https://w3id.org/worldbibliotech/schemes/clc/X41> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
@@ -4043,11 +4043,11 @@
 
 <https://w3id.org/worldbibliotech/schemes/clc/X43> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Bencana buatan manusia dan pencegahannya"@id . # wire:9223359813524139568
+    skos:prefLabel "Bencana akibat ulah manusia dan pencegahannya"@id . # wire:9223359813524139568
 
 <https://w3id.org/worldbibliotech/schemes/clc/X5> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;
-    skos:prefLabel "Pencemaran lingkungan serta pencegahan dan penanggulangannya"@id . # wire:9223356858059620790
+    skos:prefLabel "Pencemaran lingkungan dan pencegahannya"@id . # wire:9223356858059620790
 
 <https://w3id.org/worldbibliotech/schemes/clc/X50> a skos:Concept ;
     skos:inScheme <https://w3id.org/worldbibliotech/schemes/clc/> ;

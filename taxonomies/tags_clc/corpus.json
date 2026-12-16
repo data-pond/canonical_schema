@@ -1,0 +1,2039 @@
+{
+  "kind": "TAG_ONLY",
+  "system": "clc",
+  "contentSha256": "ea64691ef7670d443ba76581215c0aec24977b6f2ddda4cc6b5baa0772f5258d",
+  "createdAt": "2026-12-16T17:13:06.062Z",
+  "tagCount": 1046,
+  "languages": [
+    "eng",
+    "fra",
+    "spa",
+    "por",
+    "deu",
+    "zho",
+    "ara",
+    "rus",
+    "jpn",
+    "kor",
+    "hin",
+    "ita",
+    "nld",
+    "pol",
+    "swe",
+    "tur",
+    "vie",
+    "ind",
+    "tha",
+    "fas",
+    "heb",
+    "ukr",
+    "amh",
+    "gez",
+    "tir",
+    "orm",
+    "cat"
+  ],
+  "source": {
+    "skos": "files/clc/clc-2026-12-16-5db08877.ttl",
+    "skosSha256": "5db0887788666759a7baa24bcb4148eecc6bd2d9da54abe8ba73f319fcf26ae0",
+    "schemeUri": "https://w3id.org/worldbibliotech/schemes/clc/",
+    "previousContentSha256": null
+  },
+  "report": {
+    "matched": 0,
+    "created": 1045,
+    "renotated": 0,
+    "filledLabels": 0,
+    "kept": 0,
+    "rootCreated": true
+  },
+  "linksets": [
+    {
+      "destSystem": "bbk",
+      "path": "packages/canonical-schemas/taxonomies/bridges/clc-bbk.ttl",
+      "count": 393
+    },
+    {
+      "destSystem": "cc",
+      "path": "packages/canonical-schemas/taxonomies/bridges/clc-cc.ttl",
+      "count": 168
+    },
+    {
+      "destSystem": "origin",
+      "path": "packages/canonical-schemas/taxonomies/bridges/clc-origin.ttl",
+      "count": 11
+    },
+    {
+      "destSystem": "tlc",
+      "path": "packages/canonical-schemas/taxonomies/bridges/clc-tlc.ttl",
+      "count": 335
+    },
+    {
+      "destSystem": "udc",
+      "path": "packages/canonical-schemas/taxonomies/bridges/clc-udc.ttl",
+      "count": 261
+    }
+  ],
+  "translations": [
+    {
+      "lang": "amh",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/amh.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "ara",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/ara.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "cat",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/cat.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "deu",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/deu.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "eng",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/eng.ttl",
+      "count": 1045
+    },
+    {
+      "lang": "fas",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/fas.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "fra",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/fra.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "gez",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/gez.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "heb",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/heb.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "hin",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/hin.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "ind",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/ind.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "ita",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/ita.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "jpn",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/jpn.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "kor",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/kor.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "nld",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/nld.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "orm",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/orm.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "pol",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/pol.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "por",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/por.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "rus",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/rus.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "spa",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/spa.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "swe",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/swe.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "tha",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/tha.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "tir",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/tir.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "tur",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/tur.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "ukr",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/ukr.ttl",
+      "count": 1029
+    },
+    {
+      "lang": "vie",
+      "path": "packages/canonical-schemas/taxonomies/translations/clc/vie.ttl",
+      "count": 1029
+    }
+  ],
+  "files": {
+    "eng_TAG_slim_0.bin.gz": {
+      "sha256": "d42bdb5b6325557599671bbfc38d830df07092884b36d28f8f49130a67444975",
+      "bytes": 21362,
+      "rawSha256": "11fe584581ac087b0a0c908546705c9b3e27db43a6104e5f969586edc8dc35f8",
+      "rawBytes": 59070
+    },
+    "eng_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "eng_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "fra_TAG_slim_0.bin.gz": {
+      "sha256": "9b20714b8c87de101e0a66d7f314f65f80081fa4befa90a106c7c45e54a68707",
+      "bytes": 22165,
+      "rawSha256": "44be46978012595bb4f19f684f0ebb1c80031e980ab3992a90d0b38247cebd41",
+      "rawBytes": 62835
+    },
+    "fra_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "fra_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "spa_TAG_slim_0.bin.gz": {
+      "sha256": "386117a0a6b68b8a01a4ef32f362c88d36ea0ce019af879445fedcb496b1e6a6",
+      "bytes": 22051,
+      "rawSha256": "3c15058c29a6576226f62dbda03f4ccfc95639c4c2e5807895f23de312fa6ab1",
+      "rawBytes": 62280
+    },
+    "spa_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "spa_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "por_TAG_slim_0.bin.gz": {
+      "sha256": "a145cc62e65909759246840999342cdd23052615a75889d1c4aa905945fe430c",
+      "bytes": 21966,
+      "rawSha256": "a0d79a267aa741242c2d2c46a509ac0c4ca10ff249f3c03764e2b1c68c38aa31",
+      "rawBytes": 61419
+    },
+    "por_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "por_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "deu_TAG_slim_0.bin.gz": {
+      "sha256": "daa091ef37f7b81991f22e104a5795d0561a00aec47d88f17390b7a7eea16c20",
+      "bytes": 21733,
+      "rawSha256": "3845257dd7aff5bad0340ab85f2e9dbdc2529ed0a3c6abe17fc4f3e6d8cdb054",
+      "rawBytes": 60117
+    },
+    "deu_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "deu_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "zho_TAG_slim_0.bin.gz": {
+      "sha256": "5efd3f296284af4a69b8ee85264bd87ef07afebf41246ba674fa2feb688c84d5",
+      "bytes": 20104,
+      "rawSha256": "79690b63e8f780468a01b4c71546693c899bb41365212bc1dd78c2fc3b230a2e",
+      "rawBytes": 52411
+    },
+    "zho_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "zho_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "ara_TAG_slim_0.bin.gz": {
+      "sha256": "3660f7fc78038de13836f30d30d932ceaf6b289668f728a8bbd02de604b09354",
+      "bytes": 22415,
+      "rawSha256": "f01826e9595a11a16e5e8cac5eeb155dd49277fa8f742130be79377c92a87c49",
+      "rawBytes": 74206
+    },
+    "ara_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "ara_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "rus_TAG_slim_0.bin.gz": {
+      "sha256": "f167f0cae09aa8574f4329e8b17365caa38b6408824304820d9d500d2c27cc8f",
+      "bytes": 24589,
+      "rawSha256": "b4e28fa7f30983378a7ac63e02c6aa395960572235b5636624f1d0841a1a98b4",
+      "rawBytes": 83129
+    },
+    "rus_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "rus_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "jpn_TAG_slim_0.bin.gz": {
+      "sha256": "69b14715d7db3b59430c2aced994dd2c9a1ba680d034d2da7d6e0c361a8af8e1",
+      "bytes": 20751,
+      "rawSha256": "1a48651269cd0c22ae00e650a8eaaaaf26ff4ace5e33744274cc24388e95972a",
+      "rawBytes": 55019
+    },
+    "jpn_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "jpn_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "kor_TAG_slim_0.bin.gz": {
+      "sha256": "50512332f525dd4b9f5ae6ca306e041308890c6dcd16d62d3c418d3bcd85ffd3",
+      "bytes": 20350,
+      "rawSha256": "1f32524f9f9d858b969162ef3c732d5757b32dfd22d4b50bde33d660437a5df0",
+      "rawBytes": 53828
+    },
+    "kor_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "kor_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "hin_TAG_slim_0.bin.gz": {
+      "sha256": "cd262ac32dbdc8480478b0ad03ed162c28ca9ff24f990bdb44f9a66654458da0",
+      "bytes": 23302,
+      "rawSha256": "4a9fffd59a9f860ec6ae47b86791fe24da69e4941974b4524d96f4eaa3fbeb0e",
+      "rawBytes": 92296
+    },
+    "hin_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "hin_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "ita_TAG_slim_0.bin.gz": {
+      "sha256": "9bcb1ee3ac478a07594454ba75f3e8d4b026d253f7f958f3022e075cb873e2f2",
+      "bytes": 21713,
+      "rawSha256": "051ae5bea6e4001067e1e9749bbab5a34e2043398fedce210f4666ccfaa57b88",
+      "rawBytes": 60854
+    },
+    "ita_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "ita_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "nld_TAG_slim_0.bin.gz": {
+      "sha256": "7da16dcf30c6d9d283d1be79509733f48f8c5e092970d5d5d69916596720a53b",
+      "bytes": 21715,
+      "rawSha256": "cde9fd1077b4c8f115082de0ffe79b94ea10217f8c49bbd932f4038ea016e8c7",
+      "rawBytes": 60262
+    },
+    "nld_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "nld_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "pol_TAG_slim_0.bin.gz": {
+      "sha256": "482c0dee76ab9b9564dfc76aee62883182cc99fa7d3f9d29d3964f78223845c6",
+      "bytes": 22302,
+      "rawSha256": "d296713fb30d863b35909e28a00f6742542643840218280ae881b328da30b9c9",
+      "rawBytes": 60702
+    },
+    "pol_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "pol_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "swe_TAG_slim_0.bin.gz": {
+      "sha256": "8944f981c14f4acae19644beeb02f7ab8ba89857b0f3d043751d99ee01966e77",
+      "bytes": 21396,
+      "rawSha256": "453f90febf404855a14f169125da9dc6523d386ff10c490b583121f6b5bc0a97",
+      "rawBytes": 58296
+    },
+    "swe_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "swe_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "tur_TAG_slim_0.bin.gz": {
+      "sha256": "c8420b3136cd28ed0a883b620c08e565d988cc6cc2531dbc4779e371c3e6d578",
+      "bytes": 21732,
+      "rawSha256": "a20a3b83f4fc133fd5c49fb393a0ef46b7bc638bba94277c3d760935fbdbd1a2",
+      "rawBytes": 59375
+    },
+    "tur_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "tur_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "vie_TAG_slim_0.bin.gz": {
+      "sha256": "f8e8e333e098de98f266918ec40b3bf9335df440a6a790b4f98cea26699b3511",
+      "bytes": 22014,
+      "rawSha256": "ab0b960c09ac09b9e3923c3396fe8a176501d7c84812de8e4fab7de8337ee090",
+      "rawBytes": 65097
+    },
+    "vie_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "vie_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "ind_TAG_slim_0.bin.gz": {
+      "sha256": "5b135f81b654c7bb2907a08502e545d76f459f51d4f1c980b34ea743443edda8",
+      "bytes": 21114,
+      "rawSha256": "318c2f36b06bdccb365fc5fb83c6e9cc7e10e9bce1a57696c4263ca0575e1002",
+      "rawBytes": 57910
+    },
+    "ind_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "ind_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "tha_TAG_slim_0.bin.gz": {
+      "sha256": "10a30387d66c26c5eb84742b4405e8d1c43f1c7aacd8032f16626a2671a8481d",
+      "bytes": 23930,
+      "rawSha256": "04479495b0ad66388f6c117db1df3a87df7c9400fad405a1d1c358634c257994",
+      "rawBytes": 96336
+    },
+    "tha_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "tha_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "fas_TAG_slim_0.bin.gz": {
+      "sha256": "4dd4a15bce8e8bb6412fa84d9a16e4657c1608c7d91838188c6b16382a66196a",
+      "bytes": 22057,
+      "rawSha256": "23bf2a0a2018bb13536c9ac0462792d35bd285c8e54d67ec6422954de68cceef",
+      "rawBytes": 69131
+    },
+    "fas_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "fas_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "heb_TAG_slim_0.bin.gz": {
+      "sha256": "7b640148d8b8dba994f21faa6359d44cce4be8d6c4acce80f0e4fa154f71dd69",
+      "bytes": 22015,
+      "rawSha256": "7aea735ee4cc96c33fee2c0f78092c5f5baac9656c20a8120500cd10da2bca79",
+      "rawBytes": 69566
+    },
+    "heb_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "heb_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "ukr_TAG_slim_0.bin.gz": {
+      "sha256": "417f7b0fa5a9a069dd0a22229c5cf69a95ae405a36f8db1f5e01d7b29e2fff28",
+      "bytes": 24268,
+      "rawSha256": "b53bec0476239b0954956b31e1587588093e05cf8b6d0561c57727a1d6670788",
+      "rawBytes": 80373
+    },
+    "ukr_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "ukr_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "amh_TAG_slim_0.bin.gz": {
+      "sha256": "085b7dc2e7a9281695f81e076e002c41c23b2c5a3bc41c622e28143a1c2cf8ce",
+      "bytes": 23116,
+      "rawSha256": "dd57c68d22b4260e6d789697d045845d1daf1ece11460e61fc00f4b3b0abf664",
+      "rawBytes": 76892
+    },
+    "amh_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "amh_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "gez_TAG_slim_0.bin.gz": {
+      "sha256": "7d73184ccd207d1fbcd6f8abdd807a2f4b1f81e6ab28f5f31e03949cf8565774",
+      "bytes": 23236,
+      "rawSha256": "33ffea7cd0bedcde3d5d04ea6554640cbc1b3a3a7c8852dc7aaf4b26843ef448",
+      "rawBytes": 74466
+    },
+    "gez_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "gez_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "tir_TAG_slim_0.bin.gz": {
+      "sha256": "90d63ec9d941e24115b405df8c2f40a719baa6ae5fc92a9a03cb73b21b97f4c8",
+      "bytes": 23284,
+      "rawSha256": "702bc7fbe824d572a346ab2efb746066fc2df4039518da568fa0ca406f514cd7",
+      "rawBytes": 74091
+    },
+    "tir_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "tir_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "orm_TAG_slim_0.bin.gz": {
+      "sha256": "5df06a7b72f2596665e38f7764cbe9b70a86494fca2788ffacac905b3ae7ddad",
+      "bytes": 21435,
+      "rawSha256": "629620772983b30492c3135f4d45e9cf7d3e4c3a888925c938e81f2ca84a2b36",
+      "rawBytes": 60437
+    },
+    "orm_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "orm_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    },
+    "cat_TAG_slim_0.bin.gz": {
+      "sha256": "f29803b88ffe08d4c6491d86c3cfac2ee139a831adf5503c0e5d3abf07d96717",
+      "bytes": 21986,
+      "rawSha256": "653bc36c06ed681e94f663f8c807b1823bec92809b71be20d13ae0a26c99cf4e",
+      "rawBytes": 61359
+    },
+    "cat_TAG_extended_0.bin.gz": {
+      "sha256": "bbdc89708ad2854491a4115a1edd68ddbec861f5902b5508d82de8ecbc09c4df",
+      "bytes": 8832,
+      "rawSha256": "1c1b92f1cee4a7dd7a25b986f46383e6bfb06968280fa86755e62eefd296a322",
+      "rawBytes": 24103
+    },
+    "cat_TAG_prov_0.bin.gz": {
+      "sha256": "c1e7d960ca0221bbf63ae5802a84cee49be954bb3ae910c0a805463cb2927632",
+      "bytes": 18904,
+      "rawSha256": "8cb1de5fcf08f688a3d01718ea5f1a62769dbb2c04325eecb3be97915c318fff",
+      "rawBytes": 44657
+    }
+  },
+  "index": {
+    "schemaVersion": 2,
+    "layoutHash": "bafebd36189ad3688b7b3915ea55d461e0bfcfbdde11e54b0a123999fb6be50f",
+    "generatedAt": "2026-12-16T17:52:34.738Z",
+    "objects": {
+      "0": {
+        "recordCount": 0,
+        "tiers": {
+          "slim": [
+            {
+              "file": "eng_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "fra_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "spa_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "por_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "deu_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "zho_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "ara_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "rus_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "jpn_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "kor_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "hin_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "ita_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "nld_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "pol_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "swe_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "tur_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "vie_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "ind_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "tha_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "fas_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "heb_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "ukr_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "amh_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "gez_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "tir_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "orm_BOOK_slim_0.bin",
+              "byteLength": 331
+            },
+            {
+              "file": "cat_BOOK_slim_0.bin",
+              "byteLength": 331
+            }
+          ],
+          "extended": [
+            {
+              "file": "eng_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "fra_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "spa_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "por_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "deu_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "zho_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "ara_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "rus_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "jpn_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "kor_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "hin_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "ita_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "nld_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "pol_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "swe_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "tur_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "vie_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "ind_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "tha_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "fas_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "heb_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "ukr_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "amh_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "gez_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "tir_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "orm_BOOK_extended_0.bin",
+              "byteLength": 589
+            },
+            {
+              "file": "cat_BOOK_extended_0.bin",
+              "byteLength": 589
+            }
+          ],
+          "prov": [
+            {
+              "file": "eng_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "fra_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "spa_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "por_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "deu_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "zho_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "ara_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "rus_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "jpn_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "kor_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "hin_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "ita_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "nld_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "pol_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "swe_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "tur_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "vie_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "ind_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "tha_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "fas_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "heb_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "ukr_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "amh_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "gez_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "tir_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "orm_BOOK_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "cat_BOOK_prov_0.bin",
+              "byteLength": 16
+            }
+          ],
+          "ai-for-D-safe": [
+            {
+              "file": "eng_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "fra_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "spa_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "por_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "deu_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "zho_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ara_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "rus_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "jpn_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "kor_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "hin_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ita_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "nld_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "pol_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "swe_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "tur_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "vie_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ind_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "tha_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "fas_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "heb_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ukr_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "amh_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "gez_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "tir_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "orm_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "cat_BOOK_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            }
+          ]
+        }
+      },
+      "1": {
+        "recordCount": 0,
+        "tiers": {
+          "slim": [
+            {
+              "file": "eng_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "fra_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "spa_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "por_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "deu_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "zho_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "ara_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "rus_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "jpn_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "kor_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "hin_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "ita_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "nld_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "pol_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "swe_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "tur_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "vie_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "ind_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "tha_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "fas_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "heb_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "ukr_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "amh_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "gez_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "tir_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "orm_PERSON_slim_0.bin",
+              "byteLength": 84
+            },
+            {
+              "file": "cat_PERSON_slim_0.bin",
+              "byteLength": 84
+            }
+          ],
+          "extended": [
+            {
+              "file": "eng_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "fra_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "spa_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "por_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "deu_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "zho_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "ara_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "rus_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "jpn_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "kor_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "hin_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "ita_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "nld_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "pol_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "swe_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "tur_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "vie_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "ind_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "tha_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "fas_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "heb_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "ukr_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "amh_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "gez_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "tir_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "orm_PERSON_extended_0.bin",
+              "byteLength": 109
+            },
+            {
+              "file": "cat_PERSON_extended_0.bin",
+              "byteLength": 109
+            }
+          ],
+          "prov": [
+            {
+              "file": "eng_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "fra_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "spa_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "por_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "deu_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "zho_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "ara_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "rus_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "jpn_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "kor_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "hin_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "ita_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "nld_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "pol_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "swe_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "tur_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "vie_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "ind_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "tha_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "fas_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "heb_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "ukr_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "amh_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "gez_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "tir_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "orm_PERSON_prov_0.bin",
+              "byteLength": 16
+            },
+            {
+              "file": "cat_PERSON_prov_0.bin",
+              "byteLength": 16
+            }
+          ],
+          "ai-for-D-safe": [
+            {
+              "file": "eng_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "fra_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "spa_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "por_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "deu_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "zho_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ara_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "rus_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "jpn_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "kor_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "hin_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ita_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "nld_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "pol_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "swe_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "tur_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "vie_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ind_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "tha_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "fas_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "heb_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ukr_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "amh_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "gez_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "tir_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "orm_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "cat_PERSON_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            }
+          ]
+        }
+      },
+      "2": {
+        "recordCount": 28242,
+        "tiers": {
+          "slim": [
+            {
+              "file": "eng_TAG_slim_0.bin",
+              "byteLength": 59070
+            },
+            {
+              "file": "fra_TAG_slim_0.bin",
+              "byteLength": 62835
+            },
+            {
+              "file": "spa_TAG_slim_0.bin",
+              "byteLength": 62280
+            },
+            {
+              "file": "por_TAG_slim_0.bin",
+              "byteLength": 61419
+            },
+            {
+              "file": "deu_TAG_slim_0.bin",
+              "byteLength": 60117
+            },
+            {
+              "file": "zho_TAG_slim_0.bin",
+              "byteLength": 52411
+            },
+            {
+              "file": "ara_TAG_slim_0.bin",
+              "byteLength": 74206
+            },
+            {
+              "file": "rus_TAG_slim_0.bin",
+              "byteLength": 83129
+            },
+            {
+              "file": "jpn_TAG_slim_0.bin",
+              "byteLength": 55019
+            },
+            {
+              "file": "kor_TAG_slim_0.bin",
+              "byteLength": 53828
+            },
+            {
+              "file": "hin_TAG_slim_0.bin",
+              "byteLength": 92296
+            },
+            {
+              "file": "ita_TAG_slim_0.bin",
+              "byteLength": 60854
+            },
+            {
+              "file": "nld_TAG_slim_0.bin",
+              "byteLength": 60262
+            },
+            {
+              "file": "pol_TAG_slim_0.bin",
+              "byteLength": 60702
+            },
+            {
+              "file": "swe_TAG_slim_0.bin",
+              "byteLength": 58296
+            },
+            {
+              "file": "tur_TAG_slim_0.bin",
+              "byteLength": 59375
+            },
+            {
+              "file": "vie_TAG_slim_0.bin",
+              "byteLength": 65097
+            },
+            {
+              "file": "ind_TAG_slim_0.bin",
+              "byteLength": 57910
+            },
+            {
+              "file": "tha_TAG_slim_0.bin",
+              "byteLength": 96336
+            },
+            {
+              "file": "fas_TAG_slim_0.bin",
+              "byteLength": 69131
+            },
+            {
+              "file": "heb_TAG_slim_0.bin",
+              "byteLength": 69566
+            },
+            {
+              "file": "ukr_TAG_slim_0.bin",
+              "byteLength": 80373
+            },
+            {
+              "file": "amh_TAG_slim_0.bin",
+              "byteLength": 76892
+            },
+            {
+              "file": "gez_TAG_slim_0.bin",
+              "byteLength": 74466
+            },
+            {
+              "file": "tir_TAG_slim_0.bin",
+              "byteLength": 74091
+            },
+            {
+              "file": "orm_TAG_slim_0.bin",
+              "byteLength": 60437
+            },
+            {
+              "file": "cat_TAG_slim_0.bin",
+              "byteLength": 61359
+            }
+          ],
+          "extended": [
+            {
+              "file": "eng_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "fra_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "spa_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "por_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "deu_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "zho_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "ara_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "rus_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "jpn_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "kor_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "hin_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "ita_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "nld_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "pol_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "swe_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "tur_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "vie_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "ind_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "tha_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "fas_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "heb_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "ukr_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "amh_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "gez_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "tir_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "orm_TAG_extended_0.bin",
+              "byteLength": 24103
+            },
+            {
+              "file": "cat_TAG_extended_0.bin",
+              "byteLength": 24103
+            }
+          ],
+          "prov": [
+            {
+              "file": "eng_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "fra_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "spa_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "por_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "deu_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "zho_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "ara_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "rus_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "jpn_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "kor_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "hin_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "ita_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "nld_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "pol_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "swe_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "tur_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "vie_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "ind_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "tha_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "fas_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "heb_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "ukr_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "amh_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "gez_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "tir_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "orm_TAG_prov_0.bin",
+              "byteLength": 44657
+            },
+            {
+              "file": "cat_TAG_prov_0.bin",
+              "byteLength": 44657
+            }
+          ],
+          "ai-for-D-safe": [
+            {
+              "file": "eng_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "fra_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "spa_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "por_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "deu_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "zho_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ara_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "rus_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "jpn_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "kor_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "hin_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ita_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "nld_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "pol_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "swe_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "tur_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "vie_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ind_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "tha_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "fas_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "heb_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "ukr_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "amh_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "gez_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "tir_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "orm_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            },
+            {
+              "file": "cat_TAG_ai-for-D-safe_0.bin",
+              "byteLength": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}
