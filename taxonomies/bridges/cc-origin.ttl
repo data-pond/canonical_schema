@@ -1,0 +1,21 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Linkset: cc -> origin
+# Assertions: 6
+# Source Model: deepseek-chat
+# Generated At: 2026-12-16T16:22:29.945Z
+
+<https://w3id.org/worldbibliotech/schemes/cc/F2>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/origin/TG000000000004YS> . # wire:9223358806391602709->9223365949705867059 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/cc/J>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/origin/TG0000000000052E> . # wire:9223362653703254775->9223365477960176935 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/cc/J3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/origin/TG0000000000046A> ; # wire:9223362119733682760->9223360921594571810 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/origin/TG000000000004EV> . # wire:9223362119733682760->9223356434987768646 conf=0.86
+
+<https://w3id.org/worldbibliotech/schemes/cc/X>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/origin/TG000000000000G6> ; # wire:9223362736473963203->9223354887964006894 conf=0.85
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/origin/TG000000000000TH> . # wire:9223362736473963203->9223365784249684677 conf=0.82

@@ -1,10 +1,10 @@
 # `@the_library/canonical-schemas`
 
-The shared data definitions of [the World Library](https://worldbibliotech.com): the canonical record types (Book, Person, Tag, …), their enums, and the international identifier and classification standards (ISBN, ISNI, ORCID, Dewey, …) those records use.
+The shared data definitions of [the World Library](https://worldbibliotech.com): the canonical record types (Book, Person, Tag, …), their enums, and the international identifier and classification standards (ISBN, ISNI, ORCID, Dewey, …) those records use. Browse the classifications in the [Schema Explorer](https://schemas.dsafe.us).
 
 All library corpus modifications are stored as compact binary patches, keyed by numeric property IDs. Two apps can only read each other's records if they agree on every property's name, type and size. This package is that agreement: one set of definitions that every app builds from.
 
-> **No runtime code.** The package ships JSON files and TypeScript interfaces only. The code that validates and formats identifiers lives in [`@the_library/standard-adapters`](https://www.npmjs.com/package/@the_library/standard-adapters); the model classes generated from these definitions ship in [`@the_library/public`](https://www.npmjs.com/package/@the_library/public).
+> **Mostly data, with one small runtime helper.** The package ships JSON definitions, TypeScript interfaces, and a text-search helper for taxonomy labels. Identifier validation and formatting live in [`@the_library/standard-adapters`](https://www.npmjs.com/package/@the_library/standard-adapters); generated model classes ship in [`@the_library/public`](https://www.npmjs.com/package/@the_library/public).
 
 **Licence:** D-Open Code Sovereign Licence 1.1 (unified edition), `LicenseRef-DOCSL-1.1`: non-commercial use of unmodified copies. See [`LICENSE`](https://unpkg.com/@the_library/canonical-schemas/LICENSE), the [full text](https://registry.worldbibliotech.com/licence) and [Licences in detail](#licences-in-detail) below.
 
@@ -23,6 +23,8 @@ Libraries already share their records across institutions and borders, because t
 - [Install](#install)
 - [What's in the package](#whats-in-the-package)
 - [Using the files](#using-the-files)
+- [Using the taxonomy search helper](#using-the-taxonomy-search-helper)
+- [SKOS files and publication](#skos-files-and-publication)
 - [How the definitions become working code](#how-the-definitions-become-working-code)
 - [UNIMARC and MARC 21](#unimarc-and-marc-21)
 - [Standards](#standards)
@@ -99,6 +101,74 @@ import type { StandardAdapter, ValidationResult } from '@the_library/canonical-s
 The types ship as `.ts` source, not compiled `.d.ts`, so your own compiler checks them with your settings (`skipLibCheck` doesn't cover `.ts` files). They are plain interfaces and compile under `strict` with `moduleResolution: "bundler"`.
 
 The JSON Schema's `$id` (and every standard file's `$schema`) is `https://schemas.dsafe.ai/StandardDefinition/1.0`. That is an identifier, not a live address: the host isn't online. Validate against the bundled copy at `@the_library/canonical-schemas/schemas/StandardDefinition/1.0`.
+
+The [Schema Explorer](https://schemas.dsafe.us) is the web app for browsing classifications, comparing languages, and exploring links between classification systems. The versioned schema files are also published on that site at paths such as `https://schemas.dsafe.us/StandardDefinition/1.0`.
+
+## Using the taxonomy search helper
+
+The package publishes one JavaScript helper module at `@the_library/canonical-schemas/taxonomy/search-text`. It is an importable library module, not a command-line program. Use it to normalize search text, split labels into matching and non-matching parts for highlighting, and generate short definition snippets.
+
+```js
+import {
+  fold,
+  snippetOf,
+  splitHighlight,
+} from '@the_library/canonical-schemas/taxonomy/search-text';
+
+fold('Économie');
+// 'economie'
+
+splitHighlight('Économie politique', 'economie');
+// [
+//   { text: 'Économie', hit: true },
+//   { text: ' politique', hit: false },
+// ]
+
+snippetOf('A longer definition about political economy and society.', 'economy');
+// A short excerpt around the first matching search term
+```
+
+`fold(text)` removes accents and normalizes apostrophes and letter case. `splitHighlight(text, query)` returns ordered `{ text, hit }` parts that a UI can render with matching text highlighted. `snippetOf(definition, query)` returns a short excerpt around the first matching term, or an empty string when there is no match.
+
+The helper has no command-line interface and makes no network requests. The other files under `taxonomies/scripts/` are not part of the package's documented import API.
+
+## SKOS files and publication
+
+Taxonomy definitions, their SKOS files, translations, and cross-classification links live together under `taxonomies/`. The JSON definition (`taxonomies/<id>.json`) identifies each system, its origin and latest version, and any Arweave transaction IDs.
+
+| Path | Purpose |
+|---|---|
+| `taxonomies/files/<id>/` | Imported source files and derived SKOS Turtle files. Imported versions use immutable, date-and-hash filenames. Generated files use `<id>-derived.ttl`. |
+| `taxonomies/translations/<id>/<lang>.ttl` | SKOS translation overlays, with `<lang>` as the language code. |
+| `taxonomies/bridges/<source>-<target>.ttl` | SKOS linksets connecting concepts across classification systems. |
+| `taxonomies/tags_<id>/` | Multilingual TAG_ONLY corpus binaries and their `corpus.json` provenance manifest. |
+| `taxonomies/<id>.mapping.json` | Compact concept-to-wire-ID mapping used with the TAG_ONLY corpus. |
+
+### Importing and generating files
+
+The Book Manager handles taxonomy import and review. Importing a source verifies its scheme identifier and SHA-256, saves the source under `taxonomies/files/<id>/`, and adds its version and provenance to `taxonomies/<id>.json`. Imported source versions are immutable. Derived systems can generate multilingual SKOS from the taxonomy tree and published corpus:
+
+```sh
+pnpm --filter @the_library/book-manager run skos:derive -- --only bbk,clc
+```
+
+Omit `--only bbk,clc` to generate all derived systems. The command writes `taxonomies/files/<id>/<id>-derived.ttl` and updates the matching version entry. It reads corpus language labels and translations from Book Manager data.
+
+To extract TAG_ONLY sidecars from a published corpus, run:
+
+```sh
+pnpm --filter @the_library/book-manager run tags:extract
+```
+
+This creates or updates `taxonomies/tags_<id>/`, the taxonomy mapping, and corpus provenance. The extraction command supports `--collection` and `--role` options. The resulting corpus metadata records content hashes and Arweave references.
+
+Translations and bridge linksets are produced and reviewed in Book Manager. Their `.ttl` files are kept under `translations/<id>/` and `bridges/`, alongside the source version and generated taxonomy corpus.
+
+### Publishing and Explorer delivery
+
+For an imported or updated taxonomy, the Book Manager release flow bundles the SKOS source, linksets, translations, TAG_ONLY sidecars, mappings, and AI provenance receipts into a signed ANS-104 Arweave bundle. It records the Arweave transaction IDs in the taxonomy version and corpus manifests, then anchors the publication references in the Library's registry. The release flow checks that those Arweave references are present before it opens the taxonomy release pull request. Review and merge the pull request to publish the updated npm package.
+
+The [Schema Explorer](https://schemas.dsafe.us) is built from these repository files. Its build generates `skos-manifest.json` and copies the taxonomy source files, translations, and bridge linksets into the static site, so the Explorer can browse the published repository snapshot while also loading Arweave content. Only the TAG_ONLY `corpus.json` and mapping JSON are included in the npm package; the large compressed corpus binaries remain in the repository and on Arweave.
 
 ## How the definitions become working code
 

@@ -1,0 +1,58 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Linkset: origin -> bbk
+# Assertions: 17
+# Source Model: deepseek-chat
+# Generated At: 2026-12-16T16:22:29.945Z
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000002Y>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/85.12> . # wire:9223371370304907040->9223365513127497957 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000BG>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/85.12.2> . # wire:9223360676435632956->9223364125801844719 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000DC>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/85.12.5> . # wire:9223356544697078768->9223362811377680313 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000G6>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/65> . # wire:9223354887964006894->9223361641712033024 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000H4>
+    skos:broadMatch <https://w3id.org/worldbibliotech/schemes/bbk/65.8> . # wire:9223370832581449117->9223356745161161171 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000TH>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/65> . # wire:9223365784249684677->9223361641712033024 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000046A>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/45> . # wire:9223360921594571810->9223356721821426273 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000478>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/45.3> . # wire:9223359193098237879->9223355845374364095 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000486>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/45.3> . # wire:9223359338891986949->9223355845374364095 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004CZ>
+    skos:broadMatch <https://w3id.org/worldbibliotech/schemes/bbk/45.5> . # wire:9223369375104965042->9223368503449782783 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004EV>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/45> . # wire:9223356434987768646->9223356721821426273 conf=0.88
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004FT>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/45.46> . # wire:9223365502543607010->9223357272174556755 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004GR>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/45.5> . # wire:9223361686448041106->9223368503449782783 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004HP>
+    skos:broadMatch <https://w3id.org/worldbibliotech/schemes/bbk/45.6> . # wire:9223362494783089707->9223366976165871700 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004YS>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/36> . # wire:9223365949705867059->9223360079225765848 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004ZQ>
+    skos:broadMatch <https://w3id.org/worldbibliotech/schemes/bbk/36.87> . # wire:9223363723277810003->9223371682470624836 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000662>
+    skos:exactMatch <https://w3id.org/worldbibliotech/schemes/bbk/34.4> . # wire:9223367661481730667->9223364357870237041 conf=0.88

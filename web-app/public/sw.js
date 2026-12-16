@@ -5,6 +5,7 @@
 
 const ARWEAVE_CACHE = 'canonical-schemas-arweave-v1';
 const SKOS_CACHE = 'canonical-schemas-skos-v1';
+const SCOPE_PATH = new URL(self.registration.scope).pathname;
 
 const ARWEAVE_HOSTS = new Set([
   'arweave.net',
@@ -31,8 +32,8 @@ self.addEventListener('activate', (event) => {
 
 function isSkosAssetPath(pathname) {
   return (
-    pathname.startsWith('/skos-sources/') ||
-    pathname === '/skos-manifest.json' ||
+    pathname.startsWith(`${SCOPE_PATH}skos-sources/`) ||
+    pathname === `${SCOPE_PATH}skos-manifest.json` ||
     /\.(ttl|turtle|nt|nq|trig|rdf)$/i.test(pathname)
   );
 }
@@ -108,7 +109,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (url.origin === self.location.origin && url.pathname === '/skos-manifest.json') {
+  if (url.origin === self.location.origin && url.pathname === `${SCOPE_PATH}skos-manifest.json`) {
     event.respondWith(
       forceRefresh
         ? cacheFirst(req, SKOS_CACHE, 'skos', true)

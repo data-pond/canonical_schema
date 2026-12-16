@@ -27,7 +27,8 @@ function findFirstSkosInDir(dir: string): string | null {
   return files.length ? path.join(dir, files[0]) : null;
 }
 
-function buildSkosManifest(): SkosManifest {
+function buildSkosManifest(basePath = '/'): SkosManifest {
+  const assetPath = (path: string) => `${basePath}${path.replace(/^\/+/, '')}`;
   const taxonomies: TaxonomyManifestEntry[] = [];
 
   if (fs.existsSync(CANONICAL_TAXONOMIES_DIR)) {
@@ -42,7 +43,7 @@ function buildSkosManifest(): SkosManifest {
         : null;
 
       let skosPath: string | null = latestVersion?.path ?? null;
-      let localUrl: string | null = skosPath ? `/skos-sources/${skosPath.replace(/^\/+/, '')}` : null;
+      let localUrl: string | null = skosPath ? assetPath(`/skos-sources/${skosPath}`) : null;
       let sha256: string | null = latestVersion?.sha256 ?? null;
       let bytes: number | null = latestVersion?.bytes ?? null;
 
@@ -52,7 +53,7 @@ function buildSkosManifest(): SkosManifest {
         if (localFile) {
           const rel = path.relative(CANONICAL_TAXONOMIES_DIR, localFile).replace(/\\/g, '/');
           skosPath = rel;
-          localUrl = `/skos-sources/${rel}`;
+          localUrl = assetPath(`/skos-sources/${rel}`);
           const info = sha256File(localFile);
           sha256 = info.sha256;
           bytes = info.bytes;
@@ -73,7 +74,7 @@ function buildSkosManifest(): SkosManifest {
           const rel = `translations/${def.id}/${tFile}`;
           translations.push({
             lang,
-            localUrl: `/skos-sources/${rel}`,
+            localUrl: assetPath(`/skos-sources/${rel}`),
             arweaveTxId: null,
           });
         }
@@ -120,7 +121,7 @@ function buildSkosManifest(): SkosManifest {
       origin: 'official',
       status: 'active',
       skosPath: 'pond/taxonomy.ttl',
-      localUrl: '/skos-sources/pond/taxonomy.ttl',
+      localUrl: assetPath('/skos-sources/pond/taxonomy.ttl'),
       arweaveTxId: null,
       sha256: info.sha256,
       bytes: info.bytes,
@@ -155,7 +156,7 @@ function buildSkosManifest(): SkosManifest {
         fileName: file,
         sourceSystem: parts.length >= 2 ? parts[0] : null,
         targetSystem: parts.length >= 2 ? parts.slice(1).join('-') : null,
-        localUrl: `/skos-sources/bridges/${file}`,
+        localUrl: assetPath(`/skos-sources/bridges/${file}`),
         arweaveTxId: null,
         sha256: info.sha256,
         bytes: info.bytes,
@@ -192,15 +193,17 @@ function copyDirRecursive(srcDir: string, dstDir: string) {
 
 function skosAssetsPlugin(): Plugin {
   let outDir = path.resolve(HERE, 'dist');
+  let basePath = '/';
 
   return {
     name: 'canonical-schemas-skos-assets',
     configResolved(config) {
       outDir = path.resolve(config.root, config.build.outDir);
+      basePath = config.base;
     },
     configureServer(server) {
       server.middlewares.use('/skos-manifest.json', (_req, res) => {
-        const manifest = buildSkosManifest();
+        const manifest = buildSkosManifest(basePath);
         res.setHeader('Content-Type', 'application/json; charset=utf-8');
         res.setHeader('Cache-Control', 'no-cache');
         res.end(JSON.stringify(manifest, null, 2));
@@ -227,7 +230,7 @@ function skosAssetsPlugin(): Plugin {
       });
     },
     closeBundle() {
-      const manifest = buildSkosManifest();
+      const manifest = buildSkosManifest(basePath);
       fs.mkdirSync(outDir, { recursive: true });
       fs.writeFileSync(path.join(outDir, 'skos-manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
 
@@ -256,6 +259,7 @@ export default defineConfig({
   build: {
     target: 'esnext',
   },
+  base: process.env.VITE_BASE_PATH ?? '/',
   resolve: {
     alias: {
       // n3's prebuilt ESM browser bundle avoids Node stream polyfills in Vite.

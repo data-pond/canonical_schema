@@ -1,0 +1,690 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: origin (spa / es)
+# Scheme: https://w3id.org/worldbibliotech/schemes/origin/
+# Concepts: 170
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-16T16:14:03.167Z
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000002Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Artes y oficios"@es . # wire:9223371370304907040
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000003W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Cestería"@es . # wire:9223365601156253289
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000004U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Encuadernación"@es . # wire:9223363446464389067
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000005S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Velas"@es . # wire:9223370087616890177
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000006Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Teñido"@es . # wire:9223367401770962740
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000007P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Sombrerería"@es . # wire:9223360303690559904
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000008M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Punto, encaje y bordado"@es . # wire:9223358010288704407
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000009K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Magia y juegos de cartas"@es . # wire:9223356602141702934
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000AJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Fabricación de papel"@es . # wire:9223364546432701820
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000BG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Cerámica"@es . # wire:9223360676435632956
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000DC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Talla en madera"@es . # wire:9223356544697078768
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000EA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Muebles de madera"@es . # wire:9223360979248791707
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000G6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Negocios, economía y finanzas"@es . # wire:9223354887964006894
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000H4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Planificación empresarial y creación de empresas"@es . # wire:9223370832581449117
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000J0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Planes de negocio"@es . # wire:9223357197209390397
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000KZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Activos comunitarios"@es . # wire:9223359138562025236
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000LX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Inversión comunitaria"@es . # wire:9223365236079908296
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000MV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Hojas informativas sobre participaciones comunitarias"@es . # wire:9223360237970182240
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000NT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Medición del progreso y huella ecológica"@es . # wire:9223364153926870325
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000PP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Huella ecológica"@es . # wire:9223364719868261978
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000QN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Taking Stock: análisis de flujos de materiales y huella ecológica del Sudeste"@es . # wire:9223360872276567347
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000RL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Hojas informativas"@es . # wire:9223367137574892068
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000SJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Presentaciones"@es . # wire:9223370056517295359
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000TH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Dinero y economía"@es . # wire:9223365784249684677
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000VD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Monedas comunitarias"@es . # wire:9223371678850865462
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000WB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Bancos de tiempo"@es . # wire:9223362110102725222
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000Y7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "JAK Bank"@es . # wire:9223369828954476552
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000000Z5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Impuesto sobre el valor de la tierra"@es . # wire:9223356443000200016
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000010Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Manual SHARE"@es . # wire:9223361535808650082
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000011W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Economía solidaria"@es . # wire:9223367341759199841
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000012U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Comunicación y coaching"@es . # wire:9223370603089915346
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000013S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Diálogo comunitario y reuniones"@es . # wire:9223359305287147803
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000016M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Medios de comunicación y cultura libre"@es . # wire:9223356385327556877
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000019G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Cooperativas"@es . # wire:9223365798068513454
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001AE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "África"@es . # wire:9223354479144149348
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001CA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Cooperativas para el desarrollo"@es . # wire:9223367480569517973
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001D8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Cooperativas de crédito"@es . # wire:9223359095869274549
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001E6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Emilia-Romaña"@es . # wire:9223364168901823674
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001F4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Energía"@es . # wire:9223367713153290907
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001H0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Alimentación"@es . # wire:9223364672779291909
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001JX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Grecia"@es . # wire:9223371956205797663
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001KV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Vivienda"@es . # wire:9223367430057967241
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001LT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Cooperativas de vivienda"@es . # wire:9223361035279752624
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001NP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Multiactor"@es . # wire:9223358230243246231
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001PL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Auditoría social de Radical Routes"@es . # wire:9223364685644981484
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001QJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Tasas de supervivencia y resiliencia"@es . # wire:9223358262471819583
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001RH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Trabajadores"@es . # wire:9223362121157202864
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001SF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Toma de decisiones y democracia"@es . # wire:9223365342527393559
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001TD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Consenso"@es . # wire:9223366018771216065
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001UB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Holacracia"@es . # wire:9223359855349251170
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001V9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Presupuesto participativo"@es . # wire:9223358795999524608
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001W7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Sociocracia"@es . # wire:9223368269690472128
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001X5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Construcción ecológica, energía y saneamiento"@es . # wire:9223362192417702705
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000001Y3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Ladrillos"@es . # wire:9223355518779224066
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000020U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Puentes y presas"@es . # wire:9223365819762051314
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000021S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Motosierra"@es . # wire:9223362152897720416
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000022Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Activos comunitarios"@es . # wire:9223359075960694410
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000023P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Activos y desarrollo comunitarios"@es . # wire:9223364283395318973
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000024M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Energía comunitaria"@es . # wire:9223363152504851291
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000025K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Construcción ecológica"@es . # wire:9223366573393017081
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000027G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Hornos de barro"@es . # wire:9223364227321459908
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000028E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Inodoros de compostaje"@es . # wire:9223368814336819051
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000029C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Ecoaldeas y desarrollo de bajo impacto"@es . # wire:9223357467411186099
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000002C6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Energía y combustibles"@es . # wire:9223356577040907008
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000002F0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Saneamiento"@es . # wire:9223355894929347967
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000002GZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Reglas de cálculo y ábacos"@es . # wire:9223358578591585204
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000002HX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Piedra y mampostería"@es . # wire:9223363625638713965
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000002JT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Agua y saneamiento"@es . # wire:9223360694954965049
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000002KR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Filtros BioSand"@es . # wire:9223354706281172154
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000002LP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Inodoros de compostaje"@es . # wire:9223359773622398539
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000002MN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Carpintería en madera"@es . # wire:9223361640411263618
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000002SB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Manualidades infantiles"@es . # wire:9223358580827769113
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003C2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Energía"@es . # wire:9223371282577862190
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003EZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Algas"@es . # wire:9223371239136145361
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003FX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Alternador"@es . # wire:9223363212835922421
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003GV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Baterías"@es . # wire:9223364170385955409
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003JP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Alcalina"@es . # wire:9223360882788736175
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003KN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Bancos de baterías"@es . # wire:9223362399896030533
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003LL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Carga"@es . # wire:9223359994959894521
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003MJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Química"@es . # wire:9223368163898396025
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003NH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Circuitos"@es . # wire:9223366544618596253
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003PD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Preguntas frecuentes"@es . # wire:9223363527159205380
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003QB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Fabricación casera"@es . # wire:9223358815859532840
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003R9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Plomo-ácido"@es . # wire:9223354711316058401
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003S7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Litio"@es . # wire:9223364801391395953
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003WX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Supervivencia primitiva"@es . # wire:9223365314792361015
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003XY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Seguridad"@es . # wire:9223363207004627171
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003YW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Almacenamiento"@es . # wire:9223367693144511174
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000003ZU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Tipos"@es . # wire:9223358001897972877
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000040M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Biodiésel"@es . # wire:9223354456925093379
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000041K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Biogás"@es . # wire:9223363740838027225
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000042J> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Energía eléctrica"@es . # wire:9223357468619300371
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000043G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Granja, bosque, tierra y agua"@es . # wire:9223368677314378592
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000044E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Agroforestería"@es . # wire:9223370737272164793
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000045C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Jardines forestales"@es . # wire:9223354565028272344
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000046A> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Producción animal"@es . # wire:9223360921594571810
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Ganado bovino"@es . # wire:9223359193098237879
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000486> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Producción lechera"@es . # wire:9223359338891986949
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000494> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Ciervos"@es . # wire:9223366511060516233
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004A2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Deshidratadores"@es . # wire:9223354822806127523
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004B0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Burros"@es . # wire:9223365013400203648
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004CZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Patos"@es . # wire:9223369375104965042
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004DX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Cabras"@es . # wire:9223360222964310492
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004EV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Ganadería"@es . # wire:9223356434987768646
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004FT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Cerdos"@es . # wire:9223365502543607010
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004GR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Aves de corral"@es . # wire:9223361686448041106
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004HP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Conejos"@es . # wire:9223362494783089707
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004JL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Ovejas"@es . # wire:9223362139257872771
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004KJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Apicultura"@es . # wire:9223361913411018570
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004LH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Carbón vegetal"@es . # wire:9223357067963562718
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004MF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Compostaje"@es . # wire:9223368332628644486
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004ND> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Compostaje y reciclaje"@es . # wire:9223365435253113311
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004P9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Inodoros de compostaje"@es . # wire:9223368601582735993
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004Q7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Presas"@es . # wire:9223358012508718335
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004R5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Permacultura"@es . # wire:9223356377600189243
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004S3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Transición, relocalización y resiliencia"@es . # wire:9223363254065259895
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004T1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Relocalizar ahora"@es . # wire:9223356071662113084
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004UX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Red de Transición"@es . # wire:9223362254608054811
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004VY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Conferencia Transición a Bajas Emisiones de Carbono-Winchester 2009"@es . # wire:9223356577777416966
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004WW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Viento y agua"@es . # wire:9223354508027529565
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004XU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Nubes"@es . # wire:9223371756123286182
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004YS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Alimentación"@es . # wire:9223365949705867059
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000004ZQ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Elaboración de queso y mantequilla"@es . # wire:9223363723277810003
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000052E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Agricultura y jardinería"@es . # wire:9223365477960176935
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000053C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Almacenamiento de alimentos y agua"@es . # wire:9223363633047137731
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000566> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Legal y criptomonedas"@es . # wire:9223363948377644525
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000574> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Monedas comunitarias"@es . # wire:9223369607155806268
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000582> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Bancos de tiempo"@es . # wire:9223358658033067258
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005AZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Fideicomisos de tierras comunitarias"@es . # wire:9223365855848827345
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005BX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Manual de CLT"@es . # wire:9223365951052356346
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005CV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Fideicomisos comunitarios de tierras"@es . # wire:9223362584501392991
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005DT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Manual de fideicomisos comunitarios de tierras de la Sociedad E.F. Schumacher"@es . # wire:9223369025958649789
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005ER> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Antecedentes"@es . # wire:9223360534878425955
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005JH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Dinero y banca comunitarios"@es . # wire:9223354600518915126
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005KF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Participaciones comunitarias"@es . # wire:9223371593641302981
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005LD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Impuesto sobre el valor de la tierra"@es . # wire:9223355558108427036
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005MB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Estructuras jurídicas"@es . # wire:9223366409329211084
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005P5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Normas multipartes"@es . # wire:9223356027675356664
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005Q3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Dinero y economía"@es . # wire:9223365856870578417
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005SX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Monedas comunitarias"@es . # wire:9223357993707346443
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005TY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Bancos de tiempo"@es . # wire:9223369829471225855
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005VU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Maquinaria y metal"@es . # wire:9223371088763752384
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005WS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Herrería"@es . # wire:9223362549101201422
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000005ZM> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Mecanizado y maquinaria"@es . # wire:9223368664247670966
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000638> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Repujado de metales"@es . # wire:9223355394612398534
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000646> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Metalurgia"@es . # wire:9223369275942748706
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000654> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Forja"@es . # wire:9223366785175004689
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000662> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Soldadura"@es . # wire:9223367661481730667
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000670> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Taller y herramientas"@es . # wire:9223363867653783491
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000006KB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Sudeste asiático"@es . # wire:9223363408863053542
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000007N1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223364953703116891
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000007RU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223371889557212741
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000007SS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223364233630958922
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000007UP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223357817261868865
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000007VM> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223366253232333133
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000007WK> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223364218638501318
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000007YG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223356490119418297
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000007ZE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223354543214798821
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG00000000000830> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223367757881298253
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000084Z> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223355290989961784
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000085X> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223370437437721408
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000086V> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223370757300185514
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000087T> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223362253867088013
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000088R> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223359453768721653
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG0000000000089P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223368230950478973
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000008AN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223368966763491101
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000008BL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223364879892443380
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000008CJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223366896446218794
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000008EF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "000_PendingClassification"@es . # wire:9223361099068572660
+
+<https://w3id.org/worldbibliotech/schemes/origin/TG000000000008FD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/origin/> ;
+    skos:prefLabel "Reciclaje"@es . # wire:9223363018217890955

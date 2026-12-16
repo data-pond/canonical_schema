@@ -76,7 +76,8 @@ export function resolveInputUrl(raw: string): string {
 }
 
 export async function fetchSkosManifest(refresh = false): Promise<SkosManifest> {
-  const url = refresh ? '/skos-manifest.json?refresh=1' : '/skos-manifest.json';
+  const manifestPath = `${import.meta.env.BASE_URL}skos-manifest.json`;
+  const url = refresh ? `${manifestPath}?refresh=1` : manifestPath;
   const res = await fetch(url);
   if (!res.ok) throw new Error(`Could not load SKOS manifest (${res.status})`);
   return (await res.json()) as SkosManifest;
@@ -135,7 +136,7 @@ export async function fetchSkosTextWithFallback(opts: {
 export async function registerSkosServiceWorker(): Promise<boolean> {
   if (typeof navigator === 'undefined' || !('serviceWorker' in navigator)) return false;
   try {
-    await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+    await navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`, { scope: import.meta.env.BASE_URL });
     return true;
   } catch {
     return false;

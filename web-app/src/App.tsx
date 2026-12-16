@@ -40,12 +40,24 @@ interface LoadedTaxonomyState {
 
 function readUrlState() {
   const qs = new URLSearchParams(window.location.search);
+  const route = window.location.pathname.match(/^\/schemes\/([^/]+)\/([^/]+)\/?$/);
   return {
-    system: qs.get('system') || '',
+    system: qs.get('schemeClassification') || qs.get('system') || (route ? decodeURIComponent(route[1]) : ''),
     concept: qs.get('concept') || '',
+    schemeId: qs.get('schemeID') || (route ? decodeURIComponent(route[2]) : ''),
+    isSchemeRoute: Boolean(route),
     lang: qs.get('lang') || '',
     view: qs.get('view') === 'bridges' ? ('bridges' as const) : ('explorer' as const),
   };
+}
+
+function findConceptUri(scheme: SkosScheme, id: string): string | undefined {
+  const normalizedId = id.trim();
+  if (!normalizedId) return undefined;
+  for (const concept of scheme.concepts.values()) {
+    if (concept.uid === normalizedId || concept.notation === normalizedId) return concept.uri;
+  }
+  return undefined;
 }
 
 function writeUrlState(state: { system: string; concept: string; lang: string; view: 'explorer' | 'bridges' }) {
@@ -183,6 +195,15 @@ export const App: Component = () => {
       if (chosen) {
         setActiveSystemId(chosen.id);
         await loadSystemByEntry(chosen, { activate: true });
+        if (initial.schemeId) {
+          const loaded = loadedSystems().get(chosen.id);
+          const conceptUri = loaded ? findConceptUri(loaded.scheme, initial.schemeId) : undefined;
+          if (conceptUri) {
+            setCurrentConceptUri(conceptUri);
+          } else {
+            setLoadError(`No concept with ID "${initial.schemeId}" was found in "${chosen.id}".`);
+          }
+        }
       }
 
       void loadAllLinksets(m);
@@ -226,7 +247,7 @@ export const App: Component = () => {
 
   createEffect(() => {
     const sys = activeSystemId();
-    if (!sys) return;
+    if (!sys || initial.isSchemeRoute || initial.schemeId) return;
     writeUrlState({
       system: sys,
       concept: currentConceptUri(),
@@ -600,7 +621,7 @@ export const App: Component = () => {
       </section>
 
       <footer class="project-footer">
-        <a href="https://github.com/data-pond/World-Library-Mono-Repo/tree/main/packages/canonical-schemas">
+        <a href="https://github.com/data-pond/canonical_schema" target="_blank" rel="noopener noreferrer">
           View @the_library/canonical-schemas on GitHub
         </a>
       </footer>
