@@ -8,6 +8,17 @@ export interface ConceptTreeProps {
   onSelectConcept: (uri: string) => void;
 }
 
+function treeConceptCode(concept: SkosConcept, schemeUri: string): string {
+  const fullCode = shortConceptCode(concept);
+  if (!schemeUri.endsWith('/origin/')) return fullCode;
+
+  // Origin IDs keep their padded canonical form in the data and URI. Compact
+  // only the tree label so the numeric sequence is easier to scan.
+  const match = (concept.notation ?? concept.uid).match(/^TG(\d{12})([A-Z0-9]{2})$/);
+  if (!match) return fullCode;
+  return `TG${Number(match[1])}${match[2]}`;
+}
+
 export const ConceptTree: Component<ConceptTreeProps> = (props) => {
   const [expanded, setExpanded] = createSignal<Set<string>>(new Set());
   let treeRef: HTMLElement | undefined;
@@ -86,7 +97,7 @@ export const ConceptTree: Component<ConceptTreeProps> = (props) => {
                 aria-current={isCurrent() ? 'page' : undefined}
                 onClick={() => props.onSelectConcept(c().uri)}
               >
-                <span class="code">{shortConceptCode(c())}</span>
+                <span class="code" title={c().notation ?? c().uid}>{treeConceptCode(c(), props.scheme.uri)}</span>
                 <span class="name">{conceptLabel(c(), props.lang)}</span>
                 <Show when={hasKids()}>
                   <span class="node-count">{c().topicCount}</span>
