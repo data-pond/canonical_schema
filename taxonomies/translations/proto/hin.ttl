@@ -1,0 +1,754 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: origin (hin / hi)
+# Scheme: https://w3id.org/worldbibliotech/schemes/proto/
+# Concepts: 186
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-16T16:14:03.167Z
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000002Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कला और शिल्प"@hi . # wire:9223371370304907040
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000003W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "टोकरी बुनाई"@hi . # wire:9223365601156253289
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000004U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पुस्तक बंधन"@hi . # wire:9223363446464389067
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000005S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मोमबत्तियाँ"@hi . # wire:9223370087616890177
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000006Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "रंगाई"@hi . # wire:9223367401770962740
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000007P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "टोपी निर्माण"@hi . # wire:9223360303690559904
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000008M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बुनाई-लेस-सुईकारी"@hi . # wire:9223358010288704407
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000009K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "जादू और ताश के करतब"@hi . # wire:9223356602141702934
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000AJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कागज़ निर्माण"@hi . # wire:9223364546432701820
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000BG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मृद्भांड"@hi . # wire:9223360676435632956
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000DC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "काष्ठ उत्कीर्णन"@hi . # wire:9223356544697078768
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000EA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "काष्ठ फर्नीचर"@hi . # wire:9223360979248791707
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000F8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "वुडस्मिथ"@hi . # wire:9223370781718467725
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000G6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "व्यवसाय, अर्थव्यवस्था, वित्त"@hi . # wire:9223354887964006894
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000H4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "व्यवसाय नियोजन और स्टार्ट-अप"@hi . # wire:9223370832581449117
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000J0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "व्यवसाय योजनाएँ"@hi . # wire:9223357197209390397
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000KZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक परिसंपत्तियाँ"@hi . # wire:9223359138562025236
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000LX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक निवेश"@hi . # wire:9223365236079908296
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000MV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक शेयर तथ्यपत्र"@hi . # wire:9223360237970182240
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000NT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "प्रगति मापन और पर्यावरणीय पदचिह्न"@hi . # wire:9223364153926870325
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000PP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पारिस्थितिक पदचिह्न"@hi . # wire:9223364719868261978
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000QN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "टेकिंग स्टॉक-दक्षिण पूर्व का भौतिक प्रवाह विश्लेषण और पारिस्थितिक पदचिह्न"@hi . # wire:9223360872276567347
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000RL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "तथ्य पत्रक"@hi . # wire:9223367137574892068
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000SJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "प्रस्तुतियाँ"@hi . # wire:9223370056517295359
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000TH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "धन और अर्थशास्त्र"@hi . # wire:9223365784249684677
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000UF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बर्नार्ड लिटेयर"@hi . # wire:9223366452955081529
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000VD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक मुद्राएँ"@hi . # wire:9223371678850865462
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000WB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "समय बैंक"@hi . # wire:9223362110102725222
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000Y7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "JAK बैंक"@hi . # wire:9223369828954476552
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000Z5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "भूमि मूल्य कर"@hi . # wire:9223356443000200016
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000010Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "SHARE पुस्तिका"@hi . # wire:9223361535808650082
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000011W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "एकजुटता अर्थव्यवस्था"@hi . # wire:9223367341759199841
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000012U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "संचार, कोचिंग"@hi . # wire:9223370603089915346
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000013S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक संवाद और बैठकें"@hi . # wire:9223359305287147803
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000016M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मीडिया और मुक्त संस्कृति"@hi . # wire:9223356385327556877
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000019G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सहकारी समितियाँ"@hi . # wire:9223365798068513454
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001AE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "अफ़्रीका"@hi . # wire:9223354479144149348
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001BC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "ऑल फ़ॉर ईच"@hi . # wire:9223359824916454362
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001CA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "विकास हेतु सहकारी समितियाँ"@hi . # wire:9223367480569517973
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001D8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "क्रेडिट यूनियन"@hi . # wire:9223359095869274549
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001E6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "एमिलिया रोमान्या"@hi . # wire:9223364168901823674
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001F4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "ऊर्जा"@hi . # wire:9223367713153290907
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001G2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "एवरग्रीन"@hi . # wire:9223355645670686120
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001H0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "खाद्य"@hi . # wire:9223364672779291909
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001JX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "यूनान"@hi . # wire:9223371956205797663
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001KV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "आवास"@hi . # wire:9223367430057967241
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001LT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "आवास सहकारी समितियाँ"@hi . # wire:9223361035279752624
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001MR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मोंड्रागोन"@hi . # wire:9223359742307814228
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001NP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बहु-हितधारक"@hi . # wire:9223358230243246231
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001PL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "रेडिकल रूट्स सामाजिक लेखा परीक्षा"@hi . # wire:9223364685644981484
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001QJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "उत्तरजीविता दर और लचीलापन"@hi . # wire:9223358262471819583
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001RH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "श्रमिक"@hi . # wire:9223362121157202864
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001SF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "निर्णय निर्माण और लोकतंत्र"@hi . # wire:9223365342527393559
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001TD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सर्वसम्मति"@hi . # wire:9223366018771216065
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001UB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "होलाक्रेसी"@hi . # wire:9223359855349251170
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001V9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सहभागी बजट"@hi . # wire:9223358795999524608
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001W7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सोशियोक्रेसी"@hi . # wire:9223368269690472128
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001X5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पर्यावरण अनुकूल निर्माण, ऊर्जा और स्वच्छता"@hi . # wire:9223362192417702705
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001Y3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "ईंटें"@hi . # wire:9223355518779224066
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000020U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पुल और बाँध"@hi . # wire:9223365819762051314
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000021S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "चेन सॉ"@hi . # wire:9223362152897720416
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000022Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक परिसंपत्तियाँ"@hi . # wire:9223359075960694410
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000023P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक परिसंपत्तियाँ और विकास"@hi . # wire:9223364283395318973
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000024M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक ऊर्जा"@hi . # wire:9223363152504851291
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000025K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पारिस्थितिक भवन निर्माण"@hi . # wire:9223366573393017081
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000027G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मिट्टी के तंदूर"@hi . # wire:9223364227321459908
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000028E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कम्पोस्ट शौचालय"@hi . # wire:9223368814336819051
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000029C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "इकोविलेज और न्यून-प्रभाव विकास"@hi . # wire:9223357467411186099
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002AA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सह-आवास"@hi . # wire:9223367101130677888
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002B8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "द लैंड मैगज़ीन"@hi . # wire:9223357823884030330
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002C6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "ऊर्जा और ईंधन"@hi . # wire:9223356577040907008
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002F0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "स्वच्छता"@hi . # wire:9223355894929347967
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002GZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "स्लाइड रूल और अबैकस"@hi . # wire:9223358578591585204
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002HX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पत्थर और चिनाई"@hi . # wire:9223363625638713965
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002JT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "जल और स्वच्छता"@hi . # wire:9223360694954965049
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002KR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बायोसैंड फ़िल्टर"@hi . # wire:9223354706281172154
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002LP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कम्पोस्ट शौचालय"@hi . # wire:9223359773622398539
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002MN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "काष्ठ बढ़ईगीरी"@hi . # wire:9223361640411263618
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002SB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बाल शिल्प"@hi . # wire:9223358580827769113
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003C2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "ऊर्जा"@hi . # wire:9223371282577862190
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003D0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मदिरा"@hi . # wire:9223363280733552759
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003EZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "शैवाल"@hi . # wire:9223371239136145361
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003FX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "प्रत्यावर्तित्र"@hi . # wire:9223363212835922421
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003GV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बैटरियाँ"@hi . # wire:9223364170385955409
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003JP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "क्षारीय"@hi . # wire:9223360882788736175
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003KN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बैंक"@hi . # wire:9223362399896030533
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003LL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "चार्जिंग"@hi . # wire:9223359994959894521
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003MJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "रसायन विज्ञान"@hi . # wire:9223368163898396025
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003NH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "परिपथ"@hi . # wire:9223366544618596253
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003PD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामान्य प्रश्न"@hi . # wire:9223363527159205380
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003QB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "घर में निर्मित"@hi . # wire:9223358815859532840
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003R9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सीसा-अम्ल"@hi . # wire:9223354711316058401
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003S7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "लिथियम"@hi . # wire:9223364801391395953
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003T5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "निकैड (NiCD)"@hi . # wire:9223362561585213945
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003U3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "निमह (NiMH)"@hi . # wire:9223358746149204283
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003V1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "निज़्न (NiZn)"@hi . # wire:9223365407149455643
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003WX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "आदिम उत्तरजीविता"@hi . # wire:9223365314792361015
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003XY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सुरक्षा"@hi . # wire:9223363207004627171
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003YW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "भंडारण"@hi . # wire:9223367693144511174
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003ZU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "प्रकार"@hi . # wire:9223358001897972877
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000040M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बायोडीज़ल"@hi . # wire:9223354456925093379
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000041K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बायोगैस"@hi . # wire:9223363740838027225
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000042J> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "विद्युत शक्ति"@hi . # wire:9223357468619300371
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000043G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कृषि, वन, भूमि और जल"@hi . # wire:9223368677314378592
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000044E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कृषि वानिकी"@hi . # wire:9223370737272164793
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000045C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "वन उद्यान"@hi . # wire:9223354565028272344
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000046A> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पशु उत्पादन"@hi . # wire:9223360921594571810
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मवेशी"@hi . # wire:9223359193098237879
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000486> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "डेयरी"@hi . # wire:9223359338891986949
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000494> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "हिरण"@hi . # wire:9223366511060516233
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004A2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "निर्जलीकरण यंत्र"@hi . # wire:9223354822806127523
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004B0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "गधे"@hi . # wire:9223365013400203648
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004CZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बत्तखें"@hi . # wire:9223369375104965042
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004DX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बकरियाँ"@hi . # wire:9223360222964310492
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004EV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पशुधन"@hi . # wire:9223356434987768646
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004FT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सूअर"@hi . # wire:9223365502543607010
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004GR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मुर्गीपालन"@hi . # wire:9223361686448041106
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004HP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "खरगोश"@hi . # wire:9223362494783089707
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004JL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "भेड़ें"@hi . # wire:9223362139257872771
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004KJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मधुमक्खी पालन"@hi . # wire:9223361913411018570
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004LH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "काठकोयला"@hi . # wire:9223357067963562718
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004MF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कम्पोस्टिंग"@hi . # wire:9223368332628644486
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004ND> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कम्पोस्टिंग और पुनर्चक्रण"@hi . # wire:9223365435253113311
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004P9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कम्पोस्ट शौचालय"@hi . # wire:9223368601582735993
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004Q7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बाँध"@hi . # wire:9223358012508718335
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004R5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पर्माकल्चर"@hi . # wire:9223356377600189243
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004S3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "संक्रमण पुनःस्थानीकरण लचीलापन"@hi . # wire:9223363254065259895
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004T1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "अब पुनःस्थानीकरण"@hi . # wire:9223356071662113084
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004UX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "संक्रमण नेटवर्क"@hi . # wire:9223362254608054811
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004VY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "निम्न-कार्बन संक्रमण सम्मेलन-विनचेस्टर 2009"@hi . # wire:9223356577777416966
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004WW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पवन और जल"@hi . # wire:9223354508027529565
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004XU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बादल"@hi . # wire:9223371756123286182
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004YS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "खाद्य"@hi . # wire:9223365949705867059
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004ZQ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "चीज़ और मक्खन निर्माण"@hi . # wire:9223363723277810003
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000052E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कृषि और बागवानी"@hi . # wire:9223365477960176935
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000053C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "खाद्य और जल भंडारण"@hi . # wire:9223363633047137731
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000566> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "विधि और क्रिप्टो"@hi . # wire:9223363948377644525
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000574> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक मुद्राएँ"@hi . # wire:9223369607155806268
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000582> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "समय बैंक"@hi . # wire:9223358658033067258
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005AZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक भूमि न्यास"@hi . # wire:9223365855848827345
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005BX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "CLT पुस्तिका"@hi . # wire:9223365951052356346
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005CV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक भूमि ट्रस्ट"@hi . # wire:9223362584501392991
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005DT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "ई. एफ. शूमाकर सोसाइटी सामुदायिक भूमि ट्रस्ट पुस्तिका"@hi . # wire:9223369025958649789
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005ER> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पृष्ठभूमि"@hi . # wire:9223360534878425955
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005JH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक मुद्रा और बैंकिंग"@hi . # wire:9223354600518915126
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005KF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक शेयर"@hi . # wire:9223371593641302981
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005LD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "भूमि मूल्य कर"@hi . # wire:9223355558108427036
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005MB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "विधिक संरचनाएँ"@hi . # wire:9223366409329211084
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005P5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बहु-हितधारक नियम"@hi . # wire:9223356027675356664
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005Q3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मुद्रा और अर्थशास्त्र"@hi . # wire:9223365856870578417
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005R1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "बर्नार्ड लिटेयर"@hi . # wire:9223355937532134714
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005SX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामुदायिक मुद्राएँ"@hi . # wire:9223357993707346443
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005TY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "समय बैंक"@hi . # wire:9223369829471225855
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005VU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मशीनरी और धातु"@hi . # wire:9223371088763752384
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005WS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "लोहारी"@hi . # wire:9223362549101201422
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005ZM> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "मशीनिंग और मशीनरी"@hi . # wire:9223368664247670966
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000638> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "धातु कताई"@hi . # wire:9223355394612398534
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000646> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "धातुकर्म"@hi . # wire:9223369275942748706
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000654> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "लोहारी कार्य"@hi . # wire:9223366785175004689
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000662> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "वेल्डिंग"@hi . # wire:9223367661481730667
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000670> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "कार्यशाला और औज़ार"@hi . # wire:9223363867653783491
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000006KB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "दक्षिण-पूर्व एशिया"@hi . # wire:9223363408863053542
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007N1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223364953703116891
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007PY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामान्य"@hi . # wire:9223368429802822132
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007QW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामान्य"@hi . # wire:9223368058094951987
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007RU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223371889557212741
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007SS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223364233630958922
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007TQ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामान्य"@hi . # wire:9223364048533951960
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007UP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223357817261868865
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007VM> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223366253232333133
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007WK> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223364218638501318
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007XJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "सामान्य"@hi . # wire:9223366577394557807
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007YG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223356490119418297
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007ZE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223354543214798821
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000830> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223367757881298253
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000084Z> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223355290989961784
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000085X> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223370437437721408
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000086V> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223370757300185514
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000087T> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223362253867088013
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000088R> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223359453768721653
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000089P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223368230950478973
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008AN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223368966763491101
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008BL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223364879892443380
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008CJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223366896446218794
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008EF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@hi . # wire:9223361099068572660
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008FD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "पुनर्चक्रण"@hi . # wire:9223363018217890955

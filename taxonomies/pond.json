@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
+  "id": "pond",
+  "name": "Regenerative Knowledge Taxonomy",
+  "description": "POND notation identifying this subject classification: permanent, eco-regenerative and community-oriented knowledge.",
+  "schemeUri": "https://w3id.org/worldbibliotech/taxonomy/",
+  "uriScheme": "POND:{{originalId}}",
+  "linkedDataUri": "https://schemas.dsafe.ai/schemes/pond/{{originalId}}",
+  "governingBody": "Antoine Lucas",
+  "rightsHolder": "Antoine Lucas",
+  "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "language": "en",
+  "origin": "official",
+  "status": "active",
+  "source": null,
+  "versions": [
+    {
+      "path": "files/pond/pond-2026-12-17-cbf47d29.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "cbf47d29dea5b0fd7fd0d101994f5256f40317a70970997cfa67b96605a8b17d",
+      "bytes": 592435,
+      "conceptCount": 506,
+      "origin": "official",
+      "versionLabel": "1",
+      "originalName": "pond-2026-12-17-cbf47d29.ttl",
+      "addedAt": "2026-12-17T01:59:23.582Z",
+      "arweaveTxId": "GU8ERUcNVaTLWktiV9d0Bg_2gSB7MwEP_Wv4N61ELL8",
+      "publishedAt": "2026-12-17T04:33:51.810Z"
+    }
+  ],
+  "tagCorpora": [
+    {
+      "path": "taxonomies/tags_pond",
+      "contentSha256": "376410dfc987dbf0775dc8e7920704c38f397ce5bbc3d8f4988523c2fe308e74",
+      "tagCount": 507,
+      "languages": 27,
+      "createdAt": "2026-12-17T01:59:24.011Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "9881571c6e3404093dee15df877f79249ad856207cd8c0b2e9d4981646a01bc9",
+      "arweaveTxId": "Y0u2WBcLOubN05kZB0t0H5cG9P3iPLSPt_5EkTHedDs",
+      "mappingArweaveTxId": "38wfngZFuYb9D5vzb0EuLBtQWcvbLeaM73lKeAHWUdI"
+    }
+  ]
+}

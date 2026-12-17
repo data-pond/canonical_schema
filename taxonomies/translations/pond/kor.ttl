@@ -1,0 +1,2432 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (kor / ko)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 506
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "비즈니스, 경제 및 금융"@ko ;
+    skos:definition "이 영역은 호황과 불황의 순환 및 무한 성장 패러다임을 넘어 지속되는 경제 모델에 초점을 둔다. 분권화, 상호부조, 지속 가능한 생산, 장기 시스템 설계를 강조한다."@ko . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "대안 및 분산형 경제"@ko . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "시간은행 및 기술 교환"@ko ;
+    skos:definition "시간을 화폐로 삼아 긴밀한 공동체 상호의존을 구축하는 시스템(예: 목공 기술과 웹 개발 기술의 교환)."@ko . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지역 통화 및 보완 통화"@ko ;
+    skos:definition "부를 지리적으로 정착시키기 위해 지역 내에서 사용되는 공동체 발행 거래권 또는 디지털 토큰."@ko . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "상호 신용 네트워크"@ko ;
+    skos:definition "공유 신용 원장을 사용하여 재화와 서비스를 거래함으로써 전통적 창업 자본의 필요성을 줄이는 소규모 기업 네트워크."@ko . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "협동 및 윤리적 기업"@ko . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "노동자 및 소비자 협동조합"@ko ;
+    skos:definition "노동자 또는 소비자가 소유하고 민주적으로 운영하는 기업."@ko . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공동체 토지 신탁(CLT)"@ko ;
+    skos:definition "공동체를 대신하여 토지를 보유하고, 이를 투기 시장에서 제거하여 저렴한 주택과 생태마을을 가능하게 하는 비영리 구조."@ko . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "순환 경제"@ko ;
+    skos:definition "제로 웨이스트(수리, 재제조, 자원 회수)를 중심으로 설계된 비즈니스 모델."@ko . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "직업 및 재생적 생산"@ko . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재생 농업 비즈니스"@ko ;
+    skos:definition "토양 생물학을 회복하고 식량 안보를 제공하기 위한 퍼머컬처 묘목장, 퇴비 생산, 재래종 종자 보존."@ko . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "업사이클링 및 자원 회수"@ko ;
+    skos:definition "폐기물을 줄이기 위한 가구 복원, 재활용 섬유, 전자제품 수리 카페."@ko . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "장인 및 길드 직업"@ko ;
+    skos:definition "지속 가능한 임업 목공, 천연 염색 의류, 천연 건축."@ko . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생태 관광 및 교육"@ko ;
+    skos:definition "채집 워크숍, 오프그리드 생활 체험, 야생 생존 과정."@ko . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "인프라 및 자원 공유"@ko . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공구 도서관 및 장비 협동체"@ko ;
+    skos:definition "공유 및 수리 모델을 통해 관리되는 고품질 공구를 위한 공동체 공유 자원."@ko . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공동체 소유 재생에너지"@ko ;
+    skos:definition "자체 마이크로그리드(태양광, 풍력, 소수력)를 운영하는 지역사회."@ko . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산형 데이터 관리"@ko ;
+    skos:definition "광고 기반 수익화에 대한 의존을 끊고 공공 영역 지식과 오픈소스 소프트웨어를 보존하기 위한 물리적 인프라."@ko . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "저영향 제조 및 물류"@ko . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오픈소스 생태학 및 하드웨어 제작"@ko ;
+    skos:definition "전적으로 오픈소스 설계도를 기반으로 친환경 기계를 제조."@ko . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수리할 권리 및 예비 부품 제작"@ko ;
+    skos:definition "3D 프린터와 CNC 기계로 예비 부품을 제작하여 기존 제품이 매립지로 가는 것을 방지."@ko . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "저탄소 물류 및 범선 화물 운송"@ko ;
+    skos:definition "화물 자전거나 풍력 범선 화물 운송과 같은 무배출 방식으로 물품을 운송."@ko . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "복원 농업 및 생태학"@ko . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "윤리적 야생 채집 및 비목재 임산물(NTFP)"@ko ;
+    skos:definition "나무를 베지 않고 자원(송진, 야생 버섯, 시럽)을 채취."@ko . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재래종 종자 거래 및 지역 유전학"@ko ;
+    skos:definition "식량 주권을 보호하기 위해 지역에 적응한 개방수분 종자를 육종, 보존, 판매."@ko . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "대안 금융 서비스"@ko . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "연대 대출 및 P2P 소액 금융"@ko ;
+    skos:definition "신용 점수가 아닌 사회적 신뢰를 바탕으로 무이자 또는 저이자로 대출하는 공동체 자금 풀."@ko . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "진정 원가 회계 컨설팅"@ko ;
+    skos:definition "기존 기업의 전환을 돕기 위해 전체 생태적·사회적 영향(탄소, 폐기물, 윤리)을 측정."@ko . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "거시경제 패러다임 및 가치 이론"@ko . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생태경제학 및 생물물리경제학"@ko ;
+    skos:definition "경제를 지구의 유한한 생물권의 하위 시스템으로 연구."@ko . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "탈성장 이론"@ko ;
+    skos:definition "파괴적 생산을 의도적으로 축소하고 복지를 GDP 성장과 분리."@ko . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "정상상태 경제학"@ko ;
+    skos:definition "수용력을 범위 내에서 안정적인 인구와 일정한 물질적 부의 축적을 유지."@ko . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공유지 기반 동료 생산"@ko ;
+    skos:definition "위계적 관리 없이 공유 자원(예: 오픈소스 소프트웨어)을 생산하기 위해 협력하는 네트워크."@ko . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "증여 경제 및 상호부조"@ko ;
+    skos:definition "지연된 호혜와 상호 원조에 의존하여 사회적 관계를 통해 부를 구축."@ko . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "돌봄 경제 / 페미니스트 경제학"@ko ;
+    skos:definition "육아와 노인 돌봄 등 공동체를 지탱하는 '보이지 않는' 노동을 구조적으로 가치화."@ko . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "시스템 거버넌스, 부의 분배 및 프레임워크"@ko . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오스트롬의 공유지 원칙"@ko ;
+    skos:definition "국가 통제나 기업 사유화 없이 공유 자원을 성공적으로 관리하기 위한 프레임워크."@ko . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재생 금융(ReFi) 이론"@ko ;
+    skos:definition "생태 복원을 자동으로 보상하는 통화 시스템과 원장을 설계."@ko . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "퍼머컬처 경제학"@ko ;
+    skos:definition "회복력 있는 자연 생태계(폐쇄 루프 에너지, 제로 웨이스트)를 모델로 경제 시스템을 구축."@ko . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산형 거버넌스 및 암호경제학"@ko ;
+    skos:definition "게임 이론과 암호학을 활용하여 자율적 행위자들을 공공재를 향해 정렬."@ko . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공동체 부 구축(CWB) 및 분배주의"@ko ;
+    skos:definition "부의 유출을 막고 생산 수단의 광범위한 소유를 보장."@ko . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "조지주의"@ko ;
+    skos:definition "노동 가치를 온전히 소유하면서 토지와 천연자원에서 발생하는 경제적 지대를 공평하게 공유."@ko . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "도넛 경제학"@ko ;
+    skos:definition "사회적 기반과 생태적 천장 사이에서 인류를 위한 안전한 공간을 정의."@ko . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "성스러운 경제학 및 불교 경제학"@ko ;
+    skos:definition "축적을 방지하기 위한 감모(디머리지)와 같은 구조적 변화, 그리고 인간의 복지와 마음챙김으로 경제를 평가."@ko . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자원 기반 경제 및 보충성 원칙"@ko ;
+    skos:definition "과학적 평가에 기반한 물리적 자원의 효율적 배분; 경제 문제를 가장 작은 유능한 권한에 위임."@ko . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "다세대 및 심층 시간 프레임워크"@ko . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "심층 시간 경제학(제7세대 원칙)"@ko ;
+    skos:definition "의사결정은 미래 7세대까지 지속 가능한 세계를 결과로 낳아야 함."@ko . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기록물 경제학"@ko ;
+    skos:definition "수세기에 걸쳐 주권적 공공재를 자금 지원하고 유지."@ko . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "역사적 분산 가치 이전(하왈라/훈디)"@ko ;
+    skos:definition "명예와 상호 신뢰만으로 운영되는 고대 네트워크."@ko . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "주권적 신원 및 개방 가치 네트워크"@ko ;
+    skos:definition "사용자 데이터를 감시 자본주의에서 분리하고 동료 평가에 기반하여 수익을 프로그래밍 방식으로 분배."@ko . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물지역 및 생체모방 경제학"@ko ;
+    skos:definition "지리적 경계를 중심으로 경제를 조직하고 진화적 자연 전략을 비즈니스 네트워크에 적용."@ko . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "상호화 및 재생 위험 이론"@ko ;
+    skos:definition "보험을 재생 실천과 직접 연계된 공동체 풀 위험으로 전환."@ko . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "커뮤니케이션 및 코칭"@ko ;
+    skos:definition "이 영역은 조작적 마케팅과 위계적 코칭에서 벗어난다. 갈등 해결, 주권적 디지털 커뮤니케이션, 동료 간 지식 전수, 구조적 조작에 대한 심리적 면역에 초점을 둔다."@ko . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "대인 및 공동체 응집력"@ko . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "비폭력 대화(NVC) 및 공감"@ko ;
+    skos:definition "강압 없이 필요를 표현하고 갈등을 해결."@ko . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "회복적 정의 및 중재 촉진"@ko ;
+    skos:definition "처벌적 사법 체계 대신 관계를 회복하고 공동체 균형을 되찾음."@ko . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "합의 형성 및 사회지배적 촉진"@ko ;
+    skos:definition "분산된 집단이 공평하게 집단적 의사결정을 내리도록 안내."@ko . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "주권적 및 윤리적 디지털 커뮤니케이션"@ko . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "프라이버시 우선 및 주권적 메시징 네트워크"@ko ;
+    skos:definition "사용자 데이터가 수익화로부터 명시적으로 보호되는 인프라에서의 커뮤니케이션."@ko . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "투명한 거버넌스 및 오픈 원장 커뮤니케이션"@ko ;
+    skos:definition "홍보성 수사 없이 내부 의사결정과 재무 사용 내역을 구성원에게 투명하게 전달하는 커뮤니케이션."@ko . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "멘토링, 지식 전수 및 비전 수립"@ko . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "세대 간 지식 전수"@ko ;
+    skos:definition "노년층에서 청년층으로 핵심적인 생존 및 생태적 지혜를 전달하는 것."@ko . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "P2P 기술 공유 및 길드"@ko ;
+    skos:definition "제도적 교육이 아닌 상호부조에 기반한 수평적 멘토링 모델."@ko . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생태심리학 및 자연 연계 코칭"@ko ;
+    skos:definition "지역 생태계와의 상호적 관계를 재정립하여 트라우마를 치유하는 것."@ko . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재생적 스토리텔링 및 구전 전통"@ko ;
+    skos:definition "서사를 활용하여 정체성을 구축하고 역사를 보존하며 돌봄의 책임감을 고취하는 것."@ko . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "집단 비전 수립 및 심층 시간 계획"@ko ;
+    skos:definition "사회적 계획과 퍼머컬처를 결합하여 장기적 미래를 협력적으로 설계하는 것."@ko . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "인지 방어 및 선전 인식"@ko . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수사적 오류 및 인지 편향 악용"@ko ;
+    skos:definition "비판적 사고를 우회하는 데 사용되는 결함 있는 논리(허수아비 논법, 거짓 이분법)를 인식하는 것."@ko . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "다크 PR 및 제조된 동의"@ko ;
+    skos:definition "착취적 제도가 여론을 형성하는 데 사용하는 방법(아스트로터핑, 의혹 제조)을 분석하는 것."@ko . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "매스미디어 리터러시 및 알고리즘적 조작"@ko ;
+    skos:definition "플랫폼이 분노 지표와 변동 보상을 통해 개인을 고립시키는 방식을 해독하는 것."@ko . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "대인 및 제도적 조작"@ko . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "다크 심리학 및 강압적 통제"@ko ;
+    skos:definition "가스라이팅, 러브봄빙, 트라우마 유대를 연구하는 것."@ko . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "고통제 집단 역학(컬트 해체)"@ko ;
+    skos:definition "권위주의적 리더십을 조기에 포착하기 위해 행동 통제 모델(BITE 모델)을 분석하는 것."@ko . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DARVO 및 책임 전가 역전 인식"@ko ;
+    skos:definition "부인(Deny), 공격(Attack), 피해자와 가해자 역전(Reverse Victim and Offender) 패턴을 포착하는 것."@ko . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "디지털 다크 패턴 및 심리적 면역"@ko . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "사용자 인터페이스(UI) 다크 패턴"@ko ;
+    skos:definition "위장 광고, 숨겨진 비용, 강제 연속 결제를 통해 사용자를 속이는 것."@ko . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "주의력 추출 및 게이미피케이션 이론"@ko ;
+    skos:definition "알림과 디지털 연속 기록이 의식적 의지력을 우회하는 방식을 이해하는 것."@ko . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "접종 이론(심리적 저항)"@ko ;
+    skos:definition "약화된 조작적 논증에 개인을 노출시켜 설득에 대한 저항력을 기르는 것."@ko . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "신체 감각 인식 및 경계 코칭"@ko ;
+    skos:definition "조작의 신체적 신호를 인식하고 확고한 경계를 설정하는 것."@ko . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "언어적 기만 및 고급 데이터 조작"@ko . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오웰적 언어학 및 의미 왜곡"@ko ;
+    skos:definition "정제된 기업 용어 뒤에 숨은 실제 물질적 결과를 꿰뚫어 보는 것."@ko . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "그린워싱 및 생태 가스라이팅 구조"@ko ;
+    skos:definition "생태적 책임을 가장하기 위해 사용되는 모호한 주장과 상징적 시각 이미지를 식별하는 것."@ko . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "무기화된 서사 및 외집단 양극화"@ko ;
+    skos:definition "공동체 간 협력을 막기 위해 공포가 어떻게 부추겨지는지 인식하는 것."@ko . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "이중 구속 커뮤니케이션 및 어조 검열"@ko ;
+    skos:definition "역설적 요구와 감정적 어조를 이유로 한 논증 무시를 인식하는 것."@ko . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "무기화된 이타주의 및 죄책감 착취"@ko ;
+    skos:definition "진정한 공동체 봉사와 감정적 착취를 구분하는 것."@ko . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "딥페이크, 합성 미디어 및 통계적 조작"@ko ;
+    skos:definition "정보 출처를 검증하고 왜곡된 데이터와 차트를 식별하는 것."@ko . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "아스트로터핑 및 합성 풀뿌리 캠페인"@ko ;
+    skos:definition "진정한 대중의 항의를 모방하는 자동화 네트워크와 봇을 포착하는 것."@ko . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "탈프로그래밍 및 탈퇴 지원 이론"@ko ;
+    skos:definition "고통제 집단이나 급진화된 메아리방에서 이탈하는 개인을 지원하는 것."@ko . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "거버넌스 및 의사결정"@ko ;
+    skos:definition "이 영역은 자율적 개인, 주권적 네트워크, 공동체가 하향식 기업 위계 없이 합의에 도달하고 자원을 배분하며 문제를 해결하는 방식을 개괄한다. 다음도 포함한다: 30. 거버넌스 및 메타시스템: 시스템을 설계하는 데 사용되는 시스템에 초점을 둔다. | 17. 거버넌스 및 제도 진화: 중앙집권적 하향식 통제에서 다중심적이고 적응적이며 공동체가 정의하는 거버넌스 구조로의 전환에 초점을 둔다."@ko . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "탈중앙화 자율 조직(DAO)"@ko ;
+    skos:definition "스마트 계약을 통해 자원 풀을 투명하게 관리하는 것."@ko . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "리퀴드 민주주의(위임 민주주의)"@ko ;
+    skos:definition "직접 투표 또는 신뢰하는 동료에게 권한을 위임하는 혼합 모델."@ko . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "영지식 투표 및 주권적 투표"@ko ;
+    skos:definition "신원을 밝히지 않고 검증 가능한 투표를 가능하게 하는 암호학적 시스템."@ko . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "메커니즘 설계 및 암호경제학적 게임 이론"@ko ;
+    skos:definition "자기 이익 추구 행동이 긍정적 공동체 결과를 낳도록 규칙을 설계하는 것."@ko . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "소시오크라시(동적 거버넌스)"@ko ;
+    skos:definition "민주적 다수결이 아닌 동의(중대한 이의 없음)를 사용하여 민첩성을 유지하고 소수자의 발언권 억압을 방지하는 것."@ko . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "합의 대 동의 모델"@ko ;
+    skos:definition "합의는 최선의 선택을 추구하고, 동의는 시도하기에 충분히 안전한 선택을 추구한다는 것을 이해하는 것."@ko . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "다중심 거버넌스"@ko ;
+    skos:definition "서로 다른 규모의 중첩된 통치 기구가 지역 공동체로 하여금 지역 자원을 관리하게 하는 것."@ko . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "퍼머컬처 설계 매트릭스(SADIMET)"@ko ;
+    skos:definition "생태적 설계 논리(조사, 평가, 설계, 실행, 유지, 평가, 조정)를 의사결정에 적용하는 것."@ko . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지구 법학 및 자연의 권리"@ko ;
+    skos:definition "생태계에 법적 인격권을 부여하고 법적으로 구속된 인간 대리인이 관리하는 것."@ko . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "메도우의 레버리지 포인트"@ko ;
+    skos:definition "복잡계에서 작은 변화가 거대한 구조적 변화를 일으키는 지점을 찾는 것."@ko . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "연합형 지식 거버넌스"@ko ;
+    skos:definition "중앙 권위 없이 자원을 공유하는 상호 연결된 탈중앙화 저장소."@ko . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "노드 간 합의 프로토콜"@ko ;
+    skos:definition "데이터 영속성을 보장하고 검열에 저항하기 위해 공유 정보에 합의하는 자율 네트워크."@ko . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "인식론적 주권 및 근거 기반 의미 형성"@ko ;
+    skos:definition "알고리즘 큐레이션보다 검증 가능한 지역 지식에 기반하여 진실을 집단적으로 평가하는 것."@ko . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "사전예방 원칙"@ko ;
+    skos:definition "행동이 무해하다는 입증 책임은 이를 주장하는 측에 있다는 원칙."@ko . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기록 선별과 다세대 큐레이션"@ko ;
+    skos:definition "핵심 지식과 자원의 보존을 우선시하기 위한 윤리적 틀."@ko . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187054> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오픈 스페이스 테크놀로지"@ko ;
+    skos:definition "참가자가 의제를 동적으로 생성하는 자기조직화 심포지엄."@ko . # wire:9223370815298978551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "다기준 의사결정 분석(MCDA)"@ko ;
+    skos:definition "상충하는 여러 변수를 투명하게 가중하여 경쟁 대안을 평가하는 것."@ko . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "레드팀 및 건설적 반대"@ko ;
+    skos:definition "제안을 스트레스 테스트하고 집단사고를 방지하기 위해 도전자를 제도화하는 것."@ko . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물지역 의회 매핑"@ko ;
+    skos:definition "정치적 경계가 아닌 생태적 경계(유역, 생물군계)에 따라 의사결정을 위임하는 것."@ko . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "인간성 증명 및 저작 검증"@ko ;
+    skos:definition "합성 콘텐츠에 대비하여 인간이 작성한 지식을 인증하는 것."@ko . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "비수익화 데이터 거버넌스"@ko ;
+    skos:definition "사용자 데이터가 상품화될 수 없는 기본적 프라이버시 플랫폼을 관리하는 것."@ko . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "불변 저장 할당"@ko ;
+    skos:definition "영구 원장에서 역사적 보존과 네트워크 비대화 사이의 균형을 맞추는 것."@ko . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "포크 및 네트워크 분열"@ko ;
+    skos:definition "해결할 수 없는 이견이 있을 때 공동체가 오픈소스 데이터를 평화적으로 복제하고 분기할 수 있도록 허용하는 것."@ko . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오픈소스 UI/UX 관리"@ko ;
+    skos:definition "미래 세대를 위해 반응형이고 접근 가능한 디지털 공간을 협력적으로 유지하는 것."@ko . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "완만한 성능 저하 및 아날로그 대체"@ko ;
+    skos:definition "위기 상황에서 저기술 운영으로 안전하게 전환하도록 시스템을 설계하는 것."@ko . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공유재 기반 재무 배분"@ko ;
+    skos:definition "인프라 개선과 공공재에 자금을 지원하기 위해 탈중앙화 자산을 관리하는 것."@ko . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생태건축"@ko ;
+    skos:definition "이 영역은 자율 주택, 오픈소스 설계도, 그리고 안전하게 흙으로 돌아갈 수 있는 현지 조달 무독성 자재에 의존하는 살아 있는 구조물의 창조에 초점을 둔다. 다음도 포함한다: 27. 건축 및 공간 설계(고급): 건축 형태와 인간 의식의 상호작용에 초점을 두며 감각적·진화적 설계를 우선시한다."@ko . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "천연 및 지질 유래 재료"@ko . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "흙 및 지오소싱 건축"@ko ;
+    skos:definition "코브, 다짐흙, 어도비를 사용하여 심토로 직접 건축해 뛰어난 열저항성을 확보하는 것."@ko . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "바이오 기반 복합재"@ko ;
+    skos:definition "헴프크리트와 짚베일을 사용하여 탄소를 적극적으로 격리하는 것."@ko . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "업사이클 및 재활용 바이오텍처"@ko ;
+    skos:definition "폐타이어, 유리병, 재생 목재를 활용하는 '어스십' 모델."@ko . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기후 대응 설계 및 주권적 시스템"@ko . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "패시브 태양열 설계"@ko ;
+    skos:definition "기계식 HVAC 없이 태양 궤적과 열질량을 이용해 난방·냉방하는 것."@ko . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물기후 건축"@ko ;
+    skos:definition "미기후에 적응한 설계(풍탑, 말뚝 기초, 깊은 처마)."@ko . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "폐쇄 루프 물 통합"@ko ;
+    skos:definition "빗물 집수, 식물성 중수 필터, 퇴비화 인분 시스템."@ko . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오픈소스 건축(위키하우스)"@ko ;
+    skos:definition "공동체가 CNC로 절단하고 직접 조립할 수 있는 다운로드 가능한 모듈형 설계도."@ko . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "에코빌리지 공간 계획"@ko ;
+    skos:definition "개인 주거와 공동 인프라(주방, 마이크로그리드, 농업)의 균형을 맞추는 것."@ko . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "건축 생물학(Baubiologie) 및 DfD"@ko ;
+    skos:definition "통기성 있고 무독성인 실내를 설계하고, 향후 재사용을 위해 기계적 체결구로 건물을 조립(해체 설계)하는 것."@ko . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "고급 구조 공예"@ko . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "원목 목재 골조 및 상호지지 지붕"@ko ;
+    skos:definition "중심 기둥 없이 자립형 지붕을 만들며 연속 섬유질 목재로 건축하는 것."@ko . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "전통 목공 이음(장부맞춤)"@ko ;
+    skos:definition "녹슬는 철제 철물 대신 깎은 나무 쐐기로 목재를 연결하는 것."@ko . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "어스백(슈퍼어도비) 건축"@ko ;
+    skos:definition "축축한 흙을 다져 넣은 코일로 매우 견고한 돔과 아치를 만드는 것."@ko . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생태적 통합 및 마감"@ko . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생태 지붕 및 생물여과 벽체"@ko ;
+    skos:definition "단열을 제공하고 상실된 서식지를 대체하는 지붕 위의 활성 토양 생태계."@ko . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "천연 회벽 및 흙바닥"@ko ;
+    skos:definition "방수 타델라크트, 점토 슬립, 건성유(아마인유)로 결합한 광택 바닥."@ko . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "흙덮개 및 지하 주택"@ko ;
+    skos:definition "능동적 냉난방 없이 지구의 일정한 지하 온도를 활용함."@ko . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자율 에너지 및 난방"@ko . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "로켓 매스 히터"@ko ;
+    skos:definition "대형 열질량을 통해 배기하여 며칠간 복사열을 제공하는 초고효율 목재 연소 시스템."@ko . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "트롬베 벽 및 열 회랑"@ko ;
+    skos:definition "남향 유리 뒤의 어두운 대형 벽체로, 낮에 갇힌 태양 복사열을 밤에 천천히 방출함."@ko . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "대나무, 초본 및 생물기술"@ko . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "구조용 대나무 및 결속(과두아 건축)"@ko ;
+    skos:definition "마찰 접합과 로프 결속을 활용한 속성 성장 목재 대나무의 사용."@ko . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "목편 및 흙벽(와틀 앤 도브)"@ko ;
+    skos:definition "유연한 어린 가지를 엮고 통기성 있는 점토·분뇨·짚 혼합체를 바른 벽체."@ko . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "균사체 바이오 제작"@ko ;
+    skos:definition "균류 포자와 농업 폐기물을 이용해 경량의 고단열 벽돌이나 흡음 패널을 재배함."@ko . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "경량 짚 점토(슬립스트로)"@ko ;
+    skos:definition "점토 슬립을 입힌 느슨한 짚을 거푸집에 다져 높은 단열 성능을 확보함."@ko . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "보존, 지붕 및 공동체 프로세스"@ko . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187096> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "쇼수기반(야키스기)"@ko ;
+    skos:definition "독성 밀폐제 없이 외부 목재를 탄화시켜 부패, 해충, 자외선에 대한 저항성을 부여함."@ko . # wire:9223357665985452442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "초가 및 수생 갈대 지붕"@ko ;
+    skos:definition "50~70년 후 퇴비화할 수 있는 지역 습지 갈대로 만든 초두께의 방수 지붕."@ko . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "건식 석조"@ko ;
+    skos:definition "모르타르 없이 중력과 마찰에 의존하여 쌓은 구조 벽체."@ko . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "토착 건축 회복"@ko ;
+    skos:definition "각기 다른 생물지역에 적합한 전통적이고 지역화된 건축 공법을 되살림."@ko . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "헛간 짓기 및 공동체 건축 경제"@ko ;
+    skos:definition "계약 서비스가 아닌 부채 없는 집단 행사로서 주거를 짓는 것."@ko . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생태학교 및 제도 설계"@ko . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"학교가 교사가 되는\" 건축"@ko ;
+    skos:definition "수처리, 태양광 등 기반 시설이 노출되고 상호작용 가능한 교육적 건축."@ko . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "야외 교실 및 숲학교 기반 시설"@ko ;
+    skos:definition "지역 생물군계에서 교육이 가능하도록 벽 없는 대피소(모닥불 원형 공간, 중목재 파빌리온)."@ko . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "운동 기반 놀이터 에너지 수확"@ko ;
+    skos:definition "시소와 회전목마에 물 펌프나 저전압 발전기를 부착함."@ko . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기초, 위생 및 배관 시스템"@ko . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "무콘크리트 기초"@ko ;
+    skos:definition "잡석 트렌치 기초(석재 및 지중보)와 탈착 가능한 지반 앵커/스크루 파일."@ko . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재생 위생 시스템"@ko ;
+    skos:definition "인분 퇴비화/건식 퇴비 화장실, 회색수 식물정화(갈대 습지), 취사 연료용 소규모 바이오가스 소화조."@ko . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자립형 배관 및 유체 역학"@ko ;
+    skos:definition "유연한 무독성 HDPE 배관, 전기를 전혀 필요로 하지 않는 중력식 또는 수력 램 펌프."@ko . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산형 전력, 열역학 및 심층 개조"@ko . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산형 전력"@ko ;
+    skos:definition "직류(DC) 태양광 건축, 피코 수력 운동 발전기, 공유 공동체 마이크로그리드."@ko . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "열 및 수증기 역학"@ko ;
+    skos:definition "수증기 투과성 \"호흡형\" 건물 외피, 지중 열교환 공기관(어스 튜브), 국소 바이오 단열재(양모, 목섬유)."@ko . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "천연 마감 화학"@ko ;
+    skos:definition "흙 회벽, 천연 오일(동유, 아마인유, 감귤 용제), 항곰팡이 석회 도료/광물 규산염 도료."@ko . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "적정 기술 및 부지 복원"@ko ;
+    skos:definition "재생 목재림 임업(맹아 갱신), 저기술 기계적 이점(도르래 장치), 심층 생태 리트로핏, 오염된 건축 부지의 식물정화."@ko . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "극한 기후 회복력 및 공간 지혜"@ko . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "천연 구조물의 내진 성능"@ko ;
+    skos:definition "흙벽을 감싸 진동을 흡수하는 유연한 연속 수평 \"내진 띠\"."@ko . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "산불 및 홍수 대응 생물건축"@ko ;
+    skos:definition "내화 등급의 두꺼운 흙벽과 상승하는 수위에 대비한 건식 적층 석재 교각."@ko . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "태양 기하학 및 미기후 매핑"@ko ;
+    skos:definition "태양 궤적을 계산하여 수동적 열 조절을 위한 처마 깊이를 최적화함."@ko . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "태양 굴뚝 및 대류 냉각 루프"@ko ;
+    skos:definition "열역학 원리를 이용해 생활 공간으로 시원한 공기를 끌어들임."@ko . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "크럭 골조 건축"@ko ;
+    skos:definition "휘어진 지역 목재를 쪼개 A자 골조로 만들어 곧은 노거수 목재의 필요성을 피함."@ko . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "건식 적층 옹벽 및 생물공학적 계단식 경작지"@ko ;
+    skos:definition "정수압을 자연스럽게 완화하고 깊은 뿌리의 자생 관목으로 사면을 고정함."@ko . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "음향 생태학 및 흙·짚 흡음판"@ko ;
+    skos:definition "회벽과 노출 목재를 활용해 학교에 천연 음향 확산체를 조성함."@ko . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "천연 유리 및 고성능 창호"@ko ;
+    skos:definition "열화되는 PVC와 실리콘 대신 천연 유리 퍼티로 밀봉한 맞춤형 목재 창틀."@ko . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "현장 \"살아있는 기계\""@ko ;
+    skos:definition "박테리아와 식물로 채워진 반투명 탱크를 통한 고도 생물학적 수처리."@ko . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "토착 기준 및 공동체 현장 시험"@ko ;
+    skos:definition "독점적 실험실 인증과 무관하게 안전 기준을 수립하기 위해 지역 토양을 과학적으로 시험함(병 시험)."@ko . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "에너지 시스템 및 주권적 전력"@ko ;
+    skos:definition "이 영역은 지역화되고 회복력 있으며 장기적인 에너지 생산과 저장을 탐구한다. 250년의 지평에서 기능하고 유지보수될 수 있는 기술을 강조하며, 중앙집권적 전력망과 계획적 진부화에서 벗어나 공동체 소유의 심층 시간 전력 인프라로 나아간다."@ko . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "심층 시간 및 비열화 저장"@ko . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "니켈-철(에디슨) 전지"@ko ;
+    skos:definition "쉽게 교체 가능한 알칼리 전해질을 사용하며 심각한 열화 없이 수십 년간 지속되는 매우 내구성 높은 중부하 전지 화학."@ko . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "중력 및 양수 수력 저장"@ko ;
+    skos:definition "물이나 무거운 물체를 위로 이동시켜 잉여 운동 에너지를 저장하고, 전력이 필요할 때 터빈을 통해 방출함."@ko . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "열질량 에너지 저장"@ko ;
+    skos:definition "고단열 흙, 모래, 물 축열체에 태양열이나 잉여 전기 열을 저장하여 지연된 복사열 방출을 도모함."@ko . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "압축 공기 에너지 저장(CAES)"@ko ;
+    skos:definition "잉여 전력으로 공기를 지하 동굴이나 탱크에 압축하고, 방출하여 공압 모터나 터빈을 구동함."@ko . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "주권적 디지털 인프라 전력"@ko . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "직류(DC) 마이크로그리드"@ko ;
+    skos:definition "태양광 어레이에서 디지털 저장 노드, 네트워킹 하드웨어, 저전압 조명에 직접 전력을 공급하여 DC-AC 변환 손실을 제거함."@ko . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오프그리드 노드 아키텍처"@ko ;
+    skos:definition "분산형 지식 기반의 영구 가동을 보장하기 위해 독립 재생 에너지원으로 구동되는 저소비 국소 서버 클러스터를 설계함."@ko . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "EMP 대응 및 아날로그 차폐"@ko ;
+    skos:definition "태양 폭풍이나 전자기 교란으로부터 핵심 에너지 제어기와 데이터 호스팅 하드웨어를 보호하도록 설계된 물리 기반 시설 및 패러데이 차폐."@ko . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산형 발전 및 마이크로그리드"@ko . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공동체 소유 태양광 어레이"@ko ;
+    skos:definition "기업 전력망에 의존하지 않고 지역 전력을 공유하는 협동조합 소유의 근린 단위 태양광 발전."@ko . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "피코 수력 및 마이크로 수력 운동"@ko ;
+    skos:definition "생태 파괴적인 댐 없이 소규모 국소 수류에서 지속적 기저 전력을 수확함."@ko . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "소규모 풍력 발전"@ko ;
+    skos:definition "국소 전력 생산을 위해 오픈소스의 손쉽게 수리 가능한 풍력 터빈(예: 목재 날개를 깎은 축방향 자속 발전기)을 활용함."@ko . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "P2P 에너지 거래"@ko ;
+    skos:definition "인접 구조물 간에 잉여 전기 부하를 자동으로 분배하고 균형을 맞추도록 하는 분산 원장."@ko . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기계 및 적정 기술"@ko . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수력 램 펌프"@ko ;
+    skos:definition "외부 전력 입력 없이 흐르는 물의 운동 에너지를 이용해 그 물의 일부를 위로 펌핑함."@ko . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자전거 구동 및 운동 기계"@ko ;
+    skos:definition "직접 구동 벨트를 통해 인간의 운동 에너지로 기계 기구(믹서, 제분기, 세탁기)를 구동함."@ko . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "풍력 구동 기계식 펌핑"@ko ;
+    skos:definition "전기 변환을 완전히 거치지 않고 우물물을 퍼 올리거나 연못을 폭기하는 데 직접 사용되는 전통적 다엽 풍차."@ko . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "가정용 기기 및 부하 자립"@ko . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기계 구동 가전"@ko ;
+    skos:definition "전력망 의존성을 제거하기 위해 직접 기계 입력(예: 발판식 세탁기, 수동 제분기)으로 작동하도록 \"스마트\" 가전을 재설계함."@ko . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "열질량 식품 보존"@ko ;
+    skos:definition "에너지 집약적인 압축기식 냉장에서 벗어나 부패성 식품 저장을 위한 수동 \"지어\" 항아리(증발 냉각)와 깊은 땅속 저장고를 활용함."@ko . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "태양열 조리 허브"@ko ;
+    skos:definition "전기 저항 가열을 거치지 않고 베이킹과 끓임에 필요한 고열 에너지를 진공관 집열기나 포물면 집광기로 제공함."@ko . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "목재 연소 온수 난방"@ko ;
+    skos:definition "겨울철 필수 공간 난방의 부산물로 가정용 온수와 바닥 복사 난방을 제공하기 위해 목재 난로에 2차 수회로를 통합함."@ko . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "폐열 회수 가전"@ko ;
+    skos:definition "일반적으로 하수로 버려지는 열에너지를 포집·재사용하기 위해 식기세척기와 샤워 배수구에 열교환기를 설치함."@ko . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "저전압 DC 가전 전환"@ko ;
+    skos:definition "낭비적인 AC/DC 인버터 변환 없이 태양광 배터리 뱅크에서 LED 조명, 냉장고, 노트북에 직접 전력을 공급하도록 가정 기반 시설을 12V/24V DC로 표준화함."@ko . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "열 상변화 물질(PCM) 저장"@ko ;
+    skos:definition "조리 및 난방 기기에 염수화물이나 특정 파라핀 왁스를 통합하여 일관된 야간 방출을 위한 열에너지를 저장함."@ko . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "중력식 온수 공급"@ko ;
+    skos:definition "전기 급수 펌프와 가압 시스템의 필요성을 없애고 태양열로 가열된 옥상 탱크를 중력식으로 공급함."@ko . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "블로어도어 및 열외피 기밀화"@ko ;
+    skos:definition "건물 외피라는 '가전'으로, 공기 침투를 제거하여 에너지가 생산되기 전에 1차 냉난방 부하를 줄임으로써 에너지 효율을 극대화하는 것."@ko . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "사이클론식 및 기계식 원심분리"@ko ;
+    skos:definition "세탁수 탈수를 위해 고효율·인력 구동 또는 저회전 모터 구동 원심분리기를 도입하여 후속 기계 건조에 필요한 에너지를 줄이는 것."@ko . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "바이오매스 및 재생 열에너지"@ko . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "소규모 바이오가스 소화조"@ko ;
+    skos:definition "음식물 쓰레기와 인분의 혐기성 분해에서 메탄을 포집하여 자립적·계통 외 요리 연료를 제공하는 것."@ko . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "연료용 목재를 위한 맹아림 혼농임업"@ko ;
+    skos:definition "뿌리계를 죽이지 않고 순환적으로 수확할 수 있는 빠르게 자라는 수종(버드나무, 개암나무 등)을 관리하는 것."@ko . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "목재가스(합성가스) 발생기"@ko ;
+    skos:definition "열분해를 통해 폐바이오매스를 가연성 가스로 전환하여 심각한 전력 부족 시 개조된 내연기관이나 발전기를 가동할 수 있게 하는 것."@ko . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물학적·열적 통합"@ko . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "조류 바이오연료 및 광생물반응기"@ko ;
+    skos:definition "표토를 고갈시키지 않고 지속 가능하게 가연성 바이오디젤을 생산하기 위해 폐쇄 순환 수계에서 고지질 조류 균주를 배양하는 것."@ko . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "미생물 연료전지(식물 에너지)"@ko ;
+    skos:definition "토양 미생물과 살아 있는 식물 뿌리계의 전자 전달로부터 연속적인 저전압 생물전기를 직접 수확하는 것."@ko . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "경관 열역학"@ko ;
+    skos:definition "열질량, 수체, 방풍림을 활용한 물리적 지형을 설계하여 열에너지를 유도하고 수동적 냉원과 태양열 포집부를 만드는 것."@ko . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "동물 열 시너지"@ko ;
+    skos:definition "가축 사육 공간을 인간 거주 공간과 구조적으로 통합하여 동물이 발생시키는 주변 대사열을 안전하게 포집·활용하는 것."@ko . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "고급 유기 단열재"@ko ;
+    skos:definition "양모, 대마, 짚 등 생물 소재 내에 갇힌 공기를 활용하여 공간의 냉난방에 필요한 열에너지를 대폭 줄이는 것."@ko . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "첨단 기계 및 운동 에너지 수확"@ko . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "압전 에너지 수확"@ko ;
+    skos:definition "보도, 도로, 유동 인구가 많은 구역에 압력 감응 소재를 통합하여 발걸음과 움직임을 유용한 전기 펄스로 전환하는 것."@ko . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "열전 발전기(TEG)"@ko ;
+    skos:definition "제벡 효과 모듈을 활용하여 열차이(예: 스토브의 뜨거운 표면과 찬 수도관 사이)를 직류 전기로 직접 전환하는 것."@ko . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "대기 에너지 수확"@ko ;
+    skos:definition "대기 중 정전하 또는 지면과 전도성 고가 구조물 사이의 전위차를 포집하는 방법을 연구하는 것."@ko . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "유압 증압"@ko ;
+    skos:definition "소규모 수동 유체 실린더를 사용하여 전기 없이 대형 장작 쪼개기나 분쇄 같은 특수 작업을 위한 기계력을 증폭하는 것."@ko . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "가변 형상 풍력 수확"@ko ;
+    skos:definition "전자식이 아닌 기계식으로 조정되는 풍력 터빈 블레이드 피치를 설계하여 크게 변하는 풍속에서도 최적 회전수를 유지하는 것."@ko . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "시스템 최적화 및 배전"@ko . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "열 캐스케이딩(엑서지 관리)"@ko ;
+    skos:definition "고급 열을 먼저 산업 공정에 사용하고, 이어서 중급 열은 난방에, 저급 열은 온실 기후 제어에 계단식으로 활용하도록 인프라를 계획하는 것."@ko . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "에너지 밀집형 천연 단열재(진공 및 에어로겔)"@ko ;
+    skos:definition "짚·섬유와 고성능 에어로겔 유사 소재(예: 실리카가 풍부한 점토)를 결합하여 '초단열' 등급을 달성하는 전통 단열의 혁신."@ko . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수동 복사 냉각(하늘 복사기)"@ko ;
+    skos:definition "심우주 냉원을 향한 선택적 표면 패널을 사용하여 더운 맑은 날에도 유체를 수동적으로 냉각하는 것."@ko . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기계 시스템의 회생 제동"@ko ;
+    skos:definition "화물 운반 기구의 정지나 하강 시 일반적으로 손실되는 에너지를 포집하는 도르래 및 기어 시스템을 설계하는 것."@ko . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "전해 수소 저장"@ko ;
+    skos:definition "잉여 태양광·풍력 에너지를 이용해 물을 수소로 분해하여 장기 연료 저장용으로 쓰고, 연료전지나 버너에 활용하는 지역 자립형 계통 외 시스템을 구축하는 것."@ko . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재활용 하드웨어 및 폐기물 에너지화"@ko . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재활용 교류발전기 및 고정자 재권선"@ko ;
+    skos:definition "폐차 교류발전기를 영구자석 발전기(PMG)로 개조하여 계통 외 풍력·수력 발전에 활용하는 것."@ko . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "폐기물 에너지화 열분해"@ko ;
+    skos:definition "농업·생물·비재활용 폐기물을 저산소·고온 환경에서 처리하여 가연성 합성가스와 바이오오일을 추출하는 것."@ko . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지열 공기 교환(지중관)"@ko ;
+    skos:definition "환기 파이프를 동결선 아래 깊이 매설하여 지구의 일정한 지중 온도를 활용한 수동적·무에너지 기후 제어를 하는 것."@ko . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "광합성 바이오매스 극대화"@ko ;
+    skos:definition "열 난방용 밀집형 재생 생물 배터리로서 빠르게 자라는 C4 식물을 의도적으로 재배하는 것."@ko . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "운동 에너지 플라이휠 배터리"@ko ;
+    skos:definition "대형 저마찰 회전 강철 또는 콘크리트 바퀴를 활용하여 단기 고출력 기계 작업용 운동 에너지를 저장하는 것."@ko . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "물 주권 및 수문학"@ko ;
+    skos:definition "이 영역은 수자원의 분산형 수집, 정화, 보존을 다룬다. 지자체 파이프라인과 무관하게 영구적인 물 안보를 보장하기 위해 수동적 시스템과 생태적 통합을 강조한다."@ko . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수동적 물 수확 및 토공"@ko . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "키라인 설계 및 스웨일"@ko ;
+    skos:definition "빗물을 느리게 하고, 스며들게 하며, 경관 전반에 퍼뜨려 토양을 수동적으로 수분 공급하고 대수층을 함양하는 지형 조성 기법."@ko . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "빗물 집수 건축"@ko ;
+    skos:definition "지붕 표면, 초기 우수 분리기, 국지적 저수조를 설계하여 강수를 포집·저장해 가정용으로 사용하는 것."@ko . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "이슬 연못 및 안개 수확"@ko ;
+    skos:definition "건조 기후에서 응결과 국지적 지형을 활용하여 대기 중 수분을 포집하는 저기술 인프라."@ko . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자연 정화 및 여과"@ko . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물학적 모래 및 숯 여과기"@ko ;
+    skos:definition "자갈, 모래, 활성화 바이오차를 활용하여 병원체와 중금속을 제거하는 다층 무전력 여과 시스템."@ko . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "식물정화 및 갈대 습지"@ko ;
+    skos:definition "특정 수생 식물과 습지 생태계를 활용하여 회색수를 안전하게 여과·처리하여 농업용으로 재이용하는 것."@ko . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "태양열 담수화 및 증류"@ko ;
+    skos:definition "수동 태양열 에너지를 이용하여 염수나 오염된 수원에서 순수를 증발·응축하는 것."@ko . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "식량 시스템 및 농생태학"@ko ;
+    skos:definition "표토를 복원하고 공급망을 지역화하는 회복력 있고 저투입의 식량 생산에 초점을 둔다. 이 영역은 석유화학 농업을 거부하고 폐쇄 순환적이며 다세대에 걸친 식량 안보를 지향한다. 다음도 포함한다: 16. 농업 및 농생태학: 진화적 재배: 이 영역은 식량 시스템의 조용하고 점진적인 진화, 즉 취약한 산업화 농업에서 견고한 다년생 복합재배로의 전환에 초점을 둔다. 토양 생물학, 유전적 다양성, 그리고 농업을 경관의 자연적 진화 궤적에 통합하는 것을 우선시한다."@ko . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "다년생 농업 및 식량 숲"@ko . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "신트로픽 농업 및 계승 재배"@ko ;
+    skos:definition "자연림의 구조를 모방하여 외부 비료가 전혀 필요 없는 고수확 간작 식량 시스템을 재배하는 것."@ko . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "과수원 관리 및 임목방목"@ko ;
+    skos:definition "수목 작물과 방목 가축을 통합하여 토지 효율을 극대화하고 토양 유기물을 지속적으로 축적하는 것."@ko . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "도시 및 소규모 퍼머컬처"@ko ;
+    skos:definition "수직 재배와 국지적 양분 순환을 포함하여 제한된 공간을 위한 고밀도 폐쇄 순환 식량 생산."@ko . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "보존 및 심층 저장"@ko . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "뿌리 저장고 및 흙 냉각 저장"@ko ;
+    skos:definition "지구의 주변 온도를 활용하여 뿌리채소와 내한 작물을 겨울 내내 보존하는 지하 구조물."@ko . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "젖산 발효 및 염장"@ko ;
+    skos:definition "유익균을 활용하여 수확물을 안전하게 저장하고 영양가를 높이는 전통적 저에너지 보존 방법."@ko . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "태양열 건조 및 훈연"@ko ;
+    skos:definition "과일, 육류, 허브를 수년간 안정적으로 보존하기 위한 수동적 수분 감소 기법."@ko . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "정보기술 및 데이터 주권"@ko ;
+    skos:definition "이 영역은 영구적이고 변경 불가능한 지식 유통에 필요한 디지털 인프라를 구축한다. 감시 자본주의를 거부하고 프라이버시, 암호학적 영속성, 인간이 작성한 진실을 우선시한다."@ko . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "영구 보존 및 분산형 저장"@ko . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "영구 데이터 원장"@ko ;
+    skos:definition "탈중앙화 블록위브 기술(예: Arweave)을 활용하여 중앙 서버 노후화 없이 핵심 지식을 250년 이상 보존하는 것."@ko . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "비수익화 인프라"@ko ;
+    skos:definition "사용자 데이터는 상품이 아니라는 철학 아래 기본적 프라이버시 아키텍처로 구축된 플랫폼."@ko . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "주권 디지털 도서관(D-Libraries)"@ko ;
+    skos:definition "사서, 저자, 데이터 아키비스트가 공공 영역 및 역사 문헌을 보호할 수 있도록 맞춤화된 검열 불가능하고 전 세계적으로 접근 가능한 저장소."@ko . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "인식론적 무결성 및 네트워크 아키텍처"@ko . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "인간 저작 출처 증명(D-SAFE)"@ko ;
+    skos:definition "플랫폼이 엄격히 인간이 작성한 콘텐츠만 유통하도록 하는 검증 프레임워크로, 합성 또는 AI 생성 오염으로부터 자유로운 안식처를 만드는 것."@ko . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "로컬 우선 및 오프라인 지원 소프트웨어"@ko ;
+    skos:definition "완전히 오프라인으로 작동하고 연결이 가능할 때만 탈중앙화 P2P 네트워크와 동기화하도록 설계된 애플리케이션."@ko . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자체 호스팅 노드 및 메시 네트워킹"@ko ;
+    skos:definition "공동체가 자체 지역 데이터 인프라를 호스팅하고 지역 무선 및 메시 라우터로 통신할 수 있도록 역량을 부여하는 것."@ko . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "건강 및 전인 의학"@ko ;
+    skos:definition "고도로 중앙집권적이고 공급망에 의존하는 의료 시스템에서 벗어나 지역화된 예방 치료, 약초학, 공동체가 관리하는 치유 관행으로 전환한다."@ko . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "식물 약학 및 약국"@ko . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "약용 허브 재배"@ko ;
+    skos:definition "1차 의료 개입을 위한 지역 약전(팅크처, 연고, 습포)을 재배·채집·가공하는 것."@ko . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "균류 의학"@ko ;
+    skos:definition "면역 지원, 인지 건강 및 항균 용도로 특정 진균 종을 활용하는 것."@ko . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "세대 간 치유 지식"@ko ;
+    skos:definition "전통적이고 생물지역적인 의학 지식과 민간 요법을 보존하고 실천하는 것."@ko . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "예방 관리 및 신체 건강"@ko . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "약으로서의 식량(영양 자율성)"@ko ;
+    skos:definition "영양 밀도가 높고 지역에서 발효되며 정제되지 않은 식품을 활용하여 기초 대사 건강을 유지하는 것."@ko . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "소마틱 경험 및 트라우마 해소"@ko ;
+    skos:definition "신경계 조절 이상을 다루고 집단적 또는 개인적 트라우마를 처리하기 위한 공동체 기반 실천."@ko . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "탈중앙화 조산 및 완화 의료"@ko ;
+    skos:definition "제도적 시설보다 지역 실무자에 의존하여 공동체 내에서 출생과 임종 전환을 지원하는 것."@ko . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "교육 및 분산형 교수학"@ko ;
+    skos:definition "지식과 기술이 세대를 넘어 전수되는 방식을 재정의하며, 표준화된 산업화 학교 교육에서 경험적이고 자기 주도적이며 공동체 통합적인 학습으로 나아간다. 다음도 포함한다: 34. 교육 및 기술 전수: 지식을 효과적으로 앞으로 전달하는 방법에 초점을 둔다."@ko . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "체험 및 자립 학습"@ko . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "탈학교화 및 자기 주도 교육"@ko ;
+    skos:definition "학습자가 타고난 호기심을 따르도록 하여 교육을 일상적 공동체 생존 및 사업에 직접 통합하는 것."@ko . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "숲 학교 및 장소 기반 학습"@ko ;
+    skos:definition "교육을 전적으로 지역 생물군계 안에 두고 생태학, 식물학, 생존을 기초 지식으로 가르치는 것."@ko . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "길드 도제 교육"@ko ;
+    skos:definition "건축, 농업, 코딩 등 직업을 실제 현장 적용을 통해 가르치는 직접적이고 실습 중심의 멘토링을 부활시키는 것."@ko . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오픈소스 교육과정"@ko . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "탈중앙화 기술 공유"@ko ;
+    skos:definition "제도적 장벽이나 재정적 장벽 없이 실용 지식을 거래하는 데 전념하는 플랫폼과 공동체 허브."@ko . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "세대 간 지식 전수"@ko ;
+    skos:definition "노년층이 깊은 역사적·문화적·실용적 지식을 청년층에게 전달할 수 있는 구조화된 기회를 만드는 것."@ko . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재료과학 및 저기술 제작"@ko ;
+    skos:definition "필요한 도구와 재료에 대한 지역화된 생산 방법을 확립하며, 천연 요소, 폐자재 회수, 그리고 글로벌 공급망 없이 유지 가능한 공정을 우선시한다. 다음도 포함한다: 35. 재료과학 및 저기술 제작(고급): 지역 규모에서의 재료 합성과 정제에 초점을 둔다."@ko . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지역 금속공학 및 단조"@ko . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "고철 회수 및 소규모 제련"@ko ;
+    skos:definition "지역의 고열 태양열 또는 바이오매스 용광로를 사용하여 버려진 금속(알루미늄, 강철)을 회수·용해하여 사용 가능한 원자재로 만드는 것."@ko . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "대장장이 기술 및 도구 제작"@ko ;
+    skos:definition "최소한의 에너지 투입으로 필수 수공구, 농기구 및 구조용 철물을 손으로 단조하는 것."@ko . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "냉간 금속 가공"@ko ;
+    skos:definition "에너지 집약적인 용접 대신 물리적 지렛대, 리벳팅, 접기를 통해 금속을 성형하고 활용하는 것."@ko . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "천연 고분자 및 흙 공예"@ko . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "바이오 플라스틱 및 균사체 제작"@ko ;
+    skos:definition "전분, 농업 폐기물, 균류 네트워크를 활용하여 석유계 플라스틱의 생분해성 대체재를 설계하는 분야."@ko . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "유리 불기 및 모래 주조"@ko ;
+    skos:definition "패시브 태양광 창호, 유체 저장, 열 질량을 위한 지역화된 유리 생산."@ko . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "세라믹 및 토기"@ko ;
+    skos:definition "식품 저장, 수질 여과, 고온 내화 벽돌을 위해 지역 점토 퇴적층을 활용하는 분야."@ko . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "섬유 및 윤리적 의류 생산"@ko ;
+    skos:definition "패스트 패션과 미세 플라스틱에서 벗어나 지역화되고 생분해 가능한 직물 생산으로 나아가며, 내구성, 수선, 천연 가공을 강조한다."@ko . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재생 섬유"@ko . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "인피 섬유(대마, 아마, 쐐기풀)"@ko ;
+    skos:definition "석유화학 비료가 전혀 필요 없고 물 사용이 적은 고수확·내구성 식물 섬유를 재배하고 가공하는 분야."@ko . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "윤리적 동물 섬유"@ko ;
+    skos:definition "양모, 알파카, 실크를 총체적 방목 및 혼농임업 체계에 안전하게 통합하여 활용하는 분야."@ko . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "가죽 공예 및 천연 무두질"@ko ;
+    skos:definition "고독성 크롬 화학물질 없이 뇌 무두질 또는 지역 수피(탄닌)를 사용하여 가죽을 가공하는 분야."@ko . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "제작 및 순환성"@ko . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "직조기 및 수직 직조"@ko ;
+    skos:definition "손으로 만든 목재 직조기를 사용한 분산형 기계적 직물 생산."@ko . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "천연 식물 염색"@ko ;
+    skos:definition "독성 폐수 없이 뿌리, 잎, 광물(예: 꼭두서니, 인디고, 철)을 활용하여 직물을 염색하는 분야."@ko . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "가시적 수선 및 업사이클링"@ko ;
+    skos:definition "사시코 바느질과 같은 의류 수선을 예술 형식으로 삼아 직물의 수명을 무한히 연장하는 분야."@ko . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "교통 및 느린 이동성"@ko ;
+    skos:definition "화석연료나 고도로 복잡하고 수리 불가능한 전기차 인프라에 의존하지 않는 물류와 인간 이동을 재구상한다."@ko . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "저영향 해양 및 수로"@ko . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "범선 화물 및 풍력 물류"@ko ;
+    skos:definition "첨단 무배출 범선 및 돛 장비 기술을 활용하여 대양과 하천을 통해 대량 화물을 운송하는 분야."@ko . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "운하 네트워크 및 인력 선박"@ko ;
+    skos:definition "에너지 효율적인 중량 운송을 위해 지역 수로, 카누, 바지선을 활용하는 분야."@ko . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기계 및 축력 견인"@ko . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "화물 자전거 및 벨로모빌"@ko ;
+    skos:definition "중량 화물, 도구, 지역 상거래를 위해 개조된 인력 운송 수단."@ko . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "역축 동력"@ko ;
+    skos:definition "기계식 트랙터가 지속 불가능한 곳에서 단거리 중량 운반과 농업 경작을 위해 소, 말, 노새를 통합하는 분야."@ko . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "중력 및 케이블카 운송"@ko ;
+    skos:definition "자연 지형을 활용하여 화물을 내리거나 균형추를 사용하여 가파른 경사면 위로 자재를 운반하는 분야."@ko . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "폐기물 자원화 및 심층 순환성"@ko ;
+    skos:definition "모든 폐기물을 새로운 시스템의 투입물로 취급한다. 이 영역은 기존 오염을 정화하고 인간 정주지가 독성 배출을 전혀 내지 않도록 하는 데 초점을 둔다. 다음도 포함한다: 36. 폐기물 자원화 및 심층 순환성(고급): 모든 산출물의 순환을 닫는 고수준의 통합 시스템에 초점을 둔다. | 25. 폐기물 자원화 및 심층 순환성(고급): 모든 산출물의 순환을 닫는 고수준의 통합 시스템에 초점을 둔다."@ko . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물학적 정화"@ko . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "균사체 정화"@ko ;
+    skos:definition "특정 균류(예: 느타리버섯)를 활용하여 토양의 석유화학 유출, 플라스틱, 중금속 오염을 분해하는 분야."@ko . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "바이오차 생산"@ko ;
+    skos:definition "유기 폐기물을 열분해하여 수천 년간 탄소를 격리하면서 토양 미생물의 고밀도 서식지로 기능하는 안정적 탄소 격자를 만드는 분야."@ko . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "동애등에(BSF) 소화기"@ko ;
+    skos:definition "특정 곤충 유충을 사용하여 대량의 음식물 쓰레기를 가금류용 고품질 단백질과 비옥한 분변토로 신속히 처리하는 분야."@ko . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "구조적 순환성"@ko . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "해체 설계(DfD)"@ko ;
+    skos:definition "수명 종료 시 쉽게 분해되어 원자재를 완벽하게 회수할 수 있도록 물리적 제품과 건물을 설계하는 분야."@ko . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"제로 매립\" 프로토콜"@ko ;
+    skos:definition "도시 폐기물 100%를 완전히 차단, 분류, 처리하도록 설계된 공동체 협약과 물리적 인프라."@ko . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공동체 안보 및 재난 회복력"@ko ;
+    skos:definition "군사화된 국가 권력에 의존하지 않고 체계적 충격, 자연재해, 외부 침략으로부터 공동체, 지식, 인프라를 보호하기 위한 프레임워크. 다음도 포함한다: 26. 회복력 및 위기 연속성: 심각하고 지속적인 조건에서 핵심 운영을 유지하는 데 초점을 둔다. | 19. 재난 회복력 및 비상 대비: 분산형 저기술 대비를 통해 위기 중 공동체 기능을 유지하는 데 초점을 둔다."@ko . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자율 대응"@ko . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산형 응급 분류(CERT)"@ko ;
+    skos:definition "의료 응급 상황, 화재, 구조 붕괴에 대비한 공동체 주도 응급 대응 훈련."@ko . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "상호 방위 및 긴장 완화"@ko ;
+    skos:definition "위협 완화, 상황 인식, 경계 집행에 중점을 둔 비폭력 공동체 방위 구조를 조직하는 분야."@ko . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "식량 및 에너지 비축"@ko ;
+    skos:definition "급성 전신적 실패에 대비하여 재래종 종자, 의료 용품, 장기 에너지 저장의 고도로 보호된 분산형 비축을 구축하는 분야."@ko . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "복원력 있는 통신"@ko . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "아마추어 무선 및 오프그리드 중계"@ko ;
+    skos:definition "디지털 네트워크 붕괴 시 전 세계적으로 통신하기 위한 물리적 하드웨어와 운용 지식을 유지하는 분야."@ko . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "사전 지정 은닉처 및 아날로그 메시징"@ko ;
+    skos:definition "강한 감시 또는 기술적 실패 시 지역 내에서 중요 정보를 공유하기 위한 안전한 비디지털 방법."@ko . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "퍼머컬처 설계 및 윤리"@ko . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "핵심 윤리(지구 돌봄, 사람 돌봄, 공정한 몫)"@ko ;
+    skos:definition "생태적 건강, 인간 존엄, 잉여의 시스템 내 재분배를 보장함으로써 모든 농업·사회 설계를 규율하는 것."@ko . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "구역 및 섹터 계획"@ko ;
+    skos:definition "사용 빈도에 따라 농장 요소를 공간적으로 조직하고(구역 0~5), 유입되는 자연 에너지(햇빛, 바람, 불, 물 섹터)를 전략적으로 관리하는 것."@ko . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "관찰 및 부지 읽기(SADIMET)"@ko ;
+    skos:definition "어떤 물리적 개입 이전에 오랜 숙고를 통한 관찰(조사, 평가, 설계, 실행, 유지, 평가, 조정)을 수행하는 기초 실천."@ko . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기능 중첩(다기능 요소)"@ko ;
+    skos:definition "모든 요소가 최소 세 가지 기능을 수행하도록 경관을 설계하는 것(예: 연못은 관개, 열질량, 수생 서식지를 제공)."@ko . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "가장자리 효과 극대화"@ko ;
+    skos:definition "서로 다른 생태계(예: 숲과 목초지) 사이에 복잡하고 굴곡진 경계를 설계하여 교차 지점에서 생물다양성과 생물학적 수확을 기하급수적으로 높이는 것."@ko . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "상대적 위치 및 요소 연결성"@ko ;
+    skos:definition "한 요소의 폐기물 산출물이 즉시 다른 요소의 필요한 투입물이 되도록 농장 요소를 배치하는 것(예: 닭장을 퇴비장 바로 위쪽 경사에 배치)."@ko . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물학적 천이 유도"@ko ;
+    skos:definition "민토양에서 선구 잡초, 관목층을 거쳐 궁극적으로 극상림 수관에 이르기까지 경관의 진화를 의도적으로 설계하는 것."@ko . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "미기후 조작"@ko ;
+    skos:definition "토공, 밀식, 수체를 활용하여 더 따뜻하거나 더 시원하거나 더 습한 국지적 공기 주머니를 만들어 다양한 작물의 생존을 지원하는 것."@ko . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "에너지 포집 및 저장"@ko ;
+    skos:definition "물, 햇빛, 바이오매스가 풍부할 때 가로막아 포집하고 가뭄이나 겨울을 위해 경관에 수동적으로 저장하는 것."@ko . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "다양성 활용 및 가치 부여"@ko ;
+    skos:definition "다양한 식물·동물 유전자에 의존하여 단일 질병이나 기후 사건이 전체 식량 공급을 붕괴시킬 수 없도록 고도로 회복력 있는 농장 시스템을 구축하는 것."@ko . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "퍼머컬처 실무 적용"@ko . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "구역 및 섹터 매핑"@ko ;
+    skos:definition "사용 빈도와 유입 자연 에너지에 따라 농장 요소를 조직하는 방법에 관한 안내서와 사례 연구."@ko . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "도시 및 소규모 퍼머컬처"@ko ;
+    skos:definition "제한된 공간과 소규모 농가에 맞춘 고밀도 폐쇄 순환 식량 생산 매뉴얼."@ko . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "축산 및 통합"@ko . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "전체론적 목초지 관리"@ko ;
+    skos:definition "무리 방목, 임목방목, 반추동물을 활용한 표토 심화 및 탄소 격리를 다루는 문헌."@ko . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "가금 이동식 우리 및 해충 관리"@ko ;
+    skos:definition "이동식 가금 시스템을 활용하여 해충 생활사를 관리하고 유기적으로 비옥도를 분배하는 문헌."@ko . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "양봉장 및 수분매개자 재배"@ko ;
+    skos:definition "양봉, 벌통 관리, 야생 수분매개자 개체군을 지원하는 경관 설계의 실천."@ko . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "첨단 재배 기법"@ko . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "과수 재배 및 접수 교환"@ko ;
+    skos:definition "과수·견과수 접목, 전정, 기후 적응형 유전자원 보존에 관한 상세 방법론."@ko . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "균사체 배양 및 균류 통합"@ko ;
+    skos:definition "식용 및 약용 버섯 종으로 기질과 산림 토양을 접종하는 과학과 실천."@ko . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "시장 원예 및 생물집약적 일년생 재배"@ko ;
+    skos:definition "영구 이랑과 밀식 계승 재배를 활용하는 저경운·고수확 채소 생산 기법."@ko . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "토공 및 토양 비옥도"@ko . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수문 토공"@ko ;
+    skos:definition "스웨일, 키라인 쟁기질, 계단식 경작을 구축하여 경관에 물을 수동적으로 포집·저장하는 공학 매뉴얼."@ko . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "퇴비화 및 생물학적 개량제"@ko ;
+    skos:definition "고온 퇴비화, 지렁이 사육(버미컬처), 바이오차 접종, 폭기 퇴비차의 화학과 생물학."@ko . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "토양 및 생물학적 기반"@ko . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "균근 네트워크 관리"@ko ;
+    skos:definition "토양 내 균류 공생 관계를 의도적으로 육성하여 양분 생물이용도와 수목 뿌리 회복력을 극대화하는 것."@ko . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "액상 생물학적 개량제(퇴비차)"@ko ;
+    skos:definition "합성 비료에 의존하지 않고 퇴화된 토양 생물상을 신속히 회복하기 위해 폭기된 미생물 풍부 접종액을 배양하는 것."@ko . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "현장 내 비옥도 순환"@ko ;
+    skos:definition "농장 내 바이오매스(맹아림, 녹비)를 활용하여 경계 내에서 필요한 모든 비옥도를 생성하고 외부 투입물에서 벗어나는 것."@ko . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "다년생 및 천이 시스템"@ko . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "식량림 진화"@ko ;
+    skos:definition "다년생 견과·과일·약용 층이 성숙함에 따라 일년생 작물을 단계적으로 퇴출시키는 계승적 식재를 통해 식용 경관을 관리하는 것."@ko . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "신트로픽 혼농임업"@ko ;
+    skos:definition "식재 패턴을 숲의 자연적 성숙 주기와 정렬시켜 시간이 지남에 따라 토양을 개선하는 고밀도·고수확 식량 체계를 조성하는 것."@ko . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재래종 종자 주권 및 적응"@ko ;
+    skos:definition "지역 기후 적응에 유리한 종자를 채종·재파종하여 특정 생물지역에 맞는 강건한 유전 자원을 점진적으로 진화시키는 것."@ko . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "통합 경관 관리"@ko . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "전체론적 관리 방목(무리 방목)"@ko ;
+    skos:definition "가축으로 야생 무리의 행동을 모방하여 통제된 고밀도 방목 주기를 통해 목초지 회복을 촉진하고 탄소를 격리하며 표토 깊이를 키우는 것."@ko . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "임목 방목 체계"@ko ;
+    skos:definition "동일한 토지에서 가축 사육과 목재 생산을 동시에 진화시켜 토지 생산성, 동물 복지 및 미기후 안정성을 향상시키는 것."@ko . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "양어식물 순환 체계"@ko ;
+    skos:definition "수산 단백질 생산(어류, 갑각류)과 수경 식물 재배를 통합하여 공생적이고 영양분을 재순환하는 식량 허브를 만드는 것."@ko . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "진화적 도구 및 기반 시설"@ko . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "소규모 적정 기계화"@ko ;
+    skos:definition "토양을 다지지 않고 막대한 자본 투자 없이 정밀 농업을 가능하게 하는 소규모·연료 효율적·인력 구동 도구를 사용하는 것."@ko . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "스마트 생물군계 센서"@ko ;
+    skos:definition "저전력 지역 환경 모니터링을 활용하여 실시간 미기후 피드백에 따라 관개와 식재 밀도를 점진적으로 조정하는 것."@ko . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "통합 병해충 관리(IPDM)"@ko . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물학적 천적 유인"@ko ;
+    skos:definition "유익한 곤충(꽃등에, 풀잠자리, 포식성 딱정벌레 등)의 서식지를 적극 조성하여 해충 개체군을 자연적으로 관리하는 것."@ko . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "식물 기반 면역 지원"@ko ;
+    skos:definition "발효 식물 추출물(예: 쇠뜨기 규소, 버드나무 살리실산)을 사용하여 병원체와 환경 스트레스에 대한 작물 저항성을 높이는 것."@ko . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "피난처 및 유인 작물 재배"@ko ;
+    skos:definition "저가 작물을 전략적으로 식재하여 해충을 주요 식량 작물에서 멀어지게 하고 화학적 개입 없이 생태적 균형을 유지하는 것."@ko . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "유전 및 종자 주권"@ko . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "참여형 식물 육종"@ko ;
+    skos:definition "지역 공동체 네트워크와 협력하여 특정 지역 미기후에서 탁월한 성과를 내는 작물 품종을 선발·개량하는 것."@ko . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "클론 번식 및 접수 교환"@ko ;
+    skos:definition "성공적인 과수 접목과 식물 분주를 체계적으로 기록·공유하여 현장 적응 유전 자원을 보존하는 것."@ko . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자원 및 에너지 순환"@ko . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "중력식 관개 설계"@ko ;
+    skos:definition "자연 지형과 등고선 도랑망을 활용하여 전기 펌핑 없이 중력으로 작물에 물을 공급하는 것."@ko . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "태양광 자동 토양 모니터링"@ko ;
+    skos:definition "저에너지 센서를 배치하여 수분과 영양 수준을 실시간으로 추적함으로써 정밀하고 최소 물 사용 관개 전략을 가능하게 하는 것."@ko . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "특화 생산 시스템"@ko . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "균류 혼농임업"@ko ;
+    skos:definition "숲 바닥과 수목 뿌리 구역에 식용 버섯 종을 접종하여 목재 폐기물을 고부가 단백질 작물로 전환하는 것."@ko . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "양봉장 및 수분 매개자 통합"@ko ;
+    skos:definition "건강하고 자립적인 꿀벌과 야생 수분 매개자 개체군을 지원하도록 농장 경관을 설계하여 과일·채소 수확량을 안정적으로 확보하는 것."@ko . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지중 미기후 농업"@ko ;
+    skos:definition "와리피니와 같은 흙 덮개 구조물을 활용하여 수동적 지열 안정성을 이용해 연중 재배 기간을 연장하는 것."@ko . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "첨단 혼농임업 및 목재 재배"@ko . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "맹아 갱신 및 수간 전정 관리"@ko ;
+    skos:definition "특정 수종(예: 버드나무, 개암나무, 밤나무)을 지상에서 순환적으로 수확하여 모체를 죽이지 않고 공예용 목재, 도구 자루, 연료를 지속적으로 생산하는 것."@ko . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "광역 간작"@ko ;
+    skos:definition "깊은 뿌리의 목재수 또는 견과수를 넓은 간격의 열로 전통 곡물·목초 체계와 통합하여 토지 이용 효율을 극대화하고 증발을 줄이며 방풍 보호를 제공하는 것."@ko . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "사료수 체계(임목 방목 사료)"@ko ;
+    skos:definition "뽕나무, 타가사스테, 미국자리공 등 고단백 수목 작물을 재배하여 가뭄이나 겨울철 목초 휴면기에 가축이 방목하거나 베어 떨어뜨려 먹이도록 하는 것."@ko . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "복합 다작 및 미기후"@ko . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "식물 길드 설계"@ko ;
+    skos:definition "각 식물이 중심 결실 수종에 뚜렷한 생태적 기능(질소 고정, 동적 축적, 해충 교란 등)을 제공하는 고도로 전문화된 다층 식물 군집을 설계하는 것."@ko . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "테라 프레타 및 바이오차 통합"@ko ;
+    skos:definition "접종된 바이오차, 골분, 퇴비를 사용하여 고대 아마존 분지의 초비옥하고 탄소 음성인 토양을 재현하는 깊고 회복력 있는 '검은 흙'을 적극 조성하는 것."@ko . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "동적 축적 식물 수확"@ko ;
+    skos:definition "컴프리, 보리지, 치커리 등 깊은 뿌리 식물을 체계적으로 재배하여 심토의 미량 광물을 흡수하게 하고 정기적으로 베어 얕은 뿌리 작물의 비료로 사용하는 것."@ko . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수동 태양열 재배 기간 연장"@ko ;
+    skos:definition "겨울 태양 각도에 맞춰 고단열 무가온 온실 또는 하이 터널을 설계하여 영하 조건에서도 강건한 식량을 지속 생산하는 것."@ko . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수생 및 지형 통합"@ko . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "치남파 및 고상 습지 농업"@ko ;
+    skos:definition "얕은 담수호나 운하 체계 안에 자가 관개되는 고비옥 인공 농업 섬을 조성하는 고대 메소아메리카 방식을 부활시켜 생산성이 높은 수륙 경계를 만드는 것."@ko . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "이동식 가금 트랙터"@ko ;
+    skos:definition "바닥 없는 이동식 가금 우리를 밭이나 과수원에 순차적으로 배치하여 해충 생활사를 겨냥하고 잡초 종자를 제거하며 고질소 퇴비를 필요한 곳에 정밀 살포하는 것."@ko . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "회복형 양식 연못"@ko ;
+    skos:definition "식물성 플랑크톤, 다양한 어종, 이매패류, 수생 식물의 균형을 자연적으로 맞추어 식량을 생산하면서 주변 경관의 거대한 열 질량 및 물 저장고 역할을 하는 다영양 단계 농장 연못을 설계하는 것."@ko . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "적응형 정책 프레임워크"@ko ;
+    skos:definition "실제 생태적 피드백에 따라 검토되고 진화하도록 설계된 거버넌스 규칙을 설계하는 것."@ko . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "탈중앙화 갈등 해결"@ko ;
+    skos:definition "대인 및 공동체 분쟁을 해결하기 위한 비적대적·회복적 경로를 구축하는 것."@ko . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "예술, 문화 및 재생적 표현"@ko ;
+    skos:definition "예술, 음악, 문화적 의례가 공동체를 생물지역과 가치에 정착시키는 역할에 초점을 둔다."@ko . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물지역 예술"@ko . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "천연 안료 및 재료 예술"@ko ;
+    skos:definition "지역에서 조달한 광물, 점토, 식물 염료를 사용하여 지역 정체성을 표현하는 전통 예술을 부흥시키는 분야."@ko . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생태 음향 표현"@ko ;
+    skos:definition "전자 증폭의 필요를 최소화하면서 경관의 자연 음향을 활용하는 음악 및 공연 공간을 개발하는 분야."@ko . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "문화적 연속성"@ko . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "통과 의례"@ko ;
+    skos:definition "삶의 전환을 표시하고 개인을 사회적·생태적 역할에 정착시키는 공동체 주도 의식을 확립하는 분야."@ko . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재생적 스토리텔링 및 신화"@ko ;
+    skos:definition "돌봄, 협력, 장기적 생태 균형을 존중하는 새로운 서사를 창조하는 분야."@ko . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지역사회 분류"@ko . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산형 상호 부조 네트워크"@ko ;
+    skos:definition "전신적 충격 시 식량, 의료 용품, 주거를 분배하기 위해 사전 조직된 네트워크."@ko . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "저기술 비상 통신"@ko ;
+    skos:definition "인터넷·전력망 장애 시 통신을 위한 비디지털 신호, 수기 신호, 물리적 메시지 전달 훈련."@ko . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "복원력 기반 시설"@ko . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "중복 생존 비축"@ko ;
+    skos:definition "홍수, 화재, 도난으로부터 보호된 필수 비부패성 물품(재래종 종자, 의료 키트)의 분산 저장."@ko . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공동체 주도 응급 대응 훈련"@ko ;
+    skos:definition "모든 공동체 구성원을 위한 현장 의학, 구조 수리, 위기 긴장 완화의 광범위한 훈련."@ko . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "물류 및 공급망 진화"@ko ;
+    skos:definition "지역적이고 윤리적이며 효율적인 상품 이동의 창출에 초점을 둔다. 다음도 포함한다: 33. 물류 및 인프라 회복력: 장기간의 스트레스 상황에서 신뢰할 수 있는 흐름과 저장을 보장하는 데 초점을 둔다."@ko . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지역화 물류"@ko . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "인력 화물 운송"@ko ;
+    skos:definition "고밀도·단거리 상품 배송을 위해 화물 자전거, 벨로모빌, 보행 트레일러를 사용하는 분야."@ko . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "협동 물류 허브"@ko ;
+    skos:definition "주문을 통합하여 개별 배송의 에너지 비용을 줄이는 공동체 운영 공유 창고."@ko . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "윤리적 공급망"@ko . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생산자-소비자 직접성"@ko ;
+    skos:definition "생산자에게 공정한 보상을 보장하는 개방형 원장 시장을 통해 중간 유통을 최소화하는 분야."@ko . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "진정 원가 투명 라벨링"@ko ;
+    skos:definition "제품의 총 생태적, 사회적, 에너지 비용을 공개하는 라벨링 표준을 개발하는 분야."@ko . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자연 서식지 및 생태 복원"@ko ;
+    skos:definition "비인간 종을 위한 서식지의 적극적 재야생화, 정화, 확장에 초점을 둔다."@ko . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "서식지 확장"@ko . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생태 회랑 연결성"@ko ;
+    skos:definition "비인간 종이 보호 서식지 패치 사이를 이동할 수 있도록 \"야생동물 회랑\"을 식재하고 관리하는 분야."@ko . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "토착 수분 매개자 인프라"@ko ;
+    skos:definition "지역 수분 매개자 감소 회복을 지원하는 특정 서식지(생울타리, 곤충 호텔)를 조성하는 분야."@ko . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "능동적 복원"@ko . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오염 부지의 식물 정화"@ko ;
+    skos:definition "초축적 식물을 사용하여 산업 또는 방치된 브라운필드 부지에서 독소를 흡수하는 분야."@ko . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "향토적 재야생화"@ko ;
+    skos:definition "역사적 생태계 건강을 회복하기 위해 지역 고유종을 식재하고 육성하는 분야."@ko . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "인간-동물 상생"@ko ;
+    skos:definition "가축 및 야생동물과의 윤리적이고 비착취적이며 상호 이익이 되는 관계에 초점을 둔다."@ko . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "윤리적 통합"@ko . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "동물 보조 비옥화"@ko ;
+    skos:definition "자연스러운 이동의 일환으로 닭, 염소, 소를 통제된 순환 주기로 활용하여 토양 건강을 구축하는 분야."@ko . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "역축 보조"@ko ;
+    skos:definition "특수 지형에서 장기간 비전력 동력이 필요한 작업을 위해 말이나 소를 통합하는 분야."@ko . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "야생동물 공존"@ko . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "비살상 억제"@ko ;
+    skos:definition "살상적 통제 대신 자연 장벽과 지능형 억제를 사용하여 작물을 보호하는 농업 시스템을 설계하는 분야."@ko . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "서식지 제공"@ko ;
+    skos:definition "가축의 필요와 야생 종의 다양성을 모두 지원하는 경관을 적극적으로 설계하는 분야."@ko . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "과학적 탐구 및 개방형 연구"@ko ;
+    skos:definition "시민 과학, DIY 실험실 작업, 지역화된 경험적 탐구에 초점을 둔다."@ko . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DIY 및 개방형 연구"@ko . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물지역 경험적 검증"@ko ;
+    skos:definition "마을 규모에서 \"과학적 방법\"을 활용하여 토양 건강, 수질, 작물 성과를 지역적으로 검증하는 것."@ko . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "오픈소스 실험실 장비"@ko ;
+    skos:definition "지역사회 보건 및 농업 검사를 위한 저비용·고정밀 도구(현미경, 배양기)의 설계를 제작하고 공유하는 것."@ko . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "시민 과학"@ko . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지역사회 주도 장기 연구"@ko ;
+    skos:definition "지역 기후, 종 수, 생태계 변화에 관한 다세대 데이터셋을 구축하는 것."@ko . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산형 동료 심사"@ko ;
+    skos:definition "착취적 출판사를 거치지 않고 엄격성을 유지하기 위해 탈중앙화된 공동체 내에서 과학적 성과를 동료 심사하는 것."@ko . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "영성 및 장소의 철학"@ko ;
+    skos:definition "다세대에 걸친 관리에 필요한 철학적·영적 토대를 발전시키는 데 초점을 둔다."@ko . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "장소의 철학"@ko . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생물지역 윤리"@ko ;
+    skos:definition "한 장소의 비인간 거주자들의 권리, 건강, 존엄을 명시적으로 가치 있게 여기는 윤리적 틀을 개발하는 것."@ko . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "심층 시간 명상"@ko ;
+    skos:definition "수천 년 후의 세대를 위한 돌봄을 키우며 개인의 시간 감각을 확장하도록 설계된 수행."@ko . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "영적 관리"@ko . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공유지 숭배"@ko ;
+    skos:definition "공유 자원을 신성하게 여겨 사유화로부터 보호하는 문화적·영적 수행."@ko . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "신성한 노동"@ko ;
+    skos:definition "유지, 수리, 돌봄을 영적 수행으로서 마음챙김과 헌신의 태도로 기르는 것."@ko . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "핵심 복원력"@ko . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "완만한 성능 저하 프로토콜"@ko ;
+    skos:definition "상위 입력이 실패할 때 저전력 수동 기능으로 되돌아가도록 프로그래밍되거나 설계된 시스템."@ko . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "아날로그 대체 수단"@ko ;
+    skos:definition "비디지털·비열화 형식(예: 석재, 마이크로필름, 인쇄물)으로 필수 지식, 운영 체제, 중요 기록을 유지하는 분야."@ko . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "시스템적 연속성"@ko . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산형 재무 비축 백업"@ko ;
+    skos:definition "공유 자산과 필수 자원 원장의 지리적으로 분산된 중복 사본."@ko . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "비상 인프라 모듈화"@ko ;
+    skos:definition "격리 상태에서 수리하거나 교체할 수 있는 독립적·교체 가능한 모듈로 핵심 시스템(물, 전력)을 설계하는 분야."@ko . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "친생물 및 진화적 공간"@ko . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "음향 생태학 설계"@ko ;
+    skos:definition "음경관을 능동적으로 조절하여 평온, 집중, 공동체 상호작용을 촉진하도록 실내 공간을 설계함."@ko . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "일주기 정렬 조명 경관"@ko ;
+    skos:definition "자연 광주기를 반영하도록 건축 개구부와 실내 조명을 설계하여 인체 대사 건강을 지원함."@ko . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공간 유연성"@ko . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "적응형 실내 경관"@ko ;
+    skos:definition "구조적 개조 없이 변화하는 공동체 요구에 대응하도록 모듈식의 재구성 용이한 벽체와 가구를 갖춘 실내 공간을 조성함."@ko . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "토착 공간 논리"@ko ;
+    skos:definition "사회적 응집력과 열 효율을 자연스럽게 촉진하는 주거 배치에 관한 역사적 선례를 활용함."@ko . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수리 및 유지보수 문화"@ko ;
+    skos:definition "인프라를 장기적으로 유지하는 철학과 실천에 초점을 둔다."@ko . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "유지보수 경제학"@ko . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"유지할 권리\""@ko ;
+    skos:definition "수리가 교체보다 쉬워지도록 공동체가 보유한 규약과 공유 자원(공구 도서관, 예비 부품)을 구축하는 것."@ko . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "예측 정비 데이터"@ko ;
+    skos:definition "공동체가 공유하는 일지와 기록을 활용하여 장비 고장을 예측하고 사전에 방지하는 것."@ko . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공동체 실천으로서의 수리"@ko . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "수리 카페와 길드"@ko ;
+    skos:definition "기계, 전기, 구조 수리 기술을 전수하기 위한 공동체 공간을 만드는 것."@ko . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "의례로서의 정비"@ko ;
+    skos:definition "공유 기반 시설의 지속적인 정비를 근본적인 문화적·사회적 책임으로 자리매김하는 것."@ko . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지식 관리 및 기록보존"@ko ;
+    skos:definition "중요한 지식의 장기적 보호, 번역, 접근성에 초점을 둔다."@ko . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기록물 주권"@ko . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "아날로그 백업 프로토콜"@ko ;
+    skos:definition "디지털 실패에 대비하여 필수 지식이 비분해성 물리 매체(예: 고급 종이, 무산성 인쇄물)에 존재하도록 보장하는 것."@ko . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "다언어 지식 보존"@ko ;
+    skos:definition "전 세계적 접근성을 보장하기 위해 다양한 인간 언어로 핵심 기술·생태 지식을 적극적으로 번역하고 보존하는 것."@ko . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "관리 실천"@ko . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기록보관인의 합의"@ko ;
+    skos:definition "저장 매체 전반에 걸쳐 핵심 디지털 자산을 검증, 갱신, 이전할 책임이 있는 신뢰받는 공동체 구성원의 분산 네트워크."@ko . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공유 영역 보호"@ko ;
+    skos:definition "공유 영역 내의 필수 설계도와 생태 데이터를 적극적으로 목록화하고 법적으로 보호하는 것."@ko . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "피드백 루프 매핑"@ko ;
+    skos:definition "투입(에너지, 자원)을 최적화할 수 있는 지점을 식별하기 위해 모든 공동체 시스템의 시각적 지도를 만드는 것."@ko . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "복잡성 관리"@ko ;
+    skos:definition "단일 실패 시 전체 붕괴를 방지하기 위해 모든 제도적 시스템에 '완만한 성능 저하' 원칙을 적용하는 것."@ko . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생활을 위한 패턴 언어"@ko ;
+    skos:definition "다양한 생물지역에 적응 가능한 공유·모듈형 건축 및 사회 설계 패턴을 개발하는 것."@ko . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공동체 주도 감사"@ko ;
+    skos:definition "공동체가 자신의 통치 구조를 검토하고 반복 개선할 수 있는 투명한 절차를 구축하는 것."@ko . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생체모방 기술 및 혁신"@ko ;
+    skos:definition "자연이 이미 완성한 진화적 전략을 활용하여 인간의 과제를 해결하는 데 초점을 둔다."@ko . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "생체모방 공학"@ko . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "구조 효율성"@ko ;
+    skos:definition "뼈와 나무의 기하학을 적용하여 최소한의 재료 사용으로 하중 지지 능력을 극대화하는 것."@ko . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "유체 역학과 열 전달"@ko ;
+    skos:definition "흰개미 둔덕의 환기 방식을 차용하여 건물용 수동형 자율 조절 HVAC를 만드는 것."@ko . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "진화적 혁신"@ko . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자연 영감 연구개발"@ko ;
+    skos:definition "성장, 부패, 재생과 같은 생물학적 과정을 모든 신규 기계·화학 개발의 주요 모델로 삼는 것."@ko . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자원 경제"@ko ;
+    skos:definition "자연의 자원 순환을 모방하여 모든 제품이 지역에서 풍부한 재료와 에너지 투입만을 사용하도록 설계하는 것."@ko . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "공동체 건강 및 사회적 응집력"@ko ;
+    skos:definition "장기적인 공동체 생존에 필요한 심리적·사회적 건강에 초점을 둔다."@ko . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "결속 전략"@ko . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "회복적 서클 진행"@ko ;
+    skos:definition "열린 소통과 공동체 전체의 정서적 점검을 위한 정기적이고 비처벌적인 공간을 마련하는 것."@ko . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "갈등 완화 훈련"@ko ;
+    skos:definition "고긴장 상호작용이 격화되기 전에 이를 식별하고 진정시키는 역량을 공동체 전반에 널리 기르는 것."@ko . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "심리적 면역"@ko . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "미디어 리터러시와 진실 탐구"@ko ;
+    skos:definition "합성·알고리즘·조작 정보를 인식하고 걸러내도록 공동체 구성원을 훈련하는 것."@ko . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "신체적 경계 리터러시"@ko ;
+    skos:definition "협력적 안전의 전제 조건으로서 신체적·심리적 경계 설정을 가르치는 것."@ko . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "물류 복원력"@ko . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분산 재고 관리"@ko ;
+    skos:definition "하나의 중앙 창고 대신 다수의 소규모·은닉·독립 노드에 걸쳐 필수 공급품을 관리하는 분야."@ko . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "저기술 운송 적응"@ko ;
+    skos:definition "주요 물류 백업으로 비기계화 운송(역축, 짐 운반 체계)을 활용하는 분야."@ko . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "기반 시설 이중화"@ko . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "모듈형 인프라"@ko ;
+    skos:definition "전력망 일부가 실패할 경우 독립적으로 기능할 수 있는 격리된 구간으로 물, 에너지, 통신망을 설계하는 분야."@ko . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "자기 치유 재료"@ko ;
+    skos:definition "소규모 구조적 손상을 자동으로 봉합할 수 있는 신흥 바이오 재료(예: 자기 치유 콘크리트, 균사체)를 활용하는 분야."@ko . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "도제 모델"@ko . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "반복적 기술 전수"@ko ;
+    skos:definition "'보고 하나, 하고 하나, 가르치 하나' 모델을 사용하여 지식이 공동체의 일상 실천에 계속 내재되도록 하는 것."@ko . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "길드 기반 지식 허브"@ko ;
+    skos:definition "실천과 문서화를 모두 관리하는 전문 길드를 중심으로 기술 전수를 조직하는 것."@ko . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "체험 기록화"@ko . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "문서화된 실천"@ko ;
+    skos:definition "모든 공동체 구축물이나 프로젝트를 미래의 구축자를 위해 개방적이고 검색 가능한 형식으로 기록하도록 요구하는 것."@ko . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "이야기 기반 교육"@ko ;
+    skos:definition "구전 전통과 공연을 활용하여 기술 문서를 보완하고 지식이 정서적으로 정착되도록 하는 것."@ko . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "재료 합성"@ko . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "지역화된 광물 추출"@ko ;
+    skos:definition "산업 및 의료 용도를 위해 지역 지질 퇴적층에서 필수 광물과 염을 안전하게 채취하고 정제하는 분야."@ko . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "천연 촉매"@ko ;
+    skos:definition "화학 처리 및 산업 합성을 위한 저에너지 효소 기반 방법을 개발하는 분야."@ko . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "정밀 공예"@ko . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "전통 도구 제작"@ko ;
+    skos:definition "모든 공동체 건설자에게 기본 기술로서 수공구의 정련, 경화, 연마를 다루는 분야."@ko . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "상호운용성을 위한 표준화"@ko ;
+    skos:definition "모든 도구가 모든 현장에서 작동하도록 부품과 체결구에 대한 공동체 합의 표준을 만드는 분야."@ko . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "통합 시스템"@ko . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "폐쇄 루프 영양소 채굴"@ko ;
+    skos:definition "농업에 공급하기 위해 폐수에서 광물과 영양소를 추출하여 다른 곳의 자원 채굴을 최소화하는 분야."@ko . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "폐기물 에너지 회수"@ko ;
+    skos:definition "불가피한 도시 폐기물에서 고품질 전력을 추출하기 위해 첨단 열적 또는 생물학적 공정을 구현하는 분야."@ko . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "순환 공학"@ko . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "분해 설계"@ko ;
+    skos:definition "수명 종료 시 원자재 상태로 쉽게 되돌릴 수 있도록 모든 제품과 건물을 설계하는 분야."@ko . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "물질 흐름 회계"@ko ;
+    skos:definition "어떤 자원도 낭비되지 않도록 모든 물질 사용에 대한 실시간 원장을 유지하는 분야."@ko . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "거버넌스 구조 및 제도"@ko ;
+    skos:definition "누가 어떤 규모에서 권위를 가지며, 제도·규칙·공유 자원이 어떻게 설정되고 변경되는지."@ko . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "의사결정 방법"@ko ;
+    skos:definition "집단이 결정에 도달하는 방식: 투표, 동의 및 합의, 숙의 형식, 그리고 결정의 건전성을 유지하는 견제 장치."@ko . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "참여형 예산 편성"@ko ;
+    skos:definition "공동체 구성원이 공유 공공 예산의 배분 방식을 직접 결정하는 것."@ko . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "메커니즘 및 시스템 설계"@ko ;
+    skos:definition "시스템이 스스로 좋은 결과를 향하도록 규칙과 피드백을 설계하는 것."@ko . # wire:9223360844356626396

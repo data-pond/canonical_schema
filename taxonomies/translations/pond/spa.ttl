@@ -1,0 +1,2427 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (spa / es)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 505
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Negocios, economía y finanzas"@es ;
+    skos:definition "Este dominio se centra en modelos económicos que perduran más allá de los ciclos de auge y caída y de los paradigmas de crecimiento infinito. Enfatiza la descentralización, la ayuda mutua, la producción sostenible y el diseño de sistemas a largo plazo."@es . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía alternativa y descentralizada"@es . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bancos de tiempo e intercambio de habilidades"@es ;
+    skos:definition "Sistemas en los que el tiempo es la moneda, fomentando la interdependencia comunitaria (p. ej., intercambiar carpintería por desarrollo web)."@es . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Monedas locales y complementarias"@es ;
+    skos:definition "Notas de intercambio o fichas digitales emitidas por la comunidad y gastadas localmente para mantener la riqueza arraigada geográficamente."@es . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Redes de crédito mutuo"@es ;
+    skos:definition "Redes de pequeñas empresas que intercambian bienes y servicios mediante un libro de crédito compartido, reduciendo la necesidad de capital inicial tradicional."@es . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Empresa cooperativa y ética"@es . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cooperativas de trabajadores y de consumidores"@es ;
+    skos:definition "Empresas propiedad de los trabajadores o consumidores y gobernadas democráticamente."@es . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fideicomisos de tierras comunitarias (CLT)"@es ;
+    skos:definition "Estructuras sin ánimo de lucro que poseen tierras en nombre de una comunidad, retirándolas de los mercados especulativos para vivienda asequible y ecoaldeas."@es . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía circular"@es ;
+    skos:definition "Modelos de negocio diseñados en torno al residuo cero (reparación, reacondicionamiento y recuperación de recursos)."@es . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oficios y producción regenerativa"@es . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Empresas de agricultura regenerativa"@es ;
+    skos:definition "Viveros de permacultura, producción de compost y conservación de semillas tradicionales para restaurar la biología del suelo y garantizar la seguridad alimentaria."@es . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Reutilización creativa y recuperación de recursos"@es ;
+    skos:definition "Restauración de muebles, textiles reciclados y cafés de reparación electrónica para desviar residuos."@es . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oficios artesanales y gremiales"@es ;
+    skos:definition "Carpintería con silvicultura sostenible, ropa con tintes naturales y construcción natural."@es . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecoturismo y educación"@es ;
+    skos:definition "Talleres de recolección silvestre, retiros de vida fuera de la red y cursos de supervivencia en la naturaleza."@es . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infraestructura y recursos compartidos"@es . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bibliotecas de herramientas y colectivos de equipos"@es ;
+    skos:definition "Recursos comunitarios mancomunados para herramientas de alta calidad, gestionados mediante un modelo de préstamo y reparación."@es . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energía renovable de propiedad comunitaria"@es ;
+    skos:definition "Barrios que gestionan sus propias microrredes (solar, eólica, microhidráulica)."@es . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Custodia descentralizada de datos"@es ;
+    skos:definition "Infraestructura física para preservar el conocimiento de dominio público y el software de código abierto, rompiendo la dependencia de la monetización basada en publicidad."@es . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fabricación y logística de bajo impacto"@es . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecología de código abierto y fabricación de hardware"@es ;
+    skos:definition "Fabricación de maquinaria ecológica basada íntegramente en planos de código abierto."@es . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Derecho a reparar y fabricación de repuestos"@es ;
+    skos:definition "Mantener los bienes existentes fuera de los vertederos fabricando repuestos con impresoras 3D y máquinas CNC."@es . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logística de bajas emisiones y transporte a vela"@es ;
+    skos:definition "Transporte de mercancías mediante métodos de cero emisiones, como bicicletas de carga o fletes a vela impulsados por el viento."@es . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agricultura y ecología restauradoras"@es . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Recolección silvestre ética y productos forestales no madereros (PFNM)"@es ;
+    skos:definition "Recolección de recursos (resina de pino, setas silvestres, jarabes) sin talar árboles."@es . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Comercio de semillas tradicionales y genética regional"@es ;
+    skos:definition "Cultivo, conservación y venta de semillas de polinización abierta adaptadas regionalmente para proteger la soberanía alimentaria."@es . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Servicios financieros alternativos"@es . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Préstamo solidario y microfinanzas P2P"@es ;
+    skos:definition "Fondos comunitarios que prestan a interés cero o bajo en función de la confianza social y no de la puntuación crediticia."@es . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Consultoría en contabilidad de costes reales"@es ;
+    skos:definition "Medición del impacto ecológico y social completo (carbono, residuos, ética) para ayudar a las empresas convencionales en su transición."@es . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Paradigmas macroeconómicos y teorías del valor"@es . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía ecológica y biofísica"@es ;
+    skos:definition "Estudio de la economía como subsistema de la biosfera finita de la Tierra."@es . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teoría del postcrecimiento y del decrecimiento"@es ;
+    skos:definition "Reducción intencionada de la producción destructiva, desvinculando el bienestar del crecimiento del PIB."@es . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía del estado estacionario"@es ;
+    skos:definition "Mantenimiento de una población estable y un acervo constante de riqueza física dentro de la capacidad de carga."@es . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Producción entre pares basada en los comunes"@es ;
+    skos:definition "Redes que colaboran para producir recursos compartidos (p. ej., software de código abierto) sin gestión jerárquica."@es . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía del don y mutualismo"@es ;
+    skos:definition "Basarse en la reciprocidad diferida y la ayuda mutua para construir riqueza mediante relaciones sociales."@es . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía de los cuidados / Economía feminista"@es ;
+    skos:definition "Valoración estructural del trabajo «invisible» que sostiene a las comunidades, como la crianza de los hijos y el cuidado de personas mayores."@es . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gobernanza de sistemas, distribución de la riqueza y marcos"@es . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Principios de Ostrom para los comunes"@es ;
+    skos:definition "Marco para gobernar con éxito los recursos compartidos sin control estatal ni privatización empresarial."@es . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teoría de las finanzas regenerativas (ReFi)"@es ;
+    skos:definition "Diseño de sistemas monetarios y libros contables que recompensan automáticamente la restauración ecológica."@es . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía de la permacultura"@es ;
+    skos:definition "Modelado de sistemas económicos según ecosistemas naturales resilientes (energía en circuito cerrado, residuo cero)."@es . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gobernanza descentralizada y criptoeconomía"@es ;
+    skos:definition "Uso de la teoría de juegos y la criptografía para alinear a actores autónomos en torno a bienes públicos compartidos."@es . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Construcción de riqueza comunitaria (CWB) y distributismo"@es ;
+    skos:definition "Detener la fuga de riqueza y garantizar la propiedad generalizada de los medios de producción."@es . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Georgismo"@es ;
+    skos:definition "Poseer íntegramente el valor del trabajo y compartir por igual la renta económica derivada de la tierra y los recursos naturales."@es . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía del dónut"@es ;
+    skos:definition "Definición de un espacio seguro para la humanidad entre un fundamento social y un techo ecológico."@es . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía sagrada y budista"@es ;
+    skos:definition "Cambios estructurales como el demurrage para evitar el acaparamiento, y evaluación de la economía según el bienestar humano y la atención plena."@es . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía basada en recursos y subsidiariedad"@es ;
+    skos:definition "Asignación eficiente de recursos físicos basada en la evaluación científica; delegación de los asuntos económicos en la autoridad competente más pequeña."@es . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Marcos multigeneracionales y de tiempo profundo"@es . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía del tiempo profundo (principio de la séptima generación)"@es ;
+    skos:definition "Las decisiones deben dar lugar a un mundo sostenible siete generaciones en el futuro."@es . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía archivística"@es ;
+    skos:definition "Financiación y mantenimiento de bienes públicos soberanos a lo largo de los siglos."@es . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transferencia histórica descentralizada de valor (hawala/hundi)"@es ;
+    skos:definition "Redes antiguas que operan únicamente sobre la base del honor y la confianza mutua."@es . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Identidad soberana y redes de valor abiertas"@es ;
+    skos:definition "Desvinculación de los datos de los usuarios del capitalismo de vigilancia y distribución programática de rendimientos basada en la evaluación entre pares."@es . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía biorregional y biomimética"@es ;
+    skos:definition "Organización de las economías en torno a límites geográficos y aplicación de estrategias naturales evolutivas a las redes empresariales."@es . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teoría del riesgo mutualizado y regenerativo"@es ;
+    skos:definition "Orientación de los seguros hacia el riesgo mancomunado por la comunidad y vinculado directamente a prácticas regenerativas."@es . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Comunicación y coaching"@es ;
+    skos:definition "Este dominio se aleja del marketing manipulador y del coaching jerárquico. Se centra en la resolución de conflictos, la comunicación digital soberana, la transferencia de conocimiento entre pares y la inmunidad psicológica frente a la manipulación estructural."@es . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cohesión interpersonal y comunitaria"@es . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Comunicación no violenta (CNV) y empatía"@es ;
+    skos:definition "Expresión de necesidades y resolución de conflictos sin coerción."@es . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Justicia restaurativa y facilitación de la mediación"@es ;
+    skos:definition "Reparación de relaciones y restablecimiento del equilibrio comunitario en lugar de recurrir a sistemas de justicia punitiva."@es . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Construcción de consenso y facilitación sociocrática"@es ;
+    skos:definition "Orientación de grupos descentralizados para adoptar decisiones colectivas de forma equitativa."@es . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Comunicación digital soberana y ética"@es . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Redes de mensajería privadas y soberanas"@es ;
+    skos:definition "Comunicarse mediante infraestructuras en las que los datos de los usuarios están explícitamente protegidos frente a la monetización."@es . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Comunicación de gobernanza transparente y libro abierto"@es ;
+    skos:definition "Comunicar de forma transparente a los miembros las decisiones internas y el uso de la tesorería, sin manipulación de relaciones públicas."@es . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mentoría, transferencia de conocimiento y visión"@es . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transmisión intergeneracional de conocimientos"@es ;
+    skos:definition "Transmitir sabiduría ecológica y de supervivencia esencial de las personas mayores a la juventud."@es . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Intercambio de habilidades entre pares (P2P) y gremios"@es ;
+    skos:definition "Modelos de mentoría horizontal basados en la ayuda mutua y no en la educación institucional."@es . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecopsicología y acompañamiento conectado con la naturaleza"@es ;
+    skos:definition "Sanar el trauma restableciendo una relación recíproca con el ecosistema local."@es . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Narrativa regenerativa y tradiciones orales"@es ;
+    skos:definition "Usar la narrativa para construir identidad, preservar la historia e inspirar la custodia del territorio."@es . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Visión colectiva y planificación de tiempo profundo"@es ;
+    skos:definition "Diseñar colaborativamente futuros a largo plazo combinando planificación social con permacultura."@es . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Defensa cognitiva y conciencia de la propaganda"@es . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Falacias retóricas y explotación de sesgos cognitivos"@es ;
+    skos:definition "Reconocer la lógica defectuosa (hombre de paja, falsas dicotomías) utilizada para eludir el pensamiento crítico."@es . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Relaciones públicas oscuras y consentimiento fabricado"@es ;
+    skos:definition "Analizar los métodos empleados por instituciones extractivas para moldear la opinión pública (astroturfing, fabricación de dudas)."@es . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alfabetización mediática y manipulación algorítmica"@es ;
+    skos:definition "Descifrar cómo las plataformas utilizan métricas de indignación y recompensas variables para aislar a las personas."@es . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manipulación interpersonal e institucional"@es . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Psicología oscura y control coercitivo"@es ;
+    skos:definition "Estudiar el gaslighting, el love-bombing y la vinculación traumática."@es . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mecánica de grupos de alto control (deconstrucción de sectas)"@es ;
+    skos:definition "Analizar modelos de control conductual (Modelo BITE) para detectar tempranamente liderazgos autoritarios."@es . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DARVO y reconocimiento de la inversión de responsabilidad"@es ;
+    skos:definition "Detectar el patrón de Negar, Atacar, Invertir Víctima y Ofensor."@es . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Patrones oscuros digitales e inmunidad psicológica"@es . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Patrones oscuros de interfaz de usuario (UI)"@es ;
+    skos:definition "Engañar a los usuarios mediante anuncios encubiertos, costes ocultos o continuidad forzada."@es . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Extracción de atención y teoría de la gamificación"@es ;
+    skos:definition "Comprender cómo las notificaciones y las rachas digitales eluden la fuerza de voluntad consciente."@es . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teoría de la inoculación (resistencia psicológica)"@es ;
+    skos:definition "Construir resistencia a la persuasión exponiendo a las personas a argumentos manipuladores debilitados."@es . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Conciencia somática y acompañamiento en límites"@es ;
+    skos:definition "Reconocer las señales físicas de manipulación y establecer límites firmes."@es . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Engaño lingüístico y manipulación avanzada de datos"@es . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lingüística orwelliana y distorsión semántica"@es ;
+    skos:definition "Mirar más allá de la jerga corporativa edulcorada para ver las consecuencias materiales reales."@es . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arquitectura del greenwashing y del eco-gaslighting"@es ;
+    skos:definition "Identificar afirmaciones vagas y elementos visuales simbólicos utilizados para fingir responsabilidad ecológica."@es . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Narrativa instrumentalizada y polarización entre grupos"@es ;
+    skos:definition "Reconocer cómo se aviva el miedo para impedir la colaboración entre comunidades."@es . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Comunicación de doble vínculo y policía del tono"@es ;
+    skos:definition "Reconocer exigencias paradójicas y la desestimación de argumentos basada en el tono emocional."@es . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Altruismo instrumentalizado y explotación de la culpa"@es ;
+    skos:definition "Separar el servicio comunitario genuino de la explotación emocional."@es . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deepfakes, medios sintéticos y manipulación estadística"@es ;
+    skos:definition "Verificar la procedencia de la información e identificar datos y gráficos sesgados."@es . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Astroturfing y campañas de base sintéticas"@es ;
+    skos:definition "Detectar redes automatizadas y bots que simulan una protesta pública genuina."@es . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teoría de la desprogramación y facilitación de salida"@es ;
+    skos:definition "Apoyar a personas que se desvinculan de grupos de alto control o cámaras de eco radicalizadas."@es . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gobernanza y toma de decisiones"@es ;
+    skos:definition "Este dominio describe cómo los individuos autónomos, las redes soberanas y las comunidades alcanzan acuerdos, asignan recursos y resuelven problemas sin jerarquías corporativas verticalistas. También abarca: 30. Gobernanza y metasistemas: se centra en los sistemas utilizados para diseñar sistemas. | 17. Gobernanza y evolución institucional: se centra en la transición del control centralizado y verticalista hacia estructuras de gobernanza policéntricas, adaptables y definidas por la comunidad."@es . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Organizaciones autónomas descentralizadas (DAO)"@es ;
+    skos:definition "Gobernar fondos de recursos de forma transparente mediante contratos inteligentes."@es . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Democracia líquida (democracia delegativa)"@es ;
+    skos:definition "Un modelo híbrido de voto directo o delegación del poder en un par de confianza."@es . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Encuestas de conocimiento cero y voto soberano"@es ;
+    skos:definition "Sistemas criptográficos que permiten un voto verificable sin revelar la identidad."@es . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño de mecanismos y teoría de juegos criptoeconómica"@es ;
+    skos:definition "Diseñar reglas para que las acciones egoístas produzcan resultados comunitarios positivos."@es . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sociocracia (gobernanza dinámica)"@es ;
+    skos:definition "Usar el consentimiento (sin objeciones fundamentales) en lugar del voto mayoritario para mantener la agilidad y evitar silenciar a las minorías."@es . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Modelos de consenso frente a consentimiento"@es ;
+    skos:definition "Entender que el consenso busca la mejor opción, mientras que el consentimiento busca opciones lo bastante seguras para probarlas."@es . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gobernanza policéntrica"@es ;
+    skos:definition "Órganos de gobierno superpuestos a distintas escalas que permiten a las comunidades locales gestionar sus recursos locales."@es . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Matrices de diseño de permacultura (SADIMET)"@es ;
+    skos:definition "Aplicar la lógica del diseño ecológico (Sondeo, Evaluación, Diseño, Implementación, Mantenimiento, Evaluación, Ajuste) a las decisiones."@es . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jurisprudencia de la Tierra y derechos de la naturaleza"@es ;
+    skos:definition "Otorgar a los ecosistemas derechos legales de personalidad, gestionados por representantes humanos legalmente vinculados."@es . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Puntos de apalancamiento de Meadows"@es ;
+    skos:definition "Encontrar lugares en sistemas complejos donde pequeños cambios producen transformaciones estructurales masivas."@es . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gobernanza federada del conocimiento"@es ;
+    skos:definition "Repositorios interconectados y descentralizados que comparten recursos sin autoridad central."@es . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protocolos de consenso entre nodos"@es ;
+    skos:definition "Redes autónomas que acuerdan información compartida para garantizar la permanencia de los datos y resistir la censura."@es . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soberanía epistémica y construcción de sentido fundamentada"@es ;
+    skos:definition "Evaluación colectiva de la verdad basada en conocimiento localizado y verificable, en lugar de la curación algorítmica."@es . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Principio de precaución"@es ;
+    skos:definition "La carga de la prueba de que una acción es inocua recae en quienes la promueven."@es . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Triaje archivístico y curaduría multigeneracional"@es ;
+    skos:definition "Marcos éticos para priorizar la preservación de conocimiento y recursos vitales."@es . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187054> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tecnología de espacio abierto"@es ;
+    skos:definition "Simposios autoorganizados en los que los participantes generan dinámicamente la agenda."@es . # wire:9223370815298978551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Análisis de decisiones multicriterio (MCDA)"@es ;
+    skos:definition "Ponderar de forma transparente soluciones en competencia con múltiples variables en conflicto."@es . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Equipos rojos y disidencia constructiva"@es ;
+    skos:definition "Institucionalizar a los impugnadores para someter a prueba las propuestas y prevenir el pensamiento de grupo."@es . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cartografía de consejos biorregionales"@es ;
+    skos:definition "Delegar decisiones según límites ecológicos (cuencas hidrográficas, biomas) en lugar de líneas políticas."@es . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Prueba de humanidad y verificación de autoría"@es ;
+    skos:definition "Autenticación del conocimiento de autoría humana frente al contenido sintético."@es . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gobernanza de datos sin monetización"@es ;
+    skos:definition "Gestión de plataformas con privacidad por defecto en las que los datos del usuario no pueden convertirse en mercancía."@es . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Asignación de almacenamiento inmutable"@es ;
+    skos:definition "Equilibrio entre la preservación histórica y la sobrecarga de la red en registros permanentes."@es . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bifurcaciones y escisiones de red"@es ;
+    skos:definition "Permitir que las comunidades dupliquen pacíficamente datos de código abierto y diverjan ante desacuerdos irreconciliables."@es . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Custodia de UI/UX de código abierto"@es ;
+    skos:definition "Mantenimiento colaborativo de espacios digitales accesibles y adaptables para las generaciones futuras."@es . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Degradación gradual y alternativas analógicas"@es ;
+    skos:definition "Diseño de sistemas que revierten de forma segura a operaciones de baja tecnología durante las crisis."@es . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Asignación de tesorería basada en los comunes"@es ;
+    skos:definition "Gestionar activos descentralizados para financiar mejoras de infraestructura y bienes públicos."@es . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eco-construcción"@es ;
+    skos:definition "Este dominio se centra en la vivienda autónoma, los planos de código abierto y la creación de estructuras vivas que dependen de materiales de origen local y no tóxicos capaces de regresar de forma segura a la tierra. También abarca: 27. Arquitectura y diseño espacial (avanzado): se centra en la interacción entre la forma construida y la conciencia humana, priorizando el diseño sensorial y evolutivo."@es . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Materiales naturales y de origen geológico"@es . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arquitectura de tierra y georrecursos"@es ;
+    skos:definition "Construir directamente con el subsuelo usando cob, tierra apisonada y adobe para una gran resistencia térmica."@es . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Compuestos de base biológica"@es ;
+    skos:definition "Usar hormigón de cáñamo y balas de paja para secuestrar carbono activamente."@es . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biotectura con materiales reutilizados y recuperados"@es ;
+    skos:definition "Modelos «Earthship» que utilizan neumáticos desechados, botellas de vidrio y madera recuperada."@es . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño climáticamente responsable y sistemas soberanos"@es . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño solar pasivo"@es ;
+    skos:definition "Usar trayectorias solares y masa térmica para calentar y enfriar sin climatización mecánica (HVAC)."@es . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arquitectura bioclimática"@es ;
+    skos:definition "Diseños adaptados a microclimas (captadores de viento, cimentaciones sobre pilotes, aleros profundos)."@es . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integración hídrica en circuito cerrado"@es ;
+    skos:definition "Captación de agua de lluvia, filtros botánicos de aguas grises y sistemas de compostaje de excrementos humanos."@es . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arquitectura de código abierto (WikiHouse)"@es ;
+    skos:definition "Planos modulares descargables que las comunidades pueden cortar (CNC) y ensamblar por sí mismas."@es . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Planificación espacial de ecoaldeas"@es ;
+    skos:definition "Equilibrar viviendas privadas con infraestructura comunal (cocinas, microrredes, agricultura)."@es . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biología de la construcción (Baubiologie) y DfD"@es ;
+    skos:definition "Diseñar interiores transpirables y no tóxicos y ensamblar edificios con fijaciones mecánicas (Diseño para la Deconstrucción) para su reutilización futura."@es . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oficios estructurales avanzados"@es . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Estructuras de madera en rollo y cubiertas recíprocas"@es ;
+    skos:definition "Construir con árboles de fibra continua, creando cubiertas autoportantes sin pilares centrales."@es . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Carpintería tradicional (espiga y mortaja)"@es ;
+    skos:definition "Unir maderas mediante clavijas de madera talladas en lugar de herrajes de acero que se oxidan."@es . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arquitectura de sacos de tierra (superadobe)"@es ;
+    skos:definition "Espirales de tierra húmeda apisonada que crean cúpulas y arcos de gran resiliencia."@es . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integración ecológica y acabados"@es . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cubiertas vivas y muros de biofiltración"@es ;
+    skos:definition "Ecosistemas activos de suelo en cubiertas que proporcionan aislamiento y sustituyen hábitats perdidos."@es . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Revocos naturales y suelos de tierra"@es ;
+    skos:definition "Tadelakt impermeable, lechada de arcilla y suelos pulidos aglutinados con aceites secantes (linaza)."@es . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vivienda enterrada y subterránea"@es ;
+    skos:definition "Aprovechamiento de la temperatura subterránea constante de la tierra para calefacción y refrigeración sin energía activa."@es . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energía y calefacción autónomas"@es . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Estufas de masa cohete"@es ;
+    skos:definition "Sistemas de combustión de leña ultraseficientes que evacuan a través de una gran masa térmica para días de calor radiante."@es . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Muros Trombe y corredores térmicos"@es ;
+    skos:definition "Muros oscuros y masivos tras vidrio orientado al sur que liberan lentamente de noche la radiación solar captada."@es . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bambú, gramíneas y biotécnicas"@es . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bambú estructural y amarre (arquitectura en guadua)"@es ;
+    skos:definition "Uso de bambú de crecimiento rápido con uniones por fricción y amarres de cuerda."@es . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trenzado y embarro"@es ;
+    skos:definition "Ramillas flexibles trenzadas recubiertas con una matriz transpirable de arcilla, estiércol y paja."@es . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biofabricación con micelio"@es ;
+    skos:definition "Cultivo de ladrillos o paneles acústicos ligeros y altamente aislantes mediante esporas fúngicas y residuos agrícolas."@es . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Paja ligera con arcilla (slipstraw)"@es ;
+    skos:definition "Paja suelta bañada en lechada de arcilla y apisonada en moldes para un gran valor aislante."@es . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Preservación, cubiertas y procesos comunitarios"@es . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cubiertas de paja y carrizo"@es ;
+    skos:definition "Cubiertas impermeables y muy gruesas de juncos locales de humedal, compostables tras 50-70 años."@es . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mampostería en seco"@es ;
+    skos:definition "Muros estructurales construidos enteramente sin mortero, basados en la gravedad y la fricción."@es . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Recuperación de la arquitectura vernácula"@es ;
+    skos:definition "Reactivación de métodos constructivos tradicionales y localizados, adaptados a biorregiones específicas."@es . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Construcción colectiva de graneros y economía comunitaria de la edificación"@es ;
+    skos:definition "Construir refugio como un acontecimiento colectivo sin deudas, en lugar de un servicio contratado."@es . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecoescuelas y diseño institucional"@es . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "La «escuela como maestra»"@es ;
+    skos:definition "Arquitectura pedagógica en la que la infraestructura (filtración de agua, solar) está expuesta e interactiva."@es . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aulas al aire libre e infraestructura de escuela bosque"@es ;
+    skos:definition "Refugios sin paredes (círculos de fuego, pabellones de madera maciza) que permiten educar en el bioma local."@es . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Captación de energía cinética en juegos infantiles"@es ;
+    skos:definition "Acoplamiento de bombas de agua o generadores de baja tensión a balancines y carruseles."@es . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemas de cimentación, saneamiento y fontanería"@es . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cimentaciones sin hormigón"@es ;
+    skos:definition "Cimentaciones de zanja con ripio (piedra y viga de reparto) y anclajes de tierra extraíbles o pilotes de tornillo."@es . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemas sanitarios regenerativos"@es ;
+    skos:definition "Baños secos de compostaje (humanure), fitorremediación de aguas grises (lechos de juncos) y microdigestores de biogás para combustible de cocina."@es . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fontanería soberana y dinámica de fluidos"@es ;
+    skos:definition "Tuberías flexibles de HDPE no tóxicas y bombas de ariete hidráulico o por gravedad que no requieren electricidad."@es . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Electricidad descentralizada, dinámica térmica y rehabilitación profunda"@es . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Electricidad descentralizada"@es ;
+    skos:definition "Arquitectura solar de corriente continua (CC), generadores cinéticos de pico-hidráulica y microrredes comunitarias compartidas."@es . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinámica térmica y de vapor"@es ;
+    skos:definition "Envolventes transpirables permeables al vapor, tubos de tierra (intercambio geotérmico de aire) y bioaislamiento localizado (lana de oveja, fibra de madera)."@es . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Química de acabados naturales"@es ;
+    skos:definition "Revocos de tierra, aceites naturales (tung, linaza, disolvente de cítricos) y pinturas antifúngicas de cal o silicato mineral."@es . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tecnologías apropiadas y restauración de sitios"@es ;
+    skos:definition "Silvicultura regenerativa de lotes madereros (rebrote), ventaja mecánica de baja tecnología (polipasto), rehabilitaciones ecológicas profundas y fitorremediación de sitios de construcción contaminados."@es . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Resiliencia ante climas extremos y sabiduría espacial"@es . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Resiliencia sísmica en estructuras naturales"@es ;
+    skos:definition "«Cinturones sísmicos» horizontales continuos y flexibles que envuelven muros de tierra para absorber temblores."@es . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biotectura resiliente a incendios y inundaciones"@es ;
+    skos:definition "Muros gruesos de tierra con resistencia al fuego y pilares de piedra en seco para aguas crecientes."@es . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geometría solar y cartografía microclimática"@es ;
+    skos:definition "Cálculo de trayectorias solares para optimizar la profundidad de aleros y la regulación térmica pasiva."@es . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chimeneas solares y bucles de refrigeración convectiva"@es ;
+    skos:definition "Uso de principios termodinámicos para atraer aire fresco a través de los espacios habitables."@es . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Construcción con marcos de cruck"@es ;
+    skos:definition "División de maderas curvas locales en marcos en A para prescindir de madera recta de bosque maduro."@es . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Muros de contención en seco y terrazas de bioingeniería"@es ;
+    skos:definition "Alivio natural de la presión hidrostática y estabilización de laderas con arbustos nativos de raíces profundas."@es . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecología acústica y deflectores de tierra y paja"@es ;
+    skos:definition "Uso de revocos y madera expuesta para crear difusores acústicos naturales en escuelas."@es . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Acristalamiento natural y carpintería de alto rendimiento"@es ;
+    skos:definition "Marcos de ventana de madera a medida sellados con masilla de vidriado natural en lugar de PVC y silicona degradables."@es . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "«Máquinas vivas» in situ"@es ;
+    skos:definition "Filtración biológica avanzada del agua mediante tanques translúcidos llenos de bacterias y plantas."@es . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Códigos vernáculos y ensayos de campo comunitarios"@es ;
+    skos:definition "Análisis científico de suelos locales (prueba del frasco) para establecer bases de seguridad independientes de certificaciones de laboratorio propietarias."@es . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemas energéticos y poder soberano"@es ;
+    skos:definition "Este dominio explora la generación y el almacenamiento de energía localizados, resilientes y de largo plazo. Enfatiza tecnologías capaces de funcionar y mantenerse a lo largo de un horizonte de 250 años, alejándose de las redes centralizadas y la obsolescencia programada hacia infraestructuras energéticas de propiedad comunitaria y de tiempo profundo."@es . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Almacenamiento de tiempo profundo y no degradable"@es . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baterías de níquel-hierro (Edison)"@es ;
+    skos:definition "Química de batería extremadamente duradera y de servicio pesado, capaz de durar décadas sin degradación significativa, con electrolitos alcalinos fácilmente reemplazables."@es . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Almacenamiento por gravedad e hidroeléctrico bombeado"@es ;
+    skos:definition "Almacenamiento de energía cinética excedente elevando agua o masas físicas pesadas, liberándolas por turbinas cuando se necesita energía."@es . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Almacenamiento de energía en masa térmica"@es ;
+    skos:definition "Captura de calor solar o eléctrico excedente en baterías de tierra, arena o agua altamente aisladas para liberación radiante diferida."@es . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Almacenamiento de energía por aire comprimido (CAES)"@es ;
+    skos:definition "Uso de energía excedente para comprimir aire en cavernas subterráneas o tanques, liberándolo para accionar motores neumáticos o turbinas."@es . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energía para infraestructura digital soberana"@es . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Microrredes de corriente continua (CC)"@es ;
+    skos:definition "Eliminación de pérdidas de eficiencia por conversión CC-CA alimentando directamente nodos de almacenamiento digital, hardware de red e iluminación de baja tensión desde paneles solares."@es . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arquitectura de nodos fuera de red"@es ;
+    skos:definition "Diseño de clústeres de servidores locales de bajo consumo, alimentados por fuentes renovables independientes, para garantizar disponibilidad permanente de bases de conocimiento descentralizadas."@es . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Blindaje analógico y resiliente a EMP"@es ;
+    skos:definition "Infraestructura física y blindaje de Faraday diseñados para proteger controladores energéticos críticos y hardware de alojamiento de datos frente a tormentas solares o perturbaciones electromagnéticas."@es . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Generación descentralizada y microrredes"@es . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Parques solares de propiedad comunitaria"@es ;
+    skos:definition "Generación solar a escala de barrio gobernada por propiedad cooperativa, compartiendo energía localizada sin depender de redes de servicios corporativas."@es . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cinética pico-hidráulica y micro-hidráulica"@es ;
+    skos:definition "Captación de energía de base continua a partir de pequeños flujos de agua localizados sin necesidad de represas ecológicamente destructivas."@es . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Generación eólica a pequeña escala"@es ;
+    skos:definition "Uso de aerogeneradores de código abierto y fácil reparación (p. ej., generadores de flujo axial con palas de madera tallada) para generación localizada."@es . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Comercio de energía entre pares (P2P)"@es ;
+    skos:definition "Registros descentralizados que permiten a estructuras vecinas distribuir y equilibrar automáticamente cargas eléctricas excedentes entre sí."@es . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tecnologías mecánicas y apropiadas"@es . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bombas de ariete hidráulico"@es ;
+    skos:definition "Uso de la energía cinética del agua en movimiento para bombear parte de esa agua cuesta arriba sin aporte eléctrico externo."@es . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Máquinas cinéticas y accionadas por bicicleta"@es ;
+    skos:definition "Uso de la energía cinética humana para accionar electrodomésticos mecánicos (licuadoras, molinos de grano, lavadoras) mediante correas de transmisión directa."@es . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bombeo mecánico accionado por viento"@es ;
+    skos:definition "Molinos de viento tradicionales de múltiples palas utilizados directamente para extraer agua de pozo o airear estanques, prescindiendo por completo de la conversión eléctrica."@es . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soberanía de electrodomésticos y cargas domésticas"@es . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Electrodomésticos de accionamiento mecánico"@es ;
+    skos:definition "Rediseño de electrodomésticos «inteligentes» para funcionar mediante entrada mecánica directa (p. ej., lavadoras de pedal, molinos de grano de manivela) y eliminar la dependencia de la red."@es . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Conservación de alimentos por masa térmica"@es ;
+    skos:definition "Abandono de la refrigeración por compresor de alto consumo energético en favor de ollas «Zeer» pasivas (enfriamiento evaporativo) y bodegas de raíz en tierra profunda para almacenar perecederos."@es . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Centros de cocción solar térmica"@es ;
+    skos:definition "Uso de colectores de tubos evacuados o concentradores parabólicos para aportar energía de alta temperatura en horneado y ebullición, prescindiendo de la calefacción eléctrica resistiva."@es . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Calefacción hidrónica a leña"@es ;
+    skos:definition "Integración de circuitos secundarios de agua en estufas de leña para proporcionar agua caliente sanitaria y calefacción radiante de suelo como subproducto de la calefacción invernal esencial."@es . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Electrodomésticos de recuperación de calor residual"@es ;
+    skos:definition "Instalación de intercambiadores de calor en desagües de lavavajillas y duchas para capturar y reutilizar energía térmica que normalmente se pierde en el alcantarillado."@es . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Conversión de electrodomésticos a CC de baja tensión"@es ;
+    skos:definition "Estandarización de la infraestructura doméstica a 12 V/24 V CC para alimentar iluminación LED, refrigeración y portátiles directamente desde bancos de baterías solares sin conversión derrochadora CA/CC por inversor."@es . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Almacenamiento con materiales de cambio de fase (PCM)"@es ;
+    skos:definition "Integración de hidratos salinos o ceras de parafina específicas en equipos de cocción y calefacción para almacenar energía térmica y liberarla de forma constante durante la noche."@es . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Calentamiento de agua por gravedad"@es ;
+    skos:definition "Uso de tanques solares en cubierta con suministro por gravedad, eliminando la necesidad de bombas eléctricas de agua y sistemas de presión."@es . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Puerta soplante y sellado de la envolvente térmica"@es ;
+    skos:definition "La «carcasa» del edificio; maximizar la eficiencia energética eliminando la infiltración de aire y reduciendo la carga primaria de calefacción/refrigeración antes de que se produzca energía alguna."@es . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Centrifugación ciclónica y mecánica"@es ;
+    skos:definition "Implementación de centrífugas de alta eficiencia, accionadas por fuerza humana o por motor de bajas RPM, para extraer el agua del lavado, reduciendo la energía necesaria para el secado mecánico posterior."@es . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biomasa y energía térmica regenerativa"@es . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biodigestores microbianos de biogás"@es ;
+    skos:definition "Captura de metano procedente de la descomposición anaerobia de restos de comida y excrementos humanos para obtener un combustible de cocina soberano y fuera de la red."@es . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agroforestería de monte bajo para leña"@es ;
+    skos:definition "Gestión de especies arbóreas de crecimiento rápido (como sauce o avellano) que pueden cosecharse de forma rotacional para leña sin matar el sistema radicular."@es . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Generadores de gas de madera (gas de síntesis)"@es ;
+    skos:definition "Conversión de biomasa residual en gas combustible mediante pirólisis, capaz de alimentar motores de combustión interna modificados o generadores durante sequías energéticas severas."@es . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integración biológica y térmica"@es . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biocombustibles de algas y fotobiorreactores"@es ;
+    skos:definition "Cultivo de cepas de algas ricas en lípidos en sistemas acuáticos de circuito cerrado para producir de forma sostenible biodiésel combustible sin agotar la capa superficial del suelo."@es . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Celdas de combustible microbianas (energía vegetal)"@es ;
+    skos:definition "Captación continua de bioelectricidad de bajo voltaje directamente de la transferencia de electrones de microbios del suelo y sistemas radiculares de plantas vivas."@es . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Termodinámica del paisaje"@es ;
+    skos:definition "Diseño de la topografía física (mediante masa térmica, masas de agua y cortavientos) para dirigir la energía térmica, creando sumideros fríos pasivos y trampas solares."@es . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sinergias térmicas animales"@es ;
+    skos:definition "Integración estructural de alojamientos ganaderos con viviendas humanas para capturar y aprovechar de forma segura el calor metabólico ambiental generado por los animales."@es . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aislamiento orgánico avanzado"@es ;
+    skos:definition "Aprovechamiento del aire atrapado en biomateriales (lana de oveja, cáñamo, paja) para minimizar drásticamente la energía térmica necesaria para calentar o enfriar un espacio."@es . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Captación mecánica y cinética avanzada"@es . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Captación de energía piezoeléctrica"@es ;
+    skos:definition "Integración de materiales sensibles a la presión en aceras, carreteras o zonas de alto tránsito para convertir pisadas y movimientos físicos en pulsos eléctricos utilizables."@es . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Generadores termoeléctricos (TEG)"@es ;
+    skos:definition "Uso de módulos de efecto Seebeck para convertir diferencias de calor (p. ej., entre la superficie caliente de una estufa y una tubería de agua fría) directamente en electricidad de CC."@es . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Captación de energía atmosférica"@es ;
+    skos:definition "Investigación de métodos para capturar cargas eléctricas estáticas de la atmósfera o diferencias de potencial entre el suelo y estructuras elevadas conductoras."@es . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Amplificación de presión hidráulica"@es ;
+    skos:definition "Uso de cilindros pasivos de fluido a pequeña escala para amplificar la fuerza mecánica en tareas especializadas, como partir leña o triturar, sin electricidad."@es . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Captación eólica de geometría variable"@es ;
+    skos:definition "Diseño de palas de aerogenerador cuyo paso se ajusta mecánicamente —no electrónicamente— para mantener RPM óptimas ante velocidades de viento muy variables."@es . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Optimización y distribución de sistemas"@es . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cascada térmica (gestión de exergía)"@es ;
+    skos:definition "Planificación de infraestructuras para que el calor de alta calidad se use primero en procesos industriales, luego en cascada para calefacción de calidad media y, por último, para el clima de invernaderos."@es . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aislamiento natural de alta densidad energética (vacío y aerogel)"@es ;
+    skos:definition "Innovación sobre el aislamiento tradicional combinando paja/fibra con materiales tipo aerogel de alto rendimiento (p. ej., arcilla rica en sílice) para lograr índices de «superaislamiento»."@es . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Enfriamiento radiante pasivo (radiadores de cielo)"@es ;
+    skos:definition "Uso de paneles de superficie selectiva orientados hacia el sumidero frío del espacio profundo para enfriar fluidos de forma pasiva incluso en días calurosos y soleados."@es . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Frenado regenerativo para sistemas mecánicos"@es ;
+    skos:definition "Diseño de sistemas de poleas y engranajes que capturan la energía normalmente perdida al detenerse o descender en mecanismos de transporte de carga."@es . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Almacenamiento de hidrógeno electrolítico"@es ;
+    skos:definition "Creación de sistemas locales fuera de la red que usan excedentes de energía solar/eólica para separar el agua en hidrógeno como almacenamiento de combustible a largo plazo, para usar en celdas de combustible o quemadores."@es . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hardware reutilizado y valorización energética de residuos"@es . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alternadores recuperados y rebobinado de estatores"@es ;
+    skos:definition "Conversión de alternadores automotrices desechados en generadores de imanes permanentes (PMG) para generación eólica o hidroeléctrica fuera de la red."@es . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pirólisis de residuos para energía"@es ;
+    skos:definition "Procesamiento de residuos agrícolas, biológicos y no reciclables en entornos de bajo oxígeno y alta temperatura para extraer gas de síntesis combustible y bioaceite."@es . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Intercambio geotérmico de aire (tubos de tierra)"@es ;
+    skos:definition "Enterramiento profundo de tuberías de ventilación bajo la línea de heladas para aprovechar la temperatura subterránea constante de la tierra en el control climático pasivo y de energía cero."@es . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maximización de biomasa fotosintética"@es ;
+    skos:definition "Cultivo intencional de plantas C4 de crecimiento rápido específicamente como batería biológica densa y regenerativa para calefacción térmica."@es . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baterías cinéticas de volante de inercia"@es ;
+    skos:definition "Uso de ruedas masivas de acero o hormigón de baja fricción para almacenar energía cinética mecánica en tareas mecánicas de corta duración y alta potencia."@es . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soberanía hídrica e hidrología"@es ;
+    skos:definition "Este dominio abarca la captación, purificación y preservación descentralizadas de los recursos hídricos. Enfatiza los sistemas pasivos y la integración ecológica para garantizar una seguridad hídrica permanente e independiente de las redes municipales."@es . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Captación pasiva y movimiento de tierras"@es . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño keyline y zanjas de infiltración"@es ;
+    skos:definition "Técnicas de modelado del terreno que frenan, infiltran y esparcen el agua de lluvia por el paisaje para hidratar pasivamente los suelos y recargar acuíferos."@es . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arquitectura de captación de agua de lluvia"@es ;
+    skos:definition "Diseño de superficies de cubierta, desviadores de primer lavado y cisternas localizadas para capturar y almacenar precipitaciones de uso doméstico."@es . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Estanques de rocío y captación de niebla"@es ;
+    skos:definition "Infraestructura de baja tecnología que aprovecha la condensación y la topografía local para capturar humedad atmosférica en climas áridos."@es . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Purificación y filtración naturales"@es . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Filtros biológicos de arena y carbón"@es ;
+    skos:definition "Sistemas de filtración multicapa sin electricidad que utilizan grava, arena y biochar activado para eliminar patógenos y metales pesados."@es . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fitorremediación y lechos de juncos"@es ;
+    skos:definition "Uso de plantas acuáticas específicas y ecologías de humedal para filtrar y procesar de forma segura aguas grises destinadas a reutilización agrícola."@es . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desalinización y destilación solar"@es ;
+    skos:definition "Uso de energía solar térmica pasiva para evaporar y condensar agua pura a partir de fuentes salinas o contaminadas."@es . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemas alimentarios y agroecología"@es ;
+    skos:definition "Se centra en una producción de alimentos resiliente y de bajos insumos que restaura la capa superficial del suelo y localiza las cadenas de suministro. Este dominio rechaza la agricultura petroquímica en favor de la seguridad alimentaria de circuito cerrado y multigeneracional. También abarca: 16. Agricultura y agroecología: cultivo evolutivo: este dominio se centra en la evolución silenciosa e incremental de los sistemas alimentarios, pasando de una agricultura industrializada y frágil hacia policultivos perennes robustos. Prioriza la biología del suelo, la diversidad genética y la integración de la agricultura en la trayectoria evolutiva natural del paisaje."@es . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agricultura perenne y bosques alimentarios"@es . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agricultura sintrópica y siembra por sucesión"@es ;
+    skos:definition "Imitación de la arquitectura de un bosque natural para cultivar sistemas alimentarios de alto rendimiento en cultivo asociado que no requieren fertilizantes externos."@es . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gestión de huertos y silvopastoreo"@es ;
+    skos:definition "Integración de cultivos arbóreos con animales de pastoreo para maximizar la eficiencia del suelo y aumentar continuamente la materia orgánica."@es . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permacultura urbana y a microescala"@es ;
+    skos:definition "Producción alimentaria de alta densidad y circuito cerrado para espacios limitados, incluido el cultivo vertical y el reciclaje local de nutrientes."@es . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Conservación y almacenamiento profundo"@es . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bodegas de raíces y almacenamiento refrigerado por tierra"@es ;
+    skos:definition "Estructuras subterráneas que aprovechan la temperatura ambiental de la tierra para conservar hortalizas de raíz y cultivos resistentes durante el invierno."@es . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lactofermentación y curado"@es ;
+    skos:definition "Métodos tradicionales de conservación de baja energía que utilizan bacterias beneficiosas para almacenar de forma segura las cosechas y mejorar su valor nutricional."@es . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deshidratación solar y ahumado"@es ;
+    skos:definition "Técnicas pasivas de reducción de humedad para conservar frutas, carnes y hierbas con estabilidad durante varios años."@es . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tecnologías de la información y soberanía de datos"@es ;
+    skos:definition "Este dominio establece la infraestructura digital necesaria para la distribución permanente e inalterable del conocimiento. Rechaza el capitalismo de vigilancia y prioriza la privacidad, la permanencia criptográfica y las verdades de autoría humana."@es . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Archivo permanente y almacenamiento descentralizado"@es . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Registros de datos permanentes"@es ;
+    skos:definition "Uso de tecnologías descentralizadas de tejido en bloque (como Arweave) para garantizar la preservación de conocimientos críticos durante más de 250 años sin la degradación de servidores centralizados."@es . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infraestructura sin monetización"@es ;
+    skos:definition "Plataformas construidas estrictamente con arquitectura de privacidad por defecto, que operan bajo la filosofía de que los datos del usuario no son un producto."@es . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bibliotecas digitales soberanas (D-Libraries)"@es ;
+    skos:definition "Repositorios incensurables y de acceso global, adaptados a bibliotecarios, autores y archivistas de datos para salvaguardar textos de dominio público e históricos."@es . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integridad epistémica y arquitectura de redes"@es . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Procedencia de autoría humana (D-SAFE)"@es ;
+    skos:definition "Marcos de verificación para garantizar que las plataformas distribuyan exclusivamente contenido de autoría humana, creando santuarios libres de contaminación sintética o generada por IA."@es . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Software local-first y con capacidad offline"@es ;
+    skos:definition "Aplicaciones diseñadas para funcionar íntegramente sin conexión, sincronizándose con redes descentralizadas entre pares solo cuando la conectividad lo permite."@es . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nodos autoalojados y redes de malla"@es ;
+    skos:definition "Empoderamiento de las comunidades para alojar su propia infraestructura de datos localizada y comunicarse mediante radios localizadas y enrutadores de malla."@es . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Salud y medicina holística"@es ;
+    skos:definition "Se aleja de los sistemas médicos altamente centralizados y dependientes de cadenas de suministro hacia la atención preventiva localizada, la herbolaria y las prácticas de sanación gestionadas por la comunidad."@es . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Medicina botánica y boticario"@es . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cultivo de hierbas medicinales"@es ;
+    skos:definition "Cultivo, recolección y procesamiento de farmacopeas localizadas (tinturas, ungüentos, cataplasmas) para la intervención médica de primera línea."@es . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Micomedicina"@es ;
+    skos:definition "Uso de especies fúngicas específicas para el apoyo inmunitario, la salud cognitiva y aplicaciones antibacterianas."@es . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Conocimiento curativo intergeneracional"@es ;
+    skos:definition "Preservación y práctica de conocimientos médicos tradicionales biorregionales y remedios populares."@es . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cuidados preventivos y salud somática"@es . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alimento como medicina (autonomía nutricional)"@es ;
+    skos:definition "Uso de alimentos densos en nutrientes, fermentados localmente y sin refinar para mantener la salud metabólica basal."@es . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Experiencia somática y liberación de traumas"@es ;
+    skos:definition "Prácticas comunitarias para abordar la desregulación del sistema nervioso y procesar traumas colectivos o individuales."@es . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Partería y cuidados paliativos descentralizados"@es ;
+    skos:definition "Apoyo a las transiciones del nacimiento y del final de la vida dentro de la comunidad, recurriendo a practicantes localizados en lugar de instalaciones institucionales."@es . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Educación y pedagogía descentralizada"@es ;
+    skos:definition "Redefine cómo se transmiten el conocimiento y las habilidades entre generaciones, pasando de la escolarización estandarizada e industrializada al aprendizaje experiencial, autodirigido e integrado en la comunidad. También abarca: 34. Educación y transmisión de habilidades: se centra en cómo transmitir eficazmente el conocimiento hacia adelante."@es . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aprendizaje experiencial y soberano"@es . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desescolarización y educación autodirigida"@es ;
+    skos:definition "Permitir que quienes aprenden sigan sus curiosidades innatas, integrando la educación directamente en la supervivencia y la actividad económica cotidianas de la comunidad."@es . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Escuelas de bosque y aprendizaje basado en el lugar"@es ;
+    skos:definition "Fundamentar la educación íntegramente en el bioma local, enseñando ecología, botánica y supervivencia como conocimientos básicos."@es . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aprendizajes de gremio"@es ;
+    skos:definition "Recuperación del mentorazgo directo y práctico, en el que los oficios (construcción, agricultura, programación) se enseñan mediante aplicación práctica en el mundo real."@es . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Currículos de código abierto"@es . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Intercambio descentralizado de habilidades"@es ;
+    skos:definition "Plataformas y centros comunitarios dedicados al intercambio de conocimientos prácticos sin barreras institucionales ni financieras."@es . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transferencia intergeneracional de conocimientos"@es ;
+    skos:definition "Creación de oportunidades estructuradas para que las personas mayores transmitan conocimientos históricos, culturales y prácticos profundos a la juventud."@es . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ciencia de materiales y fabricación de baja tecnología"@es ;
+    skos:definition "Establece métodos de producción localizados para herramientas y materiales necesarios, priorizando elementos naturales, la recuperación de desechos y procesos que puedan mantenerse sin cadenas de suministro globales. También abarca: 35. Ciencia de materiales y fabricación de baja tecnología (avanzado): se centra en la síntesis y el refinamiento de materiales a escala local."@es . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Metalurgia y forja localizadas"@es . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Recuperación de chatarra y microfundición"@es ;
+    skos:definition "Recuperación y fundición de metales abandonados (aluminio, acero) para convertirlos en existencias utilizables mediante forjas localizadas de alta temperatura alimentadas con energía solar o biomasa."@es . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Herrería y fabricación de herramientas"@es ;
+    skos:definition "Forja manual de herramientas esenciales, aperos agrícolas y herrajes estructurales con insumos energéticos mínimos."@es . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trabajo en frío del metal"@es ;
+    skos:definition "Conformación y aprovechamiento de metales mediante palanca física, remachado y plegado, en lugar de soldadura de alto consumo energético."@es . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Polímeros naturales y artesanía de la tierra"@es . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bioplásticos y fabricación con micelio"@es ;
+    skos:definition "Ingeniería de alternativas biodegradables a los plásticos derivados del petróleo mediante almidones, residuos agrícolas y redes fúngicas."@es . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soplado de vidrio y fundición en arena"@es ;
+    skos:definition "Producción localizada de vidrio para ventanas solares pasivas, almacenamiento de fluidos y masas térmicas."@es . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cerámica y alfarería"@es ;
+    skos:definition "Aprovechamiento de depósitos locales de arcilla para almacenamiento de alimentos, filtración de agua y ladrillos refractarios de alta temperatura."@es . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Textiles y producción ética de prendas de vestir"@es ;
+    skos:definition "Se aleja de la moda rápida y los microplásticos hacia la producción localizada de tejidos biodegradables, enfatizando la longevidad, la reparación y el procesamiento natural."@es . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fibras regenerativas"@es . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fibras de líber (cáñamo, lino, ortiga)"@es ;
+    skos:definition "Cultivo y procesamiento de fibras vegetales duraderas y de alto rendimiento que requieren cero fertilizantes petroquímicos y un mínimo de agua."@es . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fibras animales éticas"@es ;
+    skos:definition "Uso de lana, alpaca y seda integradas de forma segura en sistemas de pastoreo holístico y agroforestería."@es . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Artesanía del cuero y curtido natural"@es ;
+    skos:definition "Procesamiento de pieles mediante curtido al cerebro o cortezas de árboles locales (taninos), sin productos químicos de cromo altamente tóxicos."@es . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Confección y circularidad"@es . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Telar y tejido a mano"@es ;
+    skos:definition "Creación descentralizada y mecánica de tejidos mediante telares de madera construidos a mano."@es . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tintura botánica natural"@es ;
+    skos:definition "Uso de raíces, hojas y minerales (p. ej., rubia, índigo, hierro) para teñir textiles sin vertidos tóxicos."@es . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Remiendo visible y reutilización creativa"@es ;
+    skos:definition "Tratar la reparación de prendas (como la costura Sashiko) como forma de arte, prolongando indefinidamente la vida de los textiles."@es . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transporte y movilidad lenta"@es ;
+    skos:definition "Reimagina la logística y el movimiento humano sin depender de combustibles fósiles ni de infraestructuras de vehículos eléctricos altamente complejas e irreparables."@es . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Marítimo y vías navegables de bajo impacto"@es . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Flete a vela y logística impulsada por el viento"@es ;
+    skos:definition "Transporte de mercancías a granel por océanos y ríos mediante tecnología avanzada de velas y aparejos de cero emisiones."@es . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Redes de canales y embarcaciones de propulsión humana"@es ;
+    skos:definition "Uso de vías navegables locales, canoas y barcazas para el transporte pesado de bajo consumo energético."@es . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tracción mecánica y animal"@es . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bicicletas de carga y velomóviles"@es ;
+    skos:definition "Transporte de propulsión humana adaptado para cargas pesadas, herramientas y comercio local."@es . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tracción animal de tiro"@es ;
+    skos:definition "Integración de bueyes, caballos o mulas para el acarreo pesado de corta distancia y el arado agrícola donde los tractores mecánicos no son sostenibles."@es . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transporte por gravedad y funicular"@es ;
+    skos:definition "Aprovechamiento de la topografía natural para mover mercancías cuesta abajo o uso de contrapesos para subir materiales por pendientes pronunciadas."@es . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Valorización de residuos y circularidad profunda"@es ;
+    skos:definition "Trata todos los residuos como insumos para un nuevo sistema. Este dominio se centra en remediar la contaminación existente y garantizar que los asentamientos humanos generen cero salidas tóxicas. También abarca: 36. Valorización de residuos y circularidad profunda (avanzado): se centra en los sistemas integrados de alto nivel que cierran el ciclo de todas las salidas. | 25. Valorización de residuos y circularidad profunda (avanzado): se centra en los sistemas integrados de alto nivel que cierran el ciclo de todas las salidas."@es . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Remediación biológica"@es . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Micorremediación"@es ;
+    skos:definition "Empleo de hongos específicos (p. ej., setas ostra) para descomponer vertidos petroquímicos, plásticos y contaminación por metales pesados en el suelo."@es . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Producción de biochar"@es ;
+    skos:definition "Pirólisis de residuos orgánicos para obtener una estructura de carbono estable que secuestra carbono durante milenios y sirve de hábitat de alta densidad para microbios del suelo."@es . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Digestores de mosca soldado negra (BSF)"@es ;
+    skos:definition "Uso de larvas de insectos específicas para procesar rápidamente grandes cantidades de residuos alimentarios en proteína de alta calidad (para aves de corral) y frass fértil."@es . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Circularidad estructural"@es . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño para la deconstrucción (DfD)"@es ;
+    skos:definition "Ingeniería de productos físicos y edificios concebidos específicamente para poder desmontarse fácilmente y recuperar perfectamente sus materias primas al final de su vida útil."@es . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protocolo \"Cero Vertederos\""@es ;
+    skos:definition "Acuerdos comunitarios e infraestructura física diseñados para interceptar, clasificar y procesar íntegramente el 100 % de los residuos municipales."@es . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seguridad comunitaria y resiliencia ante desastres"@es ;
+    skos:definition "Marcos para proteger a las comunidades, el conocimiento y la infraestructura frente a shocks sistémicos, desastres naturales y agresiones externas sin depender de fuerzas estatales militarizadas. También abarca: 26. Resiliencia y continuidad en crisis: se centra en mantener operaciones críticas en condiciones severas y persistentes. | 19. Resiliencia ante desastres y preparación para emergencias: se centra en mantener las funciones comunitarias durante crisis mediante preparación descentralizada y de baja tecnología."@es . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Respuesta autónoma"@es . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Triaje de emergencia descentralizado (CERT)"@es ;
+    skos:definition "Formación comunitaria de primeros intervinientes para emergencias médicas, incendios y colapsos estructurales."@es . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Defensa mutua y desescalada"@es ;
+    skos:definition "Organización de estructuras comunitarias de defensa no violenta, centradas en la desescalada de amenazas, la conciencia situacional y la aplicación de límites."@es . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Reservas de alimentos y energía"@es ;
+    skos:definition "Establecimiento de reservas descentralizadas y altamente protegidas de semillas autóctonas, suministros médicos y almacenamiento energético de largo plazo para fallos sistémicos agudos."@es . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Comunicaciones resilientes"@es . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Radioafición y repetidores fuera de red"@es ;
+    skos:definition "Mantenimiento de hardware físico y conocimientos operativos para comunicarse globalmente cuando colapsen las redes digitales."@es . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mensajería de punto muerto y analógica"@es ;
+    skos:definition "Métodos seguros y no digitales para compartir información crítica dentro de un área localizada durante una vigilancia intensa o un fallo tecnológico."@es . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño y ética de la permacultura"@es . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ética central (cuidado de la Tierra, cuidado de las personas, reparto justo)"@es ;
+    skos:definition "Principio rector de todos los diseños agrícolas y sociales, garantizando la salud ecológica, la dignidad humana y la redistribución del excedente de vuelta al sistema."@es . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Planificación de zonas y sectores"@es ;
+    skos:definition "Organización espacial de los elementos de la finca según la frecuencia de uso (zonas 0 a 5) y gestión estratégica de las energías silvestres entrantes (sectores de sol, viento, fuego y agua)."@es . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Observación y lectura del sitio (SADIMET)"@es ;
+    skos:definition "Práctica fundamental de observación prolongada y reflexiva (encuesta, evaluación, diseño, implementación, mantenimiento, evaluación y ajuste) antes de cualquier intervención física."@es . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Apilamiento de funciones (elementos multifuncionales)"@es ;
+    skos:definition "Diseño del paisaje para que cada elemento cumpla al menos tres funciones (p. ej., un estanque proporciona riego, masa térmica y hábitat acuático)."@es . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maximización del efecto borde"@es ;
+    skos:definition "Diseño de bordes complejos y ondulados entre ecosistemas distintos (como bosque y pastizal) para aumentar exponencialmente la biodiversidad y el rendimiento biológico en la intersección."@es . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ubicación relativa y conectividad de componentes"@es ;
+    skos:definition "Disposición de los elementos de la finca para que los residuos de uno se conviertan de inmediato en insumos necesarios de otro (p. ej., situar un gallinero directamente cuesta arriba de una compostera)."@es . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dirección de la sucesión biológica"@es ;
+    skos:definition "Diseño deliberado de la evolución de un paisaje desde suelo desnudo, pasando por hierbas pioneras y estratos arbustivos, hasta un dosel forestal clímax."@es . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manipulación del microclima"@es ;
+    skos:definition "Uso de movimientos de tierra, plantaciones densas y masas de agua para crear bolsas localizadas de aire más cálido, más frío o más húmedo que favorezcan la supervivencia de cultivos diversos."@es . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Captura y almacenamiento de energía"@es ;
+    skos:definition "Interceptación de agua, luz solar y biomasa cuando son abundantes y su almacenamiento pasivo en el paisaje para épocas de sequía o invierno."@es . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Uso y valoración de la diversidad"@es ;
+    skos:definition "Construcción de sistemas agrícolas muy resilientes basados en una amplia variedad de genética vegetal y animal, asegurando que una sola enfermedad o evento climático no colapse todo el suministro alimentario."@es . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aplicación práctica de la permacultura"@es . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mapeo de zonas y sectores"@es ;
+    skos:definition "Guías y estudios de caso sobre la organización de los elementos de la finca según la frecuencia de uso y las energías silvestres entrantes."@es . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permacultura urbana y a microescala"@es ;
+    skos:definition "Manuales para la producción alimentaria de alta densidad y circuito cerrado adaptados a espacios limitados y pequeñas parcelas."@es . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ganadería e integración animal"@es . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gestión holística de pastizales"@es ;
+    skos:definition "Textos sobre pastoreo en manada, silvopastoreo y uso de rumiantes para aumentar la profundidad del suelo superficial y secuestrar carbono."@es . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tractores avícolas y manejo de plagas"@es ;
+    skos:definition "Literatura sobre el uso de sistemas avícolas móviles para gestionar los ciclos de vida de las plagas y distribuir fertilidad de forma orgánica."@es . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Apiario y cultivo de polinizadores"@es ;
+    skos:definition "Práctica de la apicultura, gestión de colmenas y diseño de paisajes que favorezcan las poblaciones de polinizadores silvestres."@es . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Técnicas avanzadas de cultivo"@es . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fruticultura y intercambio de injertos"@es ;
+    skos:definition "Metodologías detalladas sobre injerto y poda de árboles frutales y de fruto seco, y conservación de genética patrimonial adaptada al clima."@es . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Micocultura e integración fúngica"@es ;
+    skos:definition "Ciencia y práctica de inocular sustratos y suelos forestales con especies de hongos comestibles y medicinales."@es . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Horticultura comercial y anuales biointensivas"@es ;
+    skos:definition "Técnicas de producción hortícola de baja labranza y alto rendimiento mediante bancales elevados permanentes y siembra densa por sucesión."@es . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Movimiento de tierras y fertilidad"@es . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Movimientos de tierra hidrológicos"@es ;
+    skos:definition "Manuales de ingeniería para construir zanjas de infiltración, arado keyline y terrazas que capturen y almacenen pasivamente el agua en el paisaje."@es . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Compostaje y enmiendas biológicas"@es ;
+    skos:definition "Química y biología del compostaje en caliente, la vermicultura (lombrices), la inoculación de biochar y los tés de compost aireados."@es . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fundamentos edáficos y biológicos"@es . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gestión de redes micorrícicas"@es ;
+    skos:definition "Fomento intencional de relaciones simbióticas fúngicas en el suelo para maximizar la biodisponibilidad de nutrientes y la resiliencia de las raíces arbóreas."@es . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Enmiendas biológicas líquidas (té de compost)"@es ;
+    skos:definition "Elaboración de inoculantes aireados ricos en microbios para restaurar rápidamente la biología degradada del suelo sin depender de fertilizantes sintéticos."@es . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ciclos de fertilidad in situ"@es ;
+    skos:definition "Uso de biomasa de la propia finca (monte bajo, abonos verdes) para generar toda la fertilidad necesaria dentro de los límites de la propiedad, avanzando hacia la independencia de insumos externos."@es . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemas perennes y sucesionales"@es . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Evolución de bosques alimentarios"@es ;
+    skos:definition "Gestión de paisajes comestibles mediante plantación sucesional, en la que los cultivos anuales se retiran a medida que maduran los estratos perennes de frutos secos, frutas y plantas medicinales."@es . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agroforestería sintrópica"@es ;
+    skos:definition "Alineación de los patrones de plantación con los ciclos naturales de maduración del bosque, creando sistemas alimentarios de alta densidad y alto rendimiento que mejoran el suelo con el tiempo."@es . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soberanía y adaptación de semillas criollas"@es ;
+    skos:definition "Conservación y resiembra de semillas que favorecen la adaptación climática local, evolucionando de forma incremental acervos genéticos robustos para la biorregión específica."@es . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gestión integrada del paisaje"@es . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pastoreo holístico gestionado (pastoreo en manada)"@es ;
+    skos:definition "Imitación de los comportamientos de manadas silvestres con ganado para estimular la recuperación de los pastos, secuestrar carbono y aumentar la profundidad del suelo superficial mediante ciclos de pastoreo controlados y de alta densidad."@es . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemas silvopastoriles"@es ;
+    skos:definition "Evolución simultánea de la producción ganadera y maderera en la misma tierra para mejorar la productividad del suelo, el bienestar animal y la estabilidad microclimática."@es . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ciclos cerrados acuapónicos"@es ;
+    skos:definition "Integración de la producción acuática de proteínas (peces, crustáceos) con el cultivo hidropónico de vegetales para crear un núcleo alimentario simbiótico que recircula nutrientes."@es . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Herramientas e infraestructuras evolutivas"@es . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mecanización apropiada a microescala"@es ;
+    skos:definition "Uso de herramientas de pequeña escala, eficientes en combustible o de propulsión humana que permiten una agricultura de precisión sin compactar el suelo ni requerir grandes inversiones de capital."@es . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sensores de bioma inteligentes"@es ;
+    skos:definition "Uso de monitoreo ambiental localizado y de bajo consumo para ajustar de forma incremental el riego y la densidad de plantación según la retroalimentación microclimática en tiempo real."@es . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gestión integrada de plagas y enfermedades (IPDM)"@es . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Reclutamiento de depredadores biológicos"@es ;
+    skos:definition "Cultivo activo de hábitats para insectos beneficiosos (como sírfidos, crisopas y escarabajos depredadores) para gestionar las poblaciones de plagas de forma natural."@es . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Apoyo inmunitario botánico"@es ;
+    skos:definition "Uso de extractos vegetales fermentados (p. ej., sílice de cola de caballo, ácido salicílico de sauce) para reforzar la resistencia de los cultivos a patógenos y al estrés ambiental."@es . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Refugios y cultivos trampa"@es ;
+    skos:definition "Plantación estratégica de cultivos de bajo valor para distraer a las plagas de los cultivos alimentarios principales, manteniendo el equilibrio ecológico sin intervención química."@es . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soberanía genética y de semillas"@es . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fitomejoramiento participativo"@es ;
+    skos:definition "Colaboración en redes comunitarias para seleccionar y perfeccionar variedades de cultivos que se desempeñan excepcionalmente bien en microclimas locales específicos."@es . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Propagación clonal e intercambio de injertos"@es ;
+    skos:definition "Documentación y compartición sistemáticas de injertos exitosos de árboles frutales y divisiones de plantas para preservar genética patrimonial adaptada al sitio."@es . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ciclado de recursos y energía"@es . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño de riego por gravedad"@es ;
+    skos:definition "Uso de la topografía natural y de redes de zanjas de contorno para llevar agua a los cultivos por gravedad, eliminando la necesidad de sistemas de bombeo eléctrico."@es . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Monitoreo automatizado del suelo con energía solar"@es ;
+    skos:definition "Despliegue de sensores de bajo consumo para rastrear en tiempo real los niveles de humedad y nutrientes, permitiendo estrategias de riego de precisión con uso mínimo de agua."@es . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemas de producción especializados"@es . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Micoagroforestería"@es ;
+    skos:definition "Inoculación del suelo forestal y de las zonas radiculares de los árboles con especies de hongos comestibles para convertir los residuos de madera en cultivos proteicos de alto valor."@es . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integración de colmenares y polinizadores"@es ;
+    skos:definition "Diseño de paisajes agrícolas para sostener poblaciones saludables y autosuficientes de abejas y polinizadores silvestres, asegurando rendimientos constantes de frutas y hortalizas."@es . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agricultura subterránea de microclima"@es ;
+    skos:definition "Uso de estructuras enterradas (como walipinis) para prolongar la temporada de cultivo durante todo el año, aprovechando la estabilidad geotérmica pasiva."@es . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agroforestería avanzada y cultivo de madera"@es . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gestión de monte bajo y poda de cabezuela"@es ;
+    skos:definition "Cosecha rotacional de especies arbóreas específicas (p. ej., sauce, avellano, castaño) por encima del nivel del suelo para producir rendimientos continuos de madera artesanal, mangos de herramientas y combustible sin matar al árbol madre."@es . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cultivo en callejones a gran escala"@es ;
+    skos:definition "Integración de hileras ampliamente espaciadas de árboles madereros o frutales de raíz profunda con sistemas tradicionales de cereales o pastos para maximizar la eficiencia del uso del suelo, reducir la evaporación y proporcionar protección como cortavientos."@es . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemas de árboles forrajeros (forraje silvopastoril)"@es ;
+    skos:definition "Cultivo de árboles de alto contenido proteico (como morera, tagasaste o acacia de tres espinas) específicamente para ser pastoreados o «cortados y depositados» para el ganado durante la sequía o el invierno, cuando el pasto está en reposo."@es . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Policultivos complejos y microclimas"@es . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ingeniería de gremios vegetales"@es ;
+    skos:definition "Diseño de agrupaciones vegetales altamente especializadas y multicapa, en las que cada planta aporta un servicio ecológico distinto (p. ej., fijación de nitrógeno, acumulación dinámica, confusión de plagas) a la especie frutal central."@es . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integración de terra preta y biochar"@es ;
+    skos:definition "Creación activa de «tierra negra» profunda y resiliente mediante biochar inoculado, harina de huesos y compost, para replicar los suelos hiperfértiles y negativos en carbono de la antigua cuenca amazónica."@es . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cosecha de acumuladores dinámicos"@es ;
+    skos:definition "Cultivo sistemático de plantas de raíz profunda (como consuelda, borraja o achicoria) específicamente para extraer oligoelementos del subsuelo, que luego se siegan periódicamente para fertilizar cultivos de raíz superficial."@es . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Prolongación pasiva de la temporada con energía solar"@es ;
+    skos:definition "Diseño de invernaderos o túneles altos muy aislados y sin calefacción, alineados específicamente con los ángulos del sol invernal, para producir continuamente alimentos resistentes en condiciones de congelación."@es . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integración acuática y topográfica"@es . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chinampas y agricultura elevada en humedales"@es ;
+    skos:definition "Recuperación de los antiguos métodos mesoamericanos de construir islas agrícolas elevadas, hiperfértiles y autoirrigadas dentro de lagos de agua dulce poco profundos o sistemas de canales, para crear bordes acuático-terrestres altamente productivos."@es . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tractores avícolas móviles"@es ;
+    skos:definition "Uso de corrales avícolas móviles sin piso en campos o huertos para atacar secuencialmente los ciclos de vida de las plagas, eliminar semillas de malas hierbas y distribuir estiércol rico en nitrógeno precisamente donde se necesita."@es . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Estanques acuícolas restauradores"@es ;
+    skos:definition "Diseño de estanques agrícolas multitróficos que equilibran naturalmente el fitoplancton, diversas especies de peces, bivalvos y plantas acuáticas para producir alimentos y actuar como gran masa térmica y baterías de agua para el paisaje circundante."@es . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Marcos normativos adaptativos"@es ;
+    skos:definition "Diseñar reglas de gobernanza concebidas intrínsecamente para ser revisadas y evolucionar según la retroalimentación ecológica del mundo real."@es . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Resolución descentralizada de conflictos"@es ;
+    skos:definition "Establecer vías restaurativas y no adversariales para resolver disputas interpersonales y comunitarias."@es . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Artes, cultura y expresión regenerativa"@es ;
+    skos:definition "Se centra en el papel del arte, la música y el ritual cultural para anclar a una comunidad a su biorregión y a sus valores."@es . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Artes biorregionales"@es . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Artes de pigmentos y materiales naturales"@es ;
+    skos:definition "Revitalización de artes tradicionales mediante minerales, arcillas y tintes botánicos de origen local para expresar la identidad local."@es . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Expresión ecoacústica"@es ;
+    skos:definition "Desarrollo de espacios musicales y escénicos que aprovechan la acústica natural del paisaje, minimizando la necesidad de amplificación electrónica."@es . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Continuidad cultural"@es . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ritos de paso"@es ;
+    skos:definition "Establecimiento de ceremonias dirigidas por la comunidad que marcan las transiciones vitales, arraigando a las personas en sus roles sociales y ecológicos."@es . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Narrativa regenerativa y mitos"@es ;
+    skos:definition "Creación de nuevas narrativas que honran la custodia, la cooperación y el equilibrio ecológico a largo plazo."@es . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Triaje comunitario"@es . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Redes descentralizadas de ayuda mutua"@es ;
+    skos:definition "Redes preorganizadas para distribuir alimentos, suministros médicos y refugio durante perturbaciones sistémicas."@es . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Comunicación de emergencia de baja tecnología"@es ;
+    skos:definition "Formación en señalización no digital, semáforo y entrega física de mensajes para comunicarse durante fallos de internet o de la red eléctrica."@es . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infraestructura de resiliencia"@es . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Reservas de supervivencia redundantes"@es ;
+    skos:definition "Almacenamiento descentralizado de productos no perecederos críticos (semillas autóctonas, botiquines médicos) protegidos contra inundaciones, incendios y robos."@es . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Formación comunitaria de primeros intervinientes"@es ;
+    skos:definition "Formación generalizada en medicina de campo, reparación estructural y desescalada de crisis para todos los miembros de la comunidad."@es . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logística y evolución de las cadenas de suministro"@es ;
+    skos:definition "Se centra en crear un movimiento local, ético y eficiente de mercancías. También abarca: 33. Logística y resiliencia de infraestructuras: se centra en garantizar un flujo y almacenamiento fiables durante estrés prolongado."@es . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logística localizada"@es . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Flete de propulsión humana"@es ;
+    skos:definition "Uso de bicicletas de carga, velomóviles y remolques de paseo para la entrega de mercancías de alta densidad y corta distancia."@es . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Centros logísticos cooperativos"@es ;
+    skos:definition "Almacenes compartidos gestionados por la comunidad que consolidan pedidos, reduciendo el coste energético de las entregas individuales."@es . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cadenas de suministro éticas"@es . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Relación directa productor-consumidor"@es ;
+    skos:definition "Minimización de intermediarios mediante mercados de registro abierto que garantizan una compensación justa para los productores."@es . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Etiquetado transparente de coste real"@es ;
+    skos:definition "Desarrollo de normas de etiquetado que revelan el coste ecológico, social y energético total de un producto."@es . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hábitat natural y restauración ecológica"@es ;
+    skos:definition "Se centra en renaturalizar, remediar y ampliar activamente el hábitat para especies no humanas."@es . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Expansión del hábitat"@es . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Conectividad de corredores"@es ;
+    skos:definition "Plantación y gestión de \"corredores de fauna\" que permiten a las especies no humanas desplazarse entre parches de hábitat protegidos."@es . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infraestructura de polinizadores autóctonos"@es ;
+    skos:definition "Creación de hábitats específicos (setos vivos, hoteles de insectos) que apoyan la recuperación regional de los polinizadores en declive."@es . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Restauración activa"@es . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fitorremediación de sitios contaminados"@es ;
+    skos:definition "Uso de plantas hiperacumuladoras para extraer toxinas de sitios industriales o terrenos baldíos abandonados."@es . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Renaturalización vernácula"@es ;
+    skos:definition "Plantación y cuidado de especies endémicas locales para restaurar la salud histórica de los ecosistemas."@es . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sinergia humano-animal"@es ;
+    skos:definition "Se centra en relaciones éticas, no extractivas y mutuamente beneficiosas con el ganado y la fauna silvestre."@es . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integración ética"@es . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fertilidad asistida por animales"@es ;
+    skos:definition "Uso de gallinas, cabras o vacas en ciclos rotativos controlados para mejorar la salud del suelo como parte de su movimiento natural."@es . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Asistencia de animales de tiro"@es ;
+    skos:definition "Integración de caballos o bueyes para tareas que requieren energía no eléctrica a largo plazo en terrenos especializados."@es . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Convivencia con la fauna silvestre"@es . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Disuasión no letal"@es ;
+    skos:definition "Diseño de sistemas agrícolas que protegen los cultivos mediante barreras naturales y disuasión inteligente en lugar de control letal."@es . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Provisión de hábitat"@es ;
+    skos:definition "Diseño activo de paisajes que satisfacen tanto las necesidades de los animales domésticos como la diversidad de especies silvestres."@es . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Investigación científica e investigación abierta"@es ;
+    skos:definition "Se centra en la ciencia ciudadana, el trabajo de laboratorio de bricolaje y la investigación empírica localizada."@es . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Investigación abierta y bricolaje científico"@es . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pruebas empíricas biorregionales"@es ;
+    skos:definition "Uso del \"método científico\" a escala de aldea para evaluar localmente la salud del suelo, la calidad del agua y el rendimiento de los cultivos."@es . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Equipamiento de laboratorio de código abierto"@es ;
+    skos:definition "Construcción y difusión de diseños de herramientas de bajo costo y alta precisión (microscopios, incubadoras) para pruebas de salud comunitaria y agricultura."@es . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ciencia ciudadana"@es . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Estudios de largo plazo liderados por la comunidad"@es ;
+    skos:definition "Establecimiento de conjuntos de datos multigeneracionales sobre el clima local, el conteo de especies y los cambios en los ecosistemas."@es . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Revisión por pares distribuida"@es ;
+    skos:definition "Revisión por pares de la producción científica dentro de comunidades descentralizadas para mantener el rigor sin editoriales extractivas."@es . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Espiritualidad y filosofía del lugar"@es ;
+    skos:definition "Se centra en desarrollar la base filosófica y espiritual necesaria para la custodia multigeneracional."@es . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Filosofía del lugar"@es . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ética biorregional"@es ;
+    skos:definition "Desarrollo de marcos éticos que valoran explícitamente los derechos, la salud y la dignidad de los residentes no humanos de un lugar."@es . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meditación del tiempo profundo"@es ;
+    skos:definition "Prácticas diseñadas para ampliar la percepción del tiempo del individuo, fomentando la custodia para generaciones situadas miles de años en el futuro."@es . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Custodia espiritual"@es . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Veneración de los bienes comunes"@es ;
+    skos:definition "Prácticas culturales y espirituales que consideran sagrados los recursos compartidos, protegiéndolos de la privatización."@es . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trabajo sagrado"@es ;
+    skos:definition "Cultivo de una actitud de atención plena y dedicación hacia el mantenimiento, la reparación y la custodia como práctica espiritual."@es . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Resiliencia crítica"@es . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protocolos de degradación gradual"@es ;
+    skos:definition "Sistemas programados o diseñados para revertir a una funcionalidad manual de menor consumo cuando fallan las entradas de orden superior."@es . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alternativas analógicas"@es ;
+    skos:definition "Mantenimiento de conocimientos esenciales, sistemas operativos y registros críticos en formatos no digitales e indegradables (p. ej., piedra, microfilm, impresión)."@es . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Continuidad sistémica"@es . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Copias de seguridad de tesorería descentralizadas"@es ;
+    skos:definition "Copias redundantes, dispersas geográficamente, de activos compartidos y registros esenciales de recursos."@es . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Modularización de infraestructura de emergencia"@es ;
+    skos:definition "Diseño de sistemas críticos (agua, energía) en módulos independientes e intercambiables que puedan repararse o sustituirse de forma aislada."@es . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Espacios biofílicos y evolutivos"@es . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño de ecología acústica"@es ;
+    skos:definition "Diseño de espacios interiores para modular activamente el paisaje sonoro, promoviendo calma, concentración o interacción comunitaria."@es . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Paisajes lumínicos alineados con el ritmo circadiano"@es ;
+    skos:definition "Diseño de huecos arquitectónicos e iluminación interior que reflejan los ciclos naturales de luz, apoyando la salud metabólica humana."@es . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Flexibilidad espacial"@es . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Paisajes interiores adaptativos"@es ;
+    skos:definition "Creación de espacios interiores con muros y mobiliario modulares y fácilmente reconfigurables para atender necesidades comunitarias cambiantes sin reforma estructural."@es . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lógica espacial vernácula"@es ;
+    skos:definition "Uso de precedentes históricos de disposiciones habitacionales que fomentan naturalmente la cohesión social y la eficiencia térmica."@es . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cultura de reparación y mantenimiento"@es ;
+    skos:definition "Se centra en la filosofía y la práctica del mantenimiento de infraestructuras a largo plazo."@es . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía del mantenimiento"@es . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "El \"derecho a mantener\""@es ;
+    skos:definition "Establecimiento de protocolos comunitarios y recursos compartidos (bibliotecas de herramientas, repuestos) para facilitar la reparación frente al reemplazo."@es . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Datos de mantenimiento predictivo"@es ;
+    skos:definition "Uso de bitácoras y registros compartidos por la comunidad para predecir y anticipar fallas de equipos."@es . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "La reparación como práctica comunitaria"@es . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cafés de reparación y gremios"@es ;
+    skos:definition "Creación de espacios comunitarios para la transmisión de habilidades de reparación mecánica, eléctrica y estructural."@es . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mantenimiento como ritual"@es ;
+    skos:definition "Encuadre del mantenimiento constante de la infraestructura compartida como responsabilidad cultural y social fundamental."@es . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Custodia del conocimiento y archivos"@es ;
+    skos:definition "Se centra en la protección, traducción y accesibilidad a largo plazo del conocimiento vital."@es . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soberanía archivística"@es . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protocolos de respaldo analógico"@es ;
+    skos:definition "Garantía de que el conocimiento esencial exista en soportes físicos no degradables (p. ej., papel de alta calidad, impresión libre de ácido) como resguardo frente a fallas digitales."@es . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Preservación multilingüe del conocimiento"@es ;
+    skos:definition "Traducción y preservación proactivas de conocimiento técnico y ecológico vital en diversas lenguas humanas para garantizar la accesibilidad global."@es . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Prácticas de custodia"@es . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Consenso del archivista"@es ;
+    skos:definition "Red distribuida de miembros de confianza de la comunidad responsable de evaluar, actualizar y migrar activos digitales vitales entre medios de almacenamiento."@es . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protección del dominio público"@es ;
+    skos:definition "Catalogación enérgica y protección legal de planos esenciales y datos ecológicos dentro del dominio público."@es . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cartografía de bucles de retroalimentación"@es ;
+    skos:definition "Crear mapas visuales de todos los sistemas comunitarios para identificar dónde pueden optimizarse las entradas (energía, recursos)."@es . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gestión de la complejidad"@es ;
+    skos:definition "Aplicar principios de «degradación gradual» a todos los sistemas institucionales para evitar el colapso total ante fallos singulares."@es . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lenguajes de patrones para la vida"@es ;
+    skos:definition "Desarrollar patrones de diseño arquitectónico y social compartidos y modulares que puedan adaptarse a distintas biorregiones."@es . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Auditoría liderada por la comunidad"@es ;
+    skos:definition "Establecer procesos transparentes para que las comunidades revisen e iteran sus propias estructuras de gobierno."@es . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tecnología biomimética e innovación"@es ;
+    skos:definition "Se centra en resolver desafíos humanos mediante estrategias evolutivas ya perfeccionadas por la naturaleza."@es . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ingeniería biomimética"@es . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eficiencia estructural"@es ;
+    skos:definition "Aplicación de la geometría de huesos y árboles para maximizar la capacidad de carga con un uso mínimo de materiales."@es . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinámica de fluidos y transferencia de calor"@es ;
+    skos:definition "Inspiración en la ventilación de los termiteros para crear sistemas de climatización pasivos y autorregulados en edificios."@es . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Innovación evolutiva"@es . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "I+D inspirada en la naturaleza"@es ;
+    skos:definition "Uso de procesos biológicos (como crecimiento, descomposición y regeneración) como modelo principal para todo nuevo desarrollo mecánico o químico."@es . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Economía de recursos"@es ;
+    skos:definition "Diseño de cada producto para usar únicamente materiales y aportes energéticos abundantes en el ámbito local, emulando los ciclos naturales de recursos."@es . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Salud comunitaria y cohesión social"@es ;
+    skos:definition "Se centra en la salud psicológica y social necesaria para la supervivencia comunitaria a largo plazo."@es . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Estrategias de cohesión"@es . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Facilitación de círculos restaurativos"@es ;
+    skos:definition "Establecimiento de espacios periódicos y no punitivos para la comunicación abierta y las revisiones emocionales a nivel comunitario."@es . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Capacitación en desescalada de conflictos"@es ;
+    skos:definition "Alfabetización comunitaria generalizada para identificar y enfriar interacciones de alta tensión antes de que escalen."@es . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Inmunidad psicológica"@es . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alfabetización mediática y búsqueda de la verdad"@es ;
+    skos:definition "Capacitación de los miembros de la comunidad para reconocer y filtrar información sintética, algorítmica o manipuladora."@es . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alfabetización somática en límites"@es ;
+    skos:definition "Enseñanza del establecimiento de límites físicos y psicológicos como requisito previo para la seguridad colaborativa."@es . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Resiliencia logística"@es . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gestión de inventario distribuida"@es ;
+    skos:definition "Gestión de suministros esenciales en muchos nodos pequeños, ocultos e independientes en lugar de un único almacén central."@es . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Adaptación del transporte de baja tecnología"@es ;
+    skos:definition "Uso del transporte no mecanizado (animales de tiro, sistemas de carga) como respaldo logístico principal."@es . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Redundancia de infraestructuras"@es . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infraestructura modular"@es ;
+    skos:definition "Diseño de redes de agua, energía y comunicación en segmentos aislados que puedan funcionar de forma independiente si falla parte de la red."@es . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Materiales autorreparables"@es ;
+    skos:definition "Uso de biomateriales emergentes (como hormigón autorreparable o micelio) que pueden reparar automáticamente pequeños fallos estructurales."@es . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Modelos de aprendizaje"@es . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transmisión iterativa de habilidades"@es ;
+    skos:definition "Uso de un modelo de «ver uno, hacer uno, enseñar uno» para garantizar que el conocimiento permanezca integrado en la práctica cotidiana de la comunidad."@es . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Centros de conocimiento basados en gremios"@es ;
+    skos:definition "Organización de la transmisión de habilidades en torno a gremios especializados que gestionan tanto la práctica como la documentación."@es . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Documentación experiencial"@es . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Práctica documentada"@es ;
+    skos:definition "Exigir que cada construcción o proyecto comunitario se registre en un formato abierto y consultable para quienes construyan en el futuro."@es . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Educación basada en historias"@es ;
+    skos:definition "Uso de la tradición oral y la representación para complementar la documentación técnica, asegurando que el conocimiento quede anclado emocionalmente."@es . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Síntesis de materiales"@es . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Extracción mineral localizada"@es ;
+    skos:definition "Recolección y refinación seguras de minerales y sales esenciales a partir de depósitos geológicos locales para uso industrial y médico."@es . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Catálisis natural"@es ;
+    skos:definition "Desarrollo de métodos enzimáticos de bajo consumo energético para el procesamiento químico y la síntesis industrial."@es . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Artesanía de precisión"@es . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fabricación de herramientas tradicionales"@es ;
+    skos:definition "Perfeccionamiento, templado y afilado de herramientas manuales como habilidad fundamental para todos los constructores comunitarios."@es . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Normalización para la interoperabilidad"@es ;
+    skos:definition "Creación de normas compartidas y acordadas por la comunidad para piezas y sujetadores, de modo que todas las herramientas funcionen en todos los emplazamientos."@es . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemas integrados"@es . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Minería de nutrientes en circuito cerrado"@es ;
+    skos:definition "Extracción de minerales y nutrientes de las aguas residuales para alimentar la agricultura, minimizando la extracción de recursos en otros lugares."@es . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Recuperación de energía a partir de residuos"@es ;
+    skos:definition "Implementación de procesos térmicos o biológicos avanzados para extraer energía de alta calidad de los residuos municipales inevitables."@es . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ingeniería circular"@es . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño para el desmontaje"@es ;
+    skos:definition "Ingeniería de todos los productos y edificios de modo que puedan volver fácilmente al estado de materia prima al final de su vida útil."@es . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Contabilidad de flujos de materiales"@es ;
+    skos:definition "Mantenimiento de registros en tiempo real de todo el uso de materiales para garantizar que ningún recurso se desperdicie realmente."@es . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Estructuras e instituciones de gobernanza"@es ;
+    skos:definition "Quién posee la autoridad, a qué escala y cómo se establecen y modifican las instituciones, las reglas y los recursos compartidos."@es . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Métodos de decisión"@es ;
+    skos:definition "Cómo un grupo llega a una decisión: votación, consentimiento y consenso, formatos de deliberación y los controles que mantienen sólidas las decisiones."@es . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Presupuestos participativos"@es ;
+    skos:definition "Los miembros de la comunidad deciden directamente cómo asignar los presupuestos públicos compartidos."@es . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diseño de mecanismos y sistemas"@es ;
+    skos:definition "Diseñar las reglas y la retroalimentación de un sistema para que se oriente por sí mismo hacia buenos resultados."@es . # wire:9223360844356626396

@@ -47,7 +47,7 @@ Most apps never install it directly. `@the_library/public` already ships the mod
 | Path | What it holds |
 |---|---|
 | `standards/*.json` | 4 identifier standard definitions (`isbn`, `issn`, `isni`, `orcid`) and legacy reference metadata (see [Standards](#standards)) |
-| `taxonomies/*.json` | Declarative taxonomy definitions (`TaxonomyDefinition.1.0`), one per classification scheme (`origin`, `lcc`, `ddc`, `udc`, `clc`, `bbk`, `tlc`, `cc`, `sudocs`, …) |
+| `taxonomies/*.json` | Declarative taxonomy definitions (`TaxonomyDefinition.1.0`), one per classification scheme (`proto`, `lcc`, `ddc`, `udc`, `clc`, `bbk`, `tlc`, `cc`, `sudocs`, …) |
 | `definitions/canonical/*.json` | 5 active model definitions: `Book`, `Person`, `Tag`, `Post`, `Settings` |
 | `definitions/canonical/enums/*.json` | 4 enums: `BookMethod`, `CopyrightStatus`, `QualityScore`, `RecordingStatus` |
 | `definitions/canonical/relationship-actions.json` | Numeric IDs of the relationship actions (`reply`, `postInTag`) |
@@ -235,7 +235,7 @@ Classification schemes are declared in `taxonomies/<id>.json` (`TaxonomyDefiniti
 
 | `id` | Classification system | Governing body | Prop (`Tag`) |
 |---|---|---|---|
-| `origin` | World Library Native Topic Tree | World Library | `classificationSystem: "origin"`, `originalId: null` |
+| `proto` | Prototype Taxonomy (the library's own topic tree; code `origin` until 2026-12-17) | World Library | `classificationSystem: "proto"`, `originalId` (the topic's first PID) |
 | `ddc` | Dewey Decimal Classification | OCLC (licensed from Library of Congress) | `classificationSystem: "ddc"`, `originalId` |
 | `lcc` | Library of Congress Classification | Library of Congress | `classificationSystem: "lcc"`, `originalId` |
 | `udc` | Universal Decimal Classification | UDC Consortium | `classificationSystem: "udc"`, `originalId` |

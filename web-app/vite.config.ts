@@ -47,7 +47,7 @@ function buildSkosManifest(basePath = '/'): SkosManifest {
       let sha256: string | null = latestVersion?.sha256 ?? null;
       let bytes: number | null = latestVersion?.bytes ?? null;
 
-      // Fallback: check packages/canonical-schemas/taxonomies/files/<id>/ when versions[] is empty (e.g. origin)
+      // Fallback: check packages/canonical-schemas/taxonomies/files/<id>/ when versions[] is empty
       if (!localUrl) {
         const localFile = findFirstSkosInDir(path.join(CANONICAL_TAXONOMIES_DIR, 'files', def.id));
         if (localFile) {
@@ -130,10 +130,10 @@ function buildSkosManifest(basePath = '/'): SkosManifest {
     });
   }
 
-  // Sort: origin first, pond second, then active with SKOS files, then alphabetical
+  // Sort: proto first, pond second, then active with SKOS files, then alphabetical
   taxonomies.sort((a, b) => {
-    if (a.id === 'origin') return -1;
-    if (b.id === 'origin') return 1;
+    if (a.id === 'proto') return -1;
+    if (b.id === 'proto') return 1;
     if (a.id === 'pond') return -1;
     if (b.id === 'pond') return 1;
     const aHas = a.localUrl || a.arweaveTxId ? 0 : 1;

@@ -3,7 +3,7 @@
 Self-contained prompt for generating cross-classification bridges between any two taxonomy systems defined in `@the_library/canonical-schemas/taxonomies/*` (or custom/imported `classificationSystem` trees) in native `@the_library/public` format.
 
 Replace the four template variables before sending to an AI:
-- `{{SYSTEM_A_ID}}` — e.g. `"lcc"`, `"origin"`, `"ddc"`, `"cc"`
+- `{{SYSTEM_A_ID}}` — e.g. `"lcc"`, `"proto"`, `"ddc"`, `"cc"`
 - `{{SYSTEM_B_ID}}` — e.g. `"cc"`, `"tlc"`, `"pond"`
 - `{{SYSTEM_A_JSON}}` — JSON array of System A `Tag` summaries (`id` as decimal string, `originalId`, `title`, `description`, `isRootContainer`, `parentPath`)
 - `{{SYSTEM_B_JSON}}` — JSON array of System B `Tag` summaries in the same shape

@@ -1,0 +1,722 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: origin (vie / vi)
+# Scheme: https://w3id.org/worldbibliotech/schemes/proto/
+# Concepts: 178
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-16T16:14:03.167Z
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000002Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Thủ công mỹ nghệ"@vi . # wire:9223371370304907040
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000003W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đan lát"@vi . # wire:9223365601156253289
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000004U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đóng sách"@vi . # wire:9223363446464389067
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000005S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nến"@vi . # wire:9223370087616890177
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000006Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nhuộm"@vi . # wire:9223367401770962740
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000007P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Làm mũ"@vi . # wire:9223360303690559904
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000008M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đan len - Ren - Thêu đan"@vi . # wire:9223358010288704407
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000009K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ảo thuật và Trò bài"@vi . # wire:9223356602141702934
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000AJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Làm giấy"@vi . # wire:9223364546432701820
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000BG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Gốm"@vi . # wire:9223360676435632956
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000DC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chạm khắc gỗ"@vi . # wire:9223356544697078768
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000EA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đồ nội thất gỗ"@vi . # wire:9223360979248791707
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000F8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nghề mộc"@vi . # wire:9223370781718467725
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000G6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Kinh doanh, Kinh tế, Tài chính"@vi . # wire:9223354887964006894
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000H4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Lập kế hoạch kinh doanh và Khởi nghiệp"@vi . # wire:9223370832581449117
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000J0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Kế hoạch kinh doanh"@vi . # wire:9223357197209390397
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000KZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tài sản cộng đồng"@vi . # wire:9223359138562025236
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000LX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đầu tư cộng đồng"@vi . # wire:9223365236079908296
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000MV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tờ thông tin cổ phần cộng đồng"@vi . # wire:9223360237970182240
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000NT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đo lường tiến bộ và Dấu chân sinh thái"@vi . # wire:9223364153926870325
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000PP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Dấu chân sinh thái"@vi . # wire:9223364719868261978
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000QN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Taking Stock - Phân tích dòng vật chất và Dấu chân sinh thái của vùng Đông Nam"@vi . # wire:9223360872276567347
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000RL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Bảng thông tin"@vi . # wire:9223367137574892068
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000SJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Bài trình bày"@vi . # wire:9223370056517295359
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000TH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tiền tệ và Kinh tế học"@vi . # wire:9223365784249684677
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000VD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tiền tệ cộng đồng"@vi . # wire:9223371678850865462
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000WB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ngân hàng thời gian"@vi . # wire:9223362110102725222
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000Y7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ngân hàng JAK"@vi . # wire:9223369828954476552
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000Z5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Thuế giá trị đất"@vi . # wire:9223356443000200016
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000010Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Sổ tay SHARE"@vi . # wire:9223361535808650082
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000011W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Kinh tế đoàn kết"@vi . # wire:9223367341759199841
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000012U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Giao tiếp, Huấn luyện"@vi . # wire:9223370603089915346
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000013S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đối thoại cộng đồng và Họp"@vi . # wire:9223359305287147803
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000016M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Truyền thông và Văn hóa tự do"@vi . # wire:9223356385327556877
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000019G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Hợp tác xã"@vi . # wire:9223365798068513454
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001AE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Châu Phi"@vi . # wire:9223354479144149348
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001CA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Hợp tác xã vì Phát triển"@vi . # wire:9223367480569517973
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001D8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Quỹ tín dụng"@vi . # wire:9223359095869274549
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001F4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Năng lượng"@vi . # wire:9223367713153290907
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001H0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Thực phẩm"@vi . # wire:9223364672779291909
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001JX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Hy Lạp"@vi . # wire:9223371956205797663
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001KV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nhà ở"@vi . # wire:9223367430057967241
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001LT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Hợp tác xã nhà ở"@vi . # wire:9223361035279752624
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001NP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đa bên liên quan"@vi . # wire:9223358230243246231
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001PL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Kiểm toán xã hội Radical Routes"@vi . # wire:9223364685644981484
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001QJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tỷ lệ tồn tại và Khả năng phục hồi"@vi . # wire:9223358262471819583
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001RH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Người lao động"@vi . # wire:9223362121157202864
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001SF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ra quyết định và Dân chủ"@vi . # wire:9223365342527393559
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001TD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đồng thuận"@vi . # wire:9223366018771216065
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001V9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ngân sách tham gia"@vi . # wire:9223358795999524608
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001X5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Xây dựng sinh thái, Năng lượng và Vệ sinh"@vi . # wire:9223362192417702705
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001Y3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Gạch"@vi . # wire:9223355518779224066
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000020U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Cầu và Đập"@vi . # wire:9223365819762051314
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000021S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Cưa xích"@vi . # wire:9223362152897720416
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000022Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tài sản cộng đồng"@vi . # wire:9223359075960694410
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000023P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tài sản và phát triển cộng đồng"@vi . # wire:9223364283395318973
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000024M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Năng lượng cộng đồng"@vi . # wire:9223363152504851291
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000025K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Xây dựng sinh thái"@vi . # wire:9223366573393017081
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000027G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Lò nướng bằng đất sét"@vi . # wire:9223364227321459908
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000028E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nhà vệ sinh ủ phân"@vi . # wire:9223368814336819051
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000029C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Làng sinh thái và phát triển tác động thấp"@vi . # wire:9223357467411186099
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002AA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nhà ở cộng đồng"@vi . # wire:9223367101130677888
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002B8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tạp chí The Land"@vi . # wire:9223357823884030330
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002C6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Năng lượng và nhiên liệu"@vi . # wire:9223356577040907008
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002F0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Vệ sinh"@vi . # wire:9223355894929347967
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002GZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Thước tính và bàn tính"@vi . # wire:9223358578591585204
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002HX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đá và xây dựng bằng đá"@vi . # wire:9223363625638713965
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002JT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nước và vệ sinh"@vi . # wire:9223360694954965049
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002KR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Bộ lọc nước BioSand"@vi . # wire:9223354706281172154
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002LP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nhà vệ sinh ủ phân"@vi . # wire:9223359773622398539
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002MN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Mộc gỗ"@vi . # wire:9223361640411263618
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002SB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Thủ công mỹ nghệ cho trẻ em"@vi . # wire:9223358580827769113
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003C2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Năng lượng"@vi . # wire:9223371282577862190
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003D0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Cồn"@vi . # wire:9223363280733552759
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003EZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tảo"@vi . # wire:9223371239136145361
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003FX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Máy phát điện xoay chiều"@vi . # wire:9223363212835922421
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003GV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Pin"@vi . # wire:9223364170385955409
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003JP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Kiềm"@vi . # wire:9223360882788736175
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003KN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Bộ pin"@vi . # wire:9223362399896030533
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003LL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Sạc pin"@vi . # wire:9223359994959894521
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003MJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Hóa học"@vi . # wire:9223368163898396025
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003NH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Mạch điện"@vi . # wire:9223366544618596253
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003PD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Câu hỏi thường gặp"@vi . # wire:9223363527159205380
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003QB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tự chế"@vi . # wire:9223358815859532840
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003R9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ắc quy chì"@vi . # wire:9223354711316058401
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003S7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Pin lithium"@vi . # wire:9223364801391395953
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003T5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Pin NiCD"@vi . # wire:9223362561585213945
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003U3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Pin NiMH"@vi . # wire:9223358746149204283
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003V1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Pin NiZn"@vi . # wire:9223365407149455643
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003WX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Sinh tồn nguyên thủy"@vi . # wire:9223365314792361015
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003XY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "An toàn"@vi . # wire:9223363207004627171
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003YW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Lưu trữ"@vi . # wire:9223367693144511174
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003ZU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Các loại pin"@vi . # wire:9223358001897972877
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000040M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Diesel sinh học"@vi . # wire:9223354456925093379
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000041K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Khí sinh học"@vi . # wire:9223363740838027225
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000042J> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Điện năng"@vi . # wire:9223357468619300371
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000043G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nông trại, Rừng, Đất và Nước"@vi . # wire:9223368677314378592
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000044E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nông lâm kết hợp"@vi . # wire:9223370737272164793
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000045C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Vườn rừng"@vi . # wire:9223354565028272344
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000046A> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi"@vi . # wire:9223360921594571810
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi bò"@vi . # wire:9223359193098237879
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000486> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi bò sữa"@vi . # wire:9223359338891986949
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000494> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi hươu"@vi . # wire:9223366511060516233
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004A2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Máy sấy khô"@vi . # wire:9223354822806127523
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004B0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi lừa"@vi . # wire:9223365013400203648
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004CZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi vịt"@vi . # wire:9223369375104965042
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004DX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi dê"@vi . # wire:9223360222964310492
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004EV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Gia súc"@vi . # wire:9223356434987768646
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004FT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi lợn"@vi . # wire:9223365502543607010
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004GR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi gia cầm"@vi . # wire:9223361686448041106
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004HP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi thỏ"@vi . # wire:9223362494783089707
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004JL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chăn nuôi cừu"@vi . # wire:9223362139257872771
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004KJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nuôi ong"@vi . # wire:9223361913411018570
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004LH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Than củi"@vi . # wire:9223357067963562718
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004MF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ủ phân hữu cơ"@vi . # wire:9223368332628644486
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004ND> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ủ phân hữu cơ và tái chế"@vi . # wire:9223365435253113311
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004P9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nhà vệ sinh ủ phân"@vi . # wire:9223368601582735993
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004Q7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đập"@vi . # wire:9223358012508718335
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004R5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Nông nghiệp vĩnh cửu"@vi . # wire:9223356377600189243
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004S3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Chuyển đổi, tái địa phương hóa và khả năng phục hồi"@vi . # wire:9223363254065259895
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004T1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tái địa phương hóa ngay"@vi . # wire:9223356071662113084
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004UX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Mạng lưới Chuyển đổi"@vi . # wire:9223362254608054811
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004VY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Hội nghị Chuyển đổi sang Nền kinh tế Carbon thấp - Winchester 2009"@vi . # wire:9223356577777416966
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004WW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Gió và nước"@vi . # wire:9223354508027529565
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004XU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Mây"@vi . # wire:9223371756123286182
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004YS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Thực phẩm"@vi . # wire:9223365949705867059
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004ZQ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Làm phô mai và bơ"@vi . # wire:9223363723277810003
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000052E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Trồng trọt và Làm vườn"@vi . # wire:9223365477960176935
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000053C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Bảo quản thực phẩm và nước"@vi . # wire:9223363633047137731
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000566> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Pháp lý và Tiền mã hóa"@vi . # wire:9223363948377644525
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000574> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tiền tệ cộng đồng"@vi . # wire:9223369607155806268
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000582> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ngân hàng thời gian"@vi . # wire:9223358658033067258
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005AZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Quỹ tín thác đất cộng đồng"@vi . # wire:9223365855848827345
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005BX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Sổ tay CLT"@vi . # wire:9223365951052356346
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005CV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Quỹ đất cộng đồng"@vi . # wire:9223362584501392991
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005DT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Sổ tay Quỹ đất cộng đồng của Hiệp hội E.F. Schumacher"@vi . # wire:9223369025958649789
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005ER> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Bối cảnh"@vi . # wire:9223360534878425955
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005JH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tiền tệ và ngân hàng cộng đồng"@vi . # wire:9223354600518915126
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005KF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Cổ phần cộng đồng"@vi . # wire:9223371593641302981
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005LD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Thuế giá trị đất"@vi . # wire:9223355558108427036
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005MB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Cấu trúc pháp lý"@vi . # wire:9223366409329211084
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005P5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Quy tắc đa bên liên quan"@vi . # wire:9223356027675356664
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005Q3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tiền tệ và kinh tế học"@vi . # wire:9223365856870578417
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005SX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tiền tệ cộng đồng"@vi . # wire:9223357993707346443
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005TY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Ngân hàng thời gian"@vi . # wire:9223369829471225855
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005VU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Máy móc và Kim loại"@vi . # wire:9223371088763752384
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005WS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Rèn sắt"@vi . # wire:9223362549101201422
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005ZM> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Gia công và máy móc"@vi . # wire:9223368664247670966
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000638> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Dập xoay kim loại"@vi . # wire:9223355394612398534
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000646> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Luyện kim"@vi . # wire:9223369275942748706
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000654> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Rèn kim loại"@vi . # wire:9223366785175004689
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000662> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Hàn"@vi . # wire:9223367661481730667
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000670> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Xưởng và Dụng cụ"@vi . # wire:9223363867653783491
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000006KB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Đông Nam Á"@vi . # wire:9223363408863053542
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007N1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223364953703116891
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007PY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tổng quát"@vi . # wire:9223368429802822132
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007QW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tổng quát"@vi . # wire:9223368058094951987
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007RU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223371889557212741
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007SS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223364233630958922
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007TQ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tổng quát"@vi . # wire:9223364048533951960
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007UP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223357817261868865
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007VM> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223366253232333133
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007WK> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223364218638501318
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007XJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tổng quát"@vi . # wire:9223366577394557807
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007YG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223356490119418297
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007ZE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223354543214798821
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000830> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223367757881298253
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000084Z> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223355290989961784
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000085X> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223370437437721408
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000086V> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223370757300185514
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000087T> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223362253867088013
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000088R> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223359453768721653
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000089P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223368230950478973
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008AN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223368966763491101
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008BL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223364879892443380
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008CJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223366896446218794
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008EF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@vi . # wire:9223361099068572660
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008FD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "Tái chế"@vi . # wire:9223363018217890955

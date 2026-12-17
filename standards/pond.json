@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.dsafe.ai/StandardDefinition/1.0",
+  "id": "pond",
+  "version": "1.0",
+  "label": "Regenerative Knowledge Taxonomy",
+  "description": "POND notation identifying this subject classification: permanent, eco-regenerative and community-oriented knowledge.",
+  "governingBody": "Antoine Lucas",
+  "isoReference": null,
+  "revisionCycle": "continuous",
+  "status": "active",
+  "props": [
+    {
+      "name": "pondNotation",
+      "type": "string",
+      "nullable": true,
+      "normalize": "pond-notation",
+      "display": "as-is",
+      "pattern": "^POND [0-9]{2}(\\.[0-9]{2}){0,2}$",
+      "description": "POND notation, e.g. \"POND 01\" (class), \"POND 01.02\" (subclass), \"POND 01.02.03\" (topic)."
+    }
+  ],
+  "pk": "pondNotation",
+  "uriScheme": "POND:{{pondNotation}}",
+  "linkedDataUri": "https://schemas.dsafe.ai/schemes/pond/{{pondNotation}}",
+  "externalApis": []
+}

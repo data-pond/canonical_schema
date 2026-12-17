@@ -1,0 +1,38 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Linkset: clc -> pond
+# Assertions: 11
+# Source Model: deepseek-chat
+# Generated At: 2026-12-17T04:32:44.215Z
+
+<https://w3id.org/worldbibliotech/schemes/clc/F34>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/taxonomy/3231186986> . # wire:9223356930086327431->9223359122734841216 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/clc/J52>
+    skos:exactMatch <https://w3id.org/worldbibliotech/taxonomy/3231187235> . # wire:9223356938256192069->9223355881162839191 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/clc/S>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/taxonomy/3231186955> ; # wire:9223361489426904871->9223371815858078337 conf=0.82
+    skos:exactMatch <https://w3id.org/worldbibliotech/taxonomy/3231187192> . # wire:9223361489426904871->9223355353678554613 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/clc/S3>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/taxonomy/3231187288> . # wire:9223356416570308727->9223361394585650655 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/clc/S31>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/taxonomy/3231186969> . # wire:9223367393454149807->9223370899648459295 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/clc/S4>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/taxonomy/3231187310> . # wire:9223361653532570788->9223357261180240365 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/clc/S7>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/taxonomy/3231187324> . # wire:9223356561687237802->9223359916388400689 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/clc/S8>
+    skos:exactMatch <https://w3id.org/worldbibliotech/taxonomy/3231187284> . # wire:9223362181473558503->9223362638328807586 conf=0.85
+
+<https://w3id.org/worldbibliotech/schemes/clc/TP393.7>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/taxonomy/3231186984> . # wire:9223370912533255333->9223366564236610749 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/clc/U>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/taxonomy/3231187245> . # wire:9223355280680463826->9223368277348210429 conf=0.80

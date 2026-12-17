@@ -24,12 +24,15 @@ import {
   type TaxonomySystemMeta,
 } from './lib/bridges';
 import { formatLangLabel } from './lib/languages';
+import { detectBrowserLocale } from './lib/locale';
+import { readPreference, savePreference } from './lib/preferences';
 import { SearchBar } from './components/SearchBar';
 import { ConceptTree } from './components/ConceptTree';
 import { SchemeHome } from './components/SchemeHome';
 import { ComparisonSelect } from './components/TranslationBar';
 import { ConceptPanel } from './components/ConceptPanel';
 import { BridgesView } from './components/BridgesView';
+import { Welcome } from './components/Welcome';
 
 interface LoadedTaxonomyState {
   systemId: string;
@@ -70,6 +73,14 @@ function writeUrlState(state: { system: string; concept: string; lang: string; v
   window.history.replaceState(null, '', next);
 }
 
+const ProjectFooter: Component = () => (
+  <footer class="project-footer">
+    <a href="https://github.com/data-pond/canonical_schema" target="_blank" rel="noopener noreferrer">
+      View @the_library/canonical-schemas on GitHub
+    </a>
+  </footer>
+);
+
 export const App: Component = () => {
   const initial = readUrlState();
   const [manifest, setManifest] = createSignal<SkosManifest | null>(null);
@@ -78,6 +89,20 @@ export const App: Component = () => {
   const [activeSystemId, setActiveSystemId] = createSignal<string>(initial.system);
   const [currentConceptUri, setCurrentConceptUri] = createSignal<string>(initial.concept);
   const [requestedLang, setRequestedLang] = createSignal<string>(initial.lang);
+  // Language when none was asked for in the URL or picked during this visit.
+  // It stays out of the URL, so a shared link does not carry a guess.
+  const detected = detectBrowserLocale();
+  const defaultLang = readPreference('lang') || detected.siteLang;
+  const siteLang = () => requestedLang() || defaultLang;
+  const chooseLang = (lang: string) => {
+    setRequestedLang(lang);
+    savePreference('lang', lang);
+  };
+
+  const [favourite, setFavourite] = createSignal(readPreference('system'));
+  const isDeepLink = Boolean(initial.system || initial.concept || initial.schemeId || initial.view === 'bridges');
+  const [welcomeOpen, setWelcomeOpen] = createSignal(!isDeepLink && !favourite());
+
   const [viewMode, setViewMode] = createSignal<'explorer' | 'bridges'>(initial.view);
   const [bridgeTargetFilter, setBridgeTargetFilter] = createSignal<string | undefined>(undefined);
 
@@ -188,7 +213,8 @@ export const App: Component = () => {
       const available = m.taxonomies.filter((t) => t.arweaveTxId || t.localUrl);
       const chosen =
         available.find((t) => t.id === initial.system) ??
-        available.find((t) => t.id === 'origin') ??
+        available.find((t) => t.id === favourite()) ??
+        available.find((t) => t.id === 'proto') ??
         available.find((t) => t.id === 'pond') ??
         available[0];
 
@@ -233,7 +259,7 @@ export const App: Component = () => {
   const activeLang = createMemo(() => {
     const scheme = activeLoaded()?.scheme;
     if (!scheme) return 'en';
-    const req = requestedLang();
+    const req = siteLang();
     if (req && scheme.languages.includes(req)) return req;
     if (scheme.languages.includes('en')) return 'en';
     return scheme.languages[0] ?? 'en';
@@ -247,7 +273,7 @@ export const App: Component = () => {
 
   createEffect(() => {
     const sys = activeSystemId();
-    if (!sys || initial.isSchemeRoute || initial.schemeId) return;
+    if (!sys || welcomeOpen() || initial.isSchemeRoute || initial.schemeId) return;
     writeUrlState({
       system: sys,
       concept: currentConceptUri(),
@@ -317,6 +343,14 @@ export const App: Component = () => {
     }
   };
 
+  const chooseFavourite = (systemId: string) => {
+    setFavourite(systemId);
+    savePreference('system', systemId);
+    setWelcomeOpen(false);
+    window.scrollTo(0, 0);
+    void selectSystem(systemId);
+  };
+
   const handleJumpToBridge = async (bridge: ResolvedBridge) => {
     const targetEntry = manifest()?.taxonomies.find((t) => t.id === bridge.targetSystemId);
     if (targetEntry && !loadedSystems().has(targetEntry.id)) {
@@ -382,7 +416,7 @@ export const App: Component = () => {
     return pickText(st.scheme.titles, activeLang()) ?? activeMeta()?.name ?? st.scheme.uri;
   };
 
-  return (
+  const explorer = () => (
     <main id="main" class="tx" data-lang={activeLang()}>
       <div class="top">
         <div class="top-left">
@@ -433,6 +467,10 @@ export const App: Component = () => {
         </div>
 
         <div class="top-right">
+          <button type="button" class="ghost-btn" onClick={() => setWelcomeOpen(true)}>
+            Welcome &amp; news
+          </button>
+
           <Show when={activeLoaded()}>
             {(st) => (
               <div class="lang-group" aria-label="Language controls">
@@ -441,7 +479,7 @@ export const App: Component = () => {
                   class="lang-select"
                   value={activeLang()}
                   aria-label="Primary display language"
-                  onChange={(e) => setRequestedLang(e.currentTarget.value)}
+                  onChange={(e) => chooseLang(e.currentTarget.value)}
                 >
                   <For each={st().scheme.languages.length ? st().scheme.languages : ['en']}>
                     {(lang) => <option value={lang}>{formatLangLabel(lang)}</option>}
@@ -620,11 +658,27 @@ export const App: Component = () => {
         </Show>
       </section>
 
-      <footer class="project-footer">
-        <a href="https://github.com/data-pond/canonical_schema" target="_blank" rel="noopener noreferrer">
-          View @the_library/canonical-schemas on GitHub
-        </a>
-      </footer>
+      <ProjectFooter />
     </main>
+  );
+
+  return (
+    <Show when={welcomeOpen()} fallback={explorer()}>
+      <main id="main" class="tx">
+        <Show when={manifestError()}>
+          {(message) => <p class="draft" role="alert">{message()}</p>}
+        </Show>
+        <Welcome
+          systems={manifest()?.taxonomies ?? []}
+          schemes={schemesBySystem()}
+          lang={siteLang()}
+          detected={detected}
+          favourite={favourite()}
+          onLang={chooseLang}
+          onChoose={chooseFavourite}
+        />
+        <ProjectFooter />
+      </main>
+    </Show>
   );
 };

@@ -1,0 +1,2427 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (vie / vi)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 505
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh doanh, Kinh tế & Tài chính"@vi ;
+    skos:definition "Lĩnh vực này tập trung vào các mô hình kinh tế vượt qua chu kỳ bùng nổ–suy thoái và các mô hình tăng trưởng vô hạn. Lĩnh vực nhấn mạnh phi tập trung hóa, tương trợ, sản xuất bền vững và thiết kế hệ thống dài hạn."@vi . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế thay thế & Phi tập trung"@vi . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ngân hàng thời gian & trao đổi kỹ năng"@vi ;
+    skos:definition "Các hệ thống lấy thời gian làm tiền tệ, xây dựng sự phụ thuộc lẫn nhau trong cộng đồng gắn kết (ví dụ: đổi nghề mộc lấy phát triển web)."@vi . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tiền tệ địa phương & bổ trợ"@vi ;
+    skos:definition "Giấy trao đổi do cộng đồng phát hành hoặc token kỹ thuật số được chi tiêu tại địa phương để giữ của cải gắn với địa lý."@vi . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mạng tín dụng tương hỗ"@vi ;
+    skos:definition "Các mạng doanh nghiệp nhỏ trao đổi hàng hóa/dịch vụ bằng sổ cái tín dụng chung, giảm nhu cầu vốn khởi nghiệp truyền thống."@vi . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doanh nghiệp hợp tác & Có đạo đức"@vi . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hợp tác xã người lao động & người tiêu dùng"@vi ;
+    skos:definition "Doanh nghiệp do người lao động hoặc người tiêu dùng sở hữu và quản trị dân chủ."@vi . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quỹ đất cộng đồng (CLT)"@vi ;
+    skos:definition "Các cấu trúc phi lợi nhuận nắm giữ đất thay mặt cộng đồng, đưa đất ra khỏi thị trường đầu cơ để phục vụ nhà ở giá phải chăng và làng sinh thái."@vi . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế tuần hoàn"@vi ;
+    skos:definition "Các mô hình kinh doanh được thiết kế theo hướng không rác thải (sửa chữa, tân trang và thu hồi tài nguyên)."@vi . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghề thủ công & Sản xuất tái tạo"@vi . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh doanh nông nghiệp tái sinh"@vi ;
+    skos:definition "Vườn ươm permaculture, sản xuất phân hữu cơ và lưu giữ giống truyền thống để phục hồi sinh học đất và bảo đảm an ninh lương thực."@vi . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tái chế nâng cấp & thu hồi tài nguyên"@vi ;
+    skos:definition "Phục hồi đồ nội thất, dệt may tái chế và quán cà phê sửa chữa đồ điện tử để chuyển hướng chất thải."@vi . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghề thủ công & nghề phường hội"@vi ;
+    skos:definition "Nghề mộc lâm nghiệp bền vững, quần áo nhuộm tự nhiên và xây dựng tự nhiên."@vi . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Du lịch sinh thái & giáo dục"@vi ;
+    skos:definition "Hội thảo hái lượm, kỳ nghỉ sống ngoài lưới điện và khóa học sinh tồn nơi hoang dã."@vi . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hạ tầng & Chia sẻ nguồn lực"@vi . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thư viện dụng cụ & tập thể thiết bị"@vi ;
+    skos:definition "Tài nguyên cộng đồng được góp chung cho dụng cụ chất lượng cao, quản lý theo mô hình chia sẻ và sửa chữa."@vi . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Năng lượng tái tạo do cộng đồng sở hữu"@vi ;
+    skos:definition "Các khu dân cư tự quản lý lưới điện siêu nhỏ của mình (mặt trời, gió, thủy điện nhỏ)."@vi . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý dữ liệu phi tập trung"@vi ;
+    skos:definition "Hạ tầng vật lý để bảo tồn tri thức công cộng và phần mềm mã nguồn mở, phá vỡ sự phụ thuộc vào kiếm tiền bằng quảng cáo."@vi . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sản xuất & Hậu cần tác động thấp"@vi . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sinh thái mã nguồn mở & chế tạo phần cứng"@vi ;
+    skos:definition "Chế tạo máy móc thân thiện với môi trường hoàn toàn dựa trên bản vẽ mã nguồn mở."@vi . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quyền sửa chữa & chế tạo phụ tùng"@vi ;
+    skos:definition "Giữ hàng hóa hiện có khỏi bãi rác bằng cách chế tạo phụ tùng thay thế bằng máy in 3D và máy CNC."@vi . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hậu cần carbon thấp & vận tải bằng buồm"@vi ;
+    skos:definition "Vận chuyển hàng hóa bằng các phương thức không phát thải như xe đạp chở hàng hoặc tàu buồm chạy bằng sức gió."@vi . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nông nghiệp phục hồi & Sinh thái"@vi . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hái lượm hoang dã có đạo đức & lâm sản ngoài gỗ (NTFP)"@vi ;
+    skos:definition "Thu hoạch tài nguyên (nhựa thông, nấm rừng, siro) mà không chặt cây."@vi . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trao đổi giống truyền thống & di truyền vùng"@vi ;
+    skos:definition "Nhân giống, lưu giữ và bán hạt giống thụ phấn mở thích nghi theo vùng để bảo vệ chủ quyền lương thực."@vi . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dịch vụ tài chính thay thế"@vi . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cho vay đoàn kết & vi tài chính P2P"@vi ;
+    skos:definition "Các quỹ cộng đồng cho vay lãi suất bằng không hoặc thấp dựa trên niềm tin xã hội thay vì điểm tín dụng."@vi . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tư vấn kế toán chi phí thực"@vi ;
+    skos:definition "Đo lường tác động sinh thái và xã hội đầy đủ (carbon, chất thải, đạo đức) để giúp doanh nghiệp truyền thống chuyển đổi."@vi . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mô hình kinh tế vĩ mô & Lý thuyết giá trị"@vi . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế học sinh thái & sinh lý học"@vi ;
+    skos:definition "Nghiên cứu nền kinh tế như một hệ thống con của sinh quyển hữu hạn của Trái Đất."@vi . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lý thuyết hậu tăng trưởng & giảm tăng trưởng"@vi ;
+    skos:definition "Thu nhỏ có chủ đích sản xuất gây hủy hoại, tách rời phúc lợi khỏi tăng trưởng GDP."@vi . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế học trạng thái ổn định"@vi ;
+    skos:definition "Duy trì dân số ổn định và khối lượng của cải vật chất không đổi trong giới hạn sức chứa."@vi . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sản xuất ngang hàng dựa trên tài nguyên chung"@vi ;
+    skos:definition "Các mạng hợp tác sản xuất tài nguyên chung (ví dụ: phần mềm mã nguồn mở) mà không có quản lý theo thứ bậc."@vi . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế học quà tặng & tương hỗ"@vi ;
+    skos:definition "Dựa vào có đi có lại trì hoãn và tương trợ để tạo dựng của cải thông qua các quan hệ xã hội."@vi . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế chăm sóc / Kinh tế học nữ quyền"@vi ;
+    skos:definition "Định giá về mặt cấu trúc lao động \"vô hình\" duy trì cộng đồng, như nuôi dạy trẻ và chăm sóc người cao tuổi."@vi . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản trị hệ thống, Phân phối của cải & Các khung"@vi . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Các nguyên tắc quản lý tài nguyên chung của Ostrom"@vi ;
+    skos:definition "Khung quản trị thành công tài nguyên chung mà không cần kiểm soát nhà nước hay tư nhân hóa doanh nghiệp."@vi . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lý thuyết tài chính tái sinh (ReFi)"@vi ;
+    skos:definition "Thiết kế hệ thống tiền tệ và sổ cái tự động thưởng cho việc phục hồi sinh thái."@vi . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế học permaculture"@vi ;
+    skos:definition "Mô hình hóa hệ thống kinh tế theo các hệ sinh thái tự nhiên có khả năng phục hồi (năng lượng vòng kín, không rác thải)."@vi . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản trị phi tập trung & kinh tế học mật mã"@vi ;
+    skos:definition "Sử dụng lý thuyết trò chơi và mật mã học để căn chỉnh các tác nhân tự trị hướng tới hàng hóa công cộng chung."@vi . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xây dựng của cải cộng đồng (CWB) & chủ nghĩa phân phối"@vi ;
+    skos:definition "Ngăn chặn rò rỉ của cải và bảo đảm quyền sở hữu rộng rãi đối với tư liệu sản xuất."@vi . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chủ nghĩa George"@vi ;
+    skos:definition "Sở hữu trọn vẹn giá trị lao động đồng thời chia sẻ bình đẳng địa tô kinh tế từ đất đai và tài nguyên thiên nhiên."@vi . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế học bánh vòng"@vi ;
+    skos:definition "Xác định không gian an toàn cho nhân loại giữa nền tảng xã hội và trần sinh thái."@vi . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế học thiêng liêng & Phật giáo"@vi ;
+    skos:definition "Các thay đổi cấu trúc như phí lưu giữ để ngăn tích trữ, và đánh giá kinh tế bằng phúc lợi con người và chánh niệm."@vi . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế dựa trên tài nguyên & nguyên tắc trợ cấp"@vi ;
+    skos:definition "Phân bổ hiệu quả tài nguyên vật chất dựa trên đánh giá khoa học; giao các vấn đề kinh tế cho cơ quan có thẩm quyền nhỏ nhất đủ năng lực."@vi . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Các khung đa thế hệ & Thời gian sâu"@vi . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế học thời gian sâu (Nguyên tắc thế hệ thứ bảy)"@vi ;
+    skos:definition "Các quyết định phải dẫn đến một thế giới bền vững cho bảy thế hệ tương lai."@vi . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế học lưu trữ"@vi ;
+    skos:definition "Tài trợ và duy trì hàng hóa công cộng có chủ quyền qua nhiều thế kỷ."@vi . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chuyển giá trị phi tập trung trong lịch sử (Hawala/Hundi)"@vi ;
+    skos:definition "Các mạng lưới cổ xưa hoạt động hoàn toàn dựa trên danh dự và niềm tin tương hỗ."@vi . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Danh tính có chủ quyền & mạng giá trị mở"@vi ;
+    skos:definition "Tách dữ liệu người dùng khỏi chủ nghĩa tư bản giám sát và phân phối lợi nhuận theo chương trình dựa trên đánh giá ngang hàng."@vi . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế học vùng sinh thái & phỏng sinh học"@vi ;
+    skos:definition "Tổ chức nền kinh tế theo ranh giới địa lý và áp dụng các chiến lược tự nhiên tiến hóa vào mạng lưới kinh doanh."@vi . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lý thuyết rủi ro tương hỗ & tái sinh"@vi ;
+    skos:definition "Chuyển bảo hiểm sang rủi ro góp chung của cộng đồng gắn trực tiếp với các thực hành tái sinh."@vi . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giao tiếp & Huấn luyện"@vi ;
+    skos:definition "Lĩnh vực này rời xa tiếp thị thao túng và huấn luyện theo thứ bậc. Lĩnh vực tập trung vào giải quyết xung đột, giao tiếp số có chủ quyền, chuyển giao tri thức ngang hàng và miễn dịch tâm lý trước thao túng có cấu trúc."@vi . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gắn kết cá nhân & Cộng đồng"@vi . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giao tiếp phi bạo lực (NVC) & đồng cảm"@vi ;
+    skos:definition "Bày tỏ nhu cầu và giải quyết xung đột không dùng cưỡng ép."@vi . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tư pháp phục hồi & điều phối hòa giải"@vi ;
+    skos:definition "Sửa chữa các mối quan hệ và khôi phục cân bằng cộng đồng thay vì dùng hệ thống tư pháp trừng phạt."@vi . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xây dựng đồng thuận & điều phối xã hội trị"@vi ;
+    skos:definition "Hướng dẫn các nhóm phi tập trung đưa ra quyết định tập thể một cách công bằng."@vi . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giao tiếp số có chủ quyền & Có đạo đức"@vi . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mạng truyền thông ưu tiên quyền riêng tư và chủ quyền"@vi ;
+    skos:definition "Truyền thông trên hạ tầng mà dữ liệu người dùng được bảo vệ rõ ràng khỏi việc bị thương mại hóa."@vi . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Truyền thông quản trị minh bạch và sổ cái mở"@vi ;
+    skos:definition "Truyền đạt các quyết định nội bộ và việc sử dụng ngân quỹ một cách minh bạch tới thành viên, không tô vẽ quan hệ công chúng."@vi . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cố vấn, Chuyển giao tri thức & Định hình tầm nhìn"@vi . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Truyền thụ tri thức liên thế hệ"@vi ;
+    skos:definition "Truyền lại tri thức sinh tồn và sinh thái thiết yếu từ người lớn tuổi cho thế hệ trẻ."@vi . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chia sẻ kỹ năng ngang hàng (P2P) và phường hội"@vi ;
+    skos:definition "Các mô hình cố vấn ngang hàng dựa trên tương trợ thay vì giáo dục thể chế."@vi . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tâm lý học sinh thái và huấn luyện kết nối thiên nhiên"@vi ;
+    skos:definition "Chữa lành sang chấn bằng cách tái lập mối quan hệ tương hỗ với hệ sinh thái địa phương."@vi . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kể chuyện tái sinh và truyền thống truyền khẩu"@vi ;
+    skos:definition "Sử dụng tự sự để xây dựng bản sắc, bảo tồn lịch sử và truyền cảm hứng chăm sóc."@vi . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Định hình tầm nhìn tập thể và quy hoạch thời gian sâu"@vi ;
+    skos:definition "Cùng nhau thiết kế tương lai dài hạn, kết hợp quy hoạch xã hội với nông nghiệp vĩnh cửu."@vi . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phòng thủ nhận thức & Nhận thức về tuyên truyền"@vi . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ngụy biện tu từ và khai thác thiên kiến nhận thức"@vi ;
+    skos:definition "Nhận diện logic sai lệch (người rơm, lưỡng phân giả) được dùng để lách tư duy phản biện."@vi . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quan hệ công chúng bóng tối và sự đồng thuận được dàn dựng"@vi ;
+    skos:definition "Phân tích các phương pháp mà thể chế khai thác dùng để định hình dư luận (tạo phong trào giả, gieo nghi ngờ)."@vi . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hiểu biết truyền thông đại chúng và thao túng thuật toán"@vi ;
+    skos:definition "Giải mã cách các nền tảng dùng chỉ số phẫn nộ và phần thưởng biến thiên để cô lập cá nhân."@vi . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thao túng cá nhân & Thể chế"@vi . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tâm lý học bóng tối và kiểm soát cưỡng chế"@vi ;
+    skos:definition "Nghiên cứu thao túng tâm lý, tình yêu dồn dập và gắn kết sang chấn."@vi . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cơ chế nhóm kiểm soát cao (giải cấu trúc giáo phái)"@vi ;
+    skos:definition "Phân tích các mô hình kiểm soát hành vi (Mô hình BITE) để sớm nhận diện lãnh đạo độc đoán."@vi . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhận diện DARVO và đảo ngược có trách nhiệm"@vi ;
+    skos:definition "Nhận ra mô hình Phủ nhận, Tấn công, Đảo ngược Nạn nhân và Thủ phạm."@vi . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mẫu tối (dark patterns) số & Miễn dịch tâm lý"@vi . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mẫu giao diện người dùng (UI) bóng tối"@vi ;
+    skos:definition "Lừa người dùng bằng quảng cáo trá hình, chi phí ẩn hoặc tự động gia hạn bắt buộc."@vi . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khai thác sự chú ý và lý thuyết trò chơi hóa"@vi ;
+    skos:definition "Hiểu cách thông báo và chuỗi ngày kỹ thuật số vượt qua ý chí có ý thức."@vi . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lý thuyết tiêm chủng (sức đề kháng tâm lý)"@vi ;
+    skos:definition "Xây dựng sức đề kháng với thuyết phục bằng cách cho cá nhân tiếp xúc với các lập luận thao túng đã được làm yếu."@vi . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhận thức thân thể và huấn luyện ranh giới"@vi ;
+    skos:definition "Nhận biết các tín hiệu thể chất của sự thao túng và thiết lập ranh giới vững chắc."@vi . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lừa dối ngôn ngữ & Thao túng dữ liệu nâng cao"@vi . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ngôn ngữ học Orwell và bóp méo ngữ nghĩa"@vi ;
+    skos:definition "Nhìn xuyên qua biệt ngữ doanh nghiệp được làm sạch để thấy hậu quả vật chất thực tế."@vi . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến trúc tẩy xanh và thao túng tâm lý sinh thái"@vi ;
+    skos:definition "Nhận diện các tuyên bố mơ hồ và hình ảnh biểu tượng dùng để giả vờ trách nhiệm sinh thái."@vi . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tự sự bị vũ khí hóa và phân cực ngoài nhóm"@vi ;
+    skos:definition "Nhận ra cách nỗi sợ bị khơi dậy để ngăn cản hợp tác giữa các cộng đồng."@vi . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Truyền thông ràng buộc kép và kiểm soát giọng điệu"@vi ;
+    skos:definition "Nhận diện các yêu cầu nghịch lý và việc bác bỏ lập luận dựa trên giọng điệu cảm xúc."@vi . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vị tha bị vũ khí hóa và khai thác cảm giác tội lỗi"@vi ;
+    skos:definition "Phân biệt phụng sự cộng đồng chân chính với khai thác cảm xúc."@vi . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deepfake, truyền thông tổng hợp và thao túng thống kê"@vi ;
+    skos:definition "Xác minh nguồn gốc thông tin và nhận diện dữ liệu/biểu đồ bị bóp méo."@vi . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tạo phong trào giả và chiến dịch cơ sở tổng hợp"@vi ;
+    skos:definition "Nhận diện mạng lưới tự động và bot giả mạo tiếng nói phản đối công chúng chân chính."@vi . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lý thuyết giải lập trình và hỗ trợ rời nhóm"@vi ;
+    skos:definition "Hỗ trợ cá nhân rời khỏi các nhóm kiểm soát cao hoặc buồng vang cực đoan hóa."@vi . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản trị & Ra quyết định"@vi ;
+    skos:definition "Lĩnh vực này phác thảo cách các cá nhân tự chủ, mạng lưới có chủ quyền và cộng đồng đạt được thỏa thuận, phân bổ nguồn lực và giải quyết vấn đề mà không có thứ bậc doanh nghiệp từ trên xuống. Cũng bao gồm: 30. Quản trị & Siêu hệ thống: Tập trung vào các hệ thống dùng để thiết kế hệ thống. | 17. Quản trị & Tiến hóa thể chế: Tập trung vào việc chuyển từ kiểm soát tập trung, từ trên xuống sang các cấu trúc quản trị đa tâm, thích ứng và do cộng đồng xác định."@vi . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tổ chức tự trị phi tập trung (DAO)"@vi ;
+    skos:definition "Quản trị các quỹ tài nguyên một cách minh bạch thông qua hợp đồng thông minh."@vi . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dân chủ lỏng (dân chủ ủy nhiệm)"@vi ;
+    skos:definition "Mô hình lai giữa bỏ phiếu trực tiếp hoặc ủy quyền cho một người đồng cấp đáng tin cậy."@vi . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bỏ phiếu không tiết lộ thông tin và bỏ phiếu có chủ quyền"@vi ;
+    skos:definition "Hệ thống mật mã cho phép bỏ phiếu có thể xác minh mà không tiết lộ danh tính."@vi . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế cơ chế và lý thuyết trò chơi kinh tế mật mã"@vi ;
+    skos:definition "Thiết kế quy tắc để các hành động vì lợi ích bản thân mang lại kết quả tích cực cho cộng đồng."@vi . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xã hội trị (quản trị động)"@vi ;
+    skos:definition "Sử dụng sự đồng thuận (không có phản đối tối quan trọng) thay vì bỏ phiếu đa số để duy trì sự linh hoạt và tránh làm im lặng thiểu số."@vi . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mô hình đồng thuận so với chấp thuận"@vi ;
+    skos:definition "Hiểu rằng đồng thuận tìm phương án tốt nhất, còn chấp thuận tìm phương án đủ an toàn để thử."@vi . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản trị đa tâm"@vi ;
+    skos:definition "Các cơ quan quản trị chồng lấn ở nhiều quy mô, cho phép cộng đồng địa phương quản lý tài nguyên địa phương."@vi . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ma trận thiết kế nông nghiệp vĩnh cửu (SADIMET)"@vi ;
+    skos:definition "Áp dụng logic thiết kế sinh thái (Khảo sát, Đánh giá, Thiết kế, Triển khai, Duy trì, Đánh giá lại, Tinh chỉnh) vào các quyết định."@vi . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Luật học Trái Đất và quyền của tự nhiên"@vi ;
+    skos:definition "Trao cho hệ sinh thái quyền pháp lý như pháp nhân, được quản lý bởi các đại diện con người bị ràng buộc pháp lý."@vi . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Các điểm đòn bẩy của Meadows"@vi ;
+    skos:definition "Tìm những vị trí trong hệ thống phức hợp nơi thay đổi nhỏ tạo ra biến đổi cấu trúc lớn."@vi . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản trị tri thức liên bang"@vi ;
+    skos:definition "Các kho lưu trữ phi tập trung, liên kết với nhau, chia sẻ tài nguyên mà không có cơ quan trung ương."@vi . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giao thức đồng thuận nút với nút"@vi ;
+    skos:definition "Các mạng tự trị đồng thuận về thông tin chia sẻ để đảm bảo tính vĩnh viễn của dữ liệu và chống kiểm duyệt."@vi . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chủ quyền nhận thức & tạo nghĩa dựa trên nền tảng"@vi ;
+    skos:definition "Đánh giá chân lý một cách tập thể dựa trên tri thức có thể xác minh, mang tính địa phương thay vì sự tuyển chọn bằng thuật toán."@vi . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nguyên tắc phòng ngừa"@vi ;
+    skos:definition "Nghĩa vụ chứng minh một hành động là vô hại thuộc về những người ủng hộ hành động đó."@vi . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phân loại ưu tiên lưu trữ và quản lý theo nhiều thế hệ"@vi ;
+    skos:definition "Các khung đạo đức nhằm ưu tiên bảo tồn tri thức và tài nguyên thiết yếu."@vi . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187054> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Công nghệ Không gian Mở"@vi ;
+    skos:definition "Các hội thảo tự tổ chức nơi người tham dự tạo chương trình nghị sự một cách linh động."@vi . # wire:9223370815298978551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phân tích quyết định đa tiêu chí (MCDA)"@vi ;
+    skos:definition "Cân nhắc các giải pháp cạnh tranh với nhiều biến số xung đột một cách minh bạch."@vi . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Đội đỏ và bất đồng xây dựng"@vi ;
+    skos:definition "Thể chế hóa những người phản biện để kiểm tra áp lực các đề xuất và ngăn tư duy tập thể."@vi . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lập bản đồ hội đồng vùng sinh thái"@vi ;
+    skos:definition "Phân cấp quyết định theo ranh giới sinh thái (lưu vực sông, quần xã sinh vật) thay vì ranh giới chính trị."@vi . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bằng chứng nhân tính & xác minh tác giả"@vi ;
+    skos:definition "Xác thực tri thức do con người tạo tác đối với nội dung tổng hợp."@vi . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản trị dữ liệu phi thương mại hóa"@vi ;
+    skos:definition "Quản lý các nền tảng mặc định bảo mật, nơi dữ liệu người dùng không thể bị hàng hóa hóa."@vi . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phân bổ lưu trữ bất biến"@vi ;
+    skos:definition "Cân bằng giữa bảo tồn lịch sử và sự phình to của mạng trên các sổ cái vĩnh viễn."@vi . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phân nhánh & chia rẽ mạng"@vi ;
+    skos:definition "Cho phép cộng đồng sao chép dữ liệu mã nguồn mở một cách hòa bình và phân kỳ khi có bất đồng không thể hòa giải."@vi . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản trị giao diện/trải nghiệm người dùng mã nguồn mở"@vi ;
+    skos:definition "Duy trì cộng tác các không gian số dễ tiếp cận, đáp ứng cho các thế hệ tương lai."@vi . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Suy giảm mềm dẻo & phương án dự phòng tương tự"@vi ;
+    skos:definition "Thiết kế hệ thống có thể chuyển an toàn sang vận hành công nghệ thấp trong thời kỳ khủng hoảng."@vi . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phân bổ ngân quỹ dựa trên tài nguyên chung"@vi ;
+    skos:definition "Quản lý tài sản phi tập trung để tài trợ nâng cấp hạ tầng và hàng hóa công."@vi . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xây dựng sinh thái"@vi ;
+    skos:definition "Lĩnh vực này tập trung vào nhà ở tự chủ, bản vẽ mã nguồn mở và tạo ra các công trình sống dựa trên vật liệu địa phương, không độc hại, có khả năng trở về với đất một cách an toàn. Cũng bao gồm: 27. Kiến trúc & Thiết kế không gian (Nâng cao): Tập trung vào sự tương tác giữa hình thái xây dựng và ý thức con người, ưu tiên thiết kế cảm giác và tiến hóa."@vi . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vật liệu tự nhiên & Có nguồn gốc địa chất"@vi . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến trúc đất và vật liệu địa nguồn"@vi ;
+    skos:definition "Xây dựng trực tiếp bằng đất dưới lớp đất mặt với Cob, đất đầm và đất sét nung để có khả năng chống nhiệt lớn."@vi . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vật liệu tổng hợp sinh học"@vi ;
+    skos:definition "Sử dụng bê tông gai dầu và kiện rơm để chủ động cô lập carbon."@vi . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến trúc sinh học tái chế và thu hồi"@vi ;
+    skos:definition "Mô hình \"Earthship\" sử dụng lốp xe bỏ đi, chai thủy tinh và gỗ thu hồi."@vi . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế thích ứng khí hậu & Hệ thống có chủ quyền"@vi . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế năng lượng mặt trời thụ động"@vi ;
+    skos:definition "Sử dụng quỹ đạo mặt trời và khối lượng nhiệt để sưởi/làm mát mà không cần hệ thống HVAC cơ khí."@vi . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến trúc khí hậu sinh học"@vi ;
+    skos:definition "Thiết kế thích ứng với vi khí hậu (bẫy gió, móng cọc, mái hiên sâu)."@vi . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tích hợp nước tuần hoàn khép kín"@vi ;
+    skos:definition "Thu gom nước mưa, lọc nước xám bằng thực vật và hệ thống phân người ủ phân."@vi . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến trúc mã nguồn mở (WikiHouse)"@vi ;
+    skos:definition "Bản vẽ mô-đun có thể tải xuống mà cộng đồng có thể tự cắt (CNC) và lắp ráp."@vi . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quy hoạch không gian làng sinh thái"@vi ;
+    skos:definition "Cân bằng nhà ở riêng tư với hạ tầng chung (bếp, lưới điện siêu nhỏ, nông nghiệp)."@vi . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sinh học công trình (Baubiologie) và DfD"@vi ;
+    skos:definition "Thiết kế nội thất thông thoáng, không độc hại và lắp ráp công trình bằng chốt cơ khí (Thiết kế để tháo dỡ) cho mục đích tái sử dụng sau này."@vi . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thủ công kết cấu nâng cao"@vi . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khung gỗ tròn và mái đối xứng"@vi ;
+    skos:definition "Xây dựng bằng cây gỗ liền thớ, tạo mái tự đỡ không cần cột giữa."@vi . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mộc truyền thống (mộng và tenon)"@vi ;
+    skos:definition "Kết nối gỗ bằng chốt gỗ chạm khắc thay vì phần cứng thép bị gỉ."@vi . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến trúc bao đất (Superadobe)"@vi ;
+    skos:definition "Các cuộn đất ẩm được đầm chặt tạo thành mái vòm và vòm cuốn có độ bền cao."@vi . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tích hợp sinh thái & Hoàn thiện"@vi . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mái nhà sống & tường lọc sinh học"@vi ;
+    skos:definition "Hệ sinh thái đất chủ động trên mái nhà, cung cấp cách nhiệt và thay thế môi trường sống bị mất."@vi . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thạch cao tự nhiên & sàn đất"@vi ;
+    skos:definition "Tadelakt chống thấm, hồ đất sét và sàn đánh bóng kết dính bằng dầu khô (dầu hạt lanh)."@vi . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhà ở chìm trong đất & dưới lòng đất"@vi ;
+    skos:definition "Tận dụng nhiệt độ dưới lòng đất ổn định để sưởi/làm mát không cần năng lượng chủ động."@vi . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Năng lượng & Sưởi ấm tự chủ"@vi . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lò sưởi khối lượng kiểu tên lửa"@vi ;
+    skos:definition "Hệ thống đốt củi siêu hiệu quả, xả khói qua khối nhiệt lớn để tỏa nhiệt trong nhiều ngày."@vi . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tường Trombe & hành lang nhiệt"@vi ;
+    skos:definition "Tường tối, dày phía sau kính hướng nam, từ từ tỏa bức xạ mặt trời bị giữ lại vào ban đêm."@vi . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tre, cỏ & Kỹ thuật sinh học"@vi . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tre kết cấu & buộc nối (kiến trúc Guadua)"@vi ;
+    skos:definition "Sử dụng tre lấy gỗ sinh trưởng nhanh với mối nối ma sát và buộc bằng dây."@vi . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khung đan & trát bùn"@vi ;
+    skos:definition "Cành non dẻo đan xen phủ hỗn hợp đất sét/phân gia súc/rơm thoáng khí."@vi . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chế tạo sinh học bằng sợi nấm"@vi ;
+    skos:definition "Nuôi gạch hoặc tấm tiêu âm nhẹ, cách nhiệt cao bằng bào tử nấm và phế phẩm nông nghiệp."@vi . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rơm trộn đất sét nhẹ (Slipstraw)"@vi ;
+    skos:definition "Rơm khô trộn hồ đất sét được đầm vào khuôn để có giá trị cách nhiệt lớn."@vi . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bảo tồn, Lợp mái & Quy trình cộng đồng"@vi . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lợp mái bằng tranh & lau sậy"@vi ;
+    skos:definition "Mái nhà chống thấm siêu dày bằng lau sậy vùng đất ngập nước địa phương, có thể ủ phân sau 50-70 năm."@vi . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xây đá khô"@vi ;
+    skos:definition "Tường kết cấu xây hoàn toàn không vữa, dựa vào trọng lực và ma sát."@vi . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phục hồi kiến trúc bản địa"@vi ;
+    skos:definition "Khôi phục các phương pháp xây dựng truyền thống, địa phương phù hợp với từng vùng sinh thái."@vi . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dựng nhà tập thể & kinh tế xây dựng cộng đồng"@vi ;
+    skos:definition "Xây nơi trú ẩn như một sự kiện tập thể không nợ nần thay vì dịch vụ hợp đồng."@vi . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trường học sinh thái & Thiết kế thể chế"@vi . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Trường học như người thầy\""@vi ;
+    skos:definition "Kiến trúc sư phạm nơi hạ tầng (lọc nước, năng lượng mặt trời) được phơi bày và có tính tương tác."@vi . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lớp học ngoài trời & hạ tầng trường học trong rừng"@vi ;
+    skos:definition "Nơi trú ẩn không tường (vòng lửa, nhà gỗ lớn) cho phép giáo dục trong quần xã sinh vật địa phương."@vi . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu hoạch năng lượng từ thiết bị chuyển động & sân chơi"@vi ;
+    skos:definition "Gắn máy bơm nước hoặc máy phát điện hạ thế vào bập bênh và đu quay."@vi . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống nền móng, Vệ sinh & Cấp thoát nước"@vi . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Móng không bê tông"@vi ;
+    skos:definition "Móng rãnh đá dăm (đá và dầm san nền) và neo đất/thừng vít có thể tháo rời."@vi . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống vệ sinh tái tạo"@vi ;
+    skos:definition "Nhà vệ sinh ủ phân khô/phân người, xử lý sinh học nước xám (bãi sậy) và hầm biogas siêu nhỏ làm nhiên liệu nấu ăn."@vi . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống cấp thoát nước tự chủ & động lực học chất lỏng"@vi ;
+    skos:definition "Ống HDPE dẻo, không độc hại và máy bơm dẫn bằng trọng lực hoặc bơm thủy lực không cần điện."@vi . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Điện phi tập trung, Động lực nhiệt & Cải tạo sâu"@vi . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Điện phi tập trung"@vi ;
+    skos:definition "Kiến trúc mặt trời dòng một chiều (DC), máy phát động năng thủy điện siêu nhỏ và lưới điện vi mô cộng đồng dùng chung."@vi . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Động lực học nhiệt & hơi ẩm"@vi ;
+    skos:definition "Vỏ bao công trình \"thở\" thấm hơi, ống đất (trao đổi khí địa nhiệt) và vật liệu cách nhiệt sinh học cục bộ (len cừu, sợi gỗ)."@vi . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hóa học hoàn thiện tự nhiên"@vi ;
+    skos:definition "Thạch cao đất, dầu tự nhiên (dầu trẩu, dầu hạt lanh, dung môi cam quýt) và sơn vôi/silicat khoáng chống nấm."@vi . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Công nghệ phù hợp & phục hồi địa điểm"@vi ;
+    skos:definition "Lâm nghiệp tái tạo (chặt tái sinh), lợi thế cơ học công nghệ thấp (ròng rọc), cải tạo sinh thái sâu và xử lý sinh học địa điểm xây dựng bị ô nhiễm."@vi . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khả năng phục hồi khí hậu cực đoan & Trí tuệ không gian"@vi . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khả năng chống địa chấn của kết cấu tự nhiên"@vi ;
+    skos:definition "Các \"dải địa chấn\" ngang liên tục, dẻo quấn quanh tường đất để hấp thụ chấn động."@vi . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến trúc sinh học chống cháy rừng & ngập lụt"@vi ;
+    skos:definition "Tường đất dày chống cháy và trụ đá xếp khô cho mực nước dâng."@vi . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hình học mặt trời & lập bản đồ vi khí hậu"@vi ;
+    skos:definition "Tính toán đường đi của mặt trời để tối ưu độ vươn mái nhà cho điều hòa nhiệt thụ động."@vi . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ống khói mặt trời & vòng tuần hoàn làm mát đối lưu"@vi ;
+    skos:definition "Sử dụng nguyên lý nhiệt động lực học để hút không khí mát qua không gian sống."@vi . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kết cấu khung cruck"@vi ;
+    skos:definition "Chẻ gỗ cong địa phương thành khung chữ A để tránh nhu cầu gỗ thẳng từ rừng già."@vi . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tường chắn xếp khô & ruộng bậc thang kỹ thuật sinh học"@vi ;
+    skos:definition "Giảm áp lực thủy tĩnh một cách tự nhiên và giữ sườn đồi bằng cây bụi bản địa rễ sâu."@vi . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sinh thái âm học & vách ngăn đất-rơm"@vi ;
+    skos:definition "Sử dụng thạch cao và gỗ lộ để tạo bộ khuếch tán âm thanh tự nhiên trong trường học."@vi . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kính tự nhiên & mộc gia công hiệu suất cao"@vi ;
+    skos:definition "Khung cửa sổ gỗ tùy chỉnh bịt bằng bột bả kính tự nhiên thay vì PVC và silicone phân hủy."@vi . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Cỗ máy sống\" tại chỗ"@vi ;
+    skos:definition "Lọc nước sinh học tiên tiến qua bể trong suốt chứa vi khuẩn và thực vật."@vi . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quy chuẩn bản địa & thử nghiệm thực địa cộng đồng"@vi ;
+    skos:definition "Thử nghiệm khoa học đất địa phương (thử nghiệm lọ) để thiết lập ngưỡng an toàn độc lập với chứng nhận phòng thí nghiệm độc quyền."@vi . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống năng lượng & Năng lượng có chủ quyền"@vi ;
+    skos:definition "Lĩnh vực này khám phá việc sản xuất và lưu trữ năng lượng bản địa hóa, có khả năng phục hồi và dài hạn. Lĩnh vực nhấn mạnh các công nghệ có thể vận hành và bảo trì trong tầm nhìn 250 năm, rời xa lưới điện tập trung và lỗi thời theo kế hoạch để hướng tới hạ tầng năng lượng do cộng đồng sở hữu, mang tính thời gian sâu."@vi . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lưu trữ thời gian sâu & Không suy giảm"@vi . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pin niken-sắt (Edison)"@vi ;
+    skos:definition "Hóa học pin siêu bền, chịu tải nặng, có thể dùng hàng thập kỷ mà không suy giảm đáng kể, dùng chất điện phân kiềm dễ thay thế."@vi . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lưu trữ bằng trọng lực & thủy điện bơm"@vi ;
+    skos:definition "Lưu trữ động năng dư thừa bằng cách đưa nước hoặc khối vật chất nặng lên cao, xả qua tua-bin khi cần điện."@vi . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lưu trữ năng lượng bằng khối nhiệt"@vi ;
+    skos:definition "Thu nhiệt mặt trời hoặc nhiệt điện dư thừa trong pin đất, cát hoặc nước cách nhiệt cao để tỏa nhiệt chậm."@vi . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lưu trữ năng lượng khí nén (CAES)"@vi ;
+    skos:definition "Dùng điện dư thừa nén khí vào hang ngầm hoặc bồn chứa, xả ra để chạy động cơ khí nén hoặc tua-bin."@vi . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Năng lượng cho hạ tầng số có chủ quyền"@vi . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lưới điện vi mô dòng một chiều (DC)"@vi ;
+    skos:definition "Loại bỏ tổn thất hiệu suất do chuyển đổi DC sang AC bằng cách cấp điện trực tiếp từ dàn pin mặt trời cho nút lưu trữ số, thiết bị mạng và chiếu sáng hạ thế."@vi . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến trúc nút ngoài lưới"@vi ;
+    skos:definition "Thiết kế cụm máy chủ cục bộ tiêu thụ thấp, chạy bằng nguồn tái tạo độc lập để đảm bảo thời gian hoạt động vĩnh viễn cho cơ sở tri thức phi tập trung."@vi . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chống xung điện từ & che chắn tương tự"@vi ;
+    skos:definition "Hạ tầng vật lý và che chắn Faraday được thiết kế để bảo vệ bộ điều khiển năng lượng quan trọng và phần cứng lưu trữ dữ liệu khỏi bão mặt trời hoặc nhiễu điện từ."@vi . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phát điện phi tập trung & Lưới điện siêu nhỏ"@vi . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dàn pin mặt trời thuộc sở hữu cộng đồng"@vi ;
+    skos:definition "Phát điện mặt trời cấp khu phố do hợp tác xã quản lý, chia sẻ điện cục bộ mà không phụ thuộc lưới điện doanh nghiệp."@vi . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Động năng thủy điện siêu nhỏ & vi thủy điện"@vi ;
+    skos:definition "Thu năng lượng nền liên tục từ dòng nước nhỏ, cục bộ mà không cần đập gây hại sinh thái."@vi . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phát điện gió quy mô nhỏ"@vi ;
+    skos:definition "Sử dụng tua-bin gió mã nguồn mở, dễ sửa chữa (ví dụ máy phát từ thông dọc trục với cánh gỗ chạm khắc) để phát điện cục bộ."@vi . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giao dịch năng lượng ngang hàng (P2P)"@vi ;
+    skos:definition "Sổ cái phi tập trung cho phép các công trình lân cận tự động phân phối và cân bằng tải điện dư thừa cho nhau."@vi . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Công nghệ cơ khí & công nghệ phù hợp"@vi . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Máy bơm thủy lực"@vi ;
+    skos:definition "Dùng động năng của dòng nước chảy để bơm một phần nước đó lên cao mà không cần đầu vào điện bên ngoài."@vi . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Máy móc chạy bằng xe đạp & động năng"@vi ;
+    skos:definition "Dùng động năng của con người để chạy thiết bị cơ khí (máy xay sinh tố, máy xay ngũ cốc, máy giặt) qua dây đai truyền động trực tiếp."@vi . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bơm cơ khí chạy bằng sức gió"@vi ;
+    skos:definition "Cối xay gió nhiều cánh truyền thống dùng trực tiếp để hút nước giếng hoặc sục khí ao, bỏ qua chuyển đổi điện hoàn toàn."@vi . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết bị gia dụng & chủ quyền phụ tải"@vi . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết bị gia dụng truyền động cơ khí"@vi ;
+    skos:definition "Thiết kế lại thiết bị gia dụng \"thông minh\" để hoạt động bằng đầu vào cơ khí trực tiếp (ví dụ máy giặt đạp chân, máy xay ngũ cốc quay tay) nhằm loại bỏ phụ thuộc lưới điện."@vi . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bảo quản thực phẩm bằng khối nhiệt"@vi ;
+    skos:definition "Chuyển từ làm lạnh bằng máy nén tiêu tốn năng lượng sang bình \"Zeer\" thụ động (làm mát bay hơi) và hầm chứa rễ sâu trong đất cho thực phẩm dễ hỏng."@vi . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trung tâm nấu ăn bằng nhiệt mặt trời"@vi ;
+    skos:definition "Sử dụng bộ thu ống chân không hoặc gương parabol hội tụ để cung cấp nhiệt cao cho nướng và đun sôi, bỏ qua gia nhiệt điện trở."@vi . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống sưởi nước bằng củi"@vi ;
+    skos:definition "Tích hợp vòng tuần hoàn nước thứ cấp vào bếp củi để cung cấp nước nóng sinh hoạt và sưởi sàn bức xạ như sản phẩm phụ của việc sưởi ấm mùa đông thiết yếu."@vi . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết bị thu hồi nhiệt thải"@vi ;
+    skos:definition "Lắp bộ trao đổi nhiệt trên ống thoát máy rửa bát và vòi sen để thu và tái sử dụng năng lượng nhiệt thường bị thất thoát xuống cống."@vi . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chuyển đổi thiết bị gia dụng sang DC hạ thế"@vi ;
+    skos:definition "Chuẩn hóa hạ tầng nhà ở cho DC 12V/24V để cấp điện trực tiếp cho đèn LED, tủ lạnh và máy tính xách tay từ bộ pin mặt trời mà không cần bộ nghịch lưu AC/DC lãng phí."@vi . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lưu trữ bằng vật liệu chuyển pha nhiệt (PCM)"@vi ;
+    skos:definition "Tích hợp muối hydrat hoặc sáp parafin cụ thể vào thiết bị nấu ăn và sưởi ấm để lưu nhiệt năng cho tỏa nhiệt ổn định qua đêm."@vi . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Đun nước bằng trọng lực"@vi ;
+    skos:definition "Sử dụng bồn trên mái được làm nóng bằng mặt trời với cấp nước bằng trọng lực, loại bỏ nhu cầu máy bơm nước điện và hệ thống áp lực."@vi . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cửa thổi áp suất & Bịt kín vỏ nhiệt"@vi ;
+    skos:definition "“Thiết bị” của vỏ công trình; tối đa hóa hiệu quả năng lượng bằng cách loại bỏ sự xâm nhập của không khí, giảm tải sưởi/làm mát chính trước khi năng lượng được tạo ra."@vi . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ly tâm xoáy & Ly tâm cơ học"@vi ;
+    skos:definition "Triển khai máy ly tâm hiệu suất cao, chạy bằng sức người hoặc động cơ vòng quay thấp để tách nước từ đồ giặt, giảm năng lượng cần cho quá trình sấy cơ học tiếp theo."@vi . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sinh khối & năng lượng nhiệt tái sinh"@vi . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hầm biogas siêu nhỏ"@vi ;
+    skos:definition "Thu khí methane từ phân hủy kỵ khí phế liệu thực phẩm và phân người để cung cấp nhiên liệu nấu ăn tự chủ, ngoài lưới điện."@vi . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nông lâm kết hợp chặt tái sinh lấy củi"@vi ;
+    skos:definition "Quản lý các loài cây mọc nhanh (như liễu hoặc phỉ) có thể thu hoạch theo chu kỳ để lấy nhiên liệu mà không làm chết hệ rễ."@vi . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Máy phát khí gỗ (syngas)"@vi ;
+    skos:definition "Chuyển sinh khối phế thải thành khí cháy được qua nhiệt phân, có thể vận hành động cơ đốt trong hoặc máy phát đã cải tạo trong thời kỳ thiếu điện nghiêm trọng."@vi . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tích hợp sinh học & nhiệt"@vi . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhiên liệu sinh học tảo & Quang sinh học phản ứng"@vi ;
+    skos:definition "Nuôi các chủng tảo giàu lipid trong hệ thủy sinh tuần hoàn kín để sản xuất bền vững diesel sinh học cháy được mà không làm cạn kiệt lớp đất mặt."@vi . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pin nhiên liệu vi sinh (Năng lượng thực vật)"@vi ;
+    skos:definition "Thu điện sinh học liên tục, điện áp thấp trực tiếp từ sự chuyển electron của vi sinh vật đất và hệ rễ thực vật sống."@vi . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhiệt động học cảnh quan"@vi ;
+    skos:definition "Thiết kế địa hình vật lý (dùng khối lượng nhiệt, thủy thể và đai chắn gió) để điều hướng năng lượng nhiệt, tạo bể lạnh thụ động và bẫy năng lượng mặt trời."@vi . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cộng hưởng nhiệt từ động vật"@vi ;
+    skos:definition "Tích hợp về mặt kết cấu chuồng gia súc với nhà ở của người để thu và sử dụng an toàn nhiệt trao đổi chất xung quanh do động vật tạo ra."@vi . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vật liệu cách nhiệt hữu cơ tiên tiến"@vi ;
+    skos:definition "Sử dụng không khí bị giữ trong vật liệu sinh học (len cừu, gai dầu, rơm) để giảm mạnh năng lượng nhiệt cần để sưởi hoặc làm mát không gian."@vi . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu hoạch cơ khí & động năng tiên tiến"@vi . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu năng lượng áp điện"@vi ;
+    skos:definition "Tích hợp vật liệu nhạy áp suất vào lối đi, đường sá hoặc khu vực đông người qua lại để chuyển bước chân và chuyển động thành xung điện hữu dụng."@vi . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Máy phát nhiệt điện (TEG)"@vi ;
+    skos:definition "Sử dụng mô-đun hiệu ứng Seebeck để chuyển chênh lệch nhiệt (ví dụ giữa mặt bếp nóng và ống nước lạnh) trực tiếp thành điện một chiều."@vi . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu năng lượng khí quyển"@vi ;
+    skos:definition "Nghiên cứu phương pháp thu điện tích tĩnh từ khí quyển hoặc chênh lệch điện thế giữa mặt đất và các kết cấu dẫn điện trên cao."@vi . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khuếch đại áp lực thủy lực"@vi ;
+    skos:definition "Dùng xi lanh chất lỏng thụ động quy mô nhỏ để khuếch đại lực cơ học cho các công việc chuyên biệt như chẻ gỗ nặng hoặc nghiền mà không cần điện."@vi . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu năng lượng gió biến đổi hình học"@vi ;
+    skos:definition "Thiết kế góc cánh tuabin gió điều chỉnh bằng cơ khí—không bằng điện tử—để duy trì vòng quay tối ưu qua tốc độ gió biến động mạnh."@vi . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tối ưu hóa hệ thống & phân phối"@vi . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thác nhiệt (Quản lý exergy)"@vi ;
+    skos:definition "Quy hoạch hạ tầng sao cho nhiệt cao cấp được dùng cho quá trình công nghiệp trước, sau đó thác xuống nhiệt trung cấp để sưởi và nhiệt thấp cấp để điều hòa khí hậu nhà kính."@vi . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cách nhiệt tự nhiên mật độ năng lượng cao (Chân không & Aerogel)"@vi ;
+    skos:definition "Đổi mới trên cách nhiệt truyền thống bằng cách kết hợp rơm/sợi với vật liệu giống aerogel hiệu suất cao (ví dụ đất sét giàu silica) để đạt mức “siêu cách nhiệt”."@vi . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Làm mát bức xạ thụ động (Bộ tản nhiệt bầu trời)"@vi ;
+    skos:definition "Dùng tấm bề mặt chọn lọc hướng về bể lạnh vũ trụ sâu để làm mát chất lỏng thụ động ngay cả vào ngày nắng nóng."@vi . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phanh tái sinh cho hệ cơ khí"@vi ;
+    skos:definition "Thiết kế hệ ròng rọc và bánh răng thu năng lượng thường bị mất khi dừng hoặc hạ xuống trong cơ cấu vận chuyển hàng hóa."@vi . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lưu trữ hydro điện phân"@vi ;
+    skos:definition "Tạo hệ thống cục bộ, ngoài lưới dùng năng lượng mặt trời/gió dư thừa để tách nước thành hydro cho lưu trữ nhiên liệu dài hạn, dùng trong pin nhiên liệu hoặc đầu đốt."@vi . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phần cứng tái sử dụng & năng lượng từ chất thải"@vi . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Máy phát xoay chiều tận dụng & Quấn lại stator"@vi ;
+    skos:definition "Cải tạo máy phát xoay chiều ô tô bỏ đi thành máy phát nam châm vĩnh cửu (PMG) để phát điện gió hoặc thủy điện ngoài lưới."@vi . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhiệt phân chất thải thành năng lượng"@vi ;
+    skos:definition "Xử lý chất thải nông nghiệp, sinh học và không tái chế được trong môi trường thiếu oxy, nhiệt cao để chiết xuất syngas cháy được và dầu sinh học."@vi . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trao đổi khí địa nhiệt (Ống đất)"@vi ;
+    skos:definition "Chôn sâu ống thông gió dưới đường băng giá để tận dụng nhiệt độ ngầm ổn định của đất cho điều hòa khí hậu thụ động, không tiêu tốn năng lượng."@vi . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tối đa hóa sinh khối quang hợp"@vi ;
+    skos:definition "Chủ động trồng cây C4 mọc nhanh như một pin sinh học tái sinh dày đặc dành riêng cho sưởi nhiệt."@vi . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pin bánh đà động năng"@vi ;
+    skos:definition "Dùng bánh thép hoặc bê tông quay khối lượng lớn, ma sát thấp để lưu trữ động năng cơ học cho các công việc cơ khí ngắn hạn, công suất cao."@vi . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chủ quyền nước & Thủy văn"@vi ;
+    skos:definition "Lĩnh vực này bao gồm việc thu hoạch, làm sạch và bảo tồn tài nguyên nước theo hướng phi tập trung. Lĩnh vực nhấn mạnh các hệ thống thụ động và tích hợp sinh thái để bảo đảm an ninh nước lâu dài, độc lập với đường ống của đô thị."@vi . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu hoạch thụ động & công trình đất"@vi . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế đường khóa & Mương chắn nước"@vi ;
+    skos:definition "Kỹ thuật tạo địa hình làm chậm, thấm và phân tán nước mưa khắp cảnh quan để cấp ẩm thụ động cho đất và bổ sung tầng chứa nước."@vi . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến trúc thu nước mưa"@vi ;
+    skos:definition "Thiết kế bề mặt mái, bộ chuyển dòng nước mưa đầu và bể chứa cục bộ để thu và trữ nước mưa cho sinh hoạt."@vi . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ao sương & Thu hoạch sương mù"@vi ;
+    skos:definition "Hạ tầng công nghệ thấp dùng ngưng tụ và địa hình cục bộ để thu độ ẩm khí quyển ở vùng khô hạn."@vi . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lọc & làm sạch tự nhiên"@vi . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bộ lọc cát & than sinh học"@vi ;
+    skos:definition "Hệ lọc nhiều lớp, không dùng điện, dùng sỏi, cát và than sinh học hoạt hóa để loại bỏ mầm bệnh và kim loại nặng."@vi . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xử lý sinh học & Bãi sậy"@vi ;
+    skos:definition "Dùng thực vật thủy sinh và hệ sinh thái đất ngập nước chuyên biệt để lọc và xử lý an toàn nước xám cho tái sử dụng nông nghiệp."@vi . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khử mặn & Chưng cất bằng năng lượng mặt trời"@vi ;
+    skos:definition "Dùng năng lượng mặt trời nhiệt thụ động để bay hơi và ngưng tụ nước tinh khiết từ nguồn mặn hoặc bị ô nhiễm."@vi . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống lương thực & Nông sinh thái"@vi ;
+    skos:definition "Tập trung vào sản xuất lương thực có khả năng phục hồi, đầu vào thấp, phục hồi lớp đất mặt và bản địa hóa chuỗi cung ứng. Lĩnh vực này bác bỏ nông nghiệp hóa dầu để hướng tới an ninh lương thực khép kín, đa thế hệ. Cũng bao gồm: 16. Canh tác & Nông sinh thái: Canh tác tiến hóa: Lĩnh vực này tập trung vào sự tiến hóa âm thầm, từng bước của hệ thống lương thực—chuyển từ nông nghiệp công nghiệp hóa mong manh sang các đa canh lâu năm vững chắc. Lĩnh vực ưu tiên sinh học đất, đa dạng di truyền và tích hợp nông nghiệp vào quỹ đạo tiến hóa tự nhiên của cảnh quan."@vi . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nông nghiệp lâu năm & rừng thực phẩm"@vi . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nông nghiệp cộng sinh & Trồng kế tiếp"@vi ;
+    skos:definition "Mô phỏng kiến trúc rừng tự nhiên để trồng hệ thống thực phẩm xen canh năng suất cao, không cần phân bón bên ngoài."@vi . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý vườn cây ăn quả & Chăn thả trong rừng"@vi ;
+    skos:definition "Tích hợp cây ăn quả với gia súc chăn thả để tối đa hóa hiệu quả sử dụng đất và liên tục bồi đắp chất hữu cơ trong đất."@vi . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nông nghiệp vĩnh cửu đô thị & Quy mô siêu nhỏ"@vi ;
+    skos:definition "Sản xuất thực phẩm tuần hoàn kín, mật độ cao cho không gian hạn chế, gồm trồng đứng và tuần hoàn dinh dưỡng cục bộ."@vi . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bảo quản & lưu trữ chuyên sâu"@vi . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hầm chứa củ & Lưu trữ làm mát bằng đất"@vi ;
+    skos:definition "Công trình ngầm dùng nhiệt độ môi trường của đất để bảo quản rau củ và cây trồng chịu lạnh qua mùa đông."@vi . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lên men lactic & Ướp muối"@vi ;
+    skos:definition "Phương pháp bảo quản truyền thống, tiêu tốn ít năng lượng, dùng vi khuẩn có lợi để bảo quản an toàn thu hoạch và tăng giá trị dinh dưỡng."@vi . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sấy khô & Xông khói bằng năng lượng mặt trời"@vi ;
+    skos:definition "Kỹ thuật giảm độ ẩm thụ động để bảo quản trái cây, thịt và thảo mộc ổn định nhiều năm."@vi . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Công nghệ thông tin & Chủ quyền dữ liệu"@vi ;
+    skos:definition "Lĩnh vực này thiết lập hạ tầng số cần thiết cho việc phân phối tri thức vĩnh viễn, không thể thay đổi. Lĩnh vực bác bỏ chủ nghĩa tư bản giám sát, ưu tiên quyền riêng tư, tính vĩnh viễn mật mã và chân lý do con người tạo ra."@vi . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lưu trữ vĩnh viễn & lưu trữ phi tập trung"@vi . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sổ cái dữ liệu vĩnh viễn"@vi ;
+    skos:definition "Sử dụng công nghệ blockweave phi tập trung (như Arweave) để đảm bảo bảo tồn tri thức quan trọng hơn 250 năm mà không bị suy thoái do máy chủ tập trung."@vi . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hạ tầng phi thương mại hóa"@vi ;
+    skos:definition "Các nền tảng được xây dựng hoàn toàn trên kiến trúc mặc định bảo mật, vận hành theo triết lý rằng dữ liệu người dùng không phải là sản phẩm."@vi . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thư viện số có chủ quyền (D-Libraries)"@vi ;
+    skos:definition "Kho lưu trữ không thể kiểm duyệt, truy cập toàn cầu, dành cho thủ thư, tác giả và nhà lưu trữ dữ liệu để bảo vệ văn bản lịch sử và miền công cộng."@vi . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Liêm chính nhận thức & kiến trúc mạng"@vi . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nguồn gốc do con người tạo tác (D-SAFE)"@vi ;
+    skos:definition "Các khung xác minh để đảm bảo nền tảng chỉ phân phối nội dung do con người tạo tác, tạo ra những nơi trú ẩn không bị ô nhiễm bởi nội dung tổng hợp hoặc do AI tạo ra."@vi . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phần mềm ưu tiên cục bộ & có khả năng ngoại tuyến"@vi ;
+    skos:definition "Các ứng dụng được thiết kế để hoạt động hoàn toàn ngoại tuyến, chỉ đồng bộ với mạng ngang hàng phi tập trung khi có kết nối."@vi . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nút tự lưu trữ & mạng lưới mesh"@vi ;
+    skos:definition "Trao quyền cho cộng đồng tự lưu trữ hạ tầng dữ liệu cục bộ và giao tiếp qua bộ định tuyến vô tuyến và mesh cục bộ."@vi . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sức khỏe & Y học toàn diện"@vi ;
+    skos:definition "Chuyển từ các hệ thống y tế tập trung cao độ, phụ thuộc chuỗi cung ứng sang chăm sóc phòng ngừa tại địa phương, dược thảo và thực hành chữa lành do cộng đồng quản lý."@vi . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Y học thực vật & nhà thuốc"@vi . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trồng dược thảo"@vi ;
+    skos:definition "Trồng, thu hái và chế biến dược điển địa phương (cồn thuốc, cao dán, thuốc đắp) cho can thiệp y tế tuyến đầu."@vi . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Y học nấm"@vi ;
+    skos:definition "Sử dụng các loài nấm cụ thể để hỗ trợ miễn dịch, sức khỏe nhận thức và ứng dụng kháng khuẩn."@vi . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tri thức chữa bệnh liên thế hệ"@vi ;
+    skos:definition "Bảo tồn và thực hành tri thức y học truyền thống theo vùng sinh thái và các phương thuốc dân gian."@vi . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chăm sóc phòng ngừa & sức khỏe thân thể"@vi . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thực phẩm là thuốc (tự chủ dinh dưỡng)"@vi ;
+    skos:definition "Sử dụng thực phẩm giàu dinh dưỡng, lên men tại địa phương và chưa tinh chế để duy trì sức khỏe chuyển hóa cơ bản."@vi . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trải nghiệm thân thể & giải phóng chấn thương"@vi ;
+    skos:definition "Các thực hành dựa vào cộng đồng để giải quyết rối loạn điều hòa hệ thần kinh và xử lý chấn thương tập thể hoặc cá nhân."@vi . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hộ sinh & chăm sóc giảm nhẹ phi tập trung"@vi ;
+    skos:definition "Hỗ trợ quá trình sinh nở và chuyển tiếp cuối đời trong cộng đồng, dựa vào người thực hành địa phương thay vì cơ sở thể chế."@vi . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giáo dục & Sư phạm phi tập trung"@vi ;
+    skos:definition "Định nghĩa lại cách tri thức và kỹ năng được truyền qua các thế hệ, chuyển từ trường học chuẩn hóa, công nghiệp hóa sang học tập trải nghiệm, tự định hướng và tích hợp cộng đồng. Cũng bao gồm: 34. Giáo dục & Truyền đạt kỹ năng: Tập trung vào cách truyền tri thức hiệu quả cho thế hệ sau."@vi . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Học tập trải nghiệm & chủ quyền"@vi . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Học không trường lớp & giáo dục tự định hướng"@vi ;
+    skos:definition "Cho phép người học theo đuổi sự tò mò bẩm sinh, tích hợp giáo dục trực tiếp vào sinh hoạt cộng đồng và hoạt động kinh tế hàng ngày."@vi . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trường học trong rừng & học tập dựa vào địa điểm"@vi ;
+    skos:definition "Đặt nền tảng giáo dục hoàn toàn trong hệ sinh thái địa phương, dạy sinh thái học, thực vật học và kỹ năng sinh tồn như tri thức nền tảng."@vi . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Học nghề theo hiệp hội"@vi ;
+    skos:definition "Phục hồi hình thức kèm cặp trực tiếp, thực hành, trong đó các nghề (xây dựng, nông nghiệp, lập trình) được dạy qua ứng dụng thực tế."@vi . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chương trình giảng dạy mã nguồn mở"@vi . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chia sẻ kỹ năng phi tập trung"@vi ;
+    skos:definition "Các nền tảng và trung tâm cộng đồng dành riêng cho việc trao đổi tri thức thực hành mà không có rào cản thể chế hay tài chính."@vi . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chuyển giao tri thức liên thế hệ"@vi ;
+    skos:definition "Tạo cơ hội có cấu trúc để người cao tuổi truyền đạt tri thức lịch sử, văn hóa và thực hành sâu sắc cho thế hệ trẻ."@vi . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khoa học vật liệu & Chế tạo công nghệ thấp"@vi ;
+    skos:definition "Thiết lập các phương pháp sản xuất bản địa hóa cho công cụ và vật liệu cần thiết, ưu tiên các nguyên tố tự nhiên, thu hồi phế liệu và các quy trình có thể duy trì mà không cần chuỗi cung ứng toàn cầu. Cũng bao gồm: 35. Khoa học vật liệu & Chế tạo công nghệ thấp (Nâng cao): Tập trung vào tổng hợp và tinh chế vật liệu ở quy mô địa phương."@vi . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Luyện kim & rèn địa phương"@vi . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu hồi phế liệu & nấu chảy quy mô nhỏ"@vi ;
+    skos:definition "Thu hồi và nấu chảy kim loại bỏ đi (nhôm, thép) thành nguyên liệu sử dụng được bằng lò nung nhiệt cao chạy bằng năng lượng mặt trời hoặc sinh khối tại địa phương."@vi . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rèn sắt & chế tạo công cụ"@vi ;
+    skos:definition "Rèn thủ công các công cụ cầm tay thiết yếu, nông cụ và phụ kiện kết cấu với đầu vào năng lượng tối thiểu."@vi . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gia công kim loại nguội"@vi ;
+    skos:definition "Tạo hình và sử dụng kim loại thông qua đòn bẩy vật lý, tán đinh và gấp nếp thay vì hàn tiêu tốn năng lượng."@vi . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Polyme tự nhiên & thủ công đất"@vi . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhựa sinh học & Chế tạo từ sợi nấm"@vi ;
+    skos:definition "Kỹ thuật tạo ra các vật liệu phân hủy sinh học thay thế nhựa dầu mỏ, sử dụng tinh bột, phế phẩm nông nghiệp và mạng lưới nấm."@vi . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thổi thủy tinh & Đúc cát"@vi ;
+    skos:definition "Sản xuất thủy tinh tại địa phương cho cửa sổ năng lượng mặt trời thụ động, bể chứa chất lỏng và khối nhiệt."@vi . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gốm sứ & Đồ đất nung"@vi ;
+    skos:definition "Sử dụng các mỏ đất sét địa phương để làm đồ đựng thực phẩm, lọc nước và gạch chịu nhiệt cao."@vi . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dệt may & Sản xuất trang phục có đạo đức"@vi ;
+    skos:definition "Rời xa thời trang nhanh và vi nhựa để hướng tới sản xuất vải phân hủy sinh học tại địa phương, nhấn mạnh độ bền, sửa chữa và chế biến tự nhiên."@vi . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sợi tái sinh"@vi . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sợi vỏ cây (gai dầu, lanh, tầm ma)"@vi ;
+    skos:definition "Trồng và chế biến các loại sợi thực vật bền, năng suất cao, không cần phân bón hóa dầu và dùng rất ít nước."@vi . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sợi động vật có đạo đức"@vi ;
+    skos:definition "Sử dụng len, lông alpaca và tơ lụa được tích hợp an toàn vào các hệ thống chăn thả tổng hợp và nông lâm kết hợp."@vi . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thủ công da & Thuộc da tự nhiên"@vi ;
+    skos:definition "Chế biến da bằng phương pháp thuộc bằng não hoặc vỏ cây địa phương (tanin) mà không dùng hóa chất crom độc hại."@vi . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chế tạo & tuần hoàn"@vi . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dệt khung & Dệt tay"@vi ;
+    skos:definition "Sản xuất vải phi tập trung bằng cơ khí, sử dụng khung dệt gỗ tự chế."@vi . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhuộm thực vật tự nhiên"@vi ;
+    skos:definition "Sử dụng rễ, lá và khoáng chất (ví dụ: củ nhuộm đỏ, chàm, sắt) để nhuộm vải mà không gây ô nhiễm nước thải độc hại."@vi . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vá lộ liễu & Tái chế nâng cấp"@vi ;
+    skos:definition "Coi việc sửa chữa quần áo (như khâu Sashiko) là một loại hình nghệ thuật, kéo dài tuổi thọ của vải vóc vô thời hạn."@vi . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giao thông & Di chuyển chậm"@vi ;
+    skos:definition "Tái tưởng tượng hậu cần và di chuyển của con người không phụ thuộc nhiên liệu hóa thạch hoặc hạ tầng xe điện phức tạp, khó sửa chữa."@vi . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hàng hải & đường thủy tác động thấp"@vi . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vận tải bằng thuyền buồm & Hậu cần chạy bằng sức gió"@vi ;
+    skos:definition "Vận chuyển hàng rời qua đại dương và sông ngòi bằng công nghệ buồm và dây buồm tiên tiến, không phát thải."@vi . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mạng lưới kênh rạch & Phương tiện chạy bằng sức người"@vi ;
+    skos:definition "Sử dụng đường thủy địa phương, xuồng và sà lan để vận tải hạng nặng tiết kiệm năng lượng."@vi . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sức kéo cơ khí & động vật"@vi . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xe đạp chở hàng & Xe velomobile"@vi ;
+    skos:definition "Phương tiện vận tải chạy bằng sức người được cải tiến để chở tải nặng, dụng cụ và phục vụ thương mại địa phương."@vi . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sức kéo động vật"@vi ;
+    skos:definition "Tích hợp bò, ngựa hoặc la để kéo hàng nặng quãng ngắn và cày ruộng ở những nơi máy kéo cơ giới không bền vững."@vi . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vận tải bằng trọng lực & Đường ray leo dốc"@vi ;
+    skos:definition "Tận dụng địa hình tự nhiên để đưa hàng xuống dốc hoặc dùng đối trọng để đưa vật liệu lên các sườn dốc."@vi . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tận dụng chất thải & Tuần hoàn sâu"@vi ;
+    skos:definition "Coi mọi chất thải là đầu vào cho một hệ thống mới. Lĩnh vực này tập trung vào xử lý ô nhiễm hiện hữu và bảo đảm các khu định cư của con người không tạo ra đầu ra độc hại. Cũng bao gồm: 36. Tận dụng chất thải & Tuần hoàn sâu (Nâng cao): Tập trung vào các hệ thống tích hợp cấp cao khép kín mọi đầu ra. | 25. Tận dụng chất thải & Tuần hoàn sâu (Nâng cao): Tập trung vào các hệ thống tích hợp cấp cao khép kín mọi đầu ra."@vi . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xử lý phục hồi sinh học"@vi . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xử lý ô nhiễm bằng nấm"@vi ;
+    skos:definition "Triển khai các loại nấm cụ thể (ví dụ: nấm bào ngư) để phân hủy dầu tràn hóa dầu, nhựa và ô nhiễm kim loại nặng trong đất."@vi . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sản xuất than sinh học"@vi ;
+    skos:definition "Nhiệt phân chất thải hữu cơ thành mạng carbon ổn định, cô lập carbon hàng thiên niên kỷ đồng thời là môi trường sống mật độ cao cho vi sinh vật đất."@vi . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bể phân hủy ruồi lính đen (BSF)"@vi ;
+    skos:definition "Sử dụng ấu trùng côn trùng cụ thể để xử lý nhanh lượng lớn chất thải thực phẩm thành protein chất lượng cao (cho gia cầm) và phân trùn màu mỡ."@vi . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tuần hoàn kết cấu"@vi . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế để tháo dỡ (DfD)"@vi ;
+    skos:definition "Thiết kế các sản phẩm vật lý và công trình sao cho có thể dễ dàng tháo dỡ và thu hồi hoàn hảo nguyên liệu thô khi hết vòng đời."@vi . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giao thức \"Không chôn lấp\""@vi ;
+    skos:definition "Các thỏa thuận cộng đồng và hạ tầng vật chất được thiết kế để chặn, phân loại và xử lý 100% chất thải đô thị."@vi . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "An ninh cộng đồng & Khả năng phục hồi trước thiên tai"@vi ;
+    skos:definition "Các khung bảo vệ cộng đồng, tri thức và hạ tầng trước các cú sốc hệ thống, thiên tai và xâm lược bên ngoài mà không dựa vào lực lượng nhà nước quân sự hóa. Cũng bao gồm: 26. Khả năng phục hồi & Duy trì hoạt động trong khủng hoảng: Tập trung vào duy trì các hoạt động thiết yếu trong điều kiện khắc nghiệt, kéo dài. | 19. Khả năng phục hồi trước thiên tai & Chuẩn bị ứng phó khẩn cấp: Tập trung vào duy trì chức năng cộng đồng trong khủng hoảng thông qua chuẩn bị phi tập trung, công nghệ thấp."@vi . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ứng phó tự chủ"@vi . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phân loại cấp cứu phi tập trung (CERT)"@vi ;
+    skos:definition "Đào tạo ứng cứu viên đầu tiên do cộng đồng dẫn dắt cho các tình huống cấp cứu y tế, hỏa hoạn và sập công trình."@vi . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phòng thủ tương hỗ & Giảm leo thang"@vi ;
+    skos:definition "Tổ chức các cấu trúc phòng thủ cộng đồng phi bạo lực, tập trung mạnh vào giảm leo thang mối đe dọa, nhận thức tình huống và thực thi ranh giới."@vi . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kho dự trữ thực phẩm & năng lượng"@vi ;
+    skos:definition "Thiết lập các kho dự trữ phi tập trung được bảo vệ nghiêm ngặt gồm hạt giống truyền thống, vật tư y tế và lưu trữ năng lượng dài hạn cho các sự cố hệ thống cấp tính."@vi . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Truyền thông có khả năng phục hồi"@vi . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vô tuyến nghiệp dư & Trạm chuyển tiếp ngoài lưới"@vi ;
+    skos:definition "Duy trì phần cứng vật lý và kiến thức vận hành để liên lạc toàn cầu khi mạng kỹ thuật số sụp đổ."@vi . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Điểm gửi bí mật & Nhắn tin tương tự"@vi ;
+    skos:definition "Các phương pháp an toàn, phi kỹ thuật số để chia sẻ thông tin quan trọng trong khu vực địa phương khi bị giám sát nặng hoặc công nghệ thất bại."@vi . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế & đạo đức permaculture"@vi . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Đạo đức cốt lõi (Chăm sóc Trái đất, Chăm sóc Con người, Chia sẻ công bằng)"@vi ;
+    skos:definition "Chi phối mọi thiết kế nông nghiệp và xã hội bằng cách bảo đảm sức khỏe sinh thái, phẩm giá con người và tái phân phối phần dư trở lại hệ thống."@vi . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quy hoạch vùng & khu vực"@vi ;
+    skos:definition "Sắp xếp các yếu tố trang trại theo không gian dựa trên tần suất sử dụng (Vùng 0 đến 5) và quản lý chiến lược các nguồn năng lượng tự nhiên tới (khu vực cho nắng, gió, lửa và nước)."@vi . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quan sát & Đọc hiểu địa điểm (SADIMET)"@vi ;
+    skos:definition "Thực hành nền tảng của quan sát kéo dài và chu đáo (Khảo sát, Đánh giá, Thiết kế, Triển khai, Duy trì, Đánh giá lại, Điều chỉnh) trước mọi can thiệp vật lý."@vi . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xếp chồng chức năng (Yếu tố đa chức năng)"@vi ;
+    skos:definition "Thiết kế cảnh quan sao cho mỗi yếu tố phục vụ ít nhất ba chức năng (ví dụ ao cung cấp tưới tiêu, khối lượng nhiệt và sinh cảnh thủy sinh)."@vi . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tối đa hóa hiệu ứng rìa"@vi ;
+    skos:definition "Thiết kế ranh giới phức tạp, uốn lượn giữa các hệ sinh thái khác nhau (như rừng và đồng cỏ) để tăng theo cấp số nhân đa dạng sinh học và năng suất sinh học tại vùng giao thoa."@vi . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vị trí tương đối & Kết nối thành phần"@vi ;
+    skos:definition "Bố trí các yếu tố trang trại sao cho đầu ra chất thải của yếu tố này trở thành đầu vào cần thiết của yếu tố khác (ví dụ đặt chuồng gà ngay trên dốc so với hố ủ phân)."@vi . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Điều hướng diễn thế sinh học"@vi ;
+    skos:definition "Chủ động thiết kế sự tiến hóa của cảnh quan từ đất trống qua cỏ tiên phong, tầng cây bụi và cuối cùng đến tán rừng đỉnh cao."@vi . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Điều chỉnh vi khí hậu"@vi ;
+    skos:definition "Dùng công trình đất, trồng dày và thủy thể để tạo các túi không khí ấm hơn, mát hơn hoặc ẩm hơn cục bộ nhằm hỗ trợ sự sống của nhiều loại cây trồng."@vi . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu giữ & Lưu trữ năng lượng"@vi ;
+    skos:definition "Chặn giữ nước, ánh nắng và sinh khối khi chúng dồi dào và lưu trữ thụ động trong cảnh quan cho thời kỳ hạn hán hoặc mùa đông."@vi . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sử dụng và coi trọng đa dạng"@vi ;
+    skos:definition "Xây dựng hệ thống trang trại có khả năng phục hồi cao bằng cách dựa vào nhiều nguồn gen thực vật và động vật, bảo đảm một dịch bệnh hoặc sự kiện khí hậu không thể làm sụp đổ toàn bộ nguồn cung thực phẩm."@vi . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ứng dụng permaculture thực tiễn"@vi . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lập bản đồ vùng & khu vực"@vi ;
+    skos:definition "Hướng dẫn và nghiên cứu điển hình về tổ chức các yếu tố trang trại dựa trên tần suất sử dụng và các nguồn năng lượng tự nhiên tới."@vi . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nông nghiệp vĩnh cửu đô thị & Quy mô siêu nhỏ"@vi ;
+    skos:definition "Sổ tay về sản xuất thực phẩm tuần hoàn kín, mật độ cao, phù hợp cho không gian hạn chế và trang trại diện tích nhỏ."@vi . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chăn nuôi & tích hợp động vật"@vi . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý đồng cỏ toàn diện"@vi ;
+    skos:definition "Tài liệu về chăn thả theo đàn, chăn thả trong rừng và sử dụng động vật nhai lại để tăng độ sâu lớp đất mặt và cô lập carbon."@vi . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chuồng gia cầm di động & Quản lý dịch hại"@vi ;
+    skos:definition "Tài liệu về sử dụng hệ thống gia cầm di động để quản lý vòng đời dịch hại và phân phối độ phì hữu cơ."@vi . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nuôi ong & Phát triển loài thụ phấn"@vi ;
+    skos:definition "Thực hành nuôi ong, quản lý tổ ong và thiết kế cảnh quan hỗ trợ quần thể loài thụ phấn hoang dã."@vi . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kỹ thuật canh tác tiên tiến"@vi . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trồng vườn cây ăn quả & Trao đổi cành ghép"@vi ;
+    skos:definition "Phương pháp chi tiết về ghép, cắt tỉa cây ăn quả/cây hạt và bảo tồn nguồn gen di sản thích ứng khí hậu."@vi . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nuôi nấm & Tích hợp nấm"@vi ;
+    skos:definition "Khoa học và thực hành cấy nấm ăn và nấm dược liệu vào giá thể và tầng thảm rừng."@vi . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Làm vườn thương phẩm & Cây hàng năm thâm canh sinh học"@vi ;
+    skos:definition "Kỹ thuật trồng rau năng suất cao, làm đất tối thiểu, dùng luống nâng cố định và trồng kế tiếp dày đặc."@vi . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Công trình đất & độ phì"@vi . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Công trình đất thủy văn"@vi ;
+    skos:definition "Sổ tay kỹ thuật xây dựng mương chắn nước, cày đường khóa và ruộng bậc thang để thu và trữ nước thụ động trong cảnh quan."@vi . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ủ phân & Chất bổ sung sinh học"@vi ;
+    skos:definition "Hóa học và sinh học của ủ phân nóng, nuôi giun, cấy than sinh học và trà phân hữu cơ sục khí."@vi . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nền tảng đất & sinh học"@vi . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý mạng lưới nấm rễ"@vi ;
+    skos:definition "Chủ động nuôi dưỡng quan hệ cộng sinh nấm trong đất để tối đa hóa khả dụng dinh dưỡng và độ bền của hệ rễ cây."@vi . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chất bổ sung sinh học dạng lỏng (Trà phân hữu cơ)"@vi ;
+    skos:definition "Pha chế chất cấy giàu vi sinh sục khí để nhanh chóng phục hồi sinh học đất suy thoái mà không phụ thuộc phân bón tổng hợp."@vi . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chu trình độ phì tại chỗ"@vi ;
+    skos:definition "Sử dụng sinh khối tại trang trại (chặt tái sinh, phân xanh) để tạo toàn bộ độ phì cần thiết trong ranh giới đất đai, tiến tới giảm dần đầu vào từ bên ngoài."@vi . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống lâu năm & diễn thế"@vi . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tiến hóa rừng thực phẩm"@vi ;
+    skos:definition "Quản lý cảnh quan ăn được thông qua trồng theo diễn thế, trong đó cây hàng năm được loại dần khi các tầng cây lâu năm như hạt, quả và dược liệu trưởng thành."@vi . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nông lâm kết hợp cộng sinh (Syntropic)"@vi ;
+    skos:definition "Sắp xếp mô hình trồng trọt theo chu kỳ trưởng thành tự nhiên của rừng, tạo ra hệ thống thực phẩm mật độ cao, năng suất cao và cải thiện đất theo thời gian."@vi . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chủ quyền hạt giống truyền thống & thích nghi"@vi ;
+    skos:definition "Lưu giữ và gieo trồng lại các loại hạt giống ưu tiên thích nghi khí hậu địa phương, từng bước tiến hóa nguồn gen khỏe mạnh cho vùng sinh thái cụ thể."@vi . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý cảnh quan tích hợp"@vi . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chăn thả có quản lý tổng hợp (chăn thả theo đàn)"@vi ;
+    skos:definition "Mô phỏng hành vi đàn gia súc hoang dã bằng vật nuôi để kích thích phục hồi đồng cỏ, cô lập carbon và tăng độ dày lớp đất mặt thông qua các chu kỳ chăn thả mật độ cao có kiểm soát."@vi . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống nông lâm mục"@vi ;
+    skos:definition "Đồng thời phát triển chăn nuôi và sản xuất gỗ trên cùng một diện tích đất để nâng cao năng suất đất, phúc lợi động vật và ổn định vi khí hậu."@vi . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chu trình khép kín thủy canh - nuôi trồng thủy sản"@vi ;
+    skos:definition "Tích hợp sản xuất protein thủy sinh (cá, giáp xác) với trồng rau thủy canh để tạo ra trung tâm thực phẩm cộng sinh, tuần hoàn dinh dưỡng."@vi . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Công cụ & hạ tầng tiến hóa"@vi . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cơ giới hóa quy mô nhỏ phù hợp"@vi ;
+    skos:definition "Sử dụng công cụ quy mô nhỏ, tiết kiệm nhiên liệu hoặc vận hành bằng sức người cho phép canh tác chính xác mà không làm nén đất hoặc đòi hỏi đầu tư vốn lớn."@vi . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cảm biến sinh thái thông minh"@vi ;
+    skos:definition "Sử dụng giám sát môi trường cục bộ, tiêu thụ năng lượng thấp để từng bước điều chỉnh tưới tiêu và mật độ trồng dựa trên phản hồi vi khí hậu theo thời gian thực."@vi . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý dịch hại & bệnh tích hợp (IPDM)"@vi . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu hút thiên địch sinh học"@vi ;
+    skos:definition "Chủ động tạo sinh cảnh cho côn trùng có ích (như ruồi giả ong, cánh gân, bọ cánh cứng ăn thịt) để quản lý quần thể sâu hại một cách tự nhiên."@vi . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hỗ trợ miễn dịch bằng thực vật"@vi ;
+    skos:definition "Sử dụng dịch chiết thực vật lên men (ví dụ silica từ mộc tặc, axit salicylic từ liễu) để tăng cường khả năng chống chịu của cây trồng trước mầm bệnh và stress môi trường."@vi . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cây trú ẩn & cây bẫy"@vi ;
+    skos:definition "Trồng có chiến lược các loại cây giá trị thấp để thu hút sâu hại ra khỏi cây lương thực chính, duy trì cân bằng sinh thái mà không cần can thiệp hóa học."@vi . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chủ quyền di truyền & hạt giống"@vi . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chọn tạo giống cây trồng có sự tham gia"@vi ;
+    skos:definition "Hợp tác trong mạng lưới cộng đồng để chọn lọc và cải tiến các giống cây trồng có năng suất vượt trội trong vi khí hậu địa phương cụ thể."@vi . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhân giống vô tính & trao đổi cành ghép"@vi ;
+    skos:definition "Ghi chép và chia sẻ có hệ thống các cành ghép cây ăn quả và phân chia cây thành công để bảo tồn nguồn gen di sản thích nghi với địa điểm."@vi . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tuần hoàn tài nguyên & năng lượng"@vi . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế tưới tiêu tự chảy bằng trọng lực"@vi ;
+    skos:definition "Sử dụng địa hình tự nhiên và mạng lưới mương ruộng bậc thang để dẫn nước đến cây trồng bằng trọng lực, loại bỏ nhu cầu hệ thống bơm điện."@vi . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giám sát đất tự động bằng năng lượng mặt trời"@vi ;
+    skos:definition "Triển khai cảm biến năng lượng thấp để theo dõi độ ẩm và mức dinh dưỡng theo thời gian thực, cho phép chiến lược tưới tiêu chính xác, sử dụng tối thiểu nước."@vi . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống sản xuất chuyên biệt"@vi . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nông lâm kết hợp nấm"@vi ;
+    skos:definition "Cấy nấm ăn vào tầng rừng và vùng rễ cây để biến phế liệu gỗ thành cây trồng protein giá trị cao."@vi . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tích hợp đàn ong & sinh vật thụ phấn"@vi ;
+    skos:definition "Thiết kế cảnh quan trang trại để hỗ trợ quần thể ong và sinh vật thụ phấn hoang dã khỏe mạnh, tự duy trì, đảm bảo năng suất quả và rau ổn định."@vi . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Canh tác vi khí hậu dưới lòng đất"@vi ;
+    skos:definition "Sử dụng các công trình che chắn bằng đất (như walipini) để kéo dài mùa vụ quanh năm nhờ sự ổn định địa nhiệt thụ động."@vi . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nông lâm kết hợp tiên tiến & trồng gỗ"@vi . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý chặt cành & cắt ngọn"@vi ;
+    skos:definition "Thu hoạch luân phiên các loài cây cụ thể (ví dụ liễu, phỉ, dẻ) trên mặt đất để sản xuất liên tục gỗ thủ công, cán công cụ và nhiên liệu mà không làm chết cây mẹ."@vi . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trồng xen theo hàng quy mô lớn"@vi ;
+    skos:definition "Tích hợp các hàng cây gỗ hoặc cây hạt rễ sâu cách xa nhau với hệ thống ngũ cốc hoặc đồng cỏ truyền thống để tối đa hóa hiệu quả sử dụng đất, giảm bốc hơi và tạo hàng rào chắn gió."@vi . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống cây thức ăn gia súc (thức ăn nông lâm mục)"@vi ;
+    skos:definition "Trồng các loại cây giàu protein (như dâu tằm, tagasaste hoặc keo không gai) đặc biệt để chăn thả hoặc \"cắt và thả\" cho gia súc trong mùa hạn hoặc mùa đông khi đồng cỏ ngủ yên."@vi . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Đa canh phức hợp & tiểu khí hậu"@vi . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế hiệp hội thực vật"@vi ;
+    skos:definition "Thiết kế các nhóm thực vật đa tầng chuyên biệt cao, trong đó mỗi cây cung cấp một dịch vụ sinh thái riêng biệt (ví dụ cố định đạm, tích lũy động, gây nhiễu sâu hại) cho loài cây ăn quả trung tâm."@vi . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tích hợp đất đen Terra Preta & than sinh học"@vi ;
+    skos:definition "Chủ động tạo \"đất đen\" sâu, bền vững bằng than sinh học cấy vi sinh, bột xương và phân ủ để tái tạo loại đất siêu màu mỡ, âm carbon của lưu vực Amazon cổ đại."@vi . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu hoạch cây tích lũy động"@vi ;
+    skos:definition "Trồng có hệ thống các cây rễ sâu (như cây lưu ly, cây lưu ly tím hoặc rau diếp xoăn) đặc biệt để khai thác khoáng chất vi lượng từ tầng đất sâu, sau đó thường xuyên cắt để bón cho cây trồng rễ nông."@vi . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kéo dài mùa vụ bằng năng lượng mặt trời thụ động"@vi ;
+    skos:definition "Thiết kế nhà kính hoặc nhà vòm không sưởi, cách nhiệt cao, căn chỉnh theo góc mặt trời mùa đông để liên tục sản xuất thực phẩm chịu lạnh trong điều kiện đóng băng."@vi . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tích hợp thủy sinh & địa hình"@vi . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Canh tác đảo nổi Chinampa & đất ngập nước nâng cao"@vi ;
+    skos:definition "Phục hồi phương pháp cổ của Trung Mỹ về xây dựng các đảo nông nghiệp nổi siêu màu mỡ, tự tưới trong hồ nước ngọt nông hoặc hệ thống kênh rạch để tạo ra các rìa thủy - lục địa năng suất cao."@vi . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chuồng gia cầm di động"@vi ;
+    skos:definition "Sử dụng chuồng gia cầm không sàn, di chuyển được trên đồng ruộng hoặc vườn cây ăn quả để lần lượt nhắm vào vòng đời sâu hại, loại bỏ hạt cỏ dại và phân phối phân giàu nitơ chính xác nơi cần thiết."@vi . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ao nuôi trồng thủy sản phục hồi"@vi ;
+    skos:definition "Thiết kế ao trang trại đa dinh dưỡng cân bằng tự nhiên giữa thực vật phù du, các loài cá khác nhau, động vật hai mảnh vỏ và thực vật thủy sinh để sản xuất thực phẩm đồng thời là khối nhiệt lớn và bể chứa nước cho cảnh quan xung quanh."@vi . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khung chính sách thích ứng"@vi ;
+    skos:definition "Thiết kế các quy tắc quản trị vốn được xây dựng để xem xét lại và tiến hóa dựa trên phản hồi sinh thái thực tế."@vi . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giải quyết xung đột phi tập trung"@vi ;
+    skos:definition "Thiết lập các con đường phục hồi, không đối kháng để giải quyết tranh chấp cá nhân và cộng đồng."@vi . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghệ thuật, Văn hóa & Biểu đạt tái tạo"@vi ;
+    skos:definition "Tập trung vào vai trò của nghệ thuật, âm nhạc và nghi lễ văn hóa trong việc neo giữ cộng đồng với vùng sinh thái và giá trị của mình."@vi . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghệ thuật vùng sinh thái"@vi . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghệ thuật sắc tố & vật liệu tự nhiên"@vi ;
+    skos:definition "Phục hưng nghệ thuật truyền thống bằng khoáng chất, đất sét và thuốc nhuộm thực vật có nguồn gốc địa phương để thể hiện bản sắc địa phương."@vi . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biểu đạt âm học sinh thái"@vi ;
+    skos:definition "Phát triển không gian âm nhạc và biểu diễn tận dụng âm học tự nhiên của cảnh quan, giảm thiểu nhu cầu khuếch đại điện tử."@vi . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tính liên tục văn hóa"@vi . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghi lễ chuyển giai đoạn"@vi ;
+    skos:definition "Thiết lập các nghi lễ do cộng đồng dẫn dắt đánh dấu những bước chuyển trong đời, đặt cá nhân vào vai trò xã hội và sinh thái của mình."@vi . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kể chuyện tái sinh & Thần thoại"@vi ;
+    skos:definition "Sáng tạo những câu chuyện mới tôn vinh sự chăm sóc, hợp tác và cân bằng sinh thái lâu dài."@vi . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phân loại ưu tiên cộng đồng"@vi . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mạng lưới tương trợ phi tập trung"@vi ;
+    skos:definition "Các mạng lưới được tổ chức trước để phân phối thực phẩm, vật tư y tế và chỗ ở trong các cú sốc hệ thống."@vi . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Liên lạc khẩn cấp công nghệ thấp"@vi ;
+    skos:definition "Đào tạo về tín hiệu phi kỹ thuật số, cờ hiệu và chuyển phát tin nhắn vật lý để liên lạc khi internet/lưới điện thất bại."@vi . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hạ tầng phục hồi"@vi . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kho dự trữ sinh tồn dự phòng"@vi ;
+    skos:definition "Lưu trữ phi tập trung các hàng hóa không hư hỏng quan trọng (hạt giống truyền thống, bộ y tế) được bảo vệ trước lũ lụt, hỏa hoạn và trộm cắp."@vi . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Đào tạo ứng cứu viên đầu tiên do cộng đồng dẫn dắt"@vi ;
+    skos:definition "Đào tạo rộng rãi về y học thực địa, sửa chữa công trình và giảm leo thang khủng hoảng cho mọi thành viên cộng đồng."@vi . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hậu cần & Tiến hóa chuỗi cung ứng"@vi ;
+    skos:definition "Tập trung vào việc tạo ra sự di chuyển hàng hóa tại địa phương, có đạo đức và hiệu quả. Cũng bao gồm: 33. Hậu cần & Khả năng phục hồi hạ tầng: Tập trung vào bảo đảm dòng chảy và lưu trữ đáng tin cậy trong thời gian căng thẳng kéo dài."@vi . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hậu cần địa phương"@vi . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vận tải hàng hóa bằng sức người"@vi ;
+    skos:definition "Sử dụng xe đạp chở hàng, xe velomobile và xe kéo đi bộ để giao hàng mật độ cao, quãng ngắn."@vi . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trung tâm hậu cần hợp tác"@vi ;
+    skos:definition "Các kho hàng dùng chung do cộng đồng vận hành, gom đơn hàng để giảm chi phí năng lượng của từng chuyến giao hàng."@vi . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chuỗi cung ứng có đạo đức"@vi . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trực tiếp từ nhà sản xuất đến người tiêu dùng"@vi ;
+    skos:definition "Giảm thiểu khâu trung gian thông qua các chợ sổ cái mở đảm bảo trả công công bằng cho nhà sản xuất."@vi . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nhãn minh bạch chi phí thực"@vi ;
+    skos:definition "Phát triển các tiêu chuẩn nhãn mác công bố tổng chi phí sinh thái, xã hội và năng lượng của một sản phẩm."@vi . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Môi trường sống tự nhiên & Phục hồi sinh thái"@vi ;
+    skos:definition "Tập trung vào việc chủ động tái hoang dã hóa, xử lý và mở rộng môi trường sống cho các loài phi nhân loại."@vi . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mở rộng sinh cảnh"@vi . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kết nối hành lang sinh thái"@vi ;
+    skos:definition "Trồng và quản lý \"hành lang động vật hoang dã\" cho phép các loài phi nhân loại di chuyển giữa các mảng sinh cảnh được bảo vệ."@vi . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hạ tầng cho loài thụ phấn bản địa"@vi ;
+    skos:definition "Tạo các sinh cảnh cụ thể (hàng rào cây, khách sạn côn trùng) hỗ trợ phục hồi sự suy giảm của các loài thụ phấn trong vùng."@vi . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phục hồi chủ động"@vi . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xử lý ô nhiễm bằng thực vật tại các khu vực bị ô nhiễm"@vi ;
+    skos:definition "Sử dụng thực vật siêu tích lũy để hút độc tố khỏi các khu đất công nghiệp hoặc đất bỏ hoang."@vi . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tái hoang dã hóa bản địa"@vi ;
+    skos:definition "Trồng và chăm sóc các loài đặc hữu địa phương để khôi phục sức khỏe hệ sinh thái lịch sử."@vi . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cộng sinh người–động vật"@vi ;
+    skos:definition "Tập trung vào các mối quan hệ có đạo đức, không khai thác và cùng có lợi với gia súc và động vật hoang dã."@vi . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hội nhập có đạo đức"@vi . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Độ phì nhờ động vật"@vi ;
+    skos:definition "Sử dụng gà, dê hoặc bò theo chu kỳ luân chuyển có kiểm soát để xây dựng sức khỏe đất như một phần của sự di chuyển tự nhiên của chúng."@vi . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hỗ trợ bằng sức kéo động vật"@vi ;
+    skos:definition "Tích hợp ngựa hoặc bò cho các công việc cần năng lượng phi điện, lâu dài ở địa hình chuyên biệt."@vi . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chung sống với động vật hoang dã"@vi . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ngăn chặn không gây chết"@vi ;
+    skos:definition "Thiết kế hệ thống nông nghiệp bảo vệ mùa màng bằng rào chắn tự nhiên và biện pháp xua đuổi thông minh thay vì kiểm soát gây chết."@vi . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cung cấp sinh cảnh"@vi ;
+    skos:definition "Chủ động thiết kế cảnh quan hỗ trợ cả nhu cầu của động vật nuôi và sự đa dạng của các loài hoang dã."@vi . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghiên cứu khoa học & Nghiên cứu mở"@vi ;
+    skos:definition "Tập trung vào khoa học công dân, làm việc trong phòng thí nghiệm tự làm và nghiên cứu thực nghiệm tại địa phương."@vi . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghiên cứu tự làm & mở"@vi . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiểm nghiệm thực chứng theo vùng sinh thái"@vi ;
+    skos:definition "Sử dụng \"Phương pháp khoa học\" ở quy mô làng để kiểm tra sức khỏe đất, chất lượng nước và năng suất cây trồng tại địa phương."@vi . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết bị phòng thí nghiệm mã nguồn mở"@vi ;
+    skos:definition "Chế tạo và chia sẻ thiết kế các công cụ chi phí thấp, độ chính xác cao (kính hiển vi, tủ ấm) phục vụ kiểm tra sức khỏe cộng đồng và nông nghiệp."@vi . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khoa học công dân"@vi . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghiên cứu dài hạn do cộng đồng dẫn dắt"@vi ;
+    skos:definition "Thiết lập các bộ dữ liệu liên thế hệ về khí hậu địa phương, số lượng loài và biến đổi hệ sinh thái."@vi . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bình duyệt phân tán"@vi ;
+    skos:definition "Bình duyệt kết quả khoa học trong các cộng đồng phi tập trung nhằm duy trì tính chặt chẽ mà không cần các nhà xuất bản bóc lột."@vi . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tâm linh & Triết học về nơi chốn"@vi ;
+    skos:definition "Tập trung vào việc phát triển nền tảng triết học và tâm linh cần thiết cho việc quản lý đa thế hệ."@vi . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Triết học về nơi chốn"@vi . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Đạo đức vùng sinh thái"@vi ;
+    skos:definition "Xây dựng các khung đạo đức đề cao rõ ràng quyền, sức khỏe và phẩm giá của những cư dân phi nhân loại tại một địa phương."@vi . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiền thời gian sâu"@vi ;
+    skos:definition "Các thực hành nhằm mở rộng cảm nhận về thời gian của cá nhân, nuôi dưỡng tinh thần chăm sóc cho các thế hệ hàng nghìn năm tới."@vi . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý tâm linh"@vi . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tôn kính tài nguyên chung"@vi ;
+    skos:definition "Các thực hành văn hóa và tâm linh coi tài nguyên chung là thiêng liêng, bảo vệ chúng khỏi bị tư nhân hóa."@vi . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lao động thiêng liêng"@vi ;
+    skos:definition "Nuôi dưỡng thái độ chánh niệm và tận tâm đối với việc bảo trì, sửa chữa và chăm sóc như một thực hành tâm linh."@vi . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khả năng phục hồi trọng yếu"@vi . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giao thức suy giảm có kiểm soát"@vi ;
+    skos:definition "Các hệ thống được lập trình hoặc thiết kế để chuyển về chức năng thủ công, công suất thấp hơn khi đầu vào bậc cao thất bại."@vi . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phương án dự phòng tương tự"@vi ;
+    skos:definition "Duy trì kiến thức thiết yếu, hệ điều hành và hồ sơ quan trọng trên các định dạng phi kỹ thuật số, không phân hủy (ví dụ: đá, vi phim, bản in)."@vi . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tính liên tục hệ thống"@vi . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sao lưu kho bạc phi tập trung"@vi ;
+    skos:definition "Các bản sao dự phòng phân tán theo địa lý của tài sản chung và sổ cái tài nguyên thiết yếu."@vi . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mô-đun hóa hạ tầng khẩn cấp"@vi ;
+    skos:definition "Thiết kế các hệ thống quan trọng (nước, điện) thành các mô-đun độc lập, có thể thay thế, sửa chữa hoặc thay mới riêng lẻ."@vi . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Không gian ưa sinh học & Tiến hóa"@vi . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế sinh thái âm học"@vi ;
+    skos:definition "Thiết kế không gian nội thất để điều tiết chủ động cảnh quan âm thanh, thúc đẩy sự bình tĩnh, tập trung hoặc tương tác cộng đồng."@vi . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cảnh quan ánh sáng theo nhịp sinh học"@vi ;
+    skos:definition "Thiết kế cửa mở kiến trúc và chiếu sáng nội thất phản ánh chu kỳ ánh sáng tự nhiên, hỗ trợ sức khỏe chuyển hóa của con người."@vi . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tính linh hoạt không gian"@vi . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cảnh quan nội thất thích ứng"@vi ;
+    skos:definition "Tạo không gian nội thất với tường và đồ nội thất mô-đun, dễ cấu hình lại để phục vụ nhu cầu cộng đồng đang thay đổi mà không cần cải tạo kết cấu."@vi . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logic không gian bản địa"@vi ;
+    skos:definition "Dựa trên tiền lệ lịch sử về cách bố trí sinh hoạt tự nhiên thúc đẩy gắn kết xã hội và hiệu quả nhiệt."@vi . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Văn hóa sửa chữa & Bảo trì"@vi ;
+    skos:definition "Tập trung vào triết lý và thực hành bảo trì hạ tầng lâu dài."@vi . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế bảo trì"@vi . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Quyền được bảo trì\""@vi ;
+    skos:definition "Thiết lập các quy ước do cộng đồng nắm giữ và tài nguyên chung (thư viện dụng cụ, phụ tùng thay thế) để việc sửa chữa trở nên dễ dàng hơn thay thế."@vi . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dữ liệu bảo trì dự đoán"@vi ;
+    skos:definition "Sử dụng nhật ký và sổ ghi chép được cộng đồng chia sẻ để dự đoán và phòng ngừa hỏng hóc thiết bị."@vi . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sửa chữa như thực hành cộng đồng"@vi . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quán cà phê sửa chữa và phường hội"@vi ;
+    skos:definition "Tạo không gian cộng đồng để truyền đạt kỹ năng sửa chữa cơ khí, điện và kết cấu."@vi . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bảo trì như nghi lễ"@vi ;
+    skos:definition "Định hình việc bảo trì nhất quán cơ sở hạ tầng chung như một trách nhiệm văn hóa và xã hội nền tảng."@vi . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý tri thức & Lưu trữ"@vi ;
+    skos:definition "Tập trung vào bảo vệ, dịch thuật và khả năng tiếp cận lâu dài đối với tri thức thiết yếu."@vi . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chủ quyền lưu trữ"@vi . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giao thức sao lưu tương tự"@vi ;
+    skos:definition "Đảm bảo kiến thức thiết yếu tồn tại trên phương tiện vật lý khó phân hủy (ví dụ: giấy chất lượng cao, bản in không axit) như biện pháp phòng ngừa sự cố kỹ thuật số."@vi . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bảo tồn tri thức đa ngôn ngữ"@vi ;
+    skos:definition "Chủ động dịch và bảo tồn tri thức kỹ thuật và sinh thái quan trọng sang nhiều ngôn ngữ của con người để đảm bảo khả năng tiếp cận toàn cầu."@vi . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thực hành quản lý gìn giữ"@vi . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Đồng thuận của người lưu trữ"@vi ;
+    skos:definition "Một mạng lưới phân tán gồm các thành viên cộng đồng đáng tin cậy chịu trách nhiệm thẩm định, cập nhật và di chuyển tài sản số thiết yếu giữa các phương tiện lưu trữ."@vi . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bảo vệ phạm vi công cộng"@vi ;
+    skos:definition "Biên mục ráo riết và bảo vệ về mặt pháp lý các bản thiết kế và dữ liệu sinh thái thiết yếu trong phạm vi công cộng."@vi . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lập bản đồ vòng phản hồi"@vi ;
+    skos:definition "Tạo bản đồ trực quan của tất cả hệ thống cộng đồng để xác định nơi có thể tối ưu hóa đầu vào (năng lượng, tài nguyên)."@vi . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý độ phức tạp"@vi ;
+    skos:definition "Áp dụng nguyên tắc \"suy giảm mềm mại\" cho mọi hệ thống thể chế để ngăn sụp đổ toàn bộ khi có sự cố đơn lẻ."@vi . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ngôn ngữ mẫu cho sự sống"@vi ;
+    skos:definition "Phát triển các mẫu thiết kế kiến trúc và xã hội mô-đun, được chia sẻ, có thể thích ứng ở các vùng sinh thái khác nhau."@vi . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiểm toán do cộng đồng dẫn dắt"@vi ;
+    skos:definition "Thiết lập quy trình minh bạch để cộng đồng xem xét và cải tiến các cấu trúc quản trị của chính mình."@vi . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Công nghệ mô phỏng sinh học & Đổi mới"@vi ;
+    skos:definition "Tập trung vào giải quyết thách thức của con người bằng các chiến lược tiến hóa mà tự nhiên đã hoàn thiện."@vi . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kỹ thuật phỏng sinh học"@vi . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hiệu quả kết cấu"@vi ;
+    skos:definition "Áp dụng hình học của xương và cây cối để tối đa hóa khả năng chịu tải với lượng vật liệu tối thiểu."@vi . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Động lực học chất lỏng và truyền nhiệt"@vi ;
+    skos:definition "Học hỏi từ hệ thống thông gió của gò mối để tạo hệ thống HVAC thụ động, tự điều chỉnh cho công trình."@vi . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Đổi mới tiến hóa"@vi . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nghiên cứu và phát triển lấy cảm hứng từ tự nhiên"@vi ;
+    skos:definition "Sử dụng các quá trình sinh học (như sinh trưởng, phân hủy và tái sinh) làm mô hình chính cho mọi phát triển cơ khí hoặc hóa học mới."@vi . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinh tế tài nguyên"@vi ;
+    skos:definition "Thiết kế mọi sản phẩm chỉ sử dụng vật liệu và đầu vào năng lượng dồi dào tại địa phương, mô phỏng các chu trình tài nguyên tự nhiên."@vi . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sức khỏe cộng đồng & Gắn kết xã hội"@vi ;
+    skos:definition "Tập trung vào sức khỏe tâm lý và xã hội cần thiết cho sự tồn tại lâu dài của cộng đồng."@vi . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chiến lược gắn kết"@vi . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Điều phối vòng tròn phục hồi"@vi ;
+    skos:definition "Thiết lập các không gian định kỳ, không mang tính trừng phạt để giao tiếp cởi mở và kiểm tra cảm xúc toàn cộng đồng."@vi . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Đào tạo giảm leo thang xung đột"@vi ;
+    skos:definition "Phổ cập kiến thức cộng đồng trong việc nhận diện và làm dịu các tương tác căng thẳng cao trước khi chúng leo thang."@vi . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Miễn dịch tâm lý"@vi . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến thức truyền thông và tìm kiếm sự thật"@vi ;
+    skos:definition "Đào tạo thành viên cộng đồng nhận diện và lọc thông tin tổng hợp, thuật toán hoặc mang tính thao túng."@vi . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kiến thức về ranh giới thân thể"@vi ;
+    skos:definition "Dạy cách thiết lập ranh giới thể chất và tâm lý như điều kiện tiên quyết cho sự an toàn trong hợp tác."@vi . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khả năng phục hồi hậu cần"@vi . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Quản lý hàng tồn kho phân tán"@vi ;
+    skos:definition "Quản lý vật tư thiết yếu qua nhiều nút nhỏ, ẩn và độc lập thay vì một kho trung tâm."@vi . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thích ứng vận tải công nghệ thấp"@vi ;
+    skos:definition "Sử dụng phương tiện vận tải phi cơ giới (động vật kéo, hệ thống thồ hàng) làm phương án hậu cần dự phòng chính."@vi . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dự phòng hạ tầng"@vi . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hạ tầng mô-đun"@vi ;
+    skos:definition "Thiết kế lưới nước, năng lượng và liên lạc thành các phân đoạn cô lập có thể hoạt động độc lập nếu một phần lưới gặp sự cố."@vi . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vật liệu tự phục hồi"@vi ;
+    skos:definition "Sử dụng các vật liệu sinh học mới nổi (như bê tông tự phục hồi hoặc sợi nấm) có thể tự vá các hư hỏng kết cấu nhỏ."@vi . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mô hình học nghề"@vi . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Truyền đạt kỹ năng lặp lại"@vi ;
+    skos:definition "Sử dụng mô hình \"xem một lần, làm một lần, dạy một lần\" để đảm bảo tri thức luôn gắn với thực hành hàng ngày của cộng đồng."@vi . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trung tâm tri thức theo hiệp hội"@vi ;
+    skos:definition "Tổ chức truyền đạt kỹ năng xung quanh các hiệp hội chuyên môn quản lý cả thực hành và tài liệu hóa."@vi . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tài liệu hóa trải nghiệm"@vi . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thực hành được ghi chép"@vi ;
+    skos:definition "Yêu cầu mọi công trình hoặc dự án cộng đồng phải được ghi lại ở định dạng mở, có thể tìm kiếm cho những người xây dựng tương lai."@vi . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Giáo dục dựa trên kể chuyện"@vi ;
+    skos:definition "Sử dụng truyền khẩu và trình diễn để bổ sung cho tài liệu kỹ thuật, đảm bảo tri thức được neo giữ về mặt cảm xúc."@vi . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tổng hợp vật liệu"@vi . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khai thác khoáng sản tại địa phương"@vi ;
+    skos:definition "Khai thác và tinh luyện an toàn các khoáng chất và muối thiết yếu từ các mỏ địa chất địa phương cho mục đích công nghiệp và y tế."@vi . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xúc tác tự nhiên"@vi ;
+    skos:definition "Phát triển các phương pháp chế biến hóa học và tổng hợp công nghiệp dựa trên enzyme, tiêu tốn ít năng lượng."@vi . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thủ công chính xác"@vi . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chế tạo dụng cụ truyền thống"@vi ;
+    skos:definition "Tinh chỉnh, tôi luyện và mài sắc dụng cụ cầm tay như một kỹ năng nền tảng cho mọi người xây dựng cộng đồng."@vi . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tiêu chuẩn hóa để tương tác"@vi ;
+    skos:definition "Xây dựng các tiêu chuẩn chung do cộng đồng thống nhất cho linh kiện và ốc vít để mọi dụng cụ đều dùng được ở mọi địa điểm."@vi . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hệ thống tích hợp"@vi . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Khai thác dinh dưỡng theo vòng tuần hoàn khép kín"@vi ;
+    skos:definition "Chiết xuất khoáng chất và dinh dưỡng từ nước thải để nuôi trồng nông nghiệp, giảm thiểu khai thác tài nguyên ở nơi khác."@vi . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thu hồi năng lượng từ chất thải"@vi ;
+    skos:definition "Áp dụng các quy trình nhiệt hoặc sinh học tiên tiến để chiết xuất điện năng chất lượng cao từ chất thải đô thị không thể tránh khỏi."@vi . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kỹ thuật tuần hoàn"@vi . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế để tháo rời"@vi ;
+    skos:definition "Thiết kế mọi sản phẩm và công trình sao cho có thể dễ dàng trở về trạng thái nguyên liệu thô khi hết vòng đời."@vi . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hạch toán dòng vật liệu"@vi ;
+    skos:definition "Duy trì sổ cái thời gian thực về mọi mức sử dụng vật liệu để đảm bảo không tài nguyên nào bị lãng phí thực sự."@vi . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cấu trúc quản trị & Thể chế"@vi ;
+    skos:definition "Ai nắm thẩm quyền, ở quy mô nào, và cách các thể chế, quy tắc và nguồn lực chung được thiết lập và thay đổi."@vi . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phương pháp ra quyết định"@vi ;
+    skos:definition "Cách một nhóm đi đến quyết định: bỏ phiếu, đồng thuận và nhất trí, các hình thức thảo luận và những kiểm tra giúp quyết định vững chắc."@vi . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ngân sách tham gia"@vi ;
+    skos:definition "Thành viên cộng đồng trực tiếp quyết định cách phân bổ ngân sách công chung."@vi . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thiết kế cơ chế & Hệ thống"@vi ;
+    skos:definition "Thiết kế các quy tắc và phản hồi của một hệ thống để nó tự điều hướng tới kết quả tốt."@vi . # wire:9223360844356626396

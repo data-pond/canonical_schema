@@ -1,0 +1,2432 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (heb / he)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 506
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עסקים, כלכלה ומימון"@he ;
+    skos:definition "תחום זה מתמקד במודלים כלכליים שמחזיקים מעמד מעבר למחזורי פריחה ושפל ולפרדיגמות של צמיחה אינסופית. הוא מדגיש ביזור, עזרה הדדית, ייצור בר-קיימא ותכנון מערכות לטווח ארוך."@he . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלה אלטרנטיבית ומבוזרת"@he . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בנקי זמן והחלפת מיומנויות"@he ;
+    skos:definition "מערכות שבהן הזמן הוא המטבע, הבונות תלות קהילתית הדוקה (למשל, החלפת נגרות בפיתוח אתרים)."@he . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מטבעות מקומיים ומשלימים"@he ;
+    skos:definition "שטרות סחר או אסימונים דיגיטליים המונפקים על ידי הקהילה ונצרכים מקומית כדי לשמור על העושר מעוגן גאוגרפית."@he . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "רשתות אשראי הדדי"@he ;
+    skos:definition "רשתות של עסקים קטנים הסוחרים בסחורות ובשירותים באמצעות ספר חשבונות אשראי משותף, ומצמצמות את הצורך בהון ראשוני מסורתי."@he . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיזם שיתופי ואתי"@he . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קואופרטיבים של עובדים וצרכנים"@he ;
+    skos:definition "עסקים בבעלות עובדים או צרכנים המנוהלים באופן דמוקרטי."@he . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "נאמנויות קרקע קהילתיות (CLTs)"@he ;
+    skos:definition "מבנים ללא כוונת רווח המחזיקים בקרקע בשם קהילה, ומסירים אותה משווקי ס�pekולציה למען דיור בר-השגה וכפרים אקולוגיים."@he . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הכלכלה המעגלית"@he ;
+    skos:definition "מודלים עסקיים המתוכננים סביב אפס פסולת (תיקון, שיפוץ והשבה של משאבים)."@he . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מקצועות וייצור רגנרטיבי"@he . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עסקים בחקלאות משקמת"@he ;
+    skos:definition "משתלות פרמקלצ'ר, ייצור קומפוסט ושמירת זרעי מורשת לשיקום ביולוגיית הקרקע ולהבטחת ביטחון תזונתי."@he . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אפציקלינג והשבה של משאבים"@he ;
+    skos:definition "שיקום רהיטים, טקסטיל ממוחזר ובתי קפה לתיקון אלקטרוניקה להפחתת פסולת."@he . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מלאכות אומנותיות ומלאכות גילדה"@he ;
+    skos:definition "נגרות ביעור בר-קיימא, ביגוד בצבעים טבעיים ובנייה טבעית."@he . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיירות אקולוגית וחינוך"@he ;
+    skos:definition "סדנאות ליקוט, ריטריטים לחיים מחוץ לרשת וקורסי הישרדות בטבע."@he . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תשתיות ושיתוף משאבים"@he . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ספריות כלים וקולקטיבים של ציוד"@he ;
+    skos:definition "משאבים קהילתיים משותפים לכלים איכותיים, המנוהלים במודל של שיתוף ותיקון."@he . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אנרגיה מתחדשת בבעלות קהילתית"@he ;
+    skos:definition "שכונות המנהלות מיקרו-רשתות משלהן (שמש, רוח, מיקרו-הידרו)."@he . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אפוטרופסות מבוזרת על נתונים"@he ;
+    skos:definition "תשתית פיזית לשימור ידע בנחלת הכלל ותוכנה בקוד פתוח, המנתקת את התלות במונטיזציה ממומנת פרסום."@he . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ייצור ולוגיסטיקה בעלי השפעה נמוכה"@he . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אקולוגיה בקוד פתוח וייצור חומרה"@he ;
+    skos:definition "ייצור מכונות ידידותיות לסביבה המבוססות כולן על תוכניות בקוד פתוח."@he . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הזכות לתיקון וייצור חלקי חילוף"@he ;
+    skos:definition "הרחקת מוצרים קיימים ממטמנות על ידי ייצור חלקי חילוף במדפסות תלת-ממד ובמכונות CNC."@he . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "לוגיסטיקה דלת-פחמן והובלה במפרשיות"@he ;
+    skos:definition "הובלת סחורות בשיטות אפס פליטות כגון אופני מטען או הובלה במפרשיות מונעות רוח."@he . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חקלאות משקמת ואקולוגיה"@he . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ליקוט אתי ומוצרי יער שאינם עץ (NTFPs)"@he ;
+    skos:definition "איסוף משאבים (שרף אורנים, פטריות בר, סירופים) בלי לכרות עצים."@he . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סחר זרעי מורשת וגנטיקה אזורית"@he ;
+    skos:definition "טיפוח, שמירה ומכירה של זרעים מותאמים אזורית ומואבקים פתוחים להגנה על ריבונות המזון."@he . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שירותים פיננסיים אלטרנטיביים"@he . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הלוואות סולידריות ומיקרו-מימון עמית-לעמית"@he ;
+    skos:definition "מאגרים קהילתיים המלווים בריבית אפס או נמוכה על בסיס אמון חברתי ולא דירוג אשראי."@he . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ייעוץ חשבונאות עלות אמיתית"@he ;
+    skos:definition "מדידת ההשפעה האקולוגית והחברתית המלאה (פחמן, פסולת, אתיקה) כדי לסייע לעסקים קונבנציונליים במעבר."@he . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פרדיגמות מאקרו-כלכליות ותיאוריות ערך"@he . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלה אקולוגית וביו-פיזיקלית"@he ;
+    skos:definition "חקר הכלכלה כמערכת משנה של הביוספרה המוגבלת של כדור הארץ."@he . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיאוריית פוסט-צמיחה ודה-צמיחה"@he ;
+    skos:definition "הקטנה מכוונת של ייצור הרסני, תוך ניתוק הרווחה מצמיחת התמ\"ג."@he . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלת מצב יציב"@he ;
+    skos:definition "שמירה על אוכלוסייה יציבה ומלאי קבוע של עושר פיזי בתוך כושר הנשיאה."@he . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ייצור עמיתים מבוסס נחלת הכלל"@he ;
+    skos:definition "רשתות המשתפות פעולה לייצור משאבים משותפים (למשל תוכנה בקוד פתוח) ללא ניהול היררכי."@he . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלת מתנה והדדיות"@he ;
+    skos:definition "הסתמכות על הדדיות נדחית וסיוע הדדי לבניית עושר דרך קשרים חברתיים."@he . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלת הטיפול / כלכלה פמיניסטית"@he ;
+    skos:definition "הערכה מבנית של העבודה ה\"בלתי נראית\" המפרנסת קהילות, כגון גידול ילדים וטיפול בקשישים."@he . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ממשל מערכות, חלוקת עושר ומסגרות"@he . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עקרונות אוסטרום לנחלת הכלל"@he ;
+    skos:definition "מסגרת לניהול מוצלח של משאבים משותפים ללא שליטה ממלכתית או הפרטה תאגידית."@he . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיאוריית מימון משקם (ReFi)"@he ;
+    skos:definition "תכנון מערכות מוניטריות וספרי חשבונות המתגמלים אוטומטית שיקום אקולוגי."@he . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלת פרמקלצ'ר"@he ;
+    skos:definition "מודל של מערכות כלכליות על פי מערכות אקולוגיות טבעיות עמידות (אנרגיה במעגל סגור, אפס פסולת)."@he . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ממשל מבוזר וקריפטו-כלכלה"@he ;
+    skos:definition "שימוש בתורת המשחקים ובקריפטוגרפיה ליישור שחקנים אוטונומיים לקראת טובין ציבוריים משותפים."@he . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בניית עושר קהילתי (CWB) ודיסטריבוטיזם"@he ;
+    skos:definition "עצירת דליפת עושר והבטחת בעלות נרחבת על אמצעי הייצור."@he . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ג'ורג'יזם"@he ;
+    skos:definition "בעלות מלאה על ערך העבודה תוך חלוקה שוויונית של דמי החכירה הנגזרים מקרקע וממשאבי טבע."@he . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלת הדונאט"@he ;
+    skos:definition "הגדרת מרחב בטוח לאנושות בין יסוד חברתי לתקרה אקולוגית."@he . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלה מקודשת ובודהיסטית"@he ;
+    skos:definition "שינויים מבניים כגון דמי אחזקה למניעת אגירה, והערכת הכלכלה לפי רווחת האדם ומודעות קשובה."@he . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלה מבוססת משאבים וסובסידיאריות"@he ;
+    skos:definition "הקצאה יעילה של משאבים פיזיים על בסיס הערכה מדעית; האצלת עניינים כלכליים לרשות המוסמכת הקטנה ביותר."@he . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מסגרות רב-דוריות ואופק זמן עמוק"@he . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלת זמן עמוק (עקרון הדור השביעי)"@he ;
+    skos:definition "החלטות חייבות להוביל לעולם בר-קיימא שבעה דורות קדימה."@he . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלת ארכיונים"@he ;
+    skos:definition "מימון ותחזוקה של טובין ציבוריים ריבוניים לאורך מאות שנים."@he . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "העברת ערך מבוזרת היסטורית (חוואלה/הונדי)"@he ;
+    skos:definition "רשתות עתיקות הפועלות purely על כבוד ואמון הדדי."@he . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "זהות ריבונית ורשתות ערך פתוחות"@he ;
+    skos:definition "ניתוק נתוני המשתמש מקפיטליזם המעקב והפצה פרוגרמטית של תשואות על פי הערכת עמיתים."@he . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלה ביוריג'ונלית וביומימטית"@he ;
+    skos:definition "ארגון כלכלות סביב גבולות גאוגרפיים ויישום אסטרטגיות טבע אבולוציוניות על רשתות עסקיות."@he . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיאוריית סיכון הדדית ומשקמת"@he ;
+    skos:definition "הסטת הביטוח לעבר סיכון קהילתי משותף הקשור ישירות לפרקטיקות משקמות."@he . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תקשורת ואימון"@he ;
+    skos:definition "תחום זה מתרחק משיווק מניפולטיבי ומאימון היררכי. הוא מתמקד ביישוב סכסוכים, בתקשורת דיגיטלית ריבונית, בהעברת ידע בין עמיתים ובחיסון פסיכולוגי מפני מניפולציה מבנית."@he . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "לכידות בין-אישית וקהילתית"@he . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תקשורת לא-אלימה (NVC) ואמפתיה"@he ;
+    skos:definition "הבעת צרכים ופתרון קונפליקטים ללא כפייה."@he . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "צדק משקם והנחיית גישור"@he ;
+    skos:definition "תיקון מערכות יחסים והשבת האיזון הקהילתי במקום שימוש במערכות צדק ענישתיות."@he . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בניית קונצנזוס והנחיה סוציוקרטית"@he ;
+    skos:definition "הנחיית קבוצות מבוזרות לקבלת החלטות קולקטיביות באופן שוויוני."@he . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תקשורת דיגיטלית ריבונית ואתית"@he . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "רשתות מסרים פרטיות וריבוניות"@he ;
+    skos:definition "תקשורת על תשתיות שבהן נתוני המשתמשים מוגנים במפורש מפני מוניטיזציה."@he . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ממשל שקוף ותקשורת מבוססת יומן פתוח"@he ;
+    skos:definition "תקשורת שקופה של החלטות פנימיות ושימוש באוצר לחברי הקהילה, ללא ספין תקשורתי."@he . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חונכות, העברת ידע וחזון"@he . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "העברת ידע בין-דורית"@he ;
+    skos:definition "העברת ידע הישרדותי ואקולוגי חיוני ממבוגרים לצעירים."@he . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שיתוף מיומנויות וגילדות בין עמיתים (P2P)"@he ;
+    skos:definition "מודלים של חניכה אופקית המבוססים על עזרה הדדית ולא על חינוך מוסדי."@he . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אקו-פסיכולוגיה ואימון מחובר לטבע"@he ;
+    skos:definition "ריפוי טראומה באמצעות חידוש מערכת יחסים הדדית עם המערכת האקולוגית המקומית."@he . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סיפור רגנרטיבי ומסורות שבעל-פה"@he ;
+    skos:definition "שימוש בנרטיב לבניית זהות, שימור היסטוריה והשראת אחריות אקולוגית."@he . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חזון קולקטיבי ותכנון זמן עמוק"@he ;
+    skos:definition "עיצוב שיתופי של עתידים ארוכי טווח המשלב תכנון חברתי עם פרמקלצ'ר."@he . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הגנה קוגניטיבית ומודעות לתעמולה"@he . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כשלים רטוריים וניצול הטיות קוגניטיביות"@he ;
+    skos:definition "זיהוי לוגיקה פגומה (איש קש, דיכוטומיות שווא) המשמשת לעקיפת חשיבה ביקורתית."@he . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "יחסי ציבור אפלים והסכמה מיוצרת"@he ;
+    skos:definition "ניתוח שיטות שבהן מוסדות נצלניים מעצבים דעת קהל (אסטרוטרפינג, ייצור ספקות)."@he . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אוריינות תקשורת המונים ומניפולציה אלגוריתמית"@he ;
+    skos:definition "פענוח האופן שבו פלטפורמות משתמשות במדדי זעם ובתגמולים משתנים כדי לבודד פרטים."@he . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מניפולציה בין-אישית ומוסדית"@he . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פסיכולוגיה אפלה ושליטה בכפייה"@he ;
+    skos:definition "חקר גזלייטינג, הפצצת אהבה והתקשרות טראומטית."@he . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מכניקות של קבוצות שליטה גבוהה (פירוק כתות)"@he ;
+    skos:definition "ניתוח מודלים של שליטה התנהגותית (מודל BITE) לזיהוי מוקדם של מנהיגות סמכותנית."@he . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DARVO וזיהוי היפוך אחריות"@he ;
+    skos:definition "זיהוי התבנית של הכחשה, תקיפה והיפוך תפקידי קורבן ותוקף."@he . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "דפוסים אפלים דיגיטליים וחיסון פסיכולוגי"@he . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תבניות אפלות בממשק משתמש (UI)"@he ;
+    skos:definition "הטעיית משתמשים באמצעות פרסומות מוסוות, עלויות נסתרות או המשכיות כפויה."@he . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיאוריית מיצוי קשב ומשחוק"@he ;
+    skos:definition "הבנת האופן שבו התראות ורצפים דיגיטליים עוקפים את הרצון המודע."@he . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיאוריית החיסון (עמידות פסיכולוגית)"@he ;
+    skos:definition "בניית עמידות לשכנוע באמצעות חשיפת פרטים לטיעוני מניפולציה מוחלשים."@he . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מודעות סומטית ואימון גבולות"@he ;
+    skos:definition "זיהוי אותות גופניים של מניפולציה וקביעת גבולות מוצקים."@he . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הטעיה לשונית ומניפולציה מתקדמת בנתונים"@he . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בלשנות אורווליאנית ועיוות סמנטי"@he ;
+    skos:definition "הסתכלות מעבר לז'רגון תאגידי מרוכך כדי לראות את ההשלכות החומריות בפועל."@he . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ארכיטקטורת גרינוושינג ואקו-גזלייטינג"@he ;
+    skos:definition "זיהוי טענות מעורפלות וסמלים חזותיים המשמשים להעמיד פנים של אחריות אקולוגית."@he . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "נרטיב ממונף וקיטוב בין-קבוצתי"@he ;
+    skos:definition "זיהוי האופן שבו מטפחים פחד כדי למנוע שיתוף פעולה בין קהילות."@he . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תקשורת כבילה כפולה ושיטור טון"@he ;
+    skos:definition "זיהוי דרישות פרדוקסליות ודחיית טיעונים על בסיס טון רגשי."@he . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אלטרואיזם ממונף וניצול אשמה"@he ;
+    skos:definition "הבחנה בין שירות קהילתי אמיתי לבין ניצול רגשי."@he . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "דיפ-פייק, מדיה סינתטית ומניפולציה סטטיסטית"@he ;
+    skos:definition "אימות מקור המידע וזיהוי נתונים וגרפים מוטים."@he . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אסטרוטרפינג וקמפיינים עממיים סינתטיים"@he ;
+    skos:definition "זיהוי רשתות אוטומטיות ובוטים המחקים מחאה ציבורית אמיתית."@he . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיאוריית דה-פרוגרמינג והקלת יציאה"@he ;
+    skos:definition "תמיכה בפרטים הנפרדים מקבוצות שליטה גבוהה או מתאי הד רדיקליים."@he . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ממשל וקבלת החלטות"@he ;
+    skos:definition "תחום זה מתווה כיצד פרטים אוטונומיים, רשתות ריבוניות וקהילות מגיעים להסכמות, מקצים משאבים ופותרים בעיות ללא היררכיות תאגידיות מלמעלה למטה. כולל גם: 30. ממשל ומטא-מערכות: מתמקד במערכות המשמשות לתכנון מערכות. | 17. ממשל ואבולוציה מוסדית: מתמקד במעבר משליטה ריכוזית מלמעלה למטה למבני ממשל פוליצנטריים, מסתגלים ומוגדרים על ידי הקהילה."@he . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ארגונים אוטונומיים מבוזרים (DAOs)"@he ;
+    skos:definition "ניהול שקוף של מאגרי משאבים באמצעות חוזים חכמים."@he . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "דמוקרטיה נוזלית (דמוקרטיה דלגטיבית)"@he ;
+    skos:definition "מודל היברידי של הצבעה ישירה או האצלת כוח לעמית מהימן."@he . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סקרים בידע-אפס והצבעה ריבונית"@he ;
+    skos:definition "מערכות קריפטוגרפיות המאפשרות הצבעה ניתנת לאימות ללא חשיפת זהות."@he . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עיצוב מנגנונים ותורת משחקים קריפטו-כלכלית"@he ;
+    skos:definition "עיצוב כללים כך שפעולות מתוך אינטרס עצמי יניבו תוצאות קהילתיות חיוביות."@he . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סוציוקרטיה (ממשל דינמי)"@he ;
+    skos:definition "שימוש בהסכמה (ללא התנגדויות מכריעות) במקום הצבעת רוב לשמירה על זריזות ומניעת השתקת מיעוטים."@he . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מודלים של קונצנזוס לעומת הסכמה"@he ;
+    skos:definition "הבנה שהקונצנזוס מבקש את האפשרות הטובה ביותר, בעוד ההסכמה מבקשת אפשרויות בטוחות מספיק לניסוי."@he . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ממשל פוליצנטרי"@he ;
+    skos:definition "גופי ממשל חופפים בקני מידה שונים המאפשרים לקהילות מקומיות לנהל משאבים מקומיים."@he . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מטריצות עיצוב פרמקלצ'ר (SADIMET)"@he ;
+    skos:definition "יישום היגיון עיצוב אקולוגי (סקר, הערכה, עיצוב, יישום, תחזוקה, הערכה, כיוונון) על החלטות."@he . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "משפט האדמה וזכויות הטבע"@he ;
+    skos:definition "הענקת זכויות משפטיות של אישיות למערכות אקולוגיות, המנוהלות על ידי נציגים אנושיים מחויבים משפטית."@he . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "נקודות מנוף של מדוז"@he ;
+    skos:definition "איתור מקומות במערכות מורכבות שבהם שינויים קטנים מניבים שינויים מבניים עצומים."@he . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ממשל ידע פדרטיבי"@he ;
+    skos:definition "מאגרים מבוזרים ומקושרים זה לזה החולקים משאבים ללא סמכות מרכזית."@he . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פרוטוקולי קונצנזוס צומת-לצומת"@he ;
+    skos:definition "רשתות אוטונומיות המסכימות על מידע משותף להבטחת קביעות הנתונים והתנגדות לצנזורה."@he . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ריבונות אפיסטמית והבנה מעוגנת"@he ;
+    skos:definition "הערכה קולקטיבית של אמת על בסיס ידע מקומי ניתן לאימות ולא על בסיס אוצרות אלגוריתמית."@he . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עקרון הזהירות המונעת"@he ;
+    skos:definition "נטל ההוכחה שהפעולה אינה מזיקה מוטל על המצדדים בה."@he . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיון ארכיוני ואוצרות רב-דורית"@he ;
+    skos:definition "מסגרות אתיות לתעדוף שימורם של ידע ומשאבים חיוניים."@he . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187054> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טכנולוגיית מרחב פתוח"@he ;
+    skos:definition "כנסים בהתארגנות עצמית שבהם המשתתפים מייצרים סדר יום באופן דינמי."@he . # wire:9223370815298978551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניתוח החלטות רב-קריטריוני (MCDA)"@he ;
+    skos:definition "שקילת פתרונות מתחרים עם משתנים מרובים וסותרים באופן שקוף."@he . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "צוות אדום והתנגדות בונה"@he ;
+    skos:definition "מוסדיות של מתנגדים לבדיקת עומס הצעות ולמניעת חשיבה קבוצתית."@he . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיפוי מועצות ביוריגיונליות"@he ;
+    skos:definition "האצלת החלטות על בסיס גבולות אקולוגיים (אגני ניקוז, ביומות) ולא על בסיס קווים פוליטיים."@he . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הוכחת אנושיות ואימות מחברות"@he ;
+    skos:definition "אימות ידע שנכתב על ידי בני אדם מול תוכן סינתטי."@he . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ממשל נתונים ללא מונטיזציה"@he ;
+    skos:definition "ניהול פלטפורמות פרטיות כברירת מחדל שבהן נתוני המשתמש אינם ניתנים להפיכה לסחורה."@he . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הקצאת אחסון בלתי משתנה"@he ;
+    skos:definition "איזון בין שימור היסטורי לבין נפיחות הרשת בספרי נתונים קבועים."@he . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פיצול וקרעים ברשת"@he ;
+    skos:definition "מתן אפשרות לקהילות לשכפל בשלום נתונים בקוד פתוח ולהתפצל בעת מחלוקות בלתי ניתנות לגישור."@he . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אחזקת ממשק משתמש/חוויית משתמש בקוד פתוח"@he ;
+    skos:definition "תחזוקה שיתופית של מרחבים דיגיטליים רספונסיביים ונגישים לדורות הבאים."@he . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "התדרדרות חיננית ונפילות אנלוגיות"@he ;
+    skos:definition "תכנון מערכות החוזרות בבטחה לפעולה בטכנולוגיה נמוכה בעת משברים."@he . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הקצאת אוצר מבוססת נחלת הכלל"@he ;
+    skos:definition "ניהול נכסים מבוזרים למימון שדרוגי תשתית וטובין ציבוריים."@he . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בנייה אקולוגית"@he ;
+    skos:definition "תחום זה מתמקד בדיור אוטונומי, בתוכניות קוד פתוח וביצירת מבנים חיים הנשענים על חומרים מקומיים לא רעילים המסוגלים לחזור בבטחה לאדמה. כולל גם: 27. אדריכלות ועיצוב מרחבי (מתקדם): מתמקד במשחק הגומלין בין הצורה הבנויה לתודעה האנושית, תוך מתן עדיפות לעיצוב חושי ואבולוציוני."@he . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חומרים טבעיים וממקור גיאולוגי"@he . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אדריכלות אדמה וגיאו-מקור"@he ;
+    skos:definition "בנייה ישירה עם תת-הקרקע באמצעות קוב, אדמה מרוקעת ואדובה לעמידות תרמית גבוהה."@he . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חומרי מרוכב ביולוגיים"@he ;
+    skos:definition "שימוש בהמפקריט ובבלות קש לקיבוע פחמן באופן פעיל."@he . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביוטקטורה ממוחזרת וממוצאת"@he ;
+    skos:definition "מודלים של \"Earthship\" המשתמשים בצמיגים נזרקים, בקבוקי זכוכית ועץ ממוחזר."@he . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עיצוב מותאם אקלים ומערכות ריבוניות"@he . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עיצוב סולארי פסיבי"@he ;
+    skos:definition "שימוש במסלולי השמש ובמסה תרמית לחימום וקירור ללא מיזוג מכני."@he . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אדריכלות ביוקלימטית"@he ;
+    skos:definition "עיצובים המותאמים למיקרו-אקלים (לוכדי רוח, יסודות על כלונסאות, גגונים עמוקים)."@he . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שילוב מים במעגל סגור"@he ;
+    skos:definition "איסוף מי גשמים, מסנני מים אפורים בוטניים ומערכות קומפוסט של צואת אדם."@he . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אדריכלות קוד פתוח (WikiHouse)"@he ;
+    skos:definition "תוכניות מודולריות להורדה שקיימות יכולות לחתוך (CNC) ולהרכיב בעצמן."@he . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תכנון מרחבי של אקו-כפר"@he ;
+    skos:definition "איזון בין מגורים פרטיים לתשתיות קהילתיות (מטבחים, מיקרו-רשתות, חקלאות)."@he . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביולוגיה של הבניין (Baubiologie) ו-DfD"@he ;
+    skos:definition "עיצוב חללים נושמים ולא-רעילים והרכבת מבנים עם מחברים מכניים (עיצוב לפירוק) לשימוש חוזר בעתיד."@he . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מלאכות מבניות מתקדמות"@he . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מסגור עץ עגול וגגות הדדיים"@he ;
+    skos:definition "בנייה עם עצים בעלי גרעין רציף, ליצירת גגות תומכים בעצמם ללא עמודים מרכזיים."@he . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "נגרות מורשת (שקע ולשון)"@he ;
+    skos:definition "חיבור קורות באמצעות יתדות עץ מגולפות במקום חומרי ברזל מחלידים."@he . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אדריכלות שקי אדמה (סופר-אדובה)"@he ;
+    skos:definition "גלילי אדמה לחה מהודקים בכוח היוצרים כיפות וקשתות עמידות במיוחד."@he . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אינטגרציה אקולוגית וגימורים"@he . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "גגות חיים וקירות ביופילטרציה"@he ;
+    skos:definition "מערכות קרקע פעילות על גגות המספקות בידוד ומחליפות בתי גידול שאבדו."@he . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טיח טבעי ורצפות אדמה"@he ;
+    skos:definition "טאדלקט אטום למים, תמיסת חרסית ורצפות מלוטשות הנקשרות בשמנים מייבשים (שמן פשתן)."@he . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "דיור תת-קרקעי ומכוסה אדמה"@he ;
+    skos:definition "ניצול הטמפרטורה התת-קרקעית הקבועה של האדמה לחימום וקירור ללא מערכות פעילות."@he . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אנרגיה וחימום אוטונומיים"@he . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תנורי מסה רקטיים"@he ;
+    skos:definition "מערכות שריפת עצים יעילות במיוחד הפולטות את העשן דרך מסה תרמית גדולה ומספקות חום קרינה למשך ימים."@he . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קירות טרומב ומסדרונות תרמיים"@he ;
+    skos:definition "קירות כהים ומאסיביים מאחורי זכוכית הפונה דרומה המשחררים לאט את קרינת השמש הלכודה בלילה."@he . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "במבוק, עשבים וטכניקות ביולוגיות"@he . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "במבוק מבני וקשירה (אדריכלות גואדואה)"@he ;
+    skos:definition "שימוש בבמבוק עץ מהיר-גדילה עם חיבורי חיכוך וקשירת חבלים."@he . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "נצרים וטיח בוץ (ווטל אנד דאוב)"@he ;
+    skos:definition "נצרים גמישים ארוגים הנמרחים בתערובת חרסית/זבל/קש נושמת."@he . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביו-ייצור מתפטרת (מיצליום)"@he ;
+    skos:definition "גידול לבנים קלות ומבודדות במיוחד או פאנלים אקוסטיים מנבגי פטריות ופסולת חקלאית."@he . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קש בחרסית (סליפסטרו)"@he ;
+    skos:definition "קש רופף מצופה בחרסית הנדחס לתבניות לקבלת ערך בידוד מאסיבי."@he . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שימור, קירוי ותהליך קהילתי"@he . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187096> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שו סוגי באן (יאקיסוגי)"@he ;
+    skos:definition "חריכה של עץ חיצוני להפיכתו עמיד לריקבון, לחרקים ולקרינת UV ללא חומרי איטום רעילים."@he . # wire:9223357665985452442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קירוי סכך וקנה מים"@he ;
+    skos:definition "גגות אטומים למים ועבים במיוחד מקנים של ביצות מקומיות, הניתנים לקומפוסט לאחר 50–70 שנה."@he . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בנייה באבן יבשה"@he ;
+    skos:definition "קירות מבניים הבנויים לחלוטין ללא טיט, הנשענים על כוח הכבידה והחיכוך."@he . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שיקום אדריכלות ורנקולרית"@he ;
+    skos:definition "החייאת שיטות בנייה מסורתיות ומקומיות המותאמות לאזורים ביולוגיים מובחנים."@he . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הקמת אסם וכלכלת בנייה קהילתית"@he ;
+    skos:definition "בניית מחסה כאירוע קולקטיבי נטול חוב ולא כשירות קבלני."@he . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בתי ספר אקולוגיים ועיצוב מוסדי"@he . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"בית הספר כמורה\""@he ;
+    skos:definition "אדריכלות פדגוגית שבה התשתיות (סינון מים, אנרגיה סולארית) חשופות ואינטראקטיביות."@he . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כיתות חוץ ותשתיות בית ספר ביער"@he ;
+    skos:definition "מחסות ללא קירות (מעגלי מדורה, ביתני עץ כבד) המאפשרות חינוך בביומה המקומית."@he . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "איסוף אנרגיה קינטית במתקני משחק"@he ;
+    skos:definition "חיבור משאבות מים או גנרטורים במתח נמוך לנדנדות ולקרוסלות."@he . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכות יסוד, תברואה ואינסטלציה"@he . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "יסודות ללא בטון"@he ;
+    skos:definition "יסודות תעלות אבנים (אבן וקורת מפלס) ועוגני אדמה נשלפים/כלונסאות בורג."@he . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכות תברואה רגנרטיביות"@he ;
+    skos:definition "שירותי קומפוסט יבשים/הומנור, פיטורמדיאציה של מים אפורים (מיטות קנים) ומעכלי ביו-גז זעירים לדלק בישול."@he . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אינסטלציה ריבונית ודינמיקת נוזלים"@he ;
+    skos:definition "צנרת HDPE גמישה ולא רעילה, ומשאבות כבידה או משאבות איל הידראוליות שאינן דורשות חשמל כלל."@he . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חשמל מבוזר, דינמיקה תרמית ושיפור עמוק"@he . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חשמל מבוזר"@he ;
+    skos:definition "אדריכלות סולארית בזרם ישר (DC), גנרטורים קינטיים פיקו-הידרו ורשתות מיקרו קהילתיות משותפות."@he . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "דינמיקת חום ואדים"@he ;
+    skos:definition "מעטפות בניין \"נושמות\" חדירות לאדים, צינורות אדמה (חילופי אוויר גיאותרמיים) ובידוד ביולוגי מקומי (צמר כבשים, סיבי עץ)."@he . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כימיה של גימורים טבעיים"@he ;
+    skos:definition "טיחי אדמה, שמנים טבעיים (טונג, פשתן, ממס הדר) וצבעי סיד/סיליקט מינרלי אנטי-פטרייתיים."@he . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טכנולוגיות הולמות ושיקום אתרים"@he ;
+    skos:definition "ייעור רגנרטיבי של חלקות עצים (גיזום חוזר), יתרון מכני פשוט (גלגלת ומנוף), שיפוצים אקולוגיים מעמיקים ופיטורמדיאציה של אתרי בנייה מזוהמים."@he . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חוסן באקלים קיצוני וחוכמה מרחבית"@he . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עמידות סייסמית במבנים טבעיים"@he ;
+    skos:definition "\"חגורות סייסמיות\" אופקיות רציפות וגמישות העוטפות קירות אדמה לספיגת רעידות."@he . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביו-טקטורה עמידה בשריפות ובשיטפונות"@he ;
+    skos:definition "קירות אדמה עבים בעלי עמידות אש ורגלי אבן יבשים למים עולים."@he . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "גאומטריית שמש ומיפוי מיקרו-אקלים"@he ;
+    skos:definition "חישוב מסלולי השמש לאופטימיזציה של עומק גגות הגג לוויסות תרמי פסיבי."@he . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ארובות שמש ולולאות קירור הסעתיות"@he ;
+    skos:definition "שימוש בעקרונות תרמודינמיים למשיכת אוויר קר דרך חללי המגורים."@he . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בנייה במסגרות עץ מעוקלות (קראק)"@he ;
+    skos:definition "פיצול קורות מקומיות מעוקלות למסגרות A כדי לעקוף את הצורך בעץ ישר ומיער בוגר."@he . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קירות תומכים באבן יבשה ומדרגות מהונדסות ביולוגית"@he ;
+    skos:definition "הפחתת לחץ הידרוסטטי באופן טבעי וייצוב מדרונות בשיחים מקומיים בעלי שורשים עמוקים."@he . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אקולוגיה אקוסטית ומחיצות אדמה-קש"@he ;
+    skos:definition "שימוש בטיח ובעץ חשוף ליצירת מפזרי קול טבעיים בבתי ספר."@he . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "זיגוג טבעי ונגרות ביצועים גבוהים"@he ;
+    skos:definition "מסגרות חלון עץ בהתאמה אישית האטומות במרק זיגוג טבעי במקום PVC וסיליקון מתכלים."@he . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"מכונות חיות\" באתר"@he ;
+    skos:definition "סינון מים ביולוגי מתקדם דרך מכלים שקופים למחצה מלאים בחיידקים וצמחים."@he . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תקנים ורנקולריים ובדיקות שדה קהילתיות"@he ;
+    skos:definition "בדיקה מדעית של קרקעות מקומיות (מבחן הצנצנת) לקביעת בסיסי בטיחות שאינם תלויים בהסמכות מעבדה קנייניות."@he . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכות אנרגיה וכוח ריבוני"@he ;
+    skos:definition "תחום זה בוחן ייצור ואגירת אנרגיה מקומיים, עמידים ולטווח ארוך. הוא מדגיש טכנולוגיות המסוגלות לתפקד ולתחזק לאורך אופק של 250 שנה, תוך התרחקות מרשתות ריכוזיות ומהתיישנות מתוכננת לעבר תשתית כוח בבעלות קהילתית ובעלת אופק זמן עמוק."@he . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אחסון עמוק-זמן ובלתי מתכלה"@he . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סוללות ניקל-ברזל (אדיסון)"@he ;
+    skos:definition "כימיה סוללתית עמידה במיוחד ובעלת עומס כבד המסוגלת להחזיק עשורים ללא דעיכה משמעותית, תוך שימוש באלקטרוליטים אלקליים הניתנים להחלפה בקלות."@he . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אגירת אנרגיה בכבידה ובאגירה שאובה"@he ;
+    skos:definition "אגירת אנרגיה קינטית עודפת על ידי העלאת מים או מסות פיזיות כבדות uphill ושחרורן דרך טורבינות בעת הצורך."@he . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אגירת אנרגיה במסה תרמית"@he ;
+    skos:definition "לכידת חום סולארי או חשמלי עודף בסוללות אדמה, חול או מים מבודדות במיוחד לשחרור קרינה מושהה."@he . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אגירת אנרגיה באוויר דחוס (CAES)"@he ;
+    skos:definition "שימוש בחשמל עודף לדחיסת אוויר במערות תת-קרקעיות או מכלים, ושחרורו להנעת מנועים פנאומטיים או טורבינות."@he . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כוח לתשתית דיגיטלית ריבונית"@he . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיקרו-רשתות בזרם ישר (DC)"@he ;
+    skos:definition "ביטול הפסדי יעילות מהמרת DC ל-AC על ידי הזנת צמתי אחסון דיגיטליים, חומרת רשת ותאורה במתח נמוך ישירות ממערכי סולאר."@he . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אדריכלות צמתים מחוץ לרשת"@he ;
+    skos:definition "תכנון אשכולות שרתים מקומיים בצריכה נמוכה המוזנים ממקורות מתחדשים עצמאיים להבטחת זמינות קבועה לבסיסי ידע מבוזרים."@he . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיגון מפני EMP ומיגון אנלוגי"@he ;
+    skos:definition "תשתית פיזית ומיגון פאראדיי המיועדים להגן על בקרי אנרגיה קריטיים וחומרת אירוח נתונים מפני התלקחויות שמש או הפרעות אלקטרומגנטיות."@he . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ייצור מבוזר ומיקרו-רשתות"@he . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכי סולאר בבעלות קהילתית"@he ;
+    skos:definition "ייצור סולארי ברמת השכונה המנוהל בבעלות שיתופית, לשיתוף חשמל מקומי ללא תלות ברשתות שירות תאגידיות."@he . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קינטיקה פיקו-הידרו ומיקרו-הידרו"@he ;
+    skos:definition "איסוף כוח בסיס רציף מזרימות מים קטנות ומקומיות ללא צורך בסכרים הרסניים מבחינה אקולוגית."@he . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ייצור רוח בקנה מידה קטן"@he ;
+    skos:definition "שימוש בטורבינות רוח בקוד פתוח הניתנות לתיקון בקלות (למשל גנרטורים שטף צירי עם להבי עץ מגולפים) לייצור חשמל מקומי."@he . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סחר אנרגיה עמית-לעמית (P2P)"@he ;
+    skos:definition "ספרים מבוזרים המאפשרים למבנים שכנים לחלק ולאזן אוטומטית עומסי חשמל עודפים ביניהם."@he . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טכנולוגיות מכניות ומתאימות"@he . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "משאבות איל הידראוליות"@he ;
+    skos:definition "שימוש באנרגיה הקינטית של מים זורמים לשאיבת חלק מהם uphill ללא כל קלט חשמלי חיצוני."@he . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מכונות מונעות אופניים וקינטיות"@he ;
+    skos:definition "שימוש באנרגיה קינטית אנושית להנעת מכשירים מכניים (בלנדרים, טחנות תבואה, מכונות כביסה) באמצעות חגורות הנעה ישירה."@he . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שאיבה מכנית מונעת רוח"@he ;
+    skos:definition "טחנות רוח מסורתיות מרובות להבים המשמשות ישירות להעלאת מי באר או אוורור בריכות, תוך עקיפת המרת חשמל לחלוטין."@he . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ריבונות מכשירי בית ועומסים"@he . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מכשירים בהנעה מכנית"@he ;
+    skos:definition "תכנון מחדש של מכשירים \"חכמים\" לפעול באמצעות קלט מכני ישיר (למשל מכונות כביסה בדוושת רגל, טחנות תבואה ידניות) לביטול התלות ברשת."@he . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שימור מזון במסה תרמית"@he ;
+    skos:definition "מעבר מקירור מבוסס מדחס עתיר אנרגיה לקירור אידוי פסיבי בכדי \"זיר\" ומרתפי שורש עמוקים לאחסון מתכלים."@he . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מרכזי בישול סולאריים-תרמיים"@he ;
+    skos:definition "שימוש בקולטי צינורות ואקום או מרכזים פרבוליים לאספקת אנרגיית חום גבוה לאפייה והרתחה, תוך עקיפת חימום התנגדותי חשמלי."@he . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חימום הידרוני בעצים"@he ;
+    skos:definition "שילוב לולאות מים משניות בתנורי עצים לאספקת מים חמים ביתיים וחימום רצפה קורני כתוצר לוואי של חימום חלל חיוני בחורף."@he . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מכשירים לשחזור חום פסולת"@he ;
+    skos:definition "התקנת מחליפי חום בניקוז מדיחי כלים ומקלחות ללכידה ושימוש חוזר באנרגיה תרמית שאבדה בדרך כלל לביוב."@he . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "המרת מכשירים לזרם ישר במתח נמוך"@he ;
+    skos:definition "תקנון תשתית הבית ל-12V/24V DC להפעלת תאורת LED, קירור ומחשבים ניידים ישירות ממאגרי סוללות סולאריים ללא המרת מהפך AC/DC בזבזנית."@he . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אגירה בחומרים משני פאזה תרמית (PCM)"@he ;
+    skos:definition "שילוב הידרטים של מלחים או שעוות פרפין מסוימות בציוד בישול וחימום לאגירת אנרגיה תרמית לשחרור עקבי לאורך הלילה."@he . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חימום מים בכבידה"@he ;
+    skos:definition "שימוש במכלי גג מחוממים סולארית עם אספקה בכבידה, לביטול הצורך במשאבות מים חשמליות ומערכות לחץ."@he . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מפוח דלת ומעטפת תרמית אטומה"@he ;
+    skos:definition "\"המכשיר\" של מעטפת המבנה; מיצוי מרבי של יעילות אנרגטית על ידי ביטול חדירת אוויר והקטנת עומס החימום/קירור הראשוני עוד לפני שמופקת אנרגיה כלשהי."@he . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "צנטריפוגציה ציקלונית ומכנית"@he ;
+    skos:definition "יישום צנטריפוגות בעלות יעילות גבוהה, מונעות בכוח אדם או במנועים במהירות סיבוב נמוכה, לסחיטת מים מכביסה והקטנת האנרגיה הנדרשת לייבוש מכני לאחר מכן."@he . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביומסה ואנרגיה תרמית רגנרטיבית"@he . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מתקני ביו-גז מיקרו"@he ;
+    skos:definition "לכידת מתאן מפירוק אנאירובי של שאריות מזון והפרשות אדם לאספקת דלק בישול ריבוני מחוץ לרשת."@he . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אגרופורסטריה של גזעים לקיטוף להסקה"@he ;
+    skos:definition "ניהול מיני עצים מהירי צמיחה (כמו ערבה או אגוז לוז) הניתנים לקציר במחזוריות להסקה מבלי להרוג את מערכת השורשים."@he . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מחוללי גז עץ (גז סינתזה)"@he ;
+    skos:definition "המרת ביומסה פסולת לגז דליק באמצעות פירוליזה, המאפשרת הפעלת מנועי בעירה פנימית או גנרטורים מותאמים בעת מחסור חמור בחשמל."@he . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אינטגרציה ביולוגית ותרמית"@he . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "דלקי ביו מאצות ופוטוביוריאקטורים"@he ;
+    skos:definition "גידול זני אצות עתירי שומנים במערכות מימיות סגורות להפקה בת-קיימא של ביו-דיזל דליק מבלי לדלדל את שכבת הקרקע העליונה."@he . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תאי דלק מיקרוביאליים (אנרגיית צמחים)"@he ;
+    skos:definition "איסוף חשמל ביולוגי רציף במתח נמוך ישירות מהעברת אלקטרונים של מיקרוביולוגיית הקרקע ומערכות שורשים של צמחים חיים."@he . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תרמודינמיקה של הנוף"@he ;
+    skos:definition "תכנון טופוגרפיה פיזית (באמצעות מסה תרמית, גופי מים ומחסומי רוח) לניתוב אנרגיה תרמית ויצירת כיורי קור פסיביים ומלכודות שמש."@he . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סינרגיות תרמיות של בעלי חיים"@he ;
+    skos:definition "שילוב מבני של מכלאות בעלי חיים עם מגורי אדם ללכידה בטוחה ולניצול של חום מטבולי סביבתי הנוצר על ידי בעלי החיים."@he . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בידוד אורגני מתקדם"@he ;
+    skos:definition "ניצול האוויר הלכוד בחומרים ביולוגיים (צמר כבשים, קנבוס, קש) להקטנה דרסטית של האנרגיה התרמית הנדרשת לחימום או קירור חלל."@he . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "איסוף מכני וקינטי מתקדם"@he . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "איסוף אנרגיה פיזואלקטרית"@he ;
+    skos:definition "שילוב חומרים רגישי-לחץ במדרכות, כבישים או אזורים בעלי תנועה רבה להמרת צעדים ותנועה פיזית לפולסים חשמליים שמישים."@he . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מחוללים תרמואלקטריים (TEGs)"@he ;
+    skos:definition "שימוש במודולי אפקט זיבק להמרת הפרשי חום (למשל בין פני השטח החמים של תנור לצינור מים קרים) ישירות לחשמל זרם ישר."@he . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "איסוף אנרגיה אטמוספרית"@he ;
+    skos:definition "מחקר שיטות ללכידת מטענים חשמליים סטטיים מהאטמוספרה או הפרשי פוטנציאל בין הקרקע למבנים מוגבהים מוליכים."@he . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הגברת לחץ הידראולית"@he ;
+    skos:definition "שימוש בצילינדרים הידראוליים פסיביים בקנה מידה קטן להגברת כוח מכני למשימות מיוחדות כמו ביקוע עצים כבד או ריסוק ללא חשמל."@he . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "איסוף רוח בגאומטריה משתנה"@he ;
+    skos:definition "תכנון זוויות להבים של טורבינות רוח המתכווננות מכנית—לא אלקטרונית—לשמירה על סל\"ד מיטבי בטווחי מהירויות רוח משתנים מאוד."@he . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אופטימיזציה והפצה של מערכות"@he . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מדרג תרמי (ניהול אקסרגיה)"@he ;
+    skos:definition "תכנון תשתיות כך שחום בדרגה גבוהה ישמש תחילה לתהליכים תעשייתיים, לאחר מכן יורד בדרגה לחימום, ולבסוף בדרגה נמוכה לשליטה באקלים בחממה."@he . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בידוד טבעי עתיר אנרגיה (ואקום ואירוג'ל)"@he ;
+    skos:definition "חדשנות בבידוד מסורתי על ידי שילוב קש/סיבים עם חומרים דמויי אירוג'ל בעלי ביצועים גבוהים (למשל חימר עשיר בסיליקה) להשגת דירוגי \"סופר-בידוד\"."@he . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קירור קרינתי פסיבי (מקריני שמיים)"@he ;
+    skos:definition "שימוש בפאנלים בעלי משטחים סלקטיביים המופנים אל כיור הקור העמוק של החלל לקירור פסיבי של נוזלים גם בימים חמים ושמשיים."@he . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בלימה רגנרטיבית למערכות מכניות"@he ;
+    skos:definition "תכנון מערכות גלגלות וגלגלי שיניים הלוכדות את האנרגיה שאבדה בדרך כלל בעת עצירה או ירידה במנגנוני הובלת מטענים."@he . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אחסון מימן אלקטרוליטי"@he ;
+    skos:definition "יצירת מערכות מקומיות מחוץ לרשת המשתמשות בעודף אנרגיית שמש/רוח לפיצול מים למימן לאחסון דלק לטווח ארוך, לשימוש בתאי דלק או במבערים."@he . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חומרה ממוחזרת ואנרגיה מפסולת"@he . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אלטרנטורים ממוחזרים וכריכת סטטור מחדש"@he ;
+    skos:definition "המרת אלטרנטורים של כלי רכב שהושלכו למחוללים בעלי מגנטים קבועים (PMGs) להפקת חשמל מרוח או מים מחוץ לרשת."@he . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פירוליזה להפקת אנרגיה מפסולת"@he ;
+    skos:definition "עיבוד פסולת חקלאית, ביולוגית ובלתי ניתנת למיחזור בסביבות דלות חמצן ובעלות חום גבוה להפקת גז סינתזה דליק וביו-שמן."@he . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חילופי אוויר גיאותרמיים (צינורות אדמה)"@he ;
+    skos:definition "קבורת צינורות אוורור בעומק מתחת לקו הקפאון לניצול הטמפרטורה התת-קרקעית הקבועה של האדמה לשליטה אקלימית פסיבית ללא אנרגיה."@he . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מקסום ביומסה פוטוסינתטית"@he ;
+    skos:definition "גידול מכוון של צמחי C4 מהירי צמיחה במיוחד כסוללה ביולוגית צפופה ורגנרטיבית לחימום תרמי."@he . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סוללות גלגל תנופה קינטיות"@he ;
+    skos:definition "שימוש בגלגלי פלדה או בטון מסיביים בעלי חיכוך נמוך לאחסון אנרגיה קינטית מכנית למשימות מכניות קצרות טווח בעלות תפוקה גבוהה."@he . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ריבונות מים והידרולוגיה"@he ;
+    skos:definition "תחום זה עוסק באיסוף, בטיהור ובשימור מבוזרים של משאבי מים. הוא מדגיש מערכות פסיביות ואינטגרציה אקולוגית להבטחת ביטחון מים קבוע שאינו תלוי בצינורות עירוניים."@he . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "איסוף פסיבי ועבודות עפר"@he . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עיצוב קו מפתח ותעלות שוליים"@he ;
+    skos:definition "טכניקות עיצוב קרקע המאטות, מחלחלות ומפזרות מי גשם בנוף להרטבה פסיבית של קרקעות ולהזנת אקוויפרים."@he . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אדריכלות לכידת מי גשם"@he ;
+    skos:definition "תכנון משטחי גגות, מפנים לשטיפה ראשונית ובורות מים מקומיים ללכידה ואחסון משקעים לשימוש ביתי."@he . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בריכות טל וקציר ערפל"@he ;
+    skos:definition "תשתיות טכנולוגיה נמוכה המשתמשות בעיבוי ובטופוגרפיה מקומית ללכידת לחות אטמוספרית באקלים צחיח."@he . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טיהור וסינון טבעיים"@he . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מסנני חול ופחם ביולוגיים"@he ;
+    skos:definition "מערכות סינון רב-שכבתיות ללא חשמל המשתמשות בחצץ, חול וביו-פחם פעיל להסרת פתוגנים ומתכות כבדות."@he . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פיטורמדיאציה ומצעי קנה"@he ;
+    skos:definition "שימוש בצמחי מים ספציפיים ובאקולוגיות ביצה לסינון בטוח ועיבוד של מים אפורים לשימוש חקלאי חוזר."@he . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "התפלה וזיקוק סולאריים"@he ;
+    skos:definition "שימוש באנרגיה סולארית תרמית פסיבית לאידוי ועיבוי מים טהורים ממקורות מלוחים או מזוהמים."@he . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכות מזון ואגרואקולוגיה"@he ;
+    skos:definition "התמקדות בייצור מזון עמיד ובעל תשומות נמוכות המשקם את שכבת הקרקע העליונה וממקם את שרשראות האספקה. תחום זה דוחה חקלאות פטרוכימית לטובת ביטחון מזון במעגל סגור和多-דורי. כולל גם: 16. חקלאות ואגרואקולוגיה: טיפוח אבולוציוני: תחום זה מתמקד באבולוציה השקטה וההדרגתית של מערכות המזון—מעבר מחקלאות תעשייתית שברירית לרב-תרביות רב-שנתיות חסינות. הוא נותן עדיפות לביולוגיה של הקרקע, למגוון גנטי ולשילוב החקלאות במסלול האבולוציוני הטבעי של הנוף."@he . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חקלאות רב-שנתית ויערות מזון"@he . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חקלאות סינטרופית ושתילה עוקבת"@he ;
+    skos:definition "חיקוי האדריכלות של יער טבעי לגידול מערכות מזון בעלות תפוקה גבוהה בגידול משולב שאינן דורשות דשן חיצוני."@he . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניהול מטעים וסילבופסטור"@he ;
+    skos:definition "שילוב גידולי עצים עם בעלי חיים רועים למקסום יעילות הקרקע ובנייה מתמשכת של חומר אורגני בקרקע."@he . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פרמקלצ'ר עירוני ומיקרו-קנה מידה"@he ;
+    skos:definition "ייצור מזון בצפיפות גבוהה במעגל סגור לחללים מוגבלים, כולל גידול אנכי ומחזור חומרי הזנה מקומי."@he . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שימור ואחסון עמוק"@he . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מרתפי שורשים ואחסון מקורר אדמה"@he ;
+    skos:definition "מבנים תת-קרקעיים המשתמשים בטמפרטורת האדמה הסביבתית לשימור ירקות שורש וגידולים עמידים לאורך החורף."@he . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תסיסה לקטית וכבישה"@he ;
+    skos:definition "שיטות שימור מסורתיות דלות אנרגיה המשתמשות בחיידקים מועילים לאחסון בטוח של יבולים ולשיפור הערך התזונתי."@he . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ייבוש ועישון סולאריים"@he ;
+    skos:definition "טכניקות פסיביות להפחתת לחות לשימור פירות, בשרים ועשבי תיבול ליציבות רב-שנתית."@he . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טכנולוגיית מידע וריבונות נתונים"@he ;
+    skos:definition "תחום זה מבסס את התשתית הדיגיטלית הנדרשת להפצת ידע קבועה ובלתי ניתנת לשינוי. הוא דוחה קפיטליזם של מעקב, תוך מתן עדיפות לפרטיות, לקביעות קריפטוגרפית ולאמיתות שנכתבו בידי אדם."@he . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ארכיון קבוע ואחסון מבוזר"@he . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ספרי נתונים קבועים"@he ;
+    skos:definition "שימוש בטכנולוגיות בלוק-אריגה מבוזרות (כגון Arweave) להבטחת שימור ידע קריטי ל-250+ שנים ללא התדרדרות שרתים מרוכזת."@he . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תשתית ללא מונטיזציה"@he ;
+    skos:definition "פלטפורמות הבנויות אך ורק על ארכיטקטורת פרטיות כברירת מחדל, הפועלות תחת הפילוסופיה שנתוני המשתמש אינם מוצר."@he . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ספריות דיגיטליות ריבוניות (D-Libraries)"@he ;
+    skos:definition "מאגרים בלתי ניתנים לצנזורה ונגישים גלובלית, המותאמים לספרנים, מחברים וארכיונאי נתונים לשמירת טקסטים היסטוריים ונחלת הכלל."@he . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שלמות אפיסטמית וארכיטקטורת רשת"@he . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מקוריות מחברת אדם (D-SAFE)"@he ;
+    skos:definition "מסגרות אימות להבטחת הפצת תוכן שנכתב אך ורק על ידי בני אדם, ליצירת מקלטים נקיים מזיהום סינתטי או תוכן שנוצר בבינה מלאכותית."@he . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תוכנה מקומית-תחילה ובעלת יכולת עבודה לא מקוונת"@he ;
+    skos:definition "יישומים המתוכננים לפעול באופן לא מקוון לחלוטין, ומסתנכרנים לרשתות עמית-לעמית מבוזרות רק כאשר הקישוריות מאפשרת."@he . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "צמתים באחסון עצמי ורשתות מש"@he ;
+    skos:definition "העצמת קהילות לארח את תשתית הנתונים המקומית שלהן ולתקשר באמצעות רדיו מקומי ונתבי מש."@he . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בריאות ורפואה הוליסטית"@he ;
+    skos:definition "מעבר ממערכות רפואיות ריכוזיות מאוד התלויות בשרשרת אספקה לטיפול מונע מקומי, לצמחי מרפא ולשיטות ריפוי בניהול קהילתי."@he . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "רפואה בוטנית ובית מרקחת"@he . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טיפוח צמחי מרפא"@he ;
+    skos:definition "גידול, ליקוט ועיבוד של פארמקופיאות מקומיות (תמיסות, משחות, רטיות) להתערבות רפואית קו-ראשונה."@he . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיקו-רפואה"@he ;
+    skos:definition "שימוש במיני פטריות מסוימים לתמיכה חיסונית, בריאות קוגניטיבית ויישומים אנטיבקטריאליים."@he . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ידע ריפוי בין-דורי"@he ;
+    skos:definition "שימור ותרגול של ידע רפואי מסורתי אזורי ותרופות עממיות."@he . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טיפול מונע ובריאות סומטית"@he . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מזון כרפואה (אוטונומיה תזונתית)"@he ;
+    skos:definition "שימוש במזונות עתירי חומרי הזנה, מותססים מקומית ובלתי מזוקקים לשמירה על בריאות מטבולית בסיסית."@he . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חוויה סומטית ושחרור טראומה"@he ;
+    skos:definition "פרקטיקות קהילתיות לטיפול בחוסר ויסות של מערכת העצבים ועיבוד טראומה קולקטיבית או אישית."@he . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיילדות וטיפול פליאטיבי מבוזרים"@he ;
+    skos:definition "תמיכה במעברי לידה וסוף חיים בתוך הקהילה, בהסתמכות על מטפלים מקומיים ולא על מוסדות."@he . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חינוך ופדגוגיה מבוזרת"@he ;
+    skos:definition "הגדרה מחדש של אופן העברת הידע והכישורים בין דורות, מעבר לבית ספר מתוקנן ותעשייתי ללמידה חווייתית, מונעת עצמית ומשולבת בקהילה. כולל גם: 34. חינוך והעברת כישורים: מתמקד כיצד להעביר ידע הלאה ביעילות."@he . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "למידה חווייתית וריבונית"@he . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חינוך לא-פורמלי (אנסקולינג) ולמידה עצמית"@he ;
+    skos:definition "מתן אפשרות ללומדים ללכת אחר סקרנותם המולדת, תוך שילוב החינוך ישירות בהישרדות הקהילה היומיומית ובמיזמיה."@he . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בתי ספר ביער ולמידה מבוססת מקום"@he ;
+    skos:definition "עיגון החינוך כולו בביומה המקומית, תוך הוראת אקולוגיה, בוטניקה והישרדות כידע יסודי."@he . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חניכות גילדה"@he ;
+    skos:definition "החייאת חונכות ישירה ומעשית שבה מקצועות (בנייה, חקלאות, קוד) נלמדים באמצעות יישום מעשי בעולם האמיתי."@he . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תוכניות לימודים בקוד פתוח"@he . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שיתוף מיומנויות מבוזר"@he ;
+    skos:definition "פלטפורמות ומרכזים קהילתיים המוקדשים להחלפת ידע מעשי ללא שומרי סף מוסדיים או חסמים כלכליים."@he . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "העברת ידע בין-דורית"@he ;
+    skos:definition "יצירת הזדמנויות מובנות לזקנים להעביר ידע היסטורי, תרבותי ומעשי עמוק לצעירים."@he . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מדעי החומרים וייצור בטכנולוגיה נמוכה"@he ;
+    skos:definition "ביסוס שיטות ייצור מקומיות לכלים ולחומרים נחוצים, תוך מתן עדיפות ליסודות טבעיים, לשחזור גרוטאות ולתהליכים הניתנים לתחזוקה ללא שרשראות אספקה גלובליות. כולל גם: 35. מדעי החומרים וייצור בטכנולוגיה נמוכה (מתקדם): מתמקד בסינתזה ובזיקוק חומרים בקנה מידה מקומי."@he . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מטלורגיה מקומית ונפחות"@he . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "התאוששות גרוטאות ומיקרו-התכה"@he ;
+    skos:definition "השבה והתכה של מתכות נטושות (אלומיניום, פלדה) למלאי שמיש באמצעות נפחיות סולאריות או ביומסה מקומיות בטמפרטורה גבוהה."@he . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "נפחות וייצור כלים"@he ;
+    skos:definition "חישול ידני של כלי יד חיוניים, כלי חקלאות וחומרת מבנה תוך שימוש מינימלי בקלטי אנרגיה."@he . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עיבוד מתכת קר"@he ;
+    skos:definition "עיצוב ושימוש במתכות באמצעות מנוף פיזי, מסמרות וקיפול במקום ריתוך עתיר אנרגיה."@he . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פולימרים טבעיים ומלאכות אדמה"@he . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביופלסטיק וייצור ממיצליום"@he ;
+    skos:definition "הנדסת חלופות מתכלות לפלסטיק מנפט באמצעות עמילנים, פסולת חקלאית ורשתות פטרייתיות."@he . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניפוח זכוכית ויציקת חול"@he ;
+    skos:definition "ייצור זכוכית מקומי לחלונות סולאריים פסיביים, אחסון נוזלים ומסות תרמיות."@he . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קרמיקה וכלי חרס"@he ;
+    skos:definition "שימוש במרבצי חימר מקומיים לאחסון מזון, סינון מים ולבני עקשן עמידות חום."@he . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טקסטיל וייצור ביגוד אתי"@he ;
+    skos:definition "מעבר מאופנה מהירה וממיקרו-פלסטיקים לייצור בדים מקומי ומתכלה, תוך הדגשת אריכות ימים, תיקון ועיבוד טבעי."@he . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סיבים רגנרטיביים"@he . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סיבי באסט (קנבוס, פשתן, סרפד)"@he ;
+    skos:definition "גידול ועיבוד סיבי צמח עמידים ותפוקתיים, שאינם דורשים דשנים פטרוכימיים וכמות מים מינימלית."@he . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סיבים מן החי אתיים"@he ;
+    skos:definition "שימוש בצמר, אלפקה ומשי המשולבים בבטחה במערכות רעייה הוליסטיות ובאגרופורסטרי."@he . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עבודות עור ועיבוד עור טבעי"@he ;
+    skos:definition "עיבוד עורות בשיטת עיבוד במוח או בקליפות עצים מקומיות (טאנינים) ללא כימיקלים כרומיים רעילים במיוחד."@he . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ייצור ומעגליות"@he . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אריגה על נול ואריגת יד"@he ;
+    skos:definition "יצירת בדים מבוזרת ומכנית באמצעות נולי עץ שנבנו ביד."@he . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "צביעה בוטנית טבעית"@he ;
+    skos:definition "שימוש בשורשים, עלים ומינרלים (כגון פואת הצבע, אינדיגו, ברזל) לצביעת טקסטיל ללא נגר רעיל."@he . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיקון גלוי ומחזור יצירתי"@he ;
+    skos:definition "התייחסות לתיקון בגדים (כמו תך סשיקו) כאמנות, להארכת חיי הטקסטיל ללא הגבלה."@he . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תחבורה וניידות איטית"@he ;
+    skos:definition "הגדרה מחדש של לוגיסטיקה ותנועת אדם ללא תלות בדלקים מאובנים או בתשתית רכב חשמלי מורכבת מאוד שאינה ניתנת לתיקון."@he . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תחבורה ימית ונתיבי מים בעלי השפעה נמוכה"@he . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הובלה במפרש ולוגיסטיקה מונעת רוח"@he ;
+    skos:definition "הובלת סחורות בתפזורת באוקיינוסים ובנהרות באמצעות טכנולוגיית מפרשים וחבלים מתקדמת ונטולת פליטות."@he . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "רשתות תעלות וכלי שיט מונעי אדם"@he ;
+    skos:definition "שימוש בנתיבי מים מקומיים, קאנו ודוברות להובלה כבדה חסכונית באנרגיה."@he . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "משיכה מכנית ובעלי חיים"@he . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אופני משא וולומובילים"@he ;
+    skos:definition "תחבורה מונעת אדם המותאמת למשאות כבדים, כלים ומסחר מקומי."@he . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כוח בעלי חיים למשא"@he ;
+    skos:definition "שילוב שוורים, סוסים או פרדות להובלה כבדה למרחקים קצרים ולחריש חקלאי במקומות שבהם טרקטורים מכניים אינם ברי-קיימא."@he . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הובלה בכוח הכבידה ובפוניקולר"@he ;
+    skos:definition "שימוש בטופוגרפיה טבעית להורדת סחורות במורד או במשקולות נגד להעלאת חומרים במדרונות תלולים."@he . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניצול פסולת ומעגליות עמוקה"@he ;
+    skos:definition "התייחסות לכל פסולת כתשומה למערכת חדשה. תחום זה מתמקד בשיקום זיהום קיים ובהבטחה שהתיישבויות אנושיות אינן מייצרות תפוקה רעילה. כולל גם: 36. ניצול פסולת ומעגליות עמוקה (מתקדם): מתמקד במערכות אינטגרטיביות ברמה גבוהה שסוגרות את המעגל על כל התפוקות. | 25. ניצול פסולת ומעגליות עמוקה (מתקדם): מתמקד במערכות אינטגרטיביות ברמה גבוהה שסוגרות את המעגל על כל התפוקות."@he . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טיהור ביולוגי"@he . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיקור-תיקון פטרייתי"@he ;
+    skos:definition "הפעלת פטריות מסוימות (כגון פטריית צדף) לפירוק שפכי נפט, פלסטיק וזיהום מתכות כבדות בקרקע."@he . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ייצור ביו-פחם"@he ;
+    skos:definition "פירוליזה של פסולת אורגנית לסריג פחמן יציב הקושר פחמן לאלפי שנים ומשמש בית גידול בצפיפות גבוהה למיקרובים בקרקע."@he . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מתקני עיכול זבוב החייל השחור (BSF)"@he ;
+    skos:definition "שימוש בזחלי חרקים מסוימים לעיבוד מהיר של כמויות עצומות של פסולת מזון לחלבון איכותי (לעופות) ולפרש פורה."@he . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מעגליות מבנית"@he . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תכנון לפירוק (DfD)"@he ;
+    skos:definition "הנדסת מוצרים פיזיים ומבנים במיוחד כך שניתן יהיה לפרקם בקלות ולשחזר את חומרי הגלם שלהם במלואם בתום חיי השירות."@he . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פרוטוקול \"אפס הטמנה\""@he ;
+    skos:definition "הסכמי קהילה ותשתיות פיזיות שנועדו ליירט, למיין ולעבד 100% מכלל הפסולת העירונית."@he . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביטחון קהילתי וחוסן מפני אסונות"@he ;
+    skos:definition "מסגרות להגנה על קהילות, ידע ותשתיות מפני זעזועים מערכתיים, אסונות טבע ותוקפנות חיצונית ללא הסתמכות על כוחות מדינה מיליטריסטיים. כולל גם: 26. חוסן והמשכיות במשבר: מתמקד בשמירה על פעולות קריטיות בתנאים קשים ומתמשכים. | 19. חוסן מפני אסונות והיערכות לחירום: מתמקד בשמירה על תפקודי הקהילה בעת משברים באמצעות היערכות מבוזרת בטכנולוגיה נמוכה."@he . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תגובה אוטונומית"@he . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיון חירום מבוזר (CERT)"@he ;
+    skos:definition "הכשרת מגיבים ראשונים בהובלת הקהילה למקרי חירום רפואיים, שריפות והתמוטטויות מבנים."@he . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הגנה הדדית והרגעת מצבים"@he ;
+    skos:definition "ארגון מבני הגנה קהילתיים לא-אלימים, בדגש על הרגעת איומים, מודעות מצבית ואכיפת גבולות."@he . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מאגרי מזון ואנרגיה"@he ;
+    skos:definition "הקמת עתודות מבוזרות ומוגנות היטב של זרעי מורשת, אספקה רפואית ואחסון אנרגיה לטווח ארוך לקראת כשלים מערכתיים חריפים."@he . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תקשורת עמידה"@he . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מכשירי רדיו חובבים וממסרים מחוץ לרשת"@he ;
+    skos:definition "תחזוקת חומרה פיזית וידע תפעולי לתקשורת עולמית בעת קריסת רשתות דיגיטליות."@he . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מסירת מידע במחבוא והודעות אנלוגיות"@he ;
+    skos:definition "שיטות מאובטחות לא-דיגיטליות לשיתוף מידע חיוני באזור מקומי תחת מעקב כבד או כשל טכנולוגי."@he . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תכנון פרמקלצ'ר ואתיקה"@he . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "האתיקה המרכזית (טיפול באדמה, טיפול באדם, חלוקה הוגנת)"@he ;
+    skos:definition "הנחיית כל התכנונים החקלאיים והחברתיים על ידי הבטחת בריאות אקולוגית, כבוד אנושי וחלוקה מחדש של העודף חזרה למערכת."@he . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תכנון אזורים ומגזרים"@he ;
+    skos:definition "ארגון מרכיבי החווה במרחב לפי תדירות השימוש (אזור 0 עד 5) וניהול אסטרטגי של אנרגיות פראיות נכנסות (מגזרים לשמש, רוח, אש ומים)."@he . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תצפית וקריאת אתר (SADIMET)"@he ;
+    skos:definition "הפרקטיקה הבסיסית של תצפית ממושכת ומעמיקה (סקר, הערכה, תכנון, יישום, תחזוקה, הערכה, כוונון) לפני כל התערבות פיזית."@he . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ערימת פונקציות (מרכיבים רב-תפקודיים)"@he ;
+    skos:definition "תכנון הנוף כך שכל מרכיב ממלא לפחות שלוש פונקציות (למשל בריכה המספקת השקיה, מסה תרמית ובית גידול מימי)."@he . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מקסום אפקט הקצה"@he ;
+    skos:definition "תכנון גבולות מורכבים ומתפתלים בין מערכות אקולוגיות שונות (כמו יער ומרעה) להגדלה מעריכית של המגוון הביולוגי והתפוקה הביולוגית בנקודת המפגש."@he . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיקום יחסי וקישוריות בין מרכיבים"@he ;
+    skos:definition "מיקום מרכיבי החווה כך שתפוקות הפסולת של אחד הופכות מיד לתשומות הנדרשות של אחר (למשל הצבת לול תרנגולות במעלה הגבעה ישירות מעל ערימת קומפוסט)."@he . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הובלת סוקצסיה ביולוגית"@he ;
+    skos:definition "תכנון מכוון של התפתחות הנוף מקרקע חשופה דרך עשבים חלוצים, שכבות שיחים ולבסוף חופת יער שיא."@he . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מניפולציה של מיקרו-אקלים"@he ;
+    skos:definition "שימוש בעבודות עפר, נטיעות צפופות וגופי מים ליצירת כיסים מקומיים של אוויר חם, קר או לח יותר לתמיכה בהישרדות גידולים מגוונים."@he . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "לכידה ואחסון אנרגיה"@he ;
+    skos:definition "יירוט מים, אור שמש וביומסה בעת שפע ואחסונם באופן פסיבי בנוף לתקופות בצורת או חורף."@he . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שימוש והערכה של מגוון"@he ;
+    skos:definition "בניית מערכות חווה עמידות במיוחד על ידי הסתמכות על מגוון רחב של גנטיקה צמחית ובעלי חיים, להבטחת שמחלה אחת או אירוע אקלימי לא ימוטטו את כל אספקת המזון."@he . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "יישום מעשי של פרמקלצ'ר"@he . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיפוי אזורים ומגזרים"@he ;
+    skos:definition "מדריכים ומקרי בוחן לארגון מרכיבי החווה לפי תדירות השימוש ואנרגיות פראיות נכנסות."@he . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פרמקלצ'ר עירוני ומיקרו-קנה מידה"@he ;
+    skos:definition "מדריכים לייצור מזון בצפיפות גבוהה במעגל סגור המותאמים לחללים מוגבלים ולחוות קטנות."@he . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "גידול בעלי חיים ואינטגרציה"@he . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניהול מרעה הוליסטי"@he ;
+    skos:definition "טקסטים העוסקים ברעיית עדר צפופה, סילבופסטור ושימוש במעלי גירה לבניית עומק שכבת הקרקע העליונה ולקיבוע פחמן."@he . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טרקטורי עופות והדברת מזיקים"@he ;
+    skos:definition "ספרות על שימוש במערכות עופות ניידות לניהול מחזורי חיים של מזיקים והפצת פוריות באופן אורגני."@he . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כוורות וגידול מאביקים"@he ;
+    skos:definition "הפרקטיקה של גידול דבורים, ניהול כוורות ותכנון נופים התומכים באוכלוסיות מאביקי בר."@he . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טכניקות טיפוח מתקדמות"@he . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מטעים והחלפת רוכבים"@he ;
+    skos:definition "מתודולוגיות מפורטות על הרכבה וגיזום של עצי פרי ואגוז ועל שימור גנטיקה מורשתית המותאמת לאקלים."@he . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיקוקלצ'ר ושילוב פטרייתי"@he ;
+    skos:definition "המדע והפרקטיקה של חיסון מצעים וקרקעית יער במיני פטריות מאכל ומרפא."@he . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "גננות שוק וגידולים חד-שנתיים בביו-אינטנסיביות"@he ;
+    skos:definition "טכניקות ייצור ירקות בעיבוד מינימלי ובתפוקה גבוהה המשתמשות בערוגות מוגבהות קבועות ובשתילה עוקבת צפופה."@he . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עבודות עפר ופוריות"@he . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עבודות עפר הידרולוגיות"@he ;
+    skos:definition "מדריכי הנדסה לבניית תעלות שוליים, חריש קו מפתח ומדרגות ללכידה ואחסון פסיביים של מים בנוף."@he . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קומפוסט ותוספים ביולוגיים"@he ;
+    skos:definition "הכימיה והביולוגיה של קומפוסט חם, ורמיקולטורה (תולעים), חיסון ביו-פחם ותמציות קומפוסט מואוורות."@he . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קרקע ויסוד ביולוגי"@he . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניהול רשת מיקוריזה"@he ;
+    skos:definition "טיפוח מכוון של יחסי סימביוזה פטרייתיים בקרקע למקסום זמינות חומרי הזנה ועמידות שורשי עצים."@he . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תוספים ביולוגיים נוזליים (תמצית קומפוסט)"@he ;
+    skos:definition "חליטה של חומרי חיסון מואוורים עשירי מיקרובים לשיקום מהיר של ביולוגיית קרקע מדולדלת ללא הסתמכות על דשנים סינתטיים."@he . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מחזורי פוריות באתר"@he ;
+    skos:definition "ניצול ביומסה חקלאית (קיטוף, זבל ירוק) להפקת כל הפוריות הנדרשת בתוך גבולות הנכס, תוך התרחקות מתשומות חוץ-חקלאיות."@he . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכות רב-שנתיות וסוקצסיוניות"@he . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "התפתחות יער מזון"@he ;
+    skos:definition "ניהול נופים אכילים באמצעות שתילה סוקצסיונית, שבה צמחים חד-שנתיים מו�וצאים בהדרגה ככל ששכבות רב-שנתיות של אגוזים, פירות וצמחי מרפא מתבגרות."@he . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אגרופורסטרייה סינטרופית"@he ;
+    skos:definition "יישור דפוסי השתילה עם מחזורי ההבשלה הטבעיים של היער, ליצירת מערכות מזון בצפיפות גבוהה ובתפוקה גבוהה שמשפרות את הקרקע עם הזמן."@he . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ריבונות זרעי מורשת והסתגלות"@he ;
+    skos:definition "שמירה ושתילה מחדש של זרעים המעודדים הסתגלות אקלימית מקומית, תוך פיתוח הדרגתי של מאגרים גנטיים חסינים לאזור הביולוגי הספציפי."@he . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניהול נוף משולב"@he . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מרעה מנוהל הוליסטי (מרעה עדרי)"@he ;
+    skos:definition "חיקוי התנהגות עדרים פראיים באמצעות בעלי חיים כדי לעורר התאוששות מרעה, לאגור פחמן ולהעלות את עומק הקרקע העליונה באמצעות מחזורי מרעה מבוקרים בצפיפות גבוהה."@he . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכות סילבופסטור"@he ;
+    skos:definition "פיתוח בו-זמני של גידול בעלי חיים והפקת עצים על אותה קרקע לשיפור פרודוקטיביות הקרקע, רווחת בעלי החיים ויציבות המיקרו-אקלים."@he . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מחזורים סגורים באקוופוניקה"@he ;
+    skos:definition "שילוב ייצור חלבון ימי (דגים, סרטנים) עם גידול צמחי הידרופוני ליצירת מוקד מזון סימביוטי הממחזר חומרי הזנה."@he . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלים ותשתיות אבולוציוניים"@he . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיכון הולם בקנה מידה זעיר"@he ;
+    skos:definition "שימוש בכלים קטנים, חסכוניים בדלק או מופעלים בכוח אדם המאפשרים חקלאות מדויקת ללא דחיסת הקרקע או השקעת הון עצומה."@he . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חיישני ביומה חכמים"@he ;
+    skos:definition "שימוש בניטור סביבתי מקומי בצריכת אנרגיה נמוכה לכוונון הדרגתי של השקיה וצפיפות שתילה על סמך משוב מיקרו-אקלימי בזמן אמת."@he . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניהול משולב של מזיקים ומחלות (IPDM)"@he . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "גיוס טורפים ביולוגיים"@he ;
+    skos:definition "טיפוח פעיל של בתי גידול לחרקים מועילים (כגון רחפניים, ארינמלים וחיפושיות טורפות) לניהול אוכלוסיות מזיקים באופן טבעי."@he . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תמיכה חיסונית בוטנית"@he ;
+    skos:definition "שימוש בתמציות צמחים מותססות (למשל סיליקה משבטבט, חומצה סליצילית מערבה) לחיזוק עמידות הגידולים בפתוגנים ובעקת סביבתית."@he . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "צמחי מקלט ומלכודת"@he ;
+    skos:definition "שתילה אסטרטגית של גידולים בעלי ערך נמוך כדי להסיט מזיקים מגידולי המזון העיקריים, תוך שמירה על איזון אקולוגי ללא התערבות כימית."@he . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ריבונות גנטית וזרעים"@he . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טיפוח צמחים משתף"@he ;
+    skos:definition "שיתוף פעולה ברשתות קהילתיות לבחירה ועידון של זני גידולים המצטיינים במיוחד במיקרו-אקלים מקומיים ספציפיים."@he . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ריבוי שיבוטי והחלפת ייחורים"@he ;
+    skos:definition "תיעוד ושיתוף שיטתי של הרכבות עצי פרי מוצלחות וחלוקות צמחים לשימור גנטיקה מורשתית מותאמת לאתר."@he . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מחזור משאבים ואנרגיה"@he . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תכנון השקיה בכוח הכבידה"@he ;
+    skos:definition "שימוש בטופוגרפיה טבעית וברשתות תעלות כדי להעביר מים לגידולים בכוח הכבידה, ללא צורך במערכות שאיבה חשמליות."@he . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניטור קרקע אוטומטי מופעל שמש"@he ;
+    skos:definition "פריסת חיישנים בצריכת אנרגיה נמוכה למעקב אחר רמות לחות וחומרי הזנה בזמן אמת, המאפשרת אסטרטגיות השקיה מדויקות במים מינימליים."@he . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכות ייצור מתמחות"@he . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיקו-אגרופורסטרייה"@he ;
+    skos:definition "החדרת מיני פטריות מאכל לקרקע היער ולאזורי שורשי העצים כדי להפוך פסולת עץ לגידולי חלבון בעלי ערך גבוה."@he . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שילוב כוורות ומאביקים"@he ;
+    skos:definition "תכנון נופי חווה לתמיכה באוכלוסיות דבורים ומאביקי בר בריאות ומקיימות את עצמן, להבטחת יבולי פירות וירקות עקביים."@he . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חקלאות מיקרו-אקלים תת-קרקעית"@he ;
+    skos:definition "שימוש במבנים מוגני אדמה (כגון ואליפיני) להארכת עונת הגידול לאורך כל השנה, תוך ניצול יציבות גיאותרמית פסיבית."@he . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אגרופורסטרי מתקדם וגידול עצי בניין"@he . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניהול חוטר וגיזום-ראש"@he ;
+    skos:definition "קציר סיבובי של מיני עצים מסוימים (למשל ערבה, לוז, ערמון) מעל פני הקרקע להפקת יבולים רציפים של עץ מלאכה, ידיות כלים ודלק מבלי להרוג את עץ האם."@he . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "גידול בין-שורות בשטחים נרחבים"@he ;
+    skos:definition "שילוב שורות מרווחות של עצי עצה או אגוז בעלי שורש עמוק עם מערכות תבואה או מרעה מסורתיות למקסום יעילות השימוש בקרקע, הפחתת אידוי והגנה מפני רוח."@he . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכות עצי מספוא (מרעה סילבופסטורלי)"@he ;
+    skos:definition "טיפוח גידולי עצים עתירי חלבון (כגון תות, טגססטה או שיטה דבשית) במיוחד למרעה או ל\"חיתוך והפלה\" עבור בעלי חיים בעת בצורת או בחורף כשהמרעה רדום."@he . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פוליקולטורות מורכבות ומיקרו-אקלים"@he . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הנדסת גילדות צמחים"@he ;
+    skos:definition "תכנון קבוצות צמחים רב-שכבתיות ומתמחות במיוחד, שבהן כל צמח מספק שירות אקולוגי מובחן (למשל קיבוע חנקן, הצטברות דינמית, בלבול מזיקים) למין הפירות המרכזי."@he . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שילוב טרה פרטה וביו-פחם"@he ;
+    skos:definition "יצירה פעילה של \"אדמה שחורה\" עמוקה ועמידה באמצעות ביו-פחם מוחדר, קמח עצמות וקומפוסט, לשחזור הקרקעות הפוריות במיוחד והשליליות בפחמן של אגן האמזונס הקדום."@he . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קציר מצטברים דינמיים"@he ;
+    skos:definition "גידול שיטתי של צמחים בעלי שורש עמוק (כגון סינפיטון, לשון-פר או עולש) במיוחד לכריית מינרלים קורט מתת-הקרקע, אשר לאחר מכן נקצצים בקביעות לדישון גידולים בעלי שורש רדוד."@he . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הארכת עונה סולארית פסיבית"@he ;
+    skos:definition "תכנון חממות או מנהרות גבוהות מבודדות היטב ושאינן מחוממות, המותאמות לזוויות שמש החורף, להפקת מזון עמיד ברציפות בתנאי קפיאה."@he . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אינטגרציה מימית וטופוגרפית"@he . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חקלאות צ'ינמפה ורכסי ביצה"@he ;
+    skos:definition "החייאת שיטות מסואמריקניות קדומות של בניית איים חקלאיים פוריים ומשקים את עצמם בתוך אגמי מים מתוקים רדודים או מערכות תעלות, ליצירת שולי מים-יבשה פרודוקטיביים במיוחד."@he . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טרקטורי עופות ניידים"@he ;
+    skos:definition "שימוש בכלובי עופות ניידים חסרי רצפה בשדות או במטעים כדי לפגוע ברצף במחזורי חיים של מזיקים, לחסל זרעי עשבים ולהפיץ זבל עתיר חנקן בדיוק במקום הנדרש."@he . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בריכות אקווקלצ'ר משקמות"@he ;
+    skos:definition "תכנון בריכות חווה רב-טרופיות המאזנות באופן טבעי פיטופלנקטון, מיני דגים מגוונים, צדפות וצמחי מים להפקת מזון, תוך תפקוד כמסה תרמית עצומה וסוללות מים לנוף הסובב."@he . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מסגרות מדיניות מסתגלות"@he ;
+    skos:definition "עיצוב כללי ממשל שנועדו מלכתחילה להיבחן ולהתפתח על בסיס משוב אקולוגי מהעולם האמיתי."@he . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "יישוב סכסוכים מבוזר"@he ;
+    skos:definition "קביעת מסלולים לא-יריביים ומשקמים ליישוב סכסוכים בין-אישיים וקהילתיים."@he . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אמנות, תרבות וביטוי רגנרטיבי"@he ;
+    skos:definition "מתמקד בתפקיד האמנות, המוזיקה והטקס התרבותי בעיגון הקהילה לאזור הביולוגי ולערכיה."@he . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אמנויות ביוריגיונליות"@he . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אמנויות פיגמנטים וחומרים טבעיים"@he ;
+    skos:definition "החייאת אמנויות מסורתיות באמצעות מינרלים, חימר וצבעים בוטניים ממקור מקומי לביטוי זהות מקומית."@he . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביטוי אקוסטי-אקולוגי"@he ;
+    skos:definition "פיתוח מוזיקה וחללי הופעות המנצלים אקוסטיקה טבעית של הנוף, תוך מזעור הצורך בהגברה אלקטרונית."@he . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "רציפות תרבותית"@he . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טקסי מעבר"@he ;
+    skos:definition "הקמת טקסים בהובלת הקהילה המסמנים מעברים בחיים ומעגנים את הפרט בתפקידיו החברתיים והאקולוגיים."@he . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סיפור מיתוסים ונרטיבים רגנרטיביים"@he ;
+    skos:definition "יצירת נרטיבים חדשים המכבדים אחריות סביבתית, שיתוף פעולה ואיזון אקולוגי ארוך טווח."@he . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיון קהילתי"@he . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "רשתות סיוע הדדי מבוזרות"@he ;
+    skos:definition "רשתות מאורגנות מראש לחלוקת מזון, אספקה רפואית ומחסה בעת זעזועים מערכתיים."@he . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תקשורת חירום בטכנולוגיה נמוכה"@he ;
+    skos:definition "הדרכה באיתות לא-דיגיטלי, סמפור ומסירת הודעות פיזית לתקשורת בעת כשל באינטרנט וברשת החשמל."@he . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תשתיות חוסן"@he . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מאגרי הישרדות כפולים"@he ;
+    skos:definition "אחסון מבוזר של מצרכים חיוניים שאינם מתכלים (זרעי מורשת, ערכות רפואיות) המוגנים מפני שיטפון, אש וגניבה."@he . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הכשרת מגיבים ראשונים בהובלת הקהילה"@he ;
+    skos:definition "הדרכה נרחבת ברפואת שדה, תיקון מבנים והרגעת משברים לכל חברי הקהילה."@he . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "לוגיסטיקה ואבולוציית שרשרת האספקה"@he ;
+    skos:definition "מתמקד ביצירת תנועה מקומית, אתית ויעילה של סחורות. כולל גם: 33. לוגיסטיקה וחוסן תשתיות: מתמקד בהבטחת זרימה ואחסון אמינים בתקופות לחץ ממושכות."@he . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "לוגיסטיקה מקומית"@he . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הובלת משא מונעת אדם"@he ;
+    skos:definition "שימוש באופני משא, וולומובילים ועגלות הליכה למסירת סחורות בצפיפות גבוהה ובמרחק קצר."@he . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מרכזי לוגיסטיקה שיתופיים"@he ;
+    skos:definition "מחסנים משותפים המנוהלים על ידי הקהילה, המרכזים הזמנות ומפחיתים את עלות האנרגיה של משלוחים בודדים."@he . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שרשראות אספקה אתיות"@he . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ישירות מיצרן לצרכן"@he ;
+    skos:definition "מזעור מתווכים באמצעות שווקים בפנקס פתוח המבטיחים תגמול הוגן ליצרנים."@he . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיוג שקוף בעלות אמיתית"@he ;
+    skos:definition "פיתוח תקני תיוג החושפים את העלות האקולוגית, החברתית והאנרגטית הכוללת של מוצר."@he . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בית גידול טבעי ושיקום אקולוגי"@he ;
+    skos:definition "מתמקד בהחזרת טבע, שיקום והרחבת בית גידול למינים שאינם אנושיים."@he . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הרחבת בתי גידול"@he . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קישוריות מסדרונות"@he ;
+    skos:definition "נטיעה וניהול של \"מסדרונות חיות בר\" המאפשרים למינים שאינם אנושיים לנוע בין כתמי בית גידול מוגנים."@he . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תשתית מאביקים מקומיים"@he ;
+    skos:definition "יצירת בתי גידול ייעודיים (גדרות חיות, מלונות חרקים) התומכים בהתאוששות מירידת אוכלוסיית המאביקים האזורית."@he . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שיקום פעיל"@he . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פיטורמדיאציה של אתרים מזוהמים"@he ;
+    skos:definition "שימוש בצמחים צוברי-יתר לשאיבת רעלים מאתרים תעשייתיים או שדות בור מוזנחים."@he . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פראות-מחדש מקומית"@he ;
+    skos:definition "נטיעה וטיפוח של מינים אנדמיים מקומיים לשיקום בריאות המערכת האקולוגית ההיסטורית."@he . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סינרגיה אדם-בעלי חיים"@he ;
+    skos:definition "מתמקד ביחסים אתיים, לא מנצלים ומועילים הדדית עם בעלי חיים מבויתים וחיות בר."@he . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שילוב אתי"@he . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פוריות בסיוע בעלי חיים"@he ;
+    skos:definition "שימוש בתרנגולות, עיזים או פרות במחזורי רעייה מבוקרים לבניית בריאות הקרקע כחלק מתנועתם הטבעית."@he . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סיוע בעלי חיים למשא"@he ;
+    skos:definition "שילוב סוסים או שוורים במשימות הדורשות כוח לא-חשמלי לטווח ארוך בשטחים מיוחדים."@he . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "דו-קיום עם חיית הבר"@he . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הרתעה לא-קטלנית"@he ;
+    skos:definition "תכנון מערכות חקלאיות המגינות על יבולים באמצעות מחסומים טבעיים והרתעה חכמה במקום הדברה קטלנית."@he . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אספקת בתי גידול"@he ;
+    skos:definition "תכנון אקטיבי של נופים התומכים גם בצורכי בעלי החיים המבויתים וגם במגוון מיני הבר."@he . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חקירה מדעית ומחקר פתוח"@he ;
+    skos:definition "מתמקד במדע אזרחי, בעבודת מעבדה עשה-זאת-בעצמך ובחקירה אמפירית מקומית."@he . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מחקר עשה-זאת-בעצמך ומחקר פתוח"@he . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בדיקה אמפירית ביו-אזורית"@he ;
+    skos:definition "שימוש ב\"שיטה המדעית\" בקנה מידה כפרי לבדיקת בריאות הקרקע, איכות המים וביצועי הגידולים באופן מקומי."@he . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ציוד מעבדה בקוד פתוח"@he ;
+    skos:definition "בנייה ושיתוף של תכנונים לכלים בעלות נמוכה ודיוק גבוה (מיקרוסקופים, אינקובטורים) לבדיקות בריאות קהילתית וחקלאות."@he . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מדע אזרחי"@he . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מחקרים ארוכי טווח בהובלת הקהילה"@he ;
+    skos:definition "הקמת מערכי נתונים רב-דוריים על אקלים מקומי, ספירות מינים ושינויים במערכות אקולוגיות."@he . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביקורת עמיתים מבוזרת"@he ;
+    skos:definition "ביקורת עמיתים על תפוקות מדעיות בתוך קהילות מבוזרות לשמירה על קפדנות ללא בתי הוצאה לאור נצלניים."@he . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "רוחניות ופילוסופיה של המקום"@he ;
+    skos:definition "מתמקד בפיתוח הבסיס הפילוסופי והרוחני הנדרש לאפוטרופסות רב-דורית."@he . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פילוסופיית המקום"@he . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אתיקה ביו-אזורית"@he ;
+    skos:definition "פיתוח מסגרות אתיות המעניקות ערך מפורש לזכויותיהם, בריאותם וכבודם של תושבי המקום שאינם אנושיים."@he . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מדיטציית זמן עמוק"@he ;
+    skos:definition "תרגולים שנועדו להרחיב את תפיסת הזמן של הפרט ולטפח אחריות לדורות שיחיו אלפי שנים קדימה."@he . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אפוטרופסות רוחנית"@he . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הערצת המשאבים המשותפים"@he ;
+    skos:definition "תרגולים תרבותיים ורוחניים הרואים במשאבים משותפים דבר קדוש ומגנים עליהם מפני הפרטה."@he . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "עבודה מקודשת"@he ;
+    skos:definition "טיפוח גישה של קשיבות ומסירות לתחזוקה, תיקון ואחריות כפרקטיקה רוחנית."@he . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חוסן קריטי"@he . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פרוטוקולי הידרדרות מדורגת"@he ;
+    skos:definition "מערכות שתוכנתו או תוכננו לחזור לתפקוד ידני בצריכת אנרגיה נמוכה כאשר קלטים מתקדמים יותר נכשלים."@he . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "גיבויים אנלוגיים"@he ;
+    skos:definition "שמירת ידע חיוני, מערכות הפעלה ורשומות קריטיות בפורמטים לא-דיגיטליים ועמידים (כגון אבן, מיקרופילם, דפוס)."@he . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "רציפות מערכתית"@he . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "גיבויי אוצר מבוזרים"@he ;
+    skos:definition "עותקים כפולים מבוזרים גיאוגרפית של נכסים משותפים ופנקסי משאבים חיוניים."@he . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מודולריזציה של תשתיות חירום"@he ;
+    skos:definition "תכנון מערכות קריטיות (מים, חשמל) במודולים עצמאיים וניתנים להחלפה שניתן לתקן או להחליף בבידוד."@he . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מרחבים ביופיליים ואבולוציוניים"@he . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תכנון אקולוגיה אקוסטית"@he ;
+    skos:definition "תכנון חללים פנימיים לוויסות פעיל של נופי קול, לקידום רוגע, ריכוז או אינטראקציה קהילתית."@he . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "נופי אור מותאמי מחזור יממה"@he ;
+    skos:definition "תכנון פתחים אדריכליים ותאורה פנימית המשקפים מחזורי אור טבעיים לתמיכה בבריאות המטבולית האנושית."@he . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "גמישות מרחבית"@he . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "נופים פנימיים אדפטיביים"@he ;
+    skos:definition "יצירת חללים פנימיים עם קירות ורהיטים מודולריים הניתנים להרכבה מחדש בקלות, לשירות צרכים קהילתיים משתנים ללא שיפוץ מבני."@he . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "היגיון מרחבי ורנקולרי"@he ;
+    skos:definition "הסתמכות על תקדימים היסטוריים לסידורי מגורים המטפחים מטבעם לכידות חברתית ויעילות תרמית."@he . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תרבות תיקון ותחזוקה"@he ;
+    skos:definition "מתמקד בפילוסופיה ובפרקטיקה של תחזוקת תשתיות לטווח ארוך."@he . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלת תחזוקה"@he . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"הזכות לתחזק\""@he ;
+    skos:definition "קביעת פרוטוקולים קהילתיים ומשאבים משותפים (ספריות כלים, חלקי חילוף) כדי להפוך תיקון לקל יותר מהחלפה."@he . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "נתוני תחזוקה חזויה"@he ;
+    skos:definition "שימוש ביומנים ורשומות משותפים בקהילה כדי לחזות ולמנוע תקלות בציוד."@he . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיקון כפרקטיקה קהילתית"@he . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בתי קפה לתיקון וגילדות"@he ;
+    skos:definition "יצירת מרחבים קהילתיים להעברת מיומנויות תיקון מכני, חשמלי ומבני."@he . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תחזוקה כטקס"@he ;
+    skos:definition "הצגת התחזוקה העקבית של תשתיות משותפות כאחריות תרבותית וחברתית יסודית."@he . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אפוטרופסות ידע וארכיונים"@he ;
+    skos:definition "מתמקד בהגנה, בתרגום ובנגישות לטווח ארוך של ידע חיוני."@he . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ריבונות ארכיונית"@he . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פרוטוקולי גיבוי אנלוגיים"@he ;
+    skos:definition "הבטחת קיומו של ידע חיוני על מדיה פיזית שאינה מתכלה (למשל נייר איכותי, הדפסה נטולת חומצה) כהגנה מפני כשל דיגיטלי."@he . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שימור ידע רב-לשוני"@he ;
+    skos:definition "תרגום ושימור יזומים של ידע טכני ואקולוגי חיוני במגוון שפות אנושיות להבטחת נגישות עולמית."@he . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פרקטיקות אפוטרופסות"@he . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הקונצנזוס של הארכיונאי"@he ;
+    skos:definition "רשת מבוזרת של חברי קהילה מהימנים האחראים לבחינה, עדכון והעברה של נכסים דיגיטליים חיוניים בין אמצעי אחסון."@he . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הגנת נחלת הכלל"@he ;
+    skos:definition "קטלוג אגרסיבי והגנה משפטית על תכניות חיוניות ונתונים אקולוגיים המצויים בנחלת הכלל."@he . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מיפוי לולאות משוב"@he ;
+    skos:definition "יצירת מפות חזותיות של כל מערכות הקהילה לזיהוי מקומות שבהם ניתן לייעל תשומות (אנרגיה, משאבים)."@he . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניהול מורכבות"@he ;
+    skos:definition "יישום עקרונות של \"התדרדרות חסד\" בכל המערכות המוסדיות כדי למנוע קריסה מוחלטת בעת כשל בודד."@he . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שפות תבנית למגורים"@he ;
+    skos:definition "פיתוח תבניות עיצוב אדריכליות וחברתיות מודולריות משותפות הניתנות להתאמה בין ביוריגיונים שונים."@he . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ביקורת בהובלת הקהילה"@he ;
+    skos:definition "קביעת תהליכים שקופים שבהם קהילות בוחנות ומעדכנות את מבני הממשל שלהן."@he . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "טכנולוגיה ביומימטית וחדשנות"@he ;
+    skos:definition "מתמקד בפתרון אתגרים אנושיים באמצעות אסטרטגיות אבולוציוניות שהטבע כבר שיכלל."@he . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הנדסה ביומימטית"@he . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "יעילות מבנית"@he ;
+    skos:definition "יישום הגיאומטריה של עצמות ועצים למקסום כושר נשיאת העומס במינימום שימוש בחומר."@he . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "דינמיקת נוזלים והעברת חום"@he ;
+    skos:definition "שאילה מאוורור תלי הטרמיטים ליצירת מיזוג אוויר פסיבי ומווסת עצמו בבניינים."@he . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חדשנות אבולוציונית"@he . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מחקר ופיתוח בהשראת הטבע"@he ;
+    skos:definition "שימוש בתהליכים ביולוגיים (כמו גדילה, ריקבון והתחדשות) כמודל העיקרי לכל פיתוח מכני או כימי חדש."@he . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כלכלת משאבים"@he ;
+    skos:definition "תכנון כל מוצר לשימוש בחומרים ובאנרגיה הזמינים בשפע מקומית בלבד, בחיקוי מחזורי המשאבים בטבע."@he . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "בריאות קהילתית ולכידות חברתית"@he ;
+    skos:definition "מתמקד בבריאות הפסיכולוגית והחברתית הנדרשת להישרדות קהילתית לטווח ארוך."@he . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אסטרטגיות לכידות"@he . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הנחיית מעגלי תיקון"@he ;
+    skos:definition "הקמת מרחבים קבועים שאינם ענישתיים לתקשורת פתוחה ולבדיקות רגשיות קהילתיות."@he . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הכשרה להרגעת סכסוכים"@he ;
+    skos:definition "אוריינות קהילתית נרחבת בזיהוי ובהרגעת אינטראקציות מתוחות לפני שהן מסלימות."@he . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חיסון פסיכולוגי"@he . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אוריינות מדיה וחיפוש האמת"@he ;
+    skos:definition "הכשרת חברי הקהילה לזהות ולסנן מידע סינתטי, אלגוריתמי או מניפולטיבי."@he . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "אוריינות גבולות סומטית"@he ;
+    skos:definition "הוראת הצבת גבולות פיזיים ופסיכולוגיים כתנאי מוקדם לבטיחות שיתופית."@he . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חוסן לוגיסטי"@he . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ניהול מלאי מבוזר"@he ;
+    skos:definition "ניהול אספקה חיונית על פני צמתים רבים, קטנים, מוסתרים ועצמאיים במקום מחסן מרכזי אחד."@he . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הסתגלות תחבורה בטכנולוגיה נמוכה"@he ;
+    skos:definition "שימוש בתחבורה לא-ממוכנת (בעלי חיים למשא, מערכות נשיאה) כגיבוי לוגיסטי עיקרי."@he . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "יתירות תשתיתית"@he . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תשתיות מודולריות"@he ;
+    skos:definition "תכנון רשתות מים, אנרגיה ותקשורת במקטעים מבודדים שיכולים לתפקד באופן עצמאי אם חלק מהרשת נכשל."@he . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חומרים מרפאים את עצמם"@he ;
+    skos:definition "שימוש בחומרים ביולוגיים מתפתחים (כגון בטון מרפא את עצמו או מיצליום) המסוגלים לתקן כשלים מבניים קטנים באופן אוטומטי."@he . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מודלים של חניכות"@he . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "העברת מיומנויות איטרטיבית"@he ;
+    skos:definition "שימוש במודל \"ראה אחד, עשה אחד, למד אחד\" להבטחת הטמעת הידע בפרקטיקה היומיומית של הקהילה."@he . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מוקדי ידע מבוססי גילדות"@he ;
+    skos:definition "ארגון העברת המיומנויות סביב גילדות מתמחות המנהלות גם את הפרקטיקה וגם את התיעוד."@he . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תיעוד חווייתי"@he . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "פרקטיקה מתועדת"@he ;
+    skos:definition "דרישה שכל בנייה או מיזם קהילתי יתועד בפורמט פתוח וניתן לחיפוש עבור בונים עתידיים."@he . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חינוך מבוסס סיפור"@he ;
+    skos:definition "שימוש במסורת שבעל-פה ובביצוע כדי להשלים תיעוד טכני, להבטחת עיגון רגשי של הידע."@he . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "סינתזה של חומרים"@he . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הפקת מינרלים מקומית"@he ;
+    skos:definition "איסוף וזיקוק בטוחים של מינרלים ומלחים חיוניים ממרבצים גיאולוגיים מקומיים לשימוש תעשייתי ורפואי."@he . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "קטליזה טבעית"@he ;
+    skos:definition "פיתוח שיטות עתירות אנרגיה נמוכה מבוססות אנזימים לעיבוד כימי ולסינתזה תעשייתית."@he . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מלאכה מדויקת"@he . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ייצור כלי עבודה מסורתיים"@he ;
+    skos:definition "עידון, הקשחה והשחזה של כלי יד כמיומנות בסיסית לכל בוני הקהילה."@he . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תקינה לתפעול הדדי"@he ;
+    skos:definition "יצירת תקנים משותפים המוסכמים על הקהילה לחלקים ומחברים, כך שכל הכלים יעבדו בכל האתרים."@he . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מערכות משולבות"@he . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "כריית חומרי תזונה במעגל סגור"@he ;
+    skos:definition "הפקת מינרלים וחומרי תזונה משפכים להזנת החקלאות, תוך מזעור הפקת משאבים במקומות אחרים."@he . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הפקת אנרגיה מפסולת"@he ;
+    skos:definition "יישום תהליכים תרמיים או ביולוגיים מתקדמים להפקת חשמל איכותי מפסולת עירונית בלתי נמנעת."@he . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "הנדסה מעגלית"@he . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תכנון לפירוק"@he ;
+    skos:definition "הנדסת כל המוצרים והמבנים כך שניתן יהיה להשיבם בקלות למצב חומר גלם בתום חיי השירות."@he . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "חשבונאות זרימת חומרים"@he ;
+    skos:definition "ניהול פנקסים בזמן אמת של כל שימוש בחומרים כדי להבטיח שאף משאב אינו מתבזבז באמת."@he . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "מבני ממשל ומוסדות"@he ;
+    skos:definition "מי מחזיק בסמכות, באיזה קנה מידה, וכיצד מוסדות, כללים ומשאבים משותפים מוקמים ומשתנים."@he . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "שיטות קבלת החלטות"@he ;
+    skos:definition "כיצד קבוצה מגיעה להחלטה: הצבעה, הסכמה וקונצנזוס, פורמטים של דיון והבקרות השומרות על תקינות ההחלטות."@he . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תקצוב משתף"@he ;
+    skos:definition "חברי הקהילה קובעים ישירות כיצד להקצות תקציבים ציבוריים משותפים."@he . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "תכנון מנגנונים ומערכות"@he ;
+    skos:definition "תכנון הכללים והמשוב של מערכת כך שהיא תכוון את עצמה לתוצאות טובות."@he . # wire:9223360844356626396

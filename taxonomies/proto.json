@@ -1,0 +1,88 @@
+{
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
+  "id": "proto",
+  "name": "Prototype Taxonomy",
+  "description": "A testing classification system.",
+  "schemeUri": "https://w3id.org/worldbibliotech/schemes/proto/",
+  "uriScheme": "PROTO:{{originalId}}",
+  "linkedDataUri": "missing",
+  "governingBody": "Data Pond",
+  "rightsHolder": null,
+  "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "language": "en",
+  "origin": "official",
+  "status": "active",
+  "source": null,
+  "versions": [
+    {
+      "path": "files/origin/origin-2026-12-16-2c037354.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "2c0373541a168b3d1e42dfd2f4c861a2ce2dcfe7da41bc06e2a08e9cce4dd05e",
+      "bytes": 101193,
+      "conceptCount": 191,
+      "origin": "official",
+      "versionLabel": "2026-12-16",
+      "originalName": "origin-2026-12-16-2c037354.ttl",
+      "addedAt": "2026-12-16T16:07:29.810Z",
+      "arweaveTxId": "zcqBZuR8AHsRQj5sWwzj1_MeVHHRxU67PQAgthRUmyA",
+      "publishedAt": "2026-12-16T16:23:04.013Z"
+    },
+    {
+      "path": "files/proto/proto-2026-12-17-d6678fca.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "d6678fcaddec2046fa3310e68606ef1e0afb1a6aa0019c25b5db6aa171b769ad",
+      "bytes": 100419,
+      "conceptCount": 191,
+      "origin": "official",
+      "versionLabel": "2026-12-17",
+      "originalName": "proto-2026-12-17-d6678fca.ttl",
+      "addedAt": "2026-12-17T03:20:16.989Z",
+      "arweaveTxId": null,
+      "publishedAt": null
+    }
+  ],
+  "tagCorpora": [
+    {
+      "path": "taxonomies/tags_origin",
+      "contentSha256": "82aa28007909a663099f2886c6b6bf2288a6c78099905230e46db291657a2b4b",
+      "tagCount": 192,
+      "languages": 27,
+      "createdAt": "2026-12-16T16:07:30.176Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "1ecb02914c9e3fb61cec64c2f5309408b7a0c85a4c45bb070d2f2d8e24e6f0e4",
+      "arweaveTxId": "ljpvOUmvvJCA72NG1T7lMxJ5GfdckUKlqug5SWklrKg",
+      "mappingArweaveTxId": "VeLEEvTMzAuWos-M3dkuYTIrwQ8KyyOS3-D0-gQzzBA"
+    },
+    {
+      "path": "taxonomies/tags_origin",
+      "contentSha256": "b00f78698f24ac8a7f3ff024f672ce8acf94a705b2164a3f53ef0039fa4813cb",
+      "tagCount": 192,
+      "languages": 27,
+      "createdAt": "2026-12-16T17:52:34.685Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "1ecb02914c9e3fb61cec64c2f5309408b7a0c85a4c45bb070d2f2d8e24e6f0e4",
+      "arweaveTxId": "9sphtCbr_F7unDoJ2nOen4PQ1zUUafxFJrOpT7IkmD8"
+    },
+    {
+      "path": "taxonomies/tags_proto",
+      "contentSha256": "82c129782d54f47b926cbe0d7e2b904173905f9add27bf4670e5a7222e8b7e96",
+      "tagCount": 192,
+      "languages": 27,
+      "createdAt": "2026-12-17T03:20:16.989Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "1ecb02914c9e3fb61cec64c2f5309408b7a0c85a4c45bb070d2f2d8e24e6f0e4",
+      "arweaveTxId": null,
+      "mappingArweaveTxId": "ecSUn6C2EiyUMmgUIzePnQQPbU7egyFItYmwfMZkWxA"
+    },
+    {
+      "path": "taxonomies/tags_proto",
+      "contentSha256": "067ef22fd941996fec875fa9757ae347d127a6b20afeac9846f79c493e22a03a",
+      "tagCount": 192,
+      "languages": 27,
+      "createdAt": "2026-12-17T04:32:44.215Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "1ecb02914c9e3fb61cec64c2f5309408b7a0c85a4c45bb070d2f2d8e24e6f0e4",
+      "arweaveTxId": "oSV_2g7Earnmyzj8Hm4NbBwE3rSJXrjP7wYP6vDs8YM"
+    }
+  ]
+}

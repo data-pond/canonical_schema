@@ -1,0 +1,2432 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (fas / fa)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 506
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کسب‌وکار، اقتصاد و مالی"@fa ;
+    skos:definition "این حوزه بر مدل‌های اقتصادی‌ای تمرکز دارد که از چرخه‌های رونق و رکود و الگوهای رشد بی‌پایان فراتر می‌روند. بر تمرکززدایی، کمک متقابل، تولید پایدار و طراحی سامانه‌های بلندمدت تأکید دارد."@fa . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد جایگزین و غیرمتمرکز"@fa . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بانک زمان و تبادل مهارت"@fa ;
+    skos:definition "سامانه‌هایی که در آن‌ها زمان پول رایج است و به اتکای اجتماعی در جامعه‌های منسجم می‌انجامد (مثلاً مبادله نجاری با توسعه وب)."@fa . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پول‌های محلی و مکمل"@fa ;
+    skos:definition "اسکناس‌های تجاری یا توکن‌های دیجیتال صادرشده توسط جامعه که به‌صورت محلی خرج می‌شوند تا ثروت از نظر جغرافیایی در همان منطقه بماند."@fa . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شبکه‌های اعتبار متقابل"@fa ;
+    skos:definition "شبکه‌های کسب‌وکارهای کوچک که با دفتر اعتبار مشترک به مبادله کالا و خدمات می‌پردازند و نیاز به سرمایه اولیه سنتی را کاهش می‌دهند."@fa . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بنگاه تعاونی و اخلاقی"@fa . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تعاونی‌های کارگری و مصرف‌کنندگان"@fa ;
+    skos:definition "کسب‌وکارهایی که در مالکیت کارگران یا مصرف‌کنندگان است و به‌صورت دموکراتیک اداره می‌شود."@fa . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تراست‌های زمین اجتماعی (CLT)"@fa ;
+    skos:definition "ساختارهای غیرانتفاعی که زمین را به نمایندگی از یک جامعه در اختیار دارند و آن را از بازارهای سوداگرانه برای مسکن مقرون‌به‌صرفه و روستاهای بوم‌شناختی خارج می‌کنند."@fa . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد چرخشی"@fa ;
+    skos:definition "مدل‌های کسب‌وکاری که بر پایه پسماند صفر طراحی شده‌اند (تعمیر، بازسازی و بازیابی منابع)."@fa . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مشاغل و تولید بازآفرین"@fa . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کسب‌وکار کشاورزی احیاگر"@fa ;
+    skos:definition "نهالستان‌های پرماکالچر، تولید کمپوست و نگهداری بذرهای بومی برای احیای زیست‌شناسی خاک و تأمین امنیت غذایی."@fa . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بازیافت خلاقانه و بازیابی منابع"@fa ;
+    skos:definition "بازسازی مبلمان، منسوجات بازیافتی و کافه‌های تعمیر لوازم الکترونیکی برای کاهش پسماند."@fa . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مشاغل صنایع‌دستی و اصناف"@fa ;
+    skos:definition "نجاری جنگلداری پایدار، پوشاک با رنگ‌های طبیعی و ساختمان‌سازی طبیعی."@fa . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بوم‌گردی و آموزش"@fa ;
+    skos:definition "کارگاه‌های جمع‌آوری خوراک از طبیعت، اقامتگاه‌های زندگی خارج از شبکه و دوره‌های بقا در طبیعت."@fa . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیرساخت و اشتراک منابع"@fa . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کتابخانه‌های ابزار و تعاونی‌های تجهیزات"@fa ;
+    skos:definition "منابع مشترک جامعه برای ابزارهای باکیفیت که با مدل اشتراک و تعمیر مدیریت می‌شود."@fa . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انرژی تجدیدپذیر در مالکیت جامعه"@fa ;
+    skos:definition "محله‌هایی که ریزشبکه‌های خود (خورشیدی، بادی، برق‌آبی کوچک) را مدیریت می‌کنند."@fa . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سرپرستی داده غیرمتمرکز"@fa ;
+    skos:definition "زیرساخت فیزیکی برای حفظ دانش عمومی و نرم‌افزار متن‌باز، برای شکستن وابستگی به درآمدزایی تبلیغاتی."@fa . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تولید و لجستیک کم‌اثر"@fa . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بوم‌شناسی متن‌باز و ساخت سخت‌افزار"@fa ;
+    skos:definition "تولید ماشین‌آلات سازگار با محیط زیست بر پایه نقشه‌های متن‌باز."@fa . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حق تعمیر و ساخت قطعات یدکی"@fa ;
+    skos:definition "دور نگه داشتن کالاهای موجود از محل‌های دفن زباله با ساخت قطعات یدکی به کمک چاپگرهای سه‌بعدی و ماشین‌های CNC."@fa . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "لجستیک کم‌کربن و حمل‌ونقل بادبانی"@fa ;
+    skos:definition "جابه‌جایی کالا با روش‌های بدون انتشار مانند دوچرخه‌های باربر یا کشتی‌های بادبانی."@fa . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشاورزی ترمیمی و بوم‌شناسی"@fa . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برداشت اخلاقی از طبیعت و فرآورده‌های جنگلی غیرچوبی (NTFPs)"@fa ;
+    skos:definition "برداشت منابع (صمغ کاج، قارچ‌های وحشی، شیره‌ها) بدون قطع درختان."@fa . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تجارت بذرهای بومی و ژنتیک منطقه‌ای"@fa ;
+    skos:definition "پرورش، نگهداری و فروش بذرهای سازگار با منطقه و گرده‌افشان آزاد برای حفاظت از حاکمیت غذایی."@fa . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "خدمات مالی جایگزین"@fa . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "وام‌دهی همبستگی و خردمالی همتا‌به‌همتا"@fa ;
+    skos:definition "صندوق‌های اجتماعی که بر پایه اعتماد اجتماعی و نه امتیاز اعتباری، با بهره صفر یا کم وام می‌دهند."@fa . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مشاوره حسابداری هزینه واقعی"@fa ;
+    skos:definition "سنجش اثر کامل بوم‌شناختی و اجتماعی (کربن، پسماند، اخلاق) برای کمک به گذار کسب‌وکارهای متعارف."@fa . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الگوها و نظریه‌های ارزش در اقتصاد کلان"@fa . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد بوم‌شناختی و زیست‌فیزیکی"@fa ;
+    skos:definition "مطالعه اقتصاد به‌عنوان زیرسیستمی از زیست‌کره محدود زمین."@fa . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظریه پسارشد و کاهش رشد"@fa ;
+    skos:definition "کوچک‌سازی عامدانه تولید مخرب و جداسازی بهزیستی از رشد تولید ناخالص داخلی."@fa . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد حالت پایدار"@fa ;
+    skos:definition "حفظ جمعیت پایدار و موجودی ثابت ثروت مادی در محدوده ظرفیت برد."@fa . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تولید همتا بر پایه مشترکات"@fa ;
+    skos:definition "شبکه‌هایی که برای تولید منابع مشترک (مانند نرم‌افزار متن‌باز) بدون مدیریت سلسله‌مراتبی همکاری می‌کنند."@fa . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد هدیه و همیاری"@fa ;
+    skos:definition "اتکا به عمل متقابل معوق و کمک متقابل برای انباشت ثروت از راه روابط اجتماعی."@fa . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد مراقبت / اقتصاد فمینیستی"@fa ;
+    skos:definition "ارزش‌گذاری ساختاری برای کار «نامرئی» که جوامع را پایدار نگه می‌دارد، مانند پرورش فرزند و مراقبت از سالمندان."@fa . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حکمرانی سامانه‌ای، توزیع ثروت و چارچوب‌ها"@fa . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اصول مشترکات اوستروم"@fa ;
+    skos:definition "چارچوبی برای حکمرانی موفق بر منابع مشترک بدون کنترل دولتی یا خصوصی‌سازی شرکتی."@fa . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظریه مالی احیاگر (ReFi)"@fa ;
+    skos:definition "طراحی نظام‌های پولی و دفترهایی که به‌طور خودکار به بازسازی بوم‌شناختی پاداش می‌دهند."@fa . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد پرماکالچر"@fa ;
+    skos:definition "مدل‌سازی نظام‌های اقتصادی بر پایه بوم‌سازگان‌های طبیعی تاب‌آور (انرژی حلقه‌بسته، پسماند صفر)."@fa . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حکمرانی غیرمتمرکز و رمزاقتصاد"@fa ;
+    skos:definition "به‌کارگیری نظریه بازی و رمزنگاری برای هم‌راستاسازی کنشگران خودمختار در جهت کالاهای عمومی مشترک."@fa . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ساخت ثروت جامعه (CWB) و توزیع‌گرایی"@fa ;
+    skos:definition "توقف نشت ثروت و تضمین مالکیت گسترده ابزارهای تولید."@fa . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جورجیسم"@fa ;
+    skos:definition "مالکیت کامل ارزش کار همراه با تقسیم برابر رانت اقتصادی حاصل از زمین و منابع طبیعی."@fa . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد دونات"@fa ;
+    skos:definition "تعریف فضای امن برای بشریت میان کف اجتماعی و سقف بوم‌شناختی."@fa . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد مقدس و بودایی"@fa ;
+    skos:definition "تغییرات ساختاری مانند جریمه نگهداری پول برای جلوگیری از احتکار، و ارزیابی اقتصاد بر پایه بهزیستی انسانی و ذهن‌آگاهی."@fa . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد مبتنی بر منابع و اصل فرعی‌بودن"@fa ;
+    skos:definition "تخصیص کارآمد منابع فیزیکی بر پایه ارزیابی علمی؛ واگذاری امور اقتصادی به کوچک‌ترین مرجع صالح."@fa . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "چارچوب‌های چندنسلی و زمان‌عمیق"@fa . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد زمان ژرف (اصل نسل هفتم)"@fa ;
+    skos:definition "تصمیم‌ها باید به جهانی پایدار تا هفت نسل آینده بینجامد."@fa . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد آرشیوی"@fa ;
+    skos:definition "تأمین مالی و نگهداری کالاهای عمومی مستقل در طول سده‌ها."@fa . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انتقال ارزش غیرمتمرکز تاریخی (حواله/هندی)"@fa ;
+    skos:definition "شبکه‌های کهن که صرفاً بر پایه ناموس و اعتماد متقابل فعالیت می‌کنند."@fa . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هویت مستقل و شبکه‌های ارزش باز"@fa ;
+    skos:definition "جداسازی داده کاربر از سرمایه‌داری نظارتی و توزیع برنامه‌ای بازده بر پایه ارزیابی همتا."@fa . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد زیست‌منطقه‌ای و زیست‌الگومحور"@fa ;
+    skos:definition "سازمان‌دهی اقتصادها بر پایه مرزهای جغرافیایی و به‌کارگیری راهبردهای تکاملی طبیعت در شبکه‌های کسب‌وکار."@fa . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظریه ریسک متقابل و احیاگر"@fa ;
+    skos:definition "سوق دادن بیمه به سوی ریسک مشترک جامعه‌محور که مستقیماً به شیوه‌های احیاگر گره خورده است."@fa . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ارتباطات و مربی‌گری"@fa ;
+    skos:definition "این حوزه از بازاریابی دستکاری‌گرانه و مربی‌گری سلسله‌مراتبی فاصله می‌گیرد. بر حل تعارض، ارتباطات دیجیتال حاکمیتی، انتقال دانش همتا به همتا و ایمنی روانی در برابر دستکاری ساختاری تمرکز دارد."@fa . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انسجام بین‌فردی و اجتماعی"@fa . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ارتباط بدون خشونت (NVC) و همدلی"@fa ;
+    skos:definition "بیان نیازها و حل تعارض‌ها بدون اجبار."@fa . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "عدالت ترمیمی و تسهیل میانجی‌گری"@fa ;
+    skos:definition "ترمیم روابط و بازگرداندن تعادل جامعه به‌جای استفاده از نظام‌های عدالت تنبیهی."@fa . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اجماع‌سازی و تسهیل سوسیوکراتیک"@fa ;
+    skos:definition "راهنمایی گروه‌های غیرمتمرکز برای تصمیم‌گیری جمعی به‌صورت عادلانه."@fa . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ارتباطات دیجیتال حاکمیتی و اخلاقی"@fa . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شبکه‌های پیام‌رسانی حریم‌محور و حاکمیتی"@fa ;
+    skos:definition "ارتباط بر زیرساختی که در آن داده‌های کاربر به‌صراحت از تجاری‌سازی محافظت می‌شود."@fa . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ارتباطات حاکمیت شفاف و دفتر کل باز"@fa ;
+    skos:definition "ارتباط شفاف تصمیم‌های داخلی و مصرف خزانه به اعضا بدون چرخش روابط عمومی."@fa . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "راهنمایی، انتقال دانش و چشم‌اندازسازی"@fa . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انتقال دانش بین‌نسلی"@fa ;
+    skos:definition "انتقال خرد حیاتی بقا و بوم‌شناختی از بزرگان به جوانان."@fa . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هم‌آموزی و اصناف همتا به همتا (P2P)"@fa ;
+    skos:definition "الگوهای مربی‌گری افقی مبتنی بر یاری متقابل به‌جای آموزش نهادی."@fa . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بوم‌روان‌شناسی و مربی‌گری پیوسته با طبیعت"@fa ;
+    skos:definition "درمان تروما با بازسازی رابطه‌ای دوسویه با بوم‌سازگان محلی."@fa . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "روایت‌گری بازآفرین و سنت‌های شفاهی"@fa ;
+    skos:definition "به‌کارگیری روایت برای ساختن هویت، حفظ تاریخ و الهام‌بخشی به سرپرستی."@fa . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "چشم‌اندازسازی جمعی و برنامه‌ریزی زمان ژرف"@fa ;
+    skos:definition "طراحی مشارکتی آینده‌های بلندمدت با تلفیق برنامه‌ریزی اجتماعی و پرماکالچر."@fa . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دفاع شناختی و آگاهی از تبلیغات"@fa . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مغالطه‌های بلاغی و بهره‌کشی از سوگیری شناختی"@fa ;
+    skos:definition "شناخت منطق نادرست (مرد پوشالی، دوگانه‌های کاذب) که برای دور زدن تفکر انتقادی به کار می‌رود."@fa . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "روابط عمومی تاریک و رضایت ساختگی"@fa ;
+    skos:definition "تحلیل روش‌هایی که نهادهای استخراجی برای شکل‌دادن به افکار عمومی به کار می‌برند (چمن‌آرایی، ایجاد تردید)."@fa . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سواد رسانه‌ای انبوه و دستکاری الگوریتمی"@fa ;
+    skos:definition "رمزگشایی از شیوه‌های بهره‌گیری پلتفرم‌ها از سنجه‌های خشم و پاداش‌های متغیر برای منزوی‌کردن افراد."@fa . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دستکاری بین‌فردی و نهادی"@fa . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "روان‌شناسی تاریک و کنترل اجباری"@fa ;
+    skos:definition "بررسی چراغ‌گازی، بمباران محبت و پیوند تروما."@fa . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سازوکارهای گروه‌های کنترل بالا (ساخت‌شکنی فرقه)"@fa ;
+    skos:definition "تحلیل مدل‌های کنترل رفتاری (مدل BITE) برای تشخیص زودهنگام رهبری اقتدارگرا."@fa . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DARVO و شناخت وارونه‌سازی پاسخ‌گویی"@fa ;
+    skos:definition "شناسایی الگوی انکار، حمله، وارونه‌سازی قربانی و مجرم."@fa . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الگوهای تاریک دیجیتال و ایمنی روانی"@fa . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الگوهای تاریک رابط کاربری (UI)"@fa ;
+    skos:definition "فریب کاربران از طریق تبلیغات پنهان، هزینه‌های پنهان یا تداوم اجباری."@fa . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استخراج توجه و نظریه بازی‌وارسازی"@fa ;
+    skos:definition "درک اینکه چگونه اعلان‌ها و زنجیره‌های دیجیتال اراده آگاهانه را دور می‌زنند."@fa . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظریه واکسیناسیون (مقاومت روانی)"@fa ;
+    skos:definition "ساختن مقاومت در برابر ترغیب با مواجهه افراد با استدلال‌های دستکاری‌کننده تضعیف‌شده."@fa . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آگاهی بدنی و مربی‌گری مرزها"@fa ;
+    skos:definition "شناخت نشانه‌های جسمی دستکاری و برقراری مرزهای استوار."@fa . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فریب زبانی و دستکاری پیشرفته داده"@fa . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زبان‌شناسی اورولی و تحریف معنایی"@fa ;
+    skos:definition "نگاه فراتر از اصطلاحات شرکتی پالایش‌شده برای دیدن پیامدهای مادی واقعی."@fa . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معماری سبزشویی و چراغ‌گازی بوم‌شناختی"@fa ;
+    skos:definition "شناسایی ادعاهای مبهم و تصاویر نمادین که برای تظاهر به مسئولیت بوم‌شناختی به کار می‌رود."@fa . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "روایت مسلح‌شده و قطبی‌سازی برون‌گروهی"@fa ;
+    skos:definition "شناخت اینکه چگونه ترس برای جلوگیری از همکاری میان‌جمعی برانگیخته می‌شود."@fa . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ارتباط دوگانه‌بند و پلیس لحن"@fa ;
+    skos:definition "شناسایی خواسته‌های متناقض و رد استدلال‌ها بر پایه لحن عاطفی."@fa . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نوع‌دوستی مسلح‌شده و بهره‌کشی از احساس گناه"@fa ;
+    skos:definition "تفکیک خدمت واقعی به جامعه از بهره‌کشی عاطفی."@fa . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دیپ‌فیک، رسانه مصنوعی و دستکاری آماری"@fa ;
+    skos:definition "راستی‌آزمایی منشأ اطلاعات و شناسایی داده‌ها و نمودارهای سوگیرانه."@fa . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "چمن‌آرایی و کمپین‌های مردمی ساختگی"@fa ;
+    skos:definition "شناسایی شبکه‌های خودکار و ربات‌هایی که اعتراض عمومی واقعی را تقلید می‌کنند."@fa . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظریه برنامه‌زدایی و تسهیل خروج"@fa ;
+    skos:definition "پشتیبانی از افرادی که از گروه‌های کنترل بالا یا اتاق‌های پژواک رادیکال‌شده جدا می‌شوند."@fa . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حکمرانی و تصمیم‌گیری"@fa ;
+    skos:definition "این حوزه چگونگی رسیدن افراد خودمختار، شبکه‌های حاکمیتی و جوامع به توافق، تخصیص منابع و حل مسئله را بدون سلسله‌مراتب شرکتی از بالا به پایین ترسیم می‌کند. همچنین شامل: ۳۰. حکمرانی و فراسامانه‌ها: تمرکز بر سامانه‌هایی که برای طراحی سامانه‌ها به کار می‌روند. | ۱۷. حکمرانی و تحول نهادی: تمرکز بر گذار از کنترل متمرکز و از بالا به پایین به ساختارهای حکمرانی چندمرکزی، انطباق‌پذیر و جامعه‌محور."@fa . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سازمان‌های خودمختار غیرمتمرکز (DAOها)"@fa ;
+    skos:definition "حاکمیت شفاف بر استخرهای منابع از طریق قراردادهای هوشمند."@fa . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دموکراسی مایع (دموکراسی تفویضی)"@fa ;
+    skos:definition "مدلی ترکیبی از رأی‌گیری مستقیم یا تفویض قدرت به همتایی مورد اعتماد."@fa . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظرسنجی دانش‌صفر و رأی‌گیری حاکمیتی"@fa ;
+    skos:definition "سامانه‌های رمزنگاری‌شده که رأی‌گیری قابل راستی‌آزمایی را بدون افشای هویت ممکن می‌کنند."@fa . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی سازوکار و نظریه بازی رمزاقتصادی"@fa ;
+    skos:definition "طراحی قواعدی که در آن اقدام‌های خودخواهانه به پیامدهای مثبت اجتماعی می‌انجامد."@fa . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سوسیوکراسی (حاکمیت پویا)"@fa ;
+    skos:definition "استفاده از رضایت (نبود اعتراض بنیادین) به‌جای رأی اکثریت برای حفظ چابکی و جلوگیری از خاموش‌کردن اقلیت‌ها."@fa . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدل‌های اجماع در برابر رضایت"@fa ;
+    skos:definition "درک اینکه اجماع بهترین گزینه را می‌جوید، در حالی که رضایت گزینه‌هایی را می‌جوید که به‌اندازه کافی ایمن برای آزمودن هستند."@fa . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حاکمیت چندمرکزی"@fa ;
+    skos:definition "نهادهای حاکمیتی هم‌پوشان در مقیاس‌های مختلف که به جوامع محلی امکان مدیریت منابع محلی را می‌دهند."@fa . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ماتریس‌های طراحی پرماکالچر (SADIMET)"@fa ;
+    skos:definition "به‌کارگیری منطق طراحی بوم‌شناختی (پیمایش، ارزیابی، طراحی، اجرا، نگهداشت، ارزشیابی، اصلاح) در تصمیم‌ها."@fa . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فقه زمین و حقوق طبیعت"@fa ;
+    skos:definition "اعطای حقوق قانونی شخصیت به بوم‌سازگان‌ها که توسط نمایندگان انسانی ملزم به قانون مدیریت می‌شوند."@fa . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نقاط اهرمی میدوز"@fa ;
+    skos:definition "یافتن نقاطی در سامانه‌های پیچیده که تغییرهای کوچک در آن‌ها دگرگونی‌های ساختاری بزرگ ایجاد می‌کند."@fa . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حکمرانی فدرال دانش"@fa ;
+    skos:definition "مخازن به‌هم‌پیوسته و غیرمتمرکز که بدون اقتدار مرکزی منابع را به اشتراک می‌گذارند."@fa . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پروتکل‌های اجماع گره‌به‌گره"@fa ;
+    skos:definition "شبکه‌های خودمختار که بر سر اطلاعات مشترک توافق می‌کنند تا دوام داده را تضمین و در برابر سانسور مقاومت کنند."@fa . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حاکمیت معرفتی و معناسازی زمینه‌مند"@fa ;
+    skos:definition "ارزیابی جمعی حقیقت بر پایه دانش قابل راستی‌آزمایی و محلی به‌جای گزینش الگوریتمی."@fa . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اصل احتیاط"@fa ;
+    skos:definition "بار اثبات بی‌زیان‌بودن یک اقدام بر دوش کسانی است که از آن حمایت می‌کنند."@fa . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تriage بایگانی و سرپرستی چندنسلی"@fa ;
+    skos:definition "چارچوب‌های اخلاقی برای اولویت‌بندی حفظ دانش و منابع حیاتی."@fa . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187054> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فناوری فضای باز"@fa ;
+    skos:definition "هم‌اندیشی‌های خودسازمان‌یافته که در آن شرکت‌کنندگان دستور جلسه را به‌صورت پویا تولید می‌کنند."@fa . # wire:9223370815298978551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تحلیل تصمیم چندمعیاره (MCDA)"@fa ;
+    skos:definition "سنجش شفاف راه‌حل‌های رقیب با متغیرهای متعدد و متعارض."@fa . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تیم سرخ و مخالفت سازنده"@fa ;
+    skos:definition "نهادینه‌کردن چالش‌گران برای آزمون فشار پیشنهادها و پیشگیری از تفکر گروهی."@fa . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نقشه‌برداری شوراهای زیست‌منطقه‌ای"@fa ;
+    skos:definition "واگذاری تصمیم‌ها بر پایه مرزهای بوم‌شناختی (حوضه‌های آبخیز، زیست‌بوم‌ها) به‌جای مرزهای سیاسی."@fa . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اثبات انسان‌بودن و راستی‌آزمایی تألیف"@fa ;
+    skos:definition "احراز اصالت دانش تألیف‌شده توسط انسان در برابر محتوای مصنوعی."@fa . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حاکمیت داده بدون پول‌سازی"@fa ;
+    skos:definition "مدیریت پلتفرم‌های حریم خصوصی به‌صورت پیش‌فرض که در آن داده کاربر قابل کالایی‌شدن نیست."@fa . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخصیص ذخیره‌سازی تغییرناپذیر"@fa ;
+    skos:definition "توازن میان حفاظت تاریخی و تورم شبکه در دفاتر دائمی."@fa . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انشعاب و شکاف‌های شبکه"@fa ;
+    skos:definition "امکان تکثیر مسالمت‌آمیز داده‌های متن‌باز توسط جوامع و واگرایی در هنگام اختلاف‌های حل‌نشدنی."@fa . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سرپرستی رابط و تجربه کاربری متن‌باز"@fa ;
+    skos:definition "نگهداری مشارکتی فضاهای دیجیتال واکنش‌گرا و دسترس‌پذیر برای نسل‌های آینده."@fa . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "افت تدریجی و جایگزین‌های قیاسی"@fa ;
+    skos:definition "طراحی سامانه‌هایی که در بحران‌ها به‌طور ایمن به عملیات کم‌فناوری بازمی‌گردند."@fa . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخصیص خزانه مبتنی بر مشاعات"@fa ;
+    skos:definition "مدیریت دارایی‌های غیرمتمرکز برای تأمین مالی ارتقای زیرساخت و کالاهای عمومی."@fa . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ساختمان‌سازی بوم‌شناختی"@fa ;
+    skos:definition "این حوزه بر مسکن خودمختار، نقشه‌های متن‌باز و ساخت بناهای زنده‌ای تمرکز دارد که به مصالح محلی و غیرسمی وابسته‌اند و می‌توانند با ایمنی به زمین بازگردند. همچنین شامل: ۲۷. معماری و طراحی فضایی (پیشرفته): تمرکز بر تعامل میان فرم ساخته‌شده و آگاهی انسانی، با اولویت دادن به طراحی حسی و تکاملی."@fa . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مصالح طبیعی و زمین‌زاد"@fa . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معماری خاکی و زمین‌منشأ"@fa ;
+    skos:definition "ساختن مستقیم با زیرخاک به روش کاب، خاک کوبیده و خشت برای مقاومت حرارتی بسیار بالا."@fa . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کامپوزیت‌های زیست‌پایه"@fa ;
+    skos:definition "استفاده از کنف‌بتن و کاه‌بند برای ترسیب فعال کربن."@fa . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیست‌معماری بازیافتی و بازچرخانی‌شده"@fa ;
+    skos:definition "مدل‌های «کشتی زمینی» با بهره‌گیری از لاستیک‌های دورریز، بطری‌های شیشه‌ای و چوب بازیافتی."@fa . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی اقلیم‌پاسخ و سامانه‌های حاکمیتی"@fa . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی خورشیدی غیرفعال"@fa ;
+    skos:definition "استفاده از مسیرهای خورشید و جرم حرارتی برای گرمایش و سرمایش بدون HVAC مکانیکی."@fa . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معماری زیست‌اقلیمی"@fa ;
+    skos:definition "طراحی‌های سازگار با خرداقلیم‌ها (بادگیر، پی‌های پایه‌دار، پیش‌آمدگی‌های عمیق بام)."@fa . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "یکپارچه‌سازی آب در چرخه بسته"@fa ;
+    skos:definition "جمع‌آوری آب باران، پالایه‌های گیاهی آب خاکستری و سامانه‌های کمپوست انسانی."@fa . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معماری متن‌باز (WikiHouse)"@fa ;
+    skos:definition "نقشه‌های پیمانه‌ای قابل بارگیری که جوامع می‌توانند خودشان برش دهند (CNC) و مونتاژ کنند."@fa . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برنامه‌ریزی فضایی بوم‌روستا"@fa ;
+    skos:definition "توازن میان خانه‌های خصوصی و زیرساخت مشترک (آشپزخانه‌ها، ریزشبکه‌ها، کشاورزی)."@fa . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیست‌شناسی ساختمان (Baubiologie) و DfD"@fa ;
+    skos:definition "طراحی فضاهای داخلی تنفس‌پذیر و بی‌سم و مونتاژ ساختمان‌ها با بست‌های مکانیکی (طراحی برای ساخت‌شکنی) برای استفاده مجدد در آینده."@fa . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "صنایع دستی ساختاری پیشرفته"@fa . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "قاب‌بندی چوب گرد و بام‌های متقابل"@fa ;
+    skos:definition "ساختن با درختان با الیاف پیوسته و ایجاد بام‌های خودایستا بدون ستون مرکزی."@fa . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نجاری سنتی (کام و زبانه)"@fa ;
+    skos:definition "اتصال الوارها با میخ‌های چوبی تراشیده‌شده به‌جای اتصالات فولادی زنگ‌زن."@fa . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معماری کیسه‌خاکی (سوپرادوب)"@fa ;
+    skos:definition "حلقه‌های کوبیده‌شده از خاک نمناک که گنبدها و قوس‌های بسیار مقاوم می‌سازند."@fa . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "یکپارچگی بوم‌شناختی و پرداخت‌ها"@fa . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بام‌های زنده و دیوارهای زیست‌پالایش"@fa ;
+    skos:definition "زیست‌بوم‌های فعال خاک بر بام‌ها که عایق‌بندی فراهم می‌کنند و جایگزین زیستگاه ازدست‌رفته می‌شوند."@fa . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اندودهای طبیعی و کف‌های خاکی"@fa ;
+    skos:definition "تادلاکت ضدآب، دوغاب رس و کف‌های صیقلی که با روغن‌های خشک‌شونده (روغن بزرک) پیوند خورده‌اند."@fa . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مسکن زمین‌پناه و زیرزمینی"@fa ;
+    skos:definition "بهره‌گیری از دمای ثابت زیرزمینی زمین برای گرمایش و سرمایش بدون انرژی فعال."@fa . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انرژی و گرمایش خودمختار"@fa . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بخاری‌های جرمی راکتی"@fa ;
+    skos:definition "سامانه‌های بسیار کارآمد چوب‌سوز که دود را از میان یک جرم حرارتی بزرگ تخلیه می‌کنند و روزها گرمای تابشی فراهم می‌آورند."@fa . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دیوارهای ترومب و راهروهای حرارتی"@fa ;
+    skos:definition "دیوارهای تیره و پرجرم پشت شیشه‌های جنوبی که تابش خورشیدی به‌دام‌افتاده را به‌آرامی در شب آزاد می‌کنند."@fa . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بامبو، علف‌ها و زیست‌فنون"@fa . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بامبوی سازه‌ای و بست‌بندی (معماری گوادوا)"@fa ;
+    skos:definition "بهره‌گیری از بامبوی چوبی سریع‌الرشد با اتصالات اصطکاکی و بست‌بندی با طناب."@fa . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "توری و گل‌اندود"@fa ;
+    skos:definition "نهال‌های انعطاف‌پذیر بافته‌شده که با ملات تنفس‌پذیر رس/کود/کاه اندود می‌شوند."@fa . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیست‌ساخت میسلیوم"@fa ;
+    skos:definition "پرورش آجرها یا پنل‌های صوتی سبک و بسیار عایق با استفاده از هاگ‌های قارچ و پسماند کشاورزی."@fa . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کاه‌رس سبک (اسلیپ‌استراو)"@fa ;
+    skos:definition "کاه شل آغشته به دوغاب رس که در قالب‌ها کوبیده می‌شود تا ارزش عایق‌بندی بالا فراهم شود."@fa . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حفاظت، بام‌سازی و فرایند جامعه‌محور"@fa . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187096> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شو سوگی بان (یاکی‌سوگی)"@fa ;
+    skos:definition "زغالی‌کردن چوب بیرونی برای مقاوم‌سازی آن در برابر پوسیدگی، حشرات و پرتو فرابنفش بدون درزگیرهای سمی."@fa . # wire:9223357665985452442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بام‌پوشی با نی و نی‌زار آبی"@fa ;
+    skos:definition "بام‌های بسیار ضخیم و ضدآب از نی‌زارهای تالابی محلی که پس از ۵۰ تا ۷۰ سال می‌توانند کمپوست شوند."@fa . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سنگ‌چینی خشک"@fa ;
+    skos:definition "دیوارهای سازه‌ای که کاملاً بدون ملات ساخته می‌شوند و بر گرانش و اصطکاک تکیه دارند."@fa . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "احیای معماری بومی"@fa ;
+    skos:definition "زنده‌کردن روش‌های سنتی و محلی ساخت‌وساز متناسب با زیست‌منطقه‌های متمایز."@fa . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انبارسازی و اقتصاد ساخت‌وساز جمعی"@fa ;
+    skos:definition "ساخت سرپناه به‌عنوان رویدادی جمعی و بی‌بدهی به‌جای خدمتی پیمانکاری."@fa . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدارس بوم‌شناختی و طراحی نهادی"@fa . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "«مدرسه به‌عنوان معلم»"@fa ;
+    skos:definition "معماری تربیتی که در آن زیرساخت‌ها (پالایش آب، خورشیدی) آشکار و تعاملی هستند."@fa . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کلاس‌های درس فضای باز و زیرساخت مدرسه جنگلی"@fa ;
+    skos:definition "سرپناه‌های بی‌دیوار (حلقه‌های آتش، آلاچیق‌های چوبی سنگین) که آموزش در زیست‌بوم محلی را ممکن می‌کنند."@fa . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برداشت انرژی جنبشی و زمین‌بازی"@fa ;
+    skos:definition "نصب پمپ‌های آب یا مولدهای کم‌ولتاژ بر الاکلنگ‌ها و چرخ‌فلک‌ها."@fa . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سامانه‌های بنیادی، بهداشتی و لوله‌کشی"@fa . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پی‌های بدون بتن"@fa ;
+    skos:definition "پی‌های ترانشه سنگی (سنگ و تیر تراز) و لنگرهای خاکی جداشدنی/شمع‌های پیچی."@fa . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سامانه‌های بهداشتی احیاکننده"@fa ;
+    skos:definition "توالت‌های کمپوست خشک/کود انسانی، زیست‌پالایش آب خاکستری (بستر نی) و هاضم‌های میکروبیوگاز برای سوخت پخت‌وپز."@fa . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "لوله‌کشی خودمختار و دینامیک سیالات"@fa ;
+    skos:definition "لوله‌های انعطاف‌پذیر و غیرسمی HDPE و پمپ‌های گرانشی یا ضربه‌ای هیدرولیک که به برق نیاز ندارند."@fa . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برق غیرمتمرکز، دینامیک گرمایی و بازسازی عمیق"@fa . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برق غیرمتمرکز"@fa ;
+    skos:definition "معماری خورشیدی جریان مستقیم (DC)، مولدهای جنبشی پیکوآبی و ریزشبکه‌های مشترک جامعه."@fa . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دینامیک حرارتی و بخار"@fa ;
+    skos:definition "پوسته‌های ساختمانی بخارتراوا («تنفس‌پذیر»)، لوله‌های زمینی (تبادل هوای زمین‌گرمایی) و زیست‌عایق‌های محلی (پشم گوسفند، الیاف چوب)."@fa . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شیمی پرداخت‌های طبیعی"@fa ;
+    skos:definition "اندودهای خاکی، روغن‌های طبیعی (تونگ، بزرک، حلال مرکبات) و رنگ‌های ضدقارچ آهک‌شویی/سیلیکات معدنی."@fa . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فناوری‌های مناسب و بازسازی سایت"@fa ;
+    skos:definition "جنگل‌داری احیاکننده چوب (سرشاخه‌زنی)، مزیت مکانیکی کم‌فناوری (قرقره و طناب)، بازسازی‌های عمیق بوم‌شناختی و زیست‌پالایش سایت‌های ساختمانی آلوده."@fa . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تاب‌آوری اقلیمی شدید و خرد فضایی"@fa . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تاب‌آوری لرزه‌ای در سازه‌های طبیعی"@fa ;
+    skos:definition "نوارهای لرزه‌ای افقی پیوسته و انعطاف‌پذیر که دیوارهای خاکی را می‌پوشانند تا لرزش‌ها را جذب کنند."@fa . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیست‌معماری تاب‌آور در برابر آتش‌سوزی و سیل"@fa ;
+    skos:definition "دیوارهای خاکی ضخیم با مقاومت آتش‌سوزی بالا و پایه‌های سنگی خشک‌چین برای آب‌های خروشان."@fa . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هندسه خورشیدی و نقشه‌برداری خرداقلیم"@fa ;
+    skos:definition "محاسبه مسیرهای خورشید برای بهینه‌سازی عمق پیش‌آمدگی بام جهت تنظیم حرارتی غیرفعال."@fa . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دودکش‌های خورشیدی و حلقه‌های سرمایش همرفتی"@fa ;
+    skos:definition "استفاده از اصول ترمودینامیکی برای کشیدن هوای خنک به درون فضاهای زندگی."@fa . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ساخت‌وساز با چارچوب کروک"@fa ;
+    skos:definition "شکافتن الوارهای خمیده محلی به قاب‌های A برای بی‌نیازی از چوب راست و جنگل‌های کهن."@fa . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دیوارهای حائل خشک‌چین و تراس‌بندی زیست‌مهندسی‌شده"@fa ;
+    skos:definition "کاهش طبیعی فشار هیدروستاتیک و تثبیت دامنه‌ها با بوته‌های بومی ریشه‌عمیق."@fa . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بوم‌شناسی صوتی و بافل‌های خاک-کاه"@fa ;
+    skos:definition "استفاده از اندودها و چوب نمایان برای ایجاد پخش‌کننده‌های صوتی طبیعی در مدارس."@fa . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شیشه‌کاری طبیعی و نجاری با کارایی بالا"@fa ;
+    skos:definition "قاب‌های پنجره چوبی سفارشی که با بتونه شیشه‌کاری طبیعی درزگیری می‌شوند به‌جای PVC و سیلیکون تجزیه‌پذیر."@fa . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "«ماشین‌های زنده» در محل"@fa ;
+    skos:definition "پالایش زیستی پیشرفته آب از طریق مخازن نیمه‌شفاف پر از باکتری و گیاه."@fa . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آیین‌نامه‌های بومی و آزمون میدانی جامعه"@fa ;
+    skos:definition "آزمون علمی خاک‌های محلی (آزمون شیشه‌ای) برای تعیین خطوط پایه ایمنی مستقل از گواهی‌های آزمایشگاهی اختصاصی."@fa . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سامانه‌های انرژی و توان حاکمیتی"@fa ;
+    skos:definition "این حوزه تولید و ذخیره‌سازی انرژی محلی، تاب‌آور و بلندمدت را بررسی می‌کند. بر فناوری‌هایی تأکید دارد که می‌توانند در افق ۲۵۰ ساله کار کنند و نگهداری شوند و از شبکه‌های متمرکز و کهنگی برنامه‌ریزی‌شده به سوی زیرساخت انرژی جامعه‌محور و زمان‌عمیق حرکت می‌کند."@fa . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ذخیره‌سازی زمان‌عمیق و بدون تخریب"@fa . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "باتری‌های نیکل-آهن (ادیسون)"@fa ;
+    skos:definition "شیمی باتری بسیار بادوام و سنگین که می‌تواند دهه‌ها بدون افت چشمگیر دوام آورد و از الکترولیت‌های قلیایی به‌آسانی جایگزین‌شدنی استفاده می‌کند."@fa . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ذخیره‌سازی گرانشی و برق‌آبی تلمبه‌ای"@fa ;
+    skos:definition "ذخیره انرژی جنبشی مازاد با انتقال آب یا جرم‌های فیزیکی سنگین به بالادست و آزادسازی آن‌ها از طریق توربین‌ها هنگام نیاز به برق."@fa . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ذخیره‌سازی انرژی جرم حرارتی"@fa ;
+    skos:definition "جذب گرمای خورشیدی یا گرمای الکتریکی مازاد در باتری‌های خاک، ماسه یا آب با عایق‌بندی بالا برای آزادسازی تابشی با تأخیر."@fa . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ذخیره‌سازی انرژی هوای فشرده (CAES)"@fa ;
+    skos:definition "استفاده از توان مازاد برای فشرده‌سازی هوا در غارهای زیرزمینی یا مخازن و آزادسازی آن برای به‌کارانداختن موتورهای پنوماتیک یا توربین‌ها."@fa . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "توان زیرساخت دیجیتال حاکمیتی"@fa . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ریزشبکه‌های جریان مستقیم (DC)"@fa ;
+    skos:definition "حذف تلفات کارایی تبدیل DC به AC با تغذیه مستقیم گره‌های ذخیره‌سازی دیجیتال، سخت‌افزار شبکه و روشنایی کم‌ولتاژ از آرایه‌های خورشیدی."@fa . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معماری گره‌های خارج از شبکه"@fa ;
+    skos:definition "طراحی خوشه‌های سرور محلی کم‌مصرف با منابع تجدیدپذیر مستقل برای تضمین دسترس‌پذیری دائمی پایگاه‌های دانش غیرمتمرکز."@fa . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سپر ضد EMP و حفاظ آنالوگ"@fa ;
+    skos:definition "زیرساخت فیزیکی و حفاظ فارادی برای محافظت از کنترل‌کننده‌های حیاتی انرژی و سخت‌افزار میزبانی داده در برابر شراره‌های خورشیدی یا اختلال الکترومغناطیسی."@fa . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تولید غیرمتمرکز و ریزشبکه‌ها"@fa . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آرایه‌های خورشیدی متعلق به جامعه"@fa ;
+    skos:definition "تولید خورشیدی در سطح محله با مالکیت تعاونی و اشتراک برق محلی بدون اتکا به شبکه‌های شرکتی."@fa . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جنبشی پیکوآبی و میکروآبی"@fa ;
+    skos:definition "برداشت توان پایه پیوسته از جریان‌های آبی کوچک و محلی بدون سدسازی مخرب بوم‌شناختی."@fa . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تولید بادی در مقیاس کوچک"@fa ;
+    skos:definition "استفاده از توربین‌های بادی متن‌باز و به‌آسانی تعمیرپذیر (مانند مولدهای شار محوری با پره‌های چوبی تراشیده‌شده) برای تولید برق محلی."@fa . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تجارت انرژی همتا به همتا (P2P)"@fa ;
+    skos:definition "دفترهای کل غیرمتمرکز که به سازه‌های همسایه امکان می‌دهند بارهای الکتریکی مازاد را به‌طور خودکار میان خود توزیع و متعادل کنند."@fa . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فناوری‌های مکانیکی و مناسب"@fa . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پمپ‌های ضربه‌ای هیدرولیک"@fa ;
+    skos:definition "استفاده از انرژی جنبشی آب جاری برای پمپاژ بخشی از همان آب به بالادست بدون هیچ ورودی الکتریکی بیرونی."@fa . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ماشین‌های دوچرخه‌ای و جنبشی"@fa ;
+    skos:definition "استفاده از انرژی جنبشی انسان برای به‌کارانداختن لوازم مکانیکی (مخلوط‌کن، آسیاب غلات، ماشین لباسشویی) از طریق تسمه‌های انتقال مستقیم."@fa . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پمپاژ مکانیکی بادی"@fa ;
+    skos:definition "آسیاب‌های بادی سنتی چندپره که مستقیماً برای بالا کشیدن آب چاه یا هوادهی استخرها به کار می‌روند و از تبدیل الکتریکی کاملاً بی‌نیازند."@fa . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "خودکفایی در لوازم خانگی و مدیریت بار"@fa . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "لوازم خانگی با محرک مکانیکی"@fa ;
+    skos:definition "بازطراحی لوازم «هوشمند» برای کار با ورودی مکانیکی مستقیم (مانند ماشین لباسشویی پدالی، آسیاب غلات دستی) به‌منظور حذف وابستگی به شبکه."@fa . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نگهداری مواد غذایی با جرم حرارتی"@fa ;
+    skos:definition "گذر از تبرید پرمصرف مبتنی بر کمپرسور به کوزه‌های غیرفعال «زیر» (سرمایش تبخیری) و انبارهای ریشه‌ای عمیق زمین برای نگهداری مواد فسادپذیر."@fa . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مراکز پخت‌وپز خورشیدی-حرارتی"@fa ;
+    skos:definition "استفاده از کلکتورهای لوله خلأ یا متمرکزکننده‌های سهموی برای تأمین انرژی حرارتی بالا جهت پخت و جوشاندن، بدون گرمایش مقاومتی الکتریکی."@fa . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "گرمایش آب‌گرم هیدرونیک با سوخت چوب"@fa ;
+    skos:definition "ادغام حلقه‌های ثانویه آب در اجاق‌های چوبی برای تأمین آب گرم خانگی و گرمایش کف تابشی به‌عنوان محصول جانبی گرمایش ضروری فضای زمستان."@fa . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "لوازم بازیافت گرمای اتلافی"@fa ;
+    skos:definition "نصب مبدل‌های حرارتی بر فاضلاب ماشین ظرفشویی و دوش برای جذب و استفاده مجدد از انرژی حرارتی که معمولاً به فاضلاب می‌رود."@fa . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تبدیل لوازم خانگی به DC کم‌ولتاژ"@fa ;
+    skos:definition "استانداردسازی زیرساخت خانه برای ۱۲/۲۴ ولت DC جهت تغذیه مستقیم روشنایی LED، تبرید و لپ‌تاپ از بانک‌های باتری خورشیدی بدون تبدیل پرمصرف AC/DC اینورتر."@fa . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ذخیره‌سازی با مواد تغییر فاز (PCM) حرارتی"@fa ;
+    skos:definition "ادغام هیدرات‌های نمکی یا موم‌های پارافینی خاص در تجهیزات پخت‌وپز و گرمایش برای ذخیره انرژی حرارتی و آزادسازی یکنواخت در طول شب."@fa . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "گرمایش آب با تغذیه گرانشی"@fa ;
+    skos:definition "استفاده از مخازن بام خورشیدی با تحویل گرانشی که نیاز به پمپ‌های آب الکتریکی و سامانه‌های فشار را حذف می‌کند."@fa . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دستگاه دمنده-در و درزبندی پوشش حرارتی"@fa ;
+    skos:definition "«دستگاه» پوسته ساختمان؛ بیشینه‌سازی بهره‌وری انرژی با حذف نفوذ هوا و کاهش بار اصلی گرمایش/سرمایش پیش از آنکه حتی انرژی تولید شود."@fa . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سانتریفیوژ چرخه‌ای و مکانیکی"@fa ;
+    skos:definition "به‌کارگیری سانتریفیوژهای پربازده، نیروی انسانی یا موتور کم‌دور برای آب‌گیری از لباس‌شویی و کاهش انرژی لازم برای خشک‌کردن مکانیکی بعدی."@fa . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیست‌توده و انرژی گرمایی احیاکننده"@fa . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هاضم‌های خرد زیست‌گاز"@fa ;
+    skos:definition "جمع‌آوری متان حاصل از تجزیه بی‌هوازی ضایعات غذایی و فضولات انسانی برای تأمین سوخت پخت‌وپز مستقل و خارج از شبکه."@fa . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشت جنگلی کُپیس برای هیزم"@fa ;
+    skos:definition "مدیریت گونه‌های درخت تندرشد (مانند بید یا فندق) که می‌توان آن‌ها را به‌صورت چرخشی برای سوخت برداشت کرد بدون آنکه ریشه از بین برود."@fa . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "گازسازهای چوب‌گاز (گاز سنتز)"@fa ;
+    skos:definition "تبدیل زیست‌توده ضایعاتی به گاز قابل احتراق از طریق پیرولیز، برای راه‌اندازی موتورهای احتراق داخلی اصلاح‌شده یا مولدها در دوره‌های شدید کمبود برق."@fa . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ادغام زیستی و گرمایی"@fa . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیست‌سوخت‌های جلبکی و فوتوبیورآکتورها"@fa ;
+    skos:definition "پرورش سویه‌های جلبکی پرلیپید در سامانه‌های آبی بسته برای تولید پایدار بیودیزل قابل احتراق بدون تخریب خاک سطحی."@fa . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پیل‌های سوختی میکروبی (انرژی گیاهی)"@fa ;
+    skos:definition "برداشت پیوسته برق زیستی کم‌ولتاژ به‌طور مستقیم از انتقال الکترون میکروب‌های خاک و سامانه‌های ریشه گیاهان زنده."@fa . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ترمودینامیک چشم‌انداز"@fa ;
+    skos:definition "طراحی توپوگرافی فیزیکی (با استفاده از جرم حرارتی، پهنه‌های آبی و بادشکن‌ها) برای هدایت انرژی حرارتی و ایجاد چاه‌های سرد غیرفعال و تله‌های خورشیدی."@fa . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هم‌افزایی‌های حرارتی جانوری"@fa ;
+    skos:definition "ادغام ساختاری جایگاه دام با مسکن انسان برای جذب و بهره‌گیری ایمن از گرمای متابولیک محیطی تولیدشده توسط جانوران."@fa . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "عایق‌های آلی پیشرفته"@fa ;
+    skos:definition "بهره‌گیری از هوای محبوس در زیست‌مواد (پشم گوسفند، کنف، کاه) برای کاهش چشمگیر انرژی حرارتی لازم برای گرمایش یا سرمایش فضا."@fa . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برداشت مکانیکی و جنبشی پیشرفته"@fa . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برداشت انرژی پیزوالکتریک"@fa ;
+    skos:definition "ادغام مواد حساس به فشار در پیاده‌روها، جاده‌ها یا مناطق پرتردد برای تبدیل گام‌ها و حرکت فیزیکی به پالس‌های الکتریکی قابل استفاده."@fa . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مولدهای ترموالکتریک (TEG)"@fa ;
+    skos:definition "استفاده از ماژول‌های اثر زیبک برای تبدیل مستقیم اختلاف دما (مثلاً میان سطح داغ اجاق و لوله آب سرد) به برق جریان مستقیم."@fa . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برداشت انرژی جوی"@fa ;
+    skos:definition "پژوهش بر روش‌های جذب بارهای الکتریکی ساکن از جو یا اختلاف پتانسیل میان زمین و سازه‌های مرتفع رسانا."@fa . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تقویت فشار هیدرولیک"@fa ;
+    skos:definition "استفاده از سیلندرهای سیال غیرفعال در مقیاس کوچک برای تقویت نیروی مکانیکی در کارهای تخصصی مانند شکافتن چوب سنگین یا خردکردن بدون برق."@fa . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برداشت باد با هندسه متغیر"@fa ;
+    skos:definition "طراحی زاویه پره‌های توربین بادی که به‌صورت مکانیکی—نه الکترونیکی—تنظیم می‌شود تا دور بهینه در سرعت‌های بسیار متغیر باد حفظ شود."@fa . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بهینه‌سازی و توزیع سامانه‌ها"@fa . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آبشار حرارتی (مدیریت اگزرژی)"@fa ;
+    skos:definition "برنامه‌ریزی زیرساخت به‌گونه‌ای که گرمای درجه‌بالا نخست در فرایندهای صناعی استفاده شود، سپس به درجه‌متوسط برای گرمایش و به درجه‌پایین برای کنترل اقلیم گلخانه آبشار یابد."@fa . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "عایق طبیعی چگال انرژی (خلأ و آئروژل)"@fa ;
+    skos:definition "نوآوری در عایق‌کاری سنتی با ترکیب کاه/الیاف و مواد شبه‌آئروژل پربازده (مانند رس غنی از سیلیس) برای دستیابی به درجه‌های «فوق‌عایق»."@fa . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سرمایش تابشی غیرفعال (تابشگرهای آسمانی)"@fa ;
+    skos:definition "استفاده از پنل‌های سطح گزینشی رو به چاه سرد فضای عمیق برای سرمایش غیرفعال سیالات حتی در روزهای گرم و آفتابی."@fa . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ترمز بازیاب برای سامانه‌های مکانیکی"@fa ;
+    skos:definition "طراحی سامانه‌های قرقره و چرخ‌دنده که انرژی معمولاً تلف‌شده در توقف یا فرود سازوکارهای حمل بار را بازیابی می‌کنند."@fa . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ذخیره‌سازی هیدروژن الکترولیتی"@fa ;
+    skos:definition "ایجاد سامانه‌های محلی و خارج از شبکه که از انرژی مازاد خورشیدی/بادی برای شکافت آب به هیدروژن جهت ذخیره‌سازی بلندمدت سوخت استفاده می‌کنند، برای به‌کارگیری در پیل‌های سوختی یا مشعل‌ها."@fa . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سخت‌افزار بازمصرف‌شده و تبدیل پسماند به انرژی"@fa . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آلترناتورهای بازیافتی و سیم‌پیچی مجدد استاتور"@fa ;
+    skos:definition "تبدیل آلترناتورهای خودرویی دورریز به مولدهای آهنربای دائم (PMG) برای تولید برق بادی یا آبی خارج از شبکه."@fa . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پیرولیز ضایعات به انرژی"@fa ;
+    skos:definition "پردازش ضایعات کشاورزی، زیستی و غیرقابل بازیافت در محیط‌های کم‌اکسیژن و پرحرارت برای استخراج گاز سنتز قابل احتراق و زیست‌نفت."@fa . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تبادل هوای زمین‌گرمایی (لوله‌های زمینی)"@fa ;
+    skos:definition "دفن عمیق لوله‌های تهویه زیر خط یخبندان برای بهره‌گیری از دمای ثابت زیرزمینی زمین جهت کنترل اقلیم غیرفعال و بی‌انرژی."@fa . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بیشینه‌سازی زیست‌توده فتوسنتزی"@fa ;
+    skos:definition "کشت عمدی گیاهان تندرشد C4 به‌طور خاص به‌عنوان باتری زیستی متراکم و بازآفرین برای گرمایش حرارتی."@fa . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "باتری‌های چرخ‌لنگ جنبشی"@fa ;
+    skos:definition "استفاده از چرخ‌های چرخان فولادی یا بتنی سنگین و کم‌اصطکاک برای ذخیره انرژی جنبشی مکانیکی جهت کارهای مکانیکی کوتاه‌مدت و پربازده."@fa . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حاکمیت آب و هیدرولوژی"@fa ;
+    skos:definition "این حوزه برداشت، تصفیه و حفظ منابع آب را به‌صورت غیرمتمرکز پوشش می‌دهد. بر سامانه‌های غیرفعال و یکپارچگی بوم‌شناختی برای تضمین امنیت دائمی آب مستقل از خطوط لوله شهری تأکید دارد."@fa . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برداشت غیرفعال و خاک‌ریزی"@fa . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی خط کلیدی و آب‌بندهای خاکی"@fa ;
+    skos:definition "فنون شکل‌دهی زمین که آب باران را در چشم‌انداز کند، نفوذ و پخش می‌کنند تا خاک‌ها به‌طور غیرفعال آبیاری و آبخوان‌ها تغذیه شوند."@fa . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معماری جمع‌آوری آب باران"@fa ;
+    skos:definition "طراحی سطوح بام، انحراف‌دهنده‌های شست‌وشوی اولیه و آب‌انبارهای محلی برای جمع‌آوری و ذخیره بارش برای مصرف خانگی."@fa . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حوضچه‌های شبنم و برداشت مه"@fa ;
+    skos:definition "زیرساخت کم‌فناوری با بهره‌گیری از میعان و توپوگرافی محلی برای جذب رطوبت جو در اقلیم‌های خشک."@fa . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تصفیه و پالایش طبیعی"@fa . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فیلترهای زیستی شنی و زغالی"@fa ;
+    skos:definition "سامانه‌های فیلتراسیون چندلایه و غیربرقی با استفاده از شن، ماسه و بیوچار فعال برای حذف عوامل بیماری‌زا و فلزات سنگین."@fa . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "گیاه‌پالایی و بسترهای نی"@fa ;
+    skos:definition "استفاده از گیاهان آبی خاص و بوم‌سازگان تالابی برای فیلتر و پردازش ایمن آب خاکستری جهت استفاده مجدد کشاورزی."@fa . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شیرین‌سازی و تقطیر خورشیدی"@fa ;
+    skos:definition "استفاده از انرژی حرارتی خورشیدی غیرفعال برای تبخیر و میعان آب خالص از منابع شور یا آلوده."@fa . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سامانه‌های غذایی و کشاورزی‌بوم‌شناسی"@fa ;
+    skos:definition "تمرکز بر تولید غذایی تاب‌آور و کم‌نهاده که خاک سطحی را احیا و زنجیره‌های تأمین را محلی می‌کند. این حوزه کشاورزی پتروشیمیایی را رد می‌کند و به نفع امنیت غذایی چرخه‌بسته و چندنسلی است. همچنین شامل: ۱۶. کشاورزی و کشاورزی‌بوم‌شناسی: کشت تکاملی: این حوزه بر تکامل آرام و تدریجی سامانه‌های غذایی تمرکز دارد؛ گذار از کشاورزی صنعتی و شکننده به چندکشت‌های چندساله و استوار. اولویت آن زیست‌شناسی خاک، تنوع ژنتیکی و ادغام کشاورزی در مسیر تکاملی طبیعی چشم‌انداز است."@fa . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشاورزی چندساله و جنگل‌های خوراکی"@fa . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشاورزی سینتروپیک و کشت جانشینی"@fa ;
+    skos:definition "الگوبرداری از معماری جنگل طبیعی برای پرورش سامانه‌های غذایی پربازده و کشت مخلوط که به هیچ کود بیرونی نیاز ندارند."@fa . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدیریت باغ و جنگل‌چرا"@fa ;
+    skos:definition "ادغام درختان مثمر با جانوران چراکننده برای بیشینه‌سازی کارایی زمین و ساخت پیوسته ماده آلی خاک."@fa . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پرماکالچر شهری و خردمقیاس"@fa ;
+    skos:definition "تولید غذایی متراکم و بسته‌حلقه برای فضاهای محدود، شامل کشت عمودی و چرخه محلی مواد مغذی."@fa . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نگهداری و ذخیره‌سازی عمیق"@fa . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیرزمین‌های ریشه و انبار خنک‌شده با خاک"@fa ;
+    skos:definition "سازه‌های زیرزمینی با بهره‌گیری از دمای محیطی زمین برای نگهداری سبزی‌های ریشه‌ای و محصولات مقاوم در زمستان."@fa . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخمیر لاکتیکی و نمک‌سود کردن"@fa ;
+    skos:definition "روش‌های سنتی و کم‌انرژی نگهداری با استفاده از باکتری‌های مفید برای ذخیره ایمن محصولات برداشت‌شده و افزایش ارزش غذایی."@fa . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "خشک‌کردن و دودی‌کردن خورشیدی"@fa ;
+    skos:definition "فنون غیرفعال کاهش رطوبت برای نگهداری میوه‌ها، گوشت‌ها و گیاهان دارویی با پایداری چندساله."@fa . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فناوری اطلاعات و حاکمیت داده"@fa ;
+    skos:definition "این حوزه زیرساخت دیجیتال لازم برای توزیع دائمی و تغییرناپذیر دانش را ایجاد می‌کند. سرمایه‌داری نظارتی را رد می‌کند و بر حریم خصوصی، ماندگاری رمزنگاری‌شده و حقیقت‌های انسان‌نوشته تأکید دارد."@fa . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بایگانی دائمی و ذخیره‌سازی غیرمتمرکز"@fa . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دفاتر داده دائمی"@fa ;
+    skos:definition "استفاده از فناوری‌های بلاک‌ویو غیرمتمرکز (مانند Arweave) برای تضمین نگهداری ۲۵۰ ساله و بیشتر دانش حیاتی بدون فرسایش سرورهای متمرکز."@fa . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیرساخت بدون پول‌سازی"@fa ;
+    skos:definition "پلتفرم‌هایی که کاملاً بر معماری حریم خصوصی به‌صورت پیش‌فرض بنا شده‌اند و بر این فلسفه عمل می‌کنند که داده کاربر کالا نیست."@fa . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کتابخانه‌های دیجیتال حاکمیتی (D-Libraries)"@fa ;
+    skos:definition "مخازن غیرقابل سانسور و در دسترس جهانی که برای کتابداران، نویسندگان و بایگانان داده طراحی شده‌اند تا متون عمومی و تاریخی را حفاظت کنند."@fa . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "یکپارچگی معرفتی و معماری شبکه"@fa . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اصالت تألیف انسانی (D-SAFE)"@fa ;
+    skos:definition "چارچوب‌های راستی‌آزمایی برای تضمین توزیع صرفاً محتوای تألیف‌شده توسط انسان در پلتفرم‌ها و ایجاد پناهگاه‌هایی عاری از آلودگی مصنوعی یا تولیدشده با هوش مصنوعی."@fa . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نرم‌افزار محلی‌محور و آفلاین‌پذیر"@fa ;
+    skos:definition "برنامه‌هایی که برای کارکرد کاملاً آفلاین طراحی شده‌اند و تنها در صورت وجود اتصال با شبکه‌های همتا به همتای غیرمتمرکز همگام می‌شوند."@fa . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "گره‌های خودمیزبان و شبکه‌بندی مش"@fa ;
+    skos:definition "توانمندسازی جوامع برای میزبانی زیرساخت داده محلی خود و ارتباط از طریق رادیوهای محلی و مسیریاب‌های مش."@fa . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سلامت و پزشکی کل‌نگر"@fa ;
+    skos:definition "گذار از سامانه‌های پزشکی بسیار متمرکز و وابسته به زنجیره تأمین به سوی مراقبت پیشگیرانه محلی، گیاه‌درمانی و شیوه‌های درمانی مدیریت‌شده توسط جامعه."@fa . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طب گیاهی و داروخانه"@fa . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشت گیاهان دارویی"@fa ;
+    skos:definition "پرورش، جمع‌آوری و فرآوری دارونامه‌های محلی (تنتور، مرهم و ضماد) برای مداخله پزشکی خط اول."@fa . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "قارچ‌درمانی"@fa ;
+    skos:definition "استفاده از گونه‌های خاص قارچ برای حمایت ایمنی، سلامت شناختی و کاربردهای ضدباکتریایی."@fa . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دانش درمانی بین‌نسلی"@fa ;
+    skos:definition "حفظ و به‌کارگیری دانش پزشکی سنتی و زیست‌بومی و درمان‌های عامیانه."@fa . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مراقبت پیشگیرانه و سلامت جسمانی"@fa . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "غذا به‌عنوان دارو (خودمختاری تغذیه‌ای)"@fa ;
+    skos:definition "استفاده از غذاهای غنی از مواد مغذی، تخمیری محلی و تصفیه‌نشده برای حفظ سلامت متابولیک پایه."@fa . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تجربه بدنی و رهاسازی تروما"@fa ;
+    skos:definition "تمرین‌های جامعه‌محور برای رسیدگی به بی‌نظمی دستگاه عصبی و پردازش تروماهای جمعی یا فردی."@fa . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مامایی و مراقبت تسکینی غیرمتمرکز"@fa ;
+    skos:definition "پشتیبانی از گذارهای تولد و پایان زندگی درون جامعه با تکیه بر درمانگران محلی به‌جای مراکز نهادی."@fa . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آموزش و تربیت غیرمتمرکز"@fa ;
+    skos:definition "بازتعریف چگونگی انتقال دانش و مهارت میان نسل‌ها؛ گذار از آموزش استاندارد و صنعتی به یادگیری تجربی، خودگردان و یکپارچه با جامعه. همچنین شامل: ۳۴. آموزش و انتقال مهارت: تمرکز بر چگونگی انتقال مؤثر دانش به آیندگان."@fa . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "یادگیری تجربی و خودمختار"@fa . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدرسه‌زدایی و آموزش خودگردان"@fa ;
+    skos:definition "امکان پیروی فراگیران از کنجکاوی ذاتی و ادغام آموزش به‌طور مستقیم در بقا و فعالیت‌های روزمره جامعه."@fa . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدارس جنگلی و یادگیری مکان‌محور"@fa ;
+    skos:definition "بنیان‌گذاری آموزش کاملاً درون زیست‌بوم محلی و آموزش بوم‌شناسی، گیاه‌شناسی و بقا به‌عنوان دانش پایه."@fa . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کارآموزی صنفی"@fa ;
+    skos:definition "احیای مربی‌گری مستقیم و عملی که در آن مشاغل (ساختمان‌سازی، کشاورزی، کدنویسی) از طریق کاربرد عملی و واقعی آموزش داده می‌شوند."@fa . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برنامه‌های درسی متن‌باز"@fa . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اشتراک مهارت غیرمتمرکز"@fa ;
+    skos:definition "پلتفرم‌ها و قطب‌های جامعه‌محور اختصاص‌یافته به مبادله دانش عملی بدون دروازه‌بانی نهادی یا موانع مالی."@fa . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انتقال دانش بین‌نسلی"@fa ;
+    skos:definition "ایجاد فرصت‌های ساختاریافته برای انتقال دانش عمیق تاریخی، فرهنگی و عملی از سالمندان به جوانان."@fa . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "علم مواد و ساخت کم‌فناوری"@fa ;
+    skos:definition "ایجاد روش‌های تولید محلی برای ابزارها و مواد ضروری، با اولویت دادن به عناصر طبیعی، بازیابی ضایعات و فرایندهایی که بدون زنجیره‌های تأمین جهانی قابل نگهداری‌اند. همچنین شامل: ۳۵. علم مواد و ساخت کم‌فناوری (پیشرفته): تمرکز بر سنتز و پالایش مواد در مقیاس محلی."@fa . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "متالورژی و آهنگری بومی"@fa . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بازیافت ضایعات و ذوب خرد"@fa ;
+    skos:definition "بازیابی و ذوب فلزات رهاشده (آلومینیوم، فولاد) به شمش قابل استفاده با کوره‌های محلی خورشیدی یا زیست‌توده با دمای بالا."@fa . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آهنگری و ساخت ابزار"@fa ;
+    skos:definition "آهنگری دستی ابزارهای ضروری، ادوات کشاورزی و سخت‌افزار سازه‌ای با کمترین ورودی انرژی."@fa . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فلزکاری سرد"@fa ;
+    skos:definition "شکل‌دهی و استفاده از فلزات از طریق اهرم فیزیکی، پرچ‌کاری و تاشدن به‌جای جوشکاری پرمصرف انرژی."@fa . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پلیمرهای طبیعی و صنایع‌دستی خاکی"@fa . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیست‌پلاستیک‌ها و ساخت با میسلیوم"@fa ;
+    skos:definition "مهندسی جایگزین‌های زیست‌تخریب‌پذیر برای پلاستیک‌های نفتی با استفاده از نشاسته‌ها، پسماندهای کشاورزی و شبکه‌های قارچی."@fa . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شیشه‌دمی و ریخته‌گری ماسه"@fa ;
+    skos:definition "تولید محلی شیشه برای پنجره‌های خورشیدی غیرفعال، ذخیره‌سازی مایعات و توده‌های حرارتی."@fa . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سرامیک و سفال"@fa ;
+    skos:definition "استفاده از رسوبات رسی محلی برای ذخیره‌سازی غذا، تصفیه آب و آجرهای نسوز مقاوم به حرارت بالا."@fa . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نساجی و تولید پوشاک اخلاقی"@fa ;
+    skos:definition "گذار از مد سریع و میکروپلاستیک‌ها به سوی تولید پارچه محلی و زیست‌تخریب‌پذیر، با تأکید بر دوام، تعمیر و فرآوری طبیعی."@fa . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الیاف احیاکننده"@fa . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الیاف پوستی (کنف، کتان، گزنه)"@fa ;
+    skos:definition "کشت و فرآوری الیاف گیاهی پربازده و بادوام که به کودهای پتروشیمی نیاز ندارند و آب کمی مصرف می‌کنند."@fa . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الیاف حیوانی اخلاقی"@fa ;
+    skos:definition "استفاده از پشم، آلپاکا و ابریشم به‌صورت ایمن در سامانه‌های چرای جامع و جنگل‌کشاورزی."@fa . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "صنایع چرم و دباغی طبیعی"@fa ;
+    skos:definition "فرآوری پوست با دباغی مغزی یا پوست درختان محلی (تانن‌ها) بدون مواد شیمیایی کروم بسیار سمی."@fa . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تولید و چرخش دایره‌ای"@fa . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "داربافی و بافندگی دستی"@fa ;
+    skos:definition "تولید غیرمتمرکز و مکانیکی پارچه با دارهای چوبی دست‌ساز."@fa . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "رنگرزی گیاهی طبیعی"@fa ;
+    skos:definition "استفاده از ریشه‌ها، برگ‌ها و مواد معدنی (مانند روناس، نیل، آهن) برای رنگ‌آمیزی منسوجات بدون پساب سمی."@fa . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "وصله‌کاری نمایان و بازیافت خلاقانه"@fa ;
+    skos:definition "برخورد با تعمیر پوشاک (مانند دوخت ساشیکو) به‌عنوان یک هنر برای افزایش نامحدود عمر منسوجات."@fa . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حمل‌ونقل و تحرک آهسته"@fa ;
+    skos:definition "بازتصور لجستیک و جابه‌جایی انسان بدون اتکا به سوخت‌های فسیلی یا زیرساخت خودروهای برقی بسیار پیچیده و غیرقابل تعمیر."@fa . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دریانوردی و آبراه‌های کم‌اثر"@fa . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حمل‌ونقل باری با بادبان و لجستیک بادمحور"@fa ;
+    skos:definition "جابه‌جایی کالاهای فله در اقیانوس‌ها و رودخانه‌ها با فناوری پیشرفته بادبان و طناب‌بندی بدون انتشار."@fa . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شبکه‌های کانال و شناورهای نیروی انسانی"@fa ;
+    skos:definition "استفاده از آبراه‌های محلی، قایق‌های کانو و بارج‌ها برای حمل‌ونقل سنگین کم‌مصرف انرژی."@fa . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشش مکانیکی و حیوانی"@fa . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دوچرخه‌های باری و خودروهای پدالی"@fa ;
+    skos:definition "حمل‌ونقل نیروی انسانی اصلاح‌شده برای بارهای سنگین، ابزارها و تجارت محلی."@fa . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نیروی حیوانات بارکش"@fa ;
+    skos:definition "به‌کارگیری گاو، اسب یا قاطر برای حمل‌ونقل سنگین کوتاه‌مسافت و شخم کشاورزی در جایی که تراکتورهای مکانیکی ناپایدارند."@fa . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حمل‌ونقل گرانشی و ریلی کابلی"@fa ;
+    skos:definition "استفاده از توپوگرافی طبیعی برای انتقال کالا به پایین یا استفاده از وزنه‌های تعادلی برای بالا بردن مواد در شیب‌های تند."@fa . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ارزش‌آفرینی از پسماند و چرخش عمیق"@fa ;
+    skos:definition "برخورد با همه پسماندها به‌عنوان نهاده‌ای برای سامانه‌ای نو. این حوزه بر پاک‌سازی آلودگی موجود و تضمین تولید صفر خروجی سمی توسط سکونتگاه‌های انسانی تمرکز دارد. همچنین شامل: ۳۶. ارزش‌آفرینی از پسماند و چرخش عمیق (پیشرفته): تمرکز بر سامانه‌های یکپارچه و سطح‌بالا که چرخه همه خروجی‌ها را می‌بندند. | ۲۵. ارزش‌آفرینی از پسماند و چرخش عمیق (پیشرفته): تمرکز بر سامانه‌های یکپارچه و سطح‌بالا که چرخه همه خروجی‌ها را می‌بندند."@fa . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پالایش زیستی"@fa . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "قارچ‌پالایی"@fa ;
+    skos:definition "به‌کارگیری قارچ‌های خاص (مانند قارچ صدفی) برای تجزیه نشت‌های پتروشیمی، پلاستیک‌ها و آلودگی فلزات سنگین در خاک."@fa . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تولید بیوچار"@fa ;
+    skos:definition "پیرولیز پسماند آلی به شبکه کربنی پایدار که کربن را هزاران سال ترسیب می‌کند و زیستگاه متراکمی برای میکروب‌های خاک است."@fa . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هاضم‌های مگس سرباز سیاه (BSF)"@fa ;
+    skos:definition "استفاده از لاروهای حشرات خاص برای فرآوری سریع حجم زیاد پسماند غذایی به پروتئین باکیفیت (برای طیور) و فضولات بارور."@fa . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دایره‌ای‌سازی ساختاری"@fa . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی برای تخریب‌پذیری (DfD)"@fa ;
+    skos:definition "مهندسی محصولات فیزیکی و ساختمان‌ها به‌گونه‌ای که در پایان عمر به‌راحتی از هم جدا شوند و مواد خام آن‌ها به‌طور کامل بازیابی شود."@fa . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پروتکل «صفر دفن زباله»"@fa ;
+    skos:definition "توافق‌های اجتماعی و زیرساخت فیزیکی طراحی‌شده برای رهگیری، تفکیک و فرآوری کامل ۱۰۰٪ پسماند شهری."@fa . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "امنیت جامعه و تاب‌آوری در برابر بلایا"@fa ;
+    skos:definition "چارچوب‌هایی برای حفاظت از جوامع، دانش و زیرساخت‌ها در برابر شوک‌های سیستمی، بلایای طبیعی و تجاوز بیرونی بدون اتکا به نیروهای نظامی دولتی. همچنین شامل: ۲۶. تاب‌آوری و تداوم در بحران: تمرکز بر حفظ عملیات حیاتی در شرایط شدید و پایدار. | ۱۹. تاب‌آوری در برابر بلایا و آمادگی اضطراری: تمرکز بر حفظ کارکردهای جامعه در بحران‌ها از طریق آمادگی غیرمتمرکز و کم‌فناوری."@fa . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "واکنش خودمختار"@fa . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تriage اضطراری غیرمتمرکز (CERT)"@fa ;
+    skos:definition "آموزش امدادگران اولیه به رهبری جامعه برای اورژانس‌های پزشکی، آتش‌سوزی و ریزش سازه‌ها."@fa . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دفاع متقابل و کاهش تنش"@fa ;
+    skos:definition "سازمان‌دهی ساختارهای دفاعی غیرخشونت‌آمیز جامعه با تمرکز بر کاهش تهدید، آگاهی موقعیتی و اعمال مرزها."@fa . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ذخایر غذا و انرژی"@fa ;
+    skos:definition "ایجاد ذخایر بسیار محافظت‌شده و غیرمتمرکز از بذرهای بومی، لوازم پزشکی و ذخیره‌سازی انرژی بلندمدت برای شکست‌های حاد سیستمی."@fa . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ارتباطات تاب‌آور"@fa . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "رادیو آماتوری و رله‌های خارج از شبکه"@fa ;
+    skos:definition "نگهداری سخت‌افزار فیزیکی و دانش عملیاتی برای ارتباط جهانی هنگام فروپاشی شبکه‌های دیجیتال."@fa . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پیام‌رسانی مخفی و آنالوگ"@fa ;
+    skos:definition "روش‌های امن و غیردیجیتال برای اشتراک اطلاعات حیاتی در یک منطقه محلی در زمان نظارت شدید یا شکست فناوری."@fa . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی و اخلاق پرماکالچر"@fa . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اخلاق بنیادین (مراقبت از زمین، مراقبت از مردم، تقسیم عادلانه)"@fa ;
+    skos:definition "حاکم بر همه طراحی‌های کشاورزی و اجتماعی با تضمین سلامت بوم‌شناختی، کرامت انسانی و بازتوزیع مازاد به درون سامانه."@fa . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برنامه‌ریزی پهنه و بخش"@fa ;
+    skos:definition "سامان‌دهی فضایی عناصر مزرعه بر پایه بسامد استفاده (پهنه ۰ تا ۵) و مدیریت راهبردی انرژی‌های وحشی ورودی (بخش‌های خورشید، باد، آتش و آب)."@fa . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مشاهده و خوانش سایت (SADIMET)"@fa ;
+    skos:definition "عمل بنیادین مشاهده طولانی و اندیشمندانه (پیمایش، ارزیابی، طراحی، اجرا، نگهداشت، ارزشیابی، اصلاح) پیش از هر مداخله فیزیکی."@fa . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انباشت کارکردها (عناصر چندکارکردی)"@fa ;
+    skos:definition "طراحی چشم‌انداز به‌گونه‌ای که هر عنصر دست‌کم سه کارکرد داشته باشد (مثلاً یک برکه آبیاری، جرم حرارتی و زیستگاه آبی فراهم می‌کند)."@fa . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بیشینه‌سازی اثر لبه"@fa ;
+    skos:definition "طراحی مرزهای پیچیده و موج‌دار میان بوم‌سازگان‌های متفاوت (مانند جنگل و مرتع) برای افزایش تصاعدی تنوع زیستی و بازده زیستی در محل تلاقی."@fa . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مکان نسبی و پیوستگی اجزا"@fa ;
+    skos:definition "چیدمان عناصر مزرعه به‌گونه‌ای که خروجی ضایعات یکی بی‌درنگ به ورودی لازم دیگری تبدیل شود (مثلاً قرار دادن مرغدانی درست بالادست بستر کمپوست)."@fa . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هدایت جانشینی زیستی"@fa ;
+    skos:definition "طراحی عامدانه تحول چشم‌انداز از خاک لخت، از طریق علف‌های هرز پیشگام و لایه‌های درختچه‌ای، و سرانجام به تاج‌پوش جنگل اوج."@fa . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دستکاری خرداقلیم"@fa ;
+    skos:definition "بهره‌گیری از خاک‌ریزی، کاشت متراکم و پهنه‌های آبی برای ایجاد جیب‌های محلی هوای گرم‌تر، خنک‌تر یا مرطوب‌تر جهت پشتیبانی از بقای محصولات متنوع."@fa . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جذب و ذخیره انرژی"@fa ;
+    skos:definition "رهگیری آب، نور خورشید و زیست‌توده در زمان فراوانی و ذخیره غیرفعال آن‌ها در چشم‌انداز برای دوره‌های خشکسالی یا زمستان."@fa . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بهره‌گیری و ارزش‌گذاری تنوع"@fa ;
+    skos:definition "ساخت سامانه‌های کشاورزی بسیار تاب‌آور با تکیه بر تنوع گسترده ژنتیک گیاهی و جانوری، تا یک بیماری یا رویداد اقلیمی نتواند کل زنجیره غذایی را فروپاشد."@fa . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کاربرد عملی پرماکالچر"@fa . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نقشه‌برداری پهنه و بخش"@fa ;
+    skos:definition "راهنماها و مطالعات موردی درباره سامان‌دهی عناصر مزرعه بر پایه بسامد استفاده و انرژی‌های وحشی ورودی."@fa . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پرماکالچر شهری و خردمقیاس"@fa ;
+    skos:definition "راهنماهای تولید غذایی متراکم و بسته‌حلقه متناسب با فضاهای محدود و زمین‌های کوچک."@fa . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دامداری و ادغام آن"@fa . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدیریت جامع مرتع"@fa ;
+    skos:definition "متونی درباره چرای گروهی، جنگل‌چرا و بهره‌گیری از نشخوارکنندگان برای افزایش عمق خاک سطحی و ترسیب کربن."@fa . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تراکتورهای پرنده و مدیریت آفات"@fa ;
+    skos:definition "ادبیات بهره‌گیری از سامانه‌های متحرک طیور برای مدیریت چرخه زندگی آفات و توزیع آلی باروری."@fa . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زنبورداری و پرورش گرده‌افشان‌ها"@fa ;
+    skos:definition "عمل زنبورداری، مدیریت کندو و طراحی چشم‌اندازهایی که از جمعیت گرده‌افشان‌های وحشی پشتیبانی می‌کنند."@fa . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تکنیک‌های پیشرفته کشت"@fa . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "باغبانی درختان مثمر و تبادل پیوندک"@fa ;
+    skos:definition "روش‌شناسی‌های تفصیلی پیوند، هرس و حفظ ژنتیک بومی سازگار با اقلیم در درختان میوه و مغزدار."@fa . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "قارچ‌کاری و ادغام قارچ‌ها"@fa ;
+    skos:definition "علم و عمل تلقیح بسترها و کف جنگل با گونه‌های قارچ خوراکی و دارویی."@fa . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "باغ‌کاری بازار و گیاهان یک‌ساله زیست‌متراکم"@fa ;
+    skos:definition "فنون تولید سبزیجات کم‌خاک‌ورزی و پربازده با بهره‌گیری از بسترهای برآمده دائمی و کشت جانشینی متراکم."@fa . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "خاک‌ریزی و باروری"@fa . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "خاک‌ریزی‌های هیدرولوژیک"@fa ;
+    skos:definition "راهنماهای مهندسی برای ساخت آب‌بندهای خاکی، شخم خط کلیدی و پله‌بندی برای جذب و ذخیره غیرفعال آب در چشم‌انداز."@fa . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کمپوست‌سازی و اصلاح‌کننده‌های زیستی"@fa ;
+    skos:definition "شیمی و زیست‌شناسی کمپوست داغ، کرم‌پروری، تلقیح بیوچار و چای کمپوست هوادهی‌شده."@fa . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بنیاد خاک و زیستی"@fa . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدیریت شبکه میکوریزا"@fa ;
+    skos:definition "پرورش عامدانه روابط هم‌زیستی قارچی در خاک برای بیشینه‌سازی فراهمی زیستی مواد مغذی و تاب‌آوری ریشه درختان."@fa . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اصلاح‌کننده‌های زیستی مایع (چای کمپوست)"@fa ;
+    skos:definition "دم‌کردن مایه‌های هوادهی‌شده و غنی از میکروب برای بازسازی سریع زیست‌شناسی خاک تخریب‌شده بدون اتکا به کودهای شیمیایی."@fa . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "چرخه‌های باروری درجا"@fa ;
+    skos:definition "بهره‌گیری از زیست‌توده درون‌مزرعه‌ای (کُپیس‌کاری، کود سبز) برای تولید همه باروری لازم درون مرز ملک و گذار تدریجی از نهاده‌های بیرون‌مزرعه‌ای."@fa . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سامانه‌های چندساله و توالی‌محور"@fa . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تحول جنگل خوراکی"@fa ;
+    skos:definition "مدیریت مناظر خوراکی از طریق کاشت توالی‌محور، که در آن گیاهان یک‌ساله با بلوغ لایه‌های چندساله آجیل، میوه و گیاهان دارویی به‌تدریج حذف می‌شوند."@fa . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اگروفارستری سینتروپیک"@fa ;
+    skos:definition "هم‌راستاسازی الگوهای کاشت با چرخه‌های طبیعی بلوغ جنگل، ایجاد سامانه‌های غذایی متراکم و پربازده که با گذشت زمان خاک را بهبود می‌بخشند."@fa . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حاکمیت و سازگاری بذرهای بومی موروثی"@fa ;
+    skos:definition "ذخیره و بازکاشت بذرهایی که سازگاری اقلیمی محلی را تقویت می‌کنند و به‌تدریج ذخایر ژنتیکی مقاوم برای زیست‌بوم خاص را تکامل می‌بخشند."@fa . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدیریت یکپارچه منظر"@fa . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "چرای مدیریت‌شده کل‌نگر (چرای گله‌ای متراکم)"@fa ;
+    skos:definition "تقلید رفتار گله‌های وحشی با دام برای تحریک بازیابی مرتع، ترسیب کربن و افزایش عمق خاک سطحی از طریق چرخه‌های چرای کنترل‌شده و متراکم."@fa . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سامانه‌های سیلوپستور"@fa ;
+    skos:definition "توسعه هم‌زمان دامداری و تولید چوب در یک زمین برای بهبود بهره‌وری زمین، رفاه حیوانات و پایداری خرداقلیم."@fa . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "چرخه‌های بسته آکواپونیک"@fa ;
+    skos:definition "ادغام تولید پروتئین آبزی (ماهی، سخت‌پوستان) با رشد گیاهی هیدروپونیک برای ایجاد قطب غذایی هم‌زیستی با بازچرخانی مواد مغذی."@fa . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ابزارها و زیرساخت‌های تحول‌آفرین"@fa . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مکانیزاسیون مناسب در مقیاس خرد"@fa ;
+    skos:definition "استفاده از ابزارهای کوچک‌مقیاس، کم‌مصرف یا نیروی انسانی که کشاورزی دقیق را بدون فشرده‌سازی خاک یا نیاز به سرمایه‌گذاری عظیم ممکن می‌سازند."@fa . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حسگرهای هوشمند زیست‌بوم"@fa ;
+    skos:definition "به‌کارگیری پایش محیطی کم‌مصرف و محلی برای تنظیم تدریجی آبیاری و تراکم کاشت بر پایه بازخورد خرداقلیمی در زمان واقعی."@fa . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدیریت یکپارچه آفات و بیماری‌ها (IPDM)"@fa . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جذب شکارگرهای زیستی"@fa ;
+    skos:definition "پرورش فعال زیستگاه برای حشرات سودمند (مانند مگس‌های گل، بالتوری‌ها و سوسک‌های شکارگر) به منظور مدیریت طبیعی جمعیت آفات."@fa . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حمایت ایمنی گیاهی"@fa ;
+    skos:definition "استفاده از عصاره‌های تخمیری گیاهی (مانند سیلیس دم‌اسب و اسید سالیسیلیک بید) برای تقویت مقاومت محصولات در برابر عوامل بیماری‌زا و تنش‌های محیطی."@fa . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پناهگاه‌ها و کاشت گیاهان تله"@fa ;
+    skos:definition "کاشت راهبردی محصولات کم‌ارزش برای منحرف کردن آفات از محصولات غذایی اصلی و حفظ تعادل بوم‌شناختی بدون مداخله شیمیایی."@fa . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حاکمیت ژنتیکی و بذر"@fa . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اصلاح گیاهی مشارکتی"@fa ;
+    skos:definition "همکاری در شبکه‌های اجتماعی برای گزینش و اصلاح واریته‌های زراعی که در خرداقلیم‌های محلی خاص عملکرد بسیار خوبی دارند."@fa . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تکثیر شبیه‌سازی‌شده و تبادل پیوندک"@fa ;
+    skos:definition "مستندسازی و اشتراک‌گذاری نظام‌مند پیوندهای موفق درختان میوه و تقسیم گیاهان برای حفظ ژنتیک میراثی سازگار با محل."@fa . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "چرخه منابع و انرژی"@fa . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی آبیاری ثقلی"@fa ;
+    skos:definition "استفاده از توپوگرافی طبیعی و شبکه‌های تراس‌بندی برای رساندن آب به محصولات از طریق نیروی گرانش و حذف نیاز به سامانه‌های پمپاژ برقی."@fa . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پایش خودکار خاک با انرژی خورشیدی"@fa ;
+    skos:definition "استقرار حسگرهای کم‌انرژی برای ردیابی رطوبت و سطوح مواد مغذی در زمان واقعی، امکان‌پذیر ساختن راهبردهای آبیاری دقیق و کم‌آب."@fa . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سامانه‌های تولید تخصصی"@fa . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اگروفارستری قارچی"@fa ;
+    skos:definition "تلقیح کف جنگل و ناحیه ریشه درختان با گونه‌های قارچ خوراکی برای تبدیل ضایعات چوب به محصولات پروتئینی باارزش."@fa . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ادغام زنبورداری و گرده‌افشان‌ها"@fa ;
+    skos:definition "طراحی مناظر مزرعه برای پشتیبانی از جمعیت‌های سالم و خودپایدار زنبور و گرده‌افشان‌های وحشی و تضمین عملکرد پایدار میوه و سبزی."@fa . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشاورزی در خرداقلیم زیرزمینی"@fa ;
+    skos:definition "استفاده از سازه‌های خاک‌پوش (مانند والیپینی) برای گسترش فصل رشد در سراسر سال با بهره‌گیری از پایداری زمین‌گرمایی غیرفعال."@fa . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اگروفارستری پیشرفته و پرورش چوب"@fa . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدیریت شاخه‌زنی و سرشاخه‌زنی"@fa ;
+    skos:definition "برداشت دوره‌ای گونه‌های خاص درختی (مانند بید، فندق و شاه‌بلوط) بالاتر از سطح زمین برای تولید پیوسته چوب صنایع‌دستی، دسته ابزار و سوخت بدون کشتن درخت مادر."@fa . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشت نواری در مقیاس وسیع"@fa ;
+    skos:definition "ادغام ردیف‌های با فاصله زیاد درختان چوبی یا آجیلی ریشه‌عمیق با سامانه‌های سنتی غلات یا مرتع برای بیشینه‌سازی کارایی کاربری زمین، کاهش تبخیر و ایجاد حفاظ بادشکن."@fa . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سامانه‌های درختان علوفه‌ای (علوفه سیلوپستورال)"@fa ;
+    skos:definition "پرورش محصولات درختی پرپروتئین (مانند توت، تاگاسته یا لوبیای عسلی) به‌طور خاص برای چرا یا «برش و رهاسازی» به‌عنوان خوراک دام در دوره خشکسالی یا زمستان که مرتع خفته است."@fa . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشت‌های مخلوط پیچیده و خرداقلیم‌ها"@fa . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مهندسی انجمن‌های گیاهی"@fa ;
+    skos:definition "طراحی گروه‌بندی‌های گیاهی بسیار تخصصی و چندلایه که در آن هر گیاه خدمت بوم‌شناختی متمایزی (مانند تثبیت نیتروژن، تجمع پویا و سردرگمی آفات) به گونه میوه‌دهنده مرکزی ارائه می‌دهد."@fa . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ادغام تراپرتا و بیوچار"@fa ;
+    skos:definition "ایجاد فعالانه «خاک سیاه» عمیق و تاب‌آور با بیوچار تلقیح‌شده، پودر استخوان و کمپوست برای بازآفرینی خاک‌های فوق‌بارور و کربن‌منفی حوضه آمازون باستان."@fa . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برداشت تجمع‌کننده‌های پویا"@fa ;
+    skos:definition "کشت نظام‌مند گیاهان ریشه‌عمیق (مانند گل گاوزبان، گاوزبان و کاسنی) به‌طور خاص برای استخراج عناصر کم‌مقدار از زیرخاک که سپس به‌طور منظم بریده و برای کوددهی محصولات ریشه‌سطحی استفاده می‌شوند."@fa . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "گسترش فصل با خورشیدی غیرفعال"@fa ;
+    skos:definition "طراحی گلخانه‌ها یا تونل‌های بلند بسیار عایق و بدون گرمایش که به‌طور خاص با زاویه تابش خورشید زمستانی هم‌راستا هستند تا تولید پیوسته غذاهای مقاوم در شرایط یخبندان ممکن شود."@fa . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ادغام آبی و توپوگرافیک"@fa . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کشت چینامپا و جزایر مرتفع تالابی"@fa ;
+    skos:definition "احیای روش‌های باستانی میان‌آمریکایی برای ساخت جزایر کشاورزی بسیار بارور و خودآبیار در دریاچه‌های آب شیرین کم‌عمق یا شبکه‌های کانال برای ایجاد لبه‌های آبزی-خشکی بسیار پربازده."@fa . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تراکتورهای پرنده متحرک"@fa ;
+    skos:definition "استفاده از قفس‌های متحرک و بدون کف طیور در مزارع یا باغ‌ها برای هدف‌گیری متوالی چرخه زندگی آفات، حذف بذر علف‌های هرز و توزیع دقیق کود پرنیتروژن در محل مورد نیاز."@fa . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استخرهای آبزی‌پروری احیاکننده"@fa ;
+    skos:definition "طراحی استخرهای چندغذایی مزرعه که به‌طور طبیعی فیتوپلانکتون، گونه‌های متنوع ماهی، دوکفه‌ای‌ها و گیاهان آبزی را متعادل می‌کنند تا ضمن تولید غذا، به‌عنوان توده حرارتی عظیم و باتری آب برای چشم‌انداز پیرامون عمل کنند."@fa . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "چارچوب‌های سیاستی انطباق‌پذیر"@fa ;
+    skos:definition "طراحی قواعد حاکمیتی که ذاتاً برای بازنگری و تحول بر پایه بازخورد بوم‌شناختی جهان واقعی طراحی شده‌اند."@fa . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حل‌وفصل غیرمتمرکز تعارض"@fa ;
+    skos:definition "برقراری مسیرهای ترمیمی و غیرتقابلی برای حل اختلاف‌های میان‌فردی و اجتماعی."@fa . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هنر، فرهنگ و بیان بازآفرین"@fa ;
+    skos:definition "تمرکز بر نقش هنر، موسیقی و آیین فرهنگی در لنگر انداختن جامعه به زیست‌بوم و ارزش‌هایش."@fa . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هنرهای زیست‌منطقه‌ای"@fa . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هنرهای رنگدانه و مواد طبیعی"@fa ;
+    skos:definition "احیای هنرهای سنتی با استفاده از مواد معدنی، رس‌ها و رنگ‌های گیاهی محلی برای بیان هویت محلی."@fa . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بیان صوتی-محیطی"@fa ;
+    skos:definition "توسعه فضاهای موسیقی و اجرا با بهره‌گیری از آکوستیک طبیعی چشم‌انداز و به حداقل رساندن نیاز به تقویت الکترونیکی."@fa . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تداوم فرهنگی"@fa . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آیین‌های گذار"@fa ;
+    skos:definition "برگزاری مراسم جامعه‌محور برای نشانه‌گذاری گذارهای زندگی و تثبیت افراد در نقش‌های اجتماعی و بوم‌شناختی خود."@fa . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "روایت‌گری و اسطوره‌سازی احیاگر"@fa ;
+    skos:definition "آفرینش روایت‌های نو که از سرپرستی، همکاری و تعادل بوم‌شناختی بلندمدت پاسداری می‌کنند."@fa . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تریاژ اجتماعی"@fa . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شبکه‌های کمک متقابل غیرمتمرکز"@fa ;
+    skos:definition "شبکه‌های از پیش سازمان‌یافته برای توزیع غذا، لوازم پزشکی و سرپناه در زمان شوک‌های سیستمی."@fa . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ارتباط اضطراری کم‌فناوری"@fa ;
+    skos:definition "آموزش علامت‌دهی غیردیجیتال، پرچم‌دهی و تحویل فیزیکی پیام برای ارتباط هنگام قطع اینترنت یا شبکه برق."@fa . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیرساخت تاب‌آوری"@fa . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ذخایر بقای افزونه"@fa ;
+    skos:definition "ذخیره‌سازی غیرمتمرکز اقلام غیرفاسدشدنی حیاتی (بذرهای بومی، کیت‌های پزشکی) محافظت‌شده در برابر سیل، آتش و سرقت."@fa . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آموزش امدادگران اولیه به رهبری جامعه"@fa ;
+    skos:definition "آموزش گسترده پزشکی میدانی، تعمیر سازه و کاهش تنش بحران برای همه اعضای جامعه."@fa . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "لجستیک و تحول زنجیره تأمین"@fa ;
+    skos:definition "تمرکز بر ایجاد جابه‌جایی محلی، اخلاقی و کارآمد کالاها. همچنین شامل: ۳۳. لجستیک و تاب‌آوری زیرساخت: تمرکز بر تضمین جریان و ذخیره‌سازی مطمئن در فشار طولانی‌مدت."@fa . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "لجستیک بومی"@fa . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حمل‌ونقل باری نیروی انسانی"@fa ;
+    skos:definition "استفاده از دوچرخه‌های باری، خودروهای پدالی و تریلرهای پیاده‌روی برای تحویل کالا با تراکم بالا و مسافت کوتاه."@fa . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مراکز لجستیک تعاونی"@fa ;
+    skos:definition "انبارهای مشترک و جامعه‌محور که سفارش‌ها را تجمیع می‌کنند و هزینه انرژی تحویل‌های فردی را کاهش می‌دهند."@fa . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زنجیره‌های تأمین اخلاقی"@fa . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مستقیم‌سازی تولیدکننده به مصرف‌کننده"@fa ;
+    skos:definition "به حداقل رساندن واسطه‌ها از طریق بازارهای دفتر باز که پاداش منصفانه تولیدکنندگان را تضمین می‌کنند."@fa . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برچسب‌گذاری شفاف با هزینه واقعی"@fa ;
+    skos:definition "توسعه استانداردهای برچسب‌گذاری که هزینه کل بوم‌شناختی، اجتماعی و انرژی یک محصول را افشا می‌کنند."@fa . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیستگاه طبیعی و احیای بوم‌شناختی"@fa ;
+    skos:definition "تمرکز بر بازوحشی‌سازی فعال، پاک‌سازی و گسترش زیستگاه برای گونه‌های غیرانسانی."@fa . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "گسترش زیستگاه"@fa . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پیوستگی کریدورها"@fa ;
+    skos:definition "کاشت و مدیریت «کریدورهای حیات‌وحش» که به گونه‌های غیرانسانی امکان جابه‌جایی میان لکه‌های زیستگاه حفاظت‌شده را می‌دهند."@fa . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیرساخت گرده‌افشان‌های بومی"@fa ;
+    skos:definition "ایجاد زیستگاه‌های خاص (پرچین‌ها، هتل‌های حشرات) که از بازیابی کاهش جمعیت گرده‌افشان‌های منطقه‌ای حمایت می‌کنند."@fa . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بازسازی فعال"@fa . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "گیاه‌پالایی سایت‌های آلوده"@fa ;
+    skos:definition "استفاده از گیاهان بیش‌انباشتگر برای جذب سموم از سایت‌های صنعتی یا زمین‌های بایر رهاشده."@fa . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بازوحش‌سازی بومی"@fa ;
+    skos:definition "کاشت و پرورش گونه‌های بومی محلی برای بازگرداندن سلامت تاریخی بوم‌سازگان."@fa . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هم‌افزایی انسان و حیوان"@fa ;
+    skos:definition "تمرکز بر روابط اخلاقی، غیراستخراجی و سودمند متقابل با دام و حیات وحش."@fa . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "یکپارچگی اخلاقی"@fa . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "باروری به کمک حیوانات"@fa ;
+    skos:definition "استفاده از مرغ، بز یا گاو در چرخه‌های چرخشی کنترل‌شده برای بهبود سلامت خاک به‌عنوان بخشی از حرکت طبیعی آن‌ها."@fa . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کمک حیوانات بارکش"@fa ;
+    skos:definition "به‌کارگیری اسب یا گاو برای کارهایی که به نیروی غیرالکتریکی بلندمدت در زمین‌های خاص نیاز دارند."@fa . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "همزیستی با حیات وحش"@fa . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بازدارندگی غیرکشنده"@fa ;
+    skos:definition "طراحی سامانه‌های کشاورزی که با موانع طبیعی و بازدارنده‌های هوشمند از محصولات محافظت می‌کنند، نه با کنترل کشنده."@fa . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تأمین زیستگاه"@fa ;
+    skos:definition "طراحی فعال چشم‌اندازهایی که هم نیازهای حیوانات اهلی و هم تنوع گونه‌های وحشی را پشتیبانی می‌کنند."@fa . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کاوش علمی و پژوهش باز"@fa ;
+    skos:definition "تمرکز بر علم شهروندی، کار آزمایشگاهی خودساخته و کاوش تجربی محلی."@fa . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پژوهش خودساخته و باز"@fa . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آزمون تجربی زیست‌منطقه‌ای"@fa ;
+    skos:definition "کاربرد «روش علمی» در مقیاس روستا برای آزمون سلامت خاک، کیفیت آب و عملکرد محصولات به‌صورت محلی."@fa . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تجهیزات آزمایشگاهی متن‌باز"@fa ;
+    skos:definition "ساخت و اشتراک‌گذاری طرح‌های ابزارهای کم‌هزینه و دقیق (میکروسکوپ، انکوباتور) برای آزمون‌های سلامت جامعه و کشاورزی."@fa . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "علم شهروندی"@fa . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مطالعات بلندمدت جامعه‌محور"@fa ;
+    skos:definition "ایجاد مجموعه‌داده‌های چندنسلی درباره اقلیم محلی، شمار گونه‌ها و تغییرات بوم‌سازگان."@fa . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "داوری همتا توزیع‌شده"@fa ;
+    skos:definition "داوری همتا بر خروجی علمی در جوامع غیرمتمرکز برای حفظ دقت علمی بدون ناشران استثمارگر."@fa . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معنویت و فلسفه مکان"@fa ;
+    skos:definition "تمرکز بر پرورش بنیان فلسفی و معنوی لازم برای سرپرستی چندنسلی."@fa . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فلسفه مکان"@fa . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اخلاق زیست‌منطقه‌ای"@fa ;
+    skos:definition "تدوین چارچوب‌های اخلاقی که صریحاً حقوق، سلامت و کرامت ساکنان غیرانسانی یک مکان را ارزش می‌نهد."@fa . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مراقبه زمان ژرف"@fa ;
+    skos:definition "تمرین‌هایی برای گسترش حس زمان فرد و پرورش سرپرستی برای نسل‌های هزاران سال آینده."@fa . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سرپرستی معنوی"@fa . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بزرگداشت مشترکات"@fa ;
+    skos:definition "تمرین‌های فرهنگی و معنوی که منابع مشترک را مقدس می‌دانند و از آن‌ها در برابر خصوصی‌سازی محافظت می‌کنند."@fa . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کار مقدس"@fa ;
+    skos:definition "پرورش نگرش ذهن‌آگاهی و تعهد به نگهداری، تعمیر و سرپرستی به‌عنوان تمرین معنوی."@fa . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تاب‌آوری حیاتی"@fa . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پروتکل‌های افت تدریجی"@fa ;
+    skos:definition "سامانه‌هایی که برنامه‌ریزی یا طراحی شده‌اند تا هنگام شکست ورودی‌های سطح بالاتر به عملکرد کم‌مصرف و دستی بازگردند."@fa . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جایگزین‌های آنالوگ"@fa ;
+    skos:definition "نگهداری دانش ضروری، سامانه‌های عملیاتی و سوابق حیاتی در قالب‌های غیردیجیتال و غیرتخریب‌پذیر (مانند سنگ، میکروفیلم، چاپ)."@fa . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تداوم سیستمی"@fa . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پشتیبان‌های خزانه غیرمتمرکز"@fa ;
+    skos:definition "نسخه‌های افزونه پراکنده جغرافیایی از دارایی‌های مشترک و دفاتر منابع ضروری."@fa . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ماژولارسازی زیرساخت اضطراری"@fa ;
+    skos:definition "طراحی سامانه‌های حیاتی (آب، برق) در ماژول‌های مستقل و قابل تعویض که به‌صورت مجزا تعمیر یا جایگزین شوند."@fa . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فضاهای زیست‌دوست و تکاملی"@fa . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی بوم‌شناسی صوتی"@fa ;
+    skos:definition "طراحی فضاهای داخلی برای تنظیم فعال مناظر صوتی و تقویت آرامش، تمرکز یا تعامل اجتماعی."@fa . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مناظر نوری هم‌راستا با چرخه شبانه‌روزی"@fa ;
+    skos:definition "طراحی بازشوهای معماری و نورپردازی داخلی برای بازتاب چرخه‌های طبیعی نور و پشتیبانی از سلامت متابولیک انسان."@fa . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انعطاف فضایی"@fa . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مناظر داخلی انطباق‌پذیر"@fa ;
+    skos:definition "ایجاد فضاهای داخلی با دیوارها و مبلمان مدولار و به‌آسانی بازآرایی‌پذیر برای پاسخ به نیازهای در حال تحول جامعه بدون بازسازی سازه‌ای."@fa . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "منطق فضایی بومی"@fa ;
+    skos:definition "بهره‌گیری از پیشینه‌های تاریخی برای چیدمان‌های زندگی که به‌طور طبیعی همبستگی اجتماعی و کارایی حرارتی را تقویت می‌کنند."@fa . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فرهنگ تعمیر و نگهداری"@fa ;
+    skos:definition "تمرکز بر فلسفه و عمل نگهداری بلندمدت زیرساخت‌ها."@fa . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد نگهداری"@fa . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "«حق نگهداری»"@fa ;
+    skos:definition "برقراری پروتکل‌های جامعه‌محور و منابع مشترک (کتابخانه‌های ابزار، قطعات یدکی) برای آسان‌تر کردن تعمیر نسبت به جایگزینی."@fa . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "داده‌های نگهداری پیش‌بینانه"@fa ;
+    skos:definition "استفاده از دفترها و گزارش‌های مشترک جامعه برای پیش‌بینی و پیشگیری از خرابی تجهیزات."@fa . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تعمیر به‌عنوان عمل اجتماعی"@fa . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کافه‌ها و اصناف تعمیر"@fa ;
+    skos:definition "ایجاد فضاهای اجتماعی برای انتقال مهارت‌های تعمیر مکانیکی، برقی و سازه‌ای."@fa . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نگهداری به‌مثابه آیین"@fa ;
+    skos:definition "قالب‌بندی نگهداری مستمر زیرساخت مشترک به‌عنوان مسئولیت فرهنگی و اجتماعی بنیادین."@fa . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سرپرستی دانش و آرشیوها"@fa ;
+    skos:definition "تمرکز بر حفاظت بلندمدت، ترجمه و دسترس‌پذیری دانش حیاتی."@fa . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حاکمیت آرشیوی"@fa . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "پروتکل‌های پشتیبان آنالوگ"@fa ;
+    skos:definition "تضمین وجود دانش ضروری بر رسانه‌های فیزیکی تجزیه‌ناپذیر (مانند کاغذ باکیفیت، چاپ بدون اسید) به‌عنوان سپری در برابر شکست دیجیتال."@fa . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حفظ دانش چندزبانه"@fa ;
+    skos:definition "ترجمه و حفظ فعالانه دانش فنی و بوم‌شناختی حیاتی در زبان‌های گوناگون انسانی برای تضمین دسترسی جهانی."@fa . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شیوه‌های سرپرستی"@fa . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اجماع بایگان"@fa ;
+    skos:definition "شبکه‌ای توزیع‌شده از اعضای مورد اعتماد جامعه که مسئول بررسی، به‌روزرسانی و انتقال دارایی‌های دیجیتال حیاتی میان رسانه‌های ذخیره‌سازی هستند."@fa . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حفاظت از مالکیت عمومی"@fa ;
+    skos:definition "فهرست‌نویسی قاطع و حفاظت حقوقی از نقشه‌های فنی و داده‌های بوم‌شناختی ضروری در مالکیت عمومی."@fa . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نقشه‌برداری حلقه‌های بازخورد"@fa ;
+    skos:definition "ساختن نقشه‌های دیداری از همه سامانه‌های جامعه برای شناسایی نقاطی که ورودی‌ها (انرژی، منابع) می‌توانند بهینه شوند."@fa . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدیریت پیچیدگی"@fa ;
+    skos:definition "به‌کارگیری اصول «تخریب تدریجی» در همه سامانه‌های نهادی برای پیشگیری از فروپاشی کامل در پی شکست‌های منفرد."@fa . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زبان‌های الگو برای زیستن"@fa ;
+    skos:definition "توسعه الگوهای طراحی معماری و اجتماعی مشترک و پیمانه‌ای که در زیست‌منطقه‌های گوناگون قابل انطباق‌اند."@fa . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حسابرسی جامعه‌محور"@fa ;
+    skos:definition "برقراری فرایندهای شفاف برای بازبینی و تکرار ساختارهای حاکمیتی خود توسط جوامع."@fa . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فناوری زیست‌تقلیدی و نوآوری"@fa ;
+    skos:definition "تمرکز بر حل چالش‌های انسانی با استفاده از راهبردهای تکاملی که طبیعت پیش‌تر آن‌ها را کامل کرده است."@fa . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مهندسی زیست‌الگومحور"@fa . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کارایی سازه‌ای"@fa ;
+    skos:definition "به‌کارگیری هندسه استخوان‌ها و درختان برای بیشینه‌سازی ظرفیت باربری با کمترین مصرف مواد."@fa . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دینامیک سیالات و انتقال گرما"@fa ;
+    skos:definition "الگوگیری از تهویه تپه موریانه برای ایجاد سامانه گرمایش، تهویه و تهویه مطبوع غیرفعال و خودتنظیم در ساختمان‌ها."@fa . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نوآوری تکاملی"@fa . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تحقیق و توسعه الهام‌گرفته از طبیعت"@fa ;
+    skos:definition "استفاده از فرایندهای زیستی (مانند رشد، پوسیدگی و بازتولید) به‌عنوان الگوی اصلی همه تحولات مکانیکی یا شیمیایی جدید."@fa . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد منابع"@fa ;
+    skos:definition "طراحی هر محصول به‌گونه‌ای که تنها از مواد و ورودی‌های انرژی فراوان محلی استفاده کند و چرخه‌های منابع طبیعی را تقلید نماید."@fa . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سلامت جامعه و انسجام اجتماعی"@fa ;
+    skos:definition "تمرکز بر سلامت روانی و اجتماعی لازم برای بقای بلندمدت جامعه."@fa . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "راهبردهای انسجام"@fa . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تسهیل حلقه ترمیمی"@fa ;
+    skos:definition "ایجاد فضاهای منظم و غیرتنبیهی برای ارتباط باز و بررسی عاطفی در سطح جامعه."@fa . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آموزش کاهش تنش تعارض"@fa ;
+    skos:definition "سوادآموزی گسترده در جامعه برای شناسایی و آرام‌سازی تعامل‌های پرتنش پیش از تشدید."@fa . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ایمنی روانی"@fa . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سواد رسانه‌ای و حقیقت‌یابی"@fa ;
+    skos:definition "آموزش اعضای جامعه برای شناخت و پالایش اطلاعات ساختگی، الگوریتمی یا دستکاری‌شده."@fa . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سواد مرزهای تنی"@fa ;
+    skos:definition "آموزش تعیین مرزهای جسمی و روانی به‌عنوان پیش‌نیاز ایمنی مشارکتی."@fa . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تاب‌آوری لجستیک"@fa . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدیریت موجودی توزیع‌شده"@fa ;
+    skos:definition "مدیریت منابع ضروری در گره‌های کوچک، پنهان و مستقل متعدد به‌جای یک انبار مرکزی."@fa . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سازگاری حمل‌ونقل کم‌فناوری"@fa ;
+    skos:definition "استفاده از حمل‌ونقل غیرمکانیزه (حیوانات بارکش، سامانه‌های باربندی) به‌عنوان پشتیبان اصلی لجستیک."@fa . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "افزونگی زیرساخت"@fa . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زیرساخت ماژولار"@fa ;
+    skos:definition "طراحی شبکه‌های آب، انرژی و ارتباطات در بخش‌های مجزا که در صورت شکست بخشی از شبکه بتوانند مستقل عمل کنند."@fa . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مواد خودترمیم"@fa ;
+    skos:definition "استفاده از زیست‌مواد نوظهور (مانند بتن خودترمیم یا میسلیوم) که می‌توانند خرابی‌های ساختاری کوچک را به‌طور خودکار ترمیم کنند."@fa . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الگوهای کارآموزی"@fa . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "انتقال تکرارشونده مهارت"@fa ;
+    skos:definition "استفاده از الگوی «یکی را ببین، یکی را انجام بده، یکی را آموزش بده» برای تضمین ماندگاری دانش در عمل روزمره جامعه."@fa . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "قطب‌های دانش صنفی"@fa ;
+    skos:definition "سازمان‌دهی انتقال مهارت حول صنف‌های تخصصی که هم عمل و هم مستندسازی را مدیریت می‌کنند."@fa . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مستندسازی تجربی"@fa . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "عمل مستندشده"@fa ;
+    skos:definition "الزام ثبت هر ساخت یا پروژه جامعه در قالبی باز و قابل جست‌وجو برای سازندگان آینده."@fa . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آموزش داستان‌محور"@fa ;
+    skos:definition "استفاده از سنت شفاهی و اجرا برای تکمیل مستندسازی فنی و تضمین لنگراندازی عاطفی دانش."@fa . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سنتز مواد"@fa . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استخراج محلی مواد معدنی"@fa ;
+    skos:definition "برداشت و پالایش ایمن مواد معدنی و نمک‌های ضروری از رسوبات زمین‌شناختی محلی برای کاربردهای صنعتی و پزشکی."@fa . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "کاتالیز طبیعی"@fa ;
+    skos:definition "توسعه روش‌های کم‌انرژی و آنزیمی برای فرآوری شیمیایی و سنتز صنعتی."@fa . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "صنعتگری دقیق"@fa . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ساخت ابزار سنتی"@fa ;
+    skos:definition "پرداخت، سخت‌کاری و تیزکردن ابزارهای دستی به‌عنوان مهارتی بنیادین برای همه سازندگان جامعه."@fa . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استانداردسازی برای هم‌کنش‌پذیری"@fa ;
+    skos:definition "ایجاد استانداردهای مشترک و مورد توافق جامعه برای قطعات و بست‌ها تا همه ابزارها در همه سایت‌ها کار کنند."@fa . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سامانه‌های یکپارچه"@fa . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استخراج مواد مغذی در چرخه بسته"@fa ;
+    skos:definition "استخراج مواد معدنی و مغذی از فاضلاب برای تغذیه کشاورزی و به حداقل رساندن استخراج منابع در جای دیگر."@fa . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بازیابی انرژی از پسماند"@fa ;
+    skos:definition "پیاده‌سازی فرآیندهای حرارتی یا زیستی پیشرفته برای استخراج انرژی باکیفیت از پسماندهای شهری ناگزیر."@fa . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مهندسی دایره‌ای"@fa . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی برای جداسازی"@fa ;
+    skos:definition "مهندسی همه محصولات و ساختمان‌ها به‌گونه‌ای که در پایان عمر به‌راحتی به حالت مواد خام بازگردند."@fa . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حسابداری جریان مواد"@fa ;
+    skos:definition "نگهداری دفاتر لحظه‌ای از همه مصرف مواد برای تضمین اینکه هیچ منبعی واقعاً هدر نرود."@fa . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ساختارها و نهادهای حکمرانی"@fa ;
+    skos:definition "چه کسی اقتدار دارد، در چه مقیاسی، و چگونه نهادها، قواعد و منابع مشترک ایجاد و تغییر می‌یابند."@fa . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "روش‌های تصمیم‌گیری"@fa ;
+    skos:definition "چگونگی رسیدن یک گروه به تصمیم: رأی‌گیری، رضایت و اجماع، قالب‌های مشورت و سازوکارهای بازبینی که درستی تصمیم‌ها را حفظ می‌کنند."@fa . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بودجه‌ریزی مشارکتی"@fa ;
+    skos:definition "اعضای جامعه مستقیماً تعیین می‌کنند که بودجه‌های عمومی مشترک چگونه تخصیص یابد."@fa . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طراحی سازوکار و سامانه"@fa ;
+    skos:definition "طراحی قواعد و بازخورد یک سامانه به‌گونه‌ای که خود را به سوی نتایج مطلوب هدایت کند."@fa . # wire:9223360844356626396

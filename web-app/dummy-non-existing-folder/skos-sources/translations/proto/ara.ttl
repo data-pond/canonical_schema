@@ -1,0 +1,742 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: origin (ara / ar)
+# Scheme: https://w3id.org/worldbibliotech/schemes/proto/
+# Concepts: 183
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-16T16:14:03.167Z
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000002Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الفنون والحرف"@ar . # wire:9223371370304907040
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000003W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صناعة السلال"@ar . # wire:9223365601156253289
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000004U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "تجليد الكتب"@ar . # wire:9223363446464389067
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000005S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الشموع"@ar . # wire:9223370087616890177
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000006Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الصباغة"@ar . # wire:9223367401770962740
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000007P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صناعة القبعات"@ar . # wire:9223360303690559904
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000008M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الحياكة والدانتيل والتطريز بالإبرة"@ar . # wire:9223358010288704407
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000009K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "السحر وحيل الورق"@ar . # wire:9223356602141702934
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000AJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صناعة الورق"@ar . # wire:9223364546432701820
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000BG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الفخار"@ar . # wire:9223360676435632956
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000DC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "نحت الخشب"@ar . # wire:9223356544697078768
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000EA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الأثاث الخشبي"@ar . # wire:9223360979248791707
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000F8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "حرفي الخشب"@ar . # wire:9223370781718467725
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000G6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الأعمال والاقتصاد والمالية"@ar . # wire:9223354887964006894
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000H4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "تخطيط الأعمال وبدء المشاريع"@ar . # wire:9223370832581449117
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000J0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "خطط الأعمال"@ar . # wire:9223357197209390397
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000KZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "أصول المجتمع"@ar . # wire:9223359138562025236
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000LX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الاستثمار المجتمعي"@ar . # wire:9223365236079908296
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000MV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صحائف وقائع الأسهم المجتمعية"@ar . # wire:9223360237970182240
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000NT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "قياس التقدم والبصمة البيئية"@ar . # wire:9223364153926870325
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000PP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "البصمة الإيكولوجية"@ar . # wire:9223364719868261978
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000QN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "تقييم الوضع - تحليل تدفق المواد والبصمة الإيكولوجية لجنوب شرق البلاد"@ar . # wire:9223360872276567347
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000RL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صحائف الوقائع"@ar . # wire:9223367137574892068
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000SJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "العروض التقديمية"@ar . # wire:9223370056517295359
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000TH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "المال والاقتصاد"@ar . # wire:9223365784249684677
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000UF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "برنار ليتير"@ar . # wire:9223366452955081529
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000VD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "العملات المجتمعية"@ar . # wire:9223371678850865462
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000WB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "بنوك الوقت"@ar . # wire:9223362110102725222
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000Y7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "بنك JAK"@ar . # wire:9223369828954476552
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000000Z5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "ضريبة قيمة الأرض"@ar . # wire:9223356443000200016
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000010Y> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "دليل SHARE"@ar . # wire:9223361535808650082
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000011W> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الاقتصاد التضامني"@ar . # wire:9223367341759199841
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000012U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التواصل والتدريب"@ar . # wire:9223370603089915346
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000013S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الحوار المجتمعي والاجتماعات"@ar . # wire:9223359305287147803
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000016M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الإعلام والثقافة الحرة"@ar . # wire:9223356385327556877
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000019G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التعاونيات"@ar . # wire:9223365798068513454
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001AE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "أفريقيا"@ar . # wire:9223354479144149348
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001BC> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الجميع لأجل الجميع"@ar . # wire:9223359824916454362
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001CA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التعاونيات من أجل التنمية"@ar . # wire:9223367480569517973
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001D8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الاتحادات الائتمانية"@ar . # wire:9223359095869274549
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001E6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "إميليا رومانيا"@ar . # wire:9223364168901823674
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001F4> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الطاقة"@ar . # wire:9223367713153290907
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001G2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "إيفرغرين"@ar . # wire:9223355645670686120
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001H0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الغذاء"@ar . # wire:9223364672779291909
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001JX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "اليونان"@ar . # wire:9223371956205797663
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001KV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الإسكان"@ar . # wire:9223367430057967241
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001LT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التعاونيات السكنية"@ar . # wire:9223361035279752624
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001MR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "موندياغون"@ar . # wire:9223359742307814228
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001NP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "متعدد أصحاب المصلحة"@ar . # wire:9223358230243246231
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001PL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التدقيق الاجتماعي لراديكال روتس"@ar . # wire:9223364685644981484
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001QJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "معدلات البقاء والمرونة"@ar . # wire:9223358262471819583
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001RH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "العمال"@ar . # wire:9223362121157202864
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001SF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صنع القرار والديمقراطية"@ar . # wire:9223365342527393559
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001TD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التوافق"@ar . # wire:9223366018771216065
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001UB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الهولاقراطية"@ar . # wire:9223359855349251170
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001V9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الميزانية التشاركية"@ar . # wire:9223358795999524608
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001W7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "السوسيوقراطية"@ar . # wire:9223368269690472128
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001X5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "البناء البيئي والطاقة والصرف الصحي"@ar . # wire:9223362192417702705
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000001Y3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الطوب"@ar . # wire:9223355518779224066
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000020U> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الجسور والسدود"@ar . # wire:9223365819762051314
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000021S> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "المنشار الجنزيري"@ar . # wire:9223362152897720416
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000022Q> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "أصول المجتمع"@ar . # wire:9223359075960694410
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000023P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "أصول المجتمع والتنمية"@ar . # wire:9223364283395318973
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000024M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "طاقة المجتمع"@ar . # wire:9223363152504851291
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000025K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "البناء الإيكولوجي"@ar . # wire:9223366573393017081
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000027G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الأفران الطينية"@ar . # wire:9223364227321459908
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000028E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "مراحيض التسميد"@ar . # wire:9223368814336819051
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000029C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "القرى الإيكولوجية والتنمية منخفضة الأثر"@ar . # wire:9223357467411186099
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002AA> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "السكن المشترك"@ar . # wire:9223367101130677888
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002B8> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "مجلة الأرض"@ar . # wire:9223357823884030330
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002C6> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الطاقة والوقود"@ar . # wire:9223356577040907008
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002F0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الصرف الصحي"@ar . # wire:9223355894929347967
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002GZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "المسطرة الحاسبة والمعداد"@ar . # wire:9223358578591585204
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002HX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الحجر والبناء بالحجارة"@ar . # wire:9223363625638713965
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002JT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "المياه والصرف الصحي"@ar . # wire:9223360694954965049
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002KR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "مرشحات الرمل الحيوية"@ar . # wire:9223354706281172154
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002LP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "مراحيض التسميد"@ar . # wire:9223359773622398539
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002MN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "النجارة الخشبية"@ar . # wire:9223361640411263618
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000002SB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "أشغال يدوية للأطفال"@ar . # wire:9223358580827769113
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003C2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الطاقة"@ar . # wire:9223371282577862190
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003D0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الكحول"@ar . # wire:9223363280733552759
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003EZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الطحالب"@ar . # wire:9223371239136145361
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003FX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "المولد الكهربائي"@ar . # wire:9223363212835922421
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003GV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "البطاريات"@ar . # wire:9223364170385955409
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003JP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "قلوية"@ar . # wire:9223360882788736175
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003KN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "البطاريات"@ar . # wire:9223362399896030533
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003LL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الشحن"@ar . # wire:9223359994959894521
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003MJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الكيمياء"@ar . # wire:9223368163898396025
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003NH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الدوائر"@ar . # wire:9223366544618596253
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003PD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الأسئلة الشائعة"@ar . # wire:9223363527159205380
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003QB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صناعة منزلية"@ar . # wire:9223358815859532840
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003R9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الرصاص الحمضي"@ar . # wire:9223354711316058401
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003S7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الليثيوم"@ar . # wire:9223364801391395953
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003WX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "البقاء البدائي"@ar . # wire:9223365314792361015
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003XY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "السلامة"@ar . # wire:9223363207004627171
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003YW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التخزين"@ar . # wire:9223367693144511174
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000003ZU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الأنواع"@ar . # wire:9223358001897972877
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000040M> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الديزل الحيوي"@ar . # wire:9223354456925093379
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000041K> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الغاز الحيوي"@ar . # wire:9223363740838027225
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000042J> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الطاقة الكهربائية"@ar . # wire:9223357468619300371
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000043G> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "المزرعة والغابة والأرض والمياه"@ar . # wire:9223368677314378592
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000044E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الحراجة الزراعية"@ar . # wire:9223370737272164793
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000045C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "حدائق الغابات"@ar . # wire:9223354565028272344
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000046A> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الإنتاج الحيواني"@ar . # wire:9223360921594571810
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الأبقار"@ar . # wire:9223359193098237879
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000486> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الألبان"@ar . # wire:9223359338891986949
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000494> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الغزلان"@ar . # wire:9223366511060516233
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004A2> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "المجففات"@ar . # wire:9223354822806127523
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004B0> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الحمير"@ar . # wire:9223365013400203648
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004CZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "البط"@ar . # wire:9223369375104965042
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004DX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الماعز"@ar . # wire:9223360222964310492
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004EV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الثروة الحيوانية"@ar . # wire:9223356434987768646
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004FT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الخنازير"@ar . # wire:9223365502543607010
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004GR> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الدواجن"@ar . # wire:9223361686448041106
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004HP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الأرانب"@ar . # wire:9223362494783089707
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004JL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الأغنام"@ar . # wire:9223362139257872771
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004KJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "تربية النحل"@ar . # wire:9223361913411018570
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004LH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الفحم النباتي"@ar . # wire:9223357067963562718
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004MF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التسميد"@ar . # wire:9223368332628644486
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004ND> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التسميد وإعادة التدوير"@ar . # wire:9223365435253113311
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004P9> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "مراحيض التسميد"@ar . # wire:9223368601582735993
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004Q7> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "السدود"@ar . # wire:9223358012508718335
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004R5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الزراعة المستدامة (البرماكولتشر)"@ar . # wire:9223356377600189243
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004S3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التحول وإعادة التوطين والمرونة"@ar . # wire:9223363254065259895
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004T1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "إعادة التوطين الآن"@ar . # wire:9223356071662113084
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004UX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "شبكة التحول"@ar . # wire:9223362254608054811
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004VY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "مؤتمر التحول إلى اقتصاد منخفض الكربون - وينشستر 2009"@ar . # wire:9223356577777416966
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004WW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الرياح والمياه"@ar . # wire:9223354508027529565
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004XU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "السحب"@ar . # wire:9223371756123286182
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004YS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الغذاء"@ar . # wire:9223365949705867059
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000004ZQ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صناعة الجبن والزبدة"@ar . # wire:9223363723277810003
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000052E> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الزراعة والبستنة"@ar . # wire:9223365477960176935
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000053C> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "تخزين الغذاء والمياه"@ar . # wire:9223363633047137731
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000566> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "القانون والعملات المشفرة"@ar . # wire:9223363948377644525
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000574> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "العملات المجتمعية"@ar . # wire:9223369607155806268
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000582> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "بنوك الوقت"@ar . # wire:9223358658033067258
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005AZ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صناديق الأراضي المجتمعية"@ar . # wire:9223365855848827345
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005BX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "دليل CLT"@ar . # wire:9223365951052356346
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005CV> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "صناديق الأراضي المجتمعية"@ar . # wire:9223362584501392991
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005DT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "دليل صناديق الأراضي المجتمعية لجمعية إي. إف. شوماخر"@ar . # wire:9223369025958649789
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005ER> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الخلفية"@ar . # wire:9223360534878425955
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005JH> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "المال والأعمال المصرفية المجتمعية"@ar . # wire:9223354600518915126
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005KF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الأسهم المجتمعية"@ar . # wire:9223371593641302981
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005LD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "ضريبة قيمة الأرض"@ar . # wire:9223355558108427036
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005MB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الهياكل القانونية"@ar . # wire:9223366409329211084
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005P5> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "قواعد متعددة أصحاب المصلحة"@ar . # wire:9223356027675356664
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005Q3> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "المال والاقتصاد"@ar . # wire:9223365856870578417
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005R1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "برنارد ليتير"@ar . # wire:9223355937532134714
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005SX> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "العملات المجتمعية"@ar . # wire:9223357993707346443
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005TY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "بنوك الوقت"@ar . # wire:9223369829471225855
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005VU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الآلات والمعادن"@ar . # wire:9223371088763752384
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005WS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الحدادة"@ar . # wire:9223362549101201422
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000005ZM> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التشغيل الآلي والآلات"@ar . # wire:9223368664247670966
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000638> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "التشكيل الدوّار للمعادن"@ar . # wire:9223355394612398534
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000646> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "علم المعادن"@ar . # wire:9223369275942748706
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000654> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الصياغة الحديدية"@ar . # wire:9223366785175004689
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000662> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "اللحام"@ar . # wire:9223367661481730667
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000670> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "الورش والأدوات"@ar . # wire:9223363867653783491
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000006KB> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "جنوب شرق آسيا"@ar . # wire:9223363408863053542
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007N1> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223364953703116891
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007PY> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "عام"@ar . # wire:9223368429802822132
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007QW> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "عام"@ar . # wire:9223368058094951987
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007RU> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223371889557212741
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007SS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223364233630958922
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007TQ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "عام"@ar . # wire:9223364048533951960
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007UP> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223357817261868865
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007VM> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223366253232333133
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007WK> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223364218638501318
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007XJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "عام"@ar . # wire:9223366577394557807
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007YG> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223356490119418297
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000007ZE> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223354543214798821
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG00000000000830> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223367757881298253
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000084Z> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223355290989961784
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000085X> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223370437437721408
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000086V> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223370757300185514
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000087T> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223362253867088013
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000088R> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223359453768721653
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG0000000000089P> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223368230950478973
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008AN> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223368966763491101
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008BL> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223364879892443380
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008CJ> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223366896446218794
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008EF> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "000_PendingClassification"@ar . # wire:9223361099068572660
+
+<https://w3id.org/worldbibliotech/schemes/proto/TG000000000008FD> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/schemes/proto/> ;
+    skos:prefLabel "إعادة التدوير"@ar . # wire:9223363018217890955

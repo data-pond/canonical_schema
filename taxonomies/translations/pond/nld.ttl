@@ -1,0 +1,2417 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (nld / nl)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 503
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bedrijf, economie en financiën"@nl ;
+    skos:definition "Dit domein richt zich op economische modellen die bestand zijn tegen cycli van hoogconjunctuur en recessie en tegen paradigma's van oneindige groei. Het legt de nadruk op decentralisatie, onderlinge hulp, duurzame productie en systeemontwerp op lange termijn."@nl . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alternatieve en gedecentraliseerde economie"@nl . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tijdbanken & vaardighedenuitwisseling"@nl ;
+    skos:definition "Systemen waarin tijd het betaalmiddel is en waarin een hechte onderlinge afhankelijkheid binnen de gemeenschap wordt opgebouwd (bijv. timmerwerk ruilen voor webontwikkeling)."@nl . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lokale & complementaire valuta"@nl ;
+    skos:definition "Door de gemeenschap uitgegeven handelsbiljetten of digitale tokens die lokaal worden besteed om vermogen geografisch verankerd te houden."@nl . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Netwerken van wederzijds krediet"@nl ;
+    skos:definition "Netwerken van kleine ondernemingen die goederen en diensten verhandelen via een gedeeld kredietregister, waardoor de behoefte aan traditioneel startkapitaal afneemt."@nl . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Coöperatieve en ethische onderneming"@nl . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Werknemers- & consumentencoöperaties"@nl ;
+    skos:definition "Ondernemingen die eigendom zijn van en democratisch worden bestuurd door werknemers of consumenten."@nl . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Community Land Trusts (CLT's)"@nl ;
+    skos:definition "Non-profitstructuren die grond namens een gemeenschap beheren en deze onttrekken aan speculatieve markten voor betaalbare huisvesting en ecodorpen."@nl . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "De circulaire economie"@nl ;
+    skos:definition "Bedrijfsmodellen ontworpen rond nul afval (reparatie, opknappen en grondstoffenherstel)."@nl . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ambachten en regeneratieve productie"@nl . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Regeneratieve landbouwindernemingen"@nl ;
+    skos:definition "Permacultuurkwekerijen, compostproductie en het bewaren van erfgoedzaden om de bodembiologie te herstellen en voedselzekerheid te bieden."@nl . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Upcycling & grondstoffenherstel"@nl ;
+    skos:definition "Meubelrestauratie, gerecycled textiel en reparatiecafés voor elektronica om afval te verminderen."@nl . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ambachtelijke & gildeberoepen"@nl ;
+    skos:definition "Duurzaam bosbouwtimmerwerk, kleding met natuurlijke kleurstoffen en natuurlijk bouwen."@nl . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecotourisme & educatie"@nl ;
+    skos:definition "Workshops over wildplukken, retraites over off-grid leven en cursussen over overleven in de wildernis."@nl . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infrastructuur en delen van hulpbronnen"@nl . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gereedschapsbibliotheken & apparatuurcollectieven"@nl ;
+    skos:definition "Gebundelde gemeenschapsmiddelen voor hoogwaardig gereedschap, beheerd via een deel- en reparatiemodel."@nl . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Duurzame energie in gemeenschapsbezit"@nl ;
+    skos:definition "Buurten die hun eigen microgrids beheren (zonne-, wind- en micro-waterkracht)."@nl . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedecentraliseerd gegevensbeheer"@nl ;
+    skos:definition "Fysieke infrastructuur om publiek domein-kennis en opensourcesoftware te bewaren, waardoor de afhankelijkheid van advertentiegedreven monetisering wordt doorbroken."@nl . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Productie en logistiek met geringe impact"@nl . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Open-source ecologie & hardwarefabricage"@nl ;
+    skos:definition "Het vervaardigen van milieuvriendelijke machines op basis van volledig opensourceblauwdrukken."@nl . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Recht op reparatie & fabricage van reserveonderdelen"@nl ;
+    skos:definition "Bestaande goederen uit stortplaatsen houden door reserveonderdelen te vervaardigen met 3D-printers en CNC-machines."@nl . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Koolstofarme logistiek & zeilvracht"@nl ;
+    skos:definition "Goederen vervoeren met emissievrije methoden zoals bakfietsen of windaangedreven zeilvracht."@nl . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Herstellende landbouw en ecologie"@nl . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ethisch wildplukken & niet-houtige bosproducten (NTFP's)"@nl ;
+    skos:definition "Het oogsten van hulpbronnen (dennenhars, wilde paddenstoelen, siropen) zonder bomen te kappen."@nl . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Handel in erfgoedzaden & regionale genetica"@nl ;
+    skos:definition "Het kweken, bewaren en verkopen van regionaal aangepaste, open bestoven zaden om voedselsoevereiniteit te beschermen."@nl . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alternatieve financiële diensten"@nl . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Solidariteitsleningen & P2P-microfinanciering"@nl ;
+    skos:definition "Gemeenschappelijke fondsen die tegen nul of lage rente lenen op basis van sociaal vertrouwen in plaats van kredietscores."@nl . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Advies over ware-kostenboekhouding"@nl ;
+    skos:definition "Het meten van de volledige ecologische en sociale impact (koolstof, afval, ethiek) om conventionele bedrijven te helpen bij de transitie."@nl . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Macro-economische paradigma's en waardetheorieën"@nl . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecologische & biofysische economie"@nl ;
+    skos:definition "De economie bestuderen als een subsysteem van de eindige biosfeer van de aarde."@nl . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Postgroei- & degrowththeorie"@nl ;
+    skos:definition "Het bewust afschalen van schadelijke productie en het loskoppelen van welzijn van bbp-groei."@nl . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Stationaire economie"@nl ;
+    skos:definition "Het handhaven van een stabiele bevolking en een constant voorraadniveau van fysiek vermogen binnen de draagkracht."@nl . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Commonsgebaseerde peerproductie"@nl ;
+    skos:definition "Netwerken die samenwerken om gedeelde hulpbronnen te produceren (bijv. opensourcesoftware) zonder hiërarchisch beheer."@nl . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gifteconomie & mutualisme"@nl ;
+    skos:definition "Vertrouwen op uitgestelde wederkerigheid en onderlinge hulp om vermogen op te bouwen via sociale relaties."@nl . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "De zorgeneconomie / feministische economie"@nl ;
+    skos:definition "Het structureel waarderen van de \"onzichtbare\" arbeid die gemeenschappen in stand houdt, zoals het opvoeden van kinderen en ouderenzorg."@nl . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Systeembestuur, vermogensverdeling en kaders"@nl . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ostroms principes van de commons"@nl ;
+    skos:definition "Kader voor het succesvol beheren van gedeelde hulpbronnen zonder staatscontrole of bedrijfsmatige privatisering."@nl . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Regeneratieve financiering (ReFi)-theorie"@nl ;
+    skos:definition "Het ontwerpen van monetaire systemen en registers die ecologisch herstel automatisch belonen."@nl . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permacultuureconomie"@nl ;
+    skos:definition "Economische systemen modelleren naar veerkrachtige natuurlijke ecosystemen (gesloten-kringloopenergie, nul afval)."@nl . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedecentraliseerd bestuur & cryptoeconomie"@nl ;
+    skos:definition "Speltheorie en cryptografie gebruiken om autonome actoren af te stemmen op gedeelde publieke goederen."@nl . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Community Wealth Building (CWB) & distributisme"@nl ;
+    skos:definition "Het stoppen van vermogensweglek en het waarborgen van breed eigendom van de productiemiddelen."@nl . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Georgisme"@nl ;
+    skos:definition "De volledige waarde van arbeid bezitten en tegelijk de economische rente uit land en natuurlijke hulpbronnen gelijk verdelen."@nl . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Donuteconomie"@nl ;
+    skos:definition "Een veilige ruimte voor de mensheid definiëren tussen een sociale basis en een ecologisch plafond."@nl . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sacrale & boeddhistische economie"@nl ;
+    skos:definition "Structurele veranderingen zoals demurrage om hamsteren te voorkomen, en economie beoordelen op menselijk welzijn en mindfulness."@nl . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hulpbronnengebaseerde economie & subsidiariteit"@nl ;
+    skos:definition "Efficiënte toewijzing van fysieke hulpbronnen op basis van wetenschappelijke beoordeling; economische aangelegenheden delegeren aan de kleinste bevoegde autoriteit."@nl . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaders voor meerdere generaties en de lange termijn"@nl . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dieptetijdeconomie (principe van de zevende generatie)"@nl ;
+    skos:definition "Beslissingen moeten leiden tot een duurzame wereld zeven generaties in de toekomst."@nl . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Archiefeconomie"@nl ;
+    skos:definition "Het financieren en in stand houden van soevereine publieke goederen over eeuwen heen."@nl . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Historische gedecentraliseerde waardetransfer (hawala/hundi)"@nl ;
+    skos:definition "Eeuwenoude netwerken die uitsluitend op eer en wederzijds vertrouwen functioneren."@nl . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soevereine identiteit & open waardenetwerken"@nl ;
+    skos:definition "Gebruikersgegevens loskoppelen van surveillancekapitalisme en opbrengsten programmatisch verdelen op basis van peerevaluatie."@nl . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bioregionale & biomimetische economie"@nl ;
+    skos:definition "Economieën organiseren rond geografische grenzen en evolutionaire natuurlijke strategieën toepassen op bedrijfsnetwerken."@nl . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gemutualiseerde & regeneratieve risicotheorie"@nl ;
+    skos:definition "Verzekeringen verschuiven naar gemeenschappelijk gepoolde risico's die direct gekoppeld zijn aan regeneratieve praktijken."@nl . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Communicatie en coaching"@nl ;
+    skos:definition "Dit domein distantieert zich van manipulatieve marketing en hiërarchische coaching. Het richt zich op conflictoplossing, soevereine digitale communicatie, kennisoverdracht tussen gelijken en psychologische immuniteit tegen structurele manipulatie."@nl . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Interpersoonlijke en gemeenschapssamenhang"@nl . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geweldloze communicatie (NVC) & empathie"@nl ;
+    skos:definition "Behoeften uiten en conflicten oplossen zonder dwang."@nl . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Herstelrecht & bemiddelingsfacilitatie"@nl ;
+    skos:definition "Relaties herstellen en het gemeenschapsevenwicht terugbrengen in plaats van punitieve rechtssystemen te gebruiken."@nl . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Consensusvorming & sociocratische facilitatie"@nl ;
+    skos:definition "Gedecentraliseerde groepen begeleiden bij het billijk nemen van collectieve beslissingen."@nl . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soevereine en ethische digitale communicatie"@nl . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Privacy-first- en soevereine berichtennetwerken"@nl ;
+    skos:definition "Communiceren via infrastructuur waarbij gebruikersgegevens expliciet beschermd zijn tegen monetisering."@nl . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transparante governance en open-ledgercommunicatie"@nl ;
+    skos:definition "Interne beslissingen en treasurygebruik transparant aan leden communiceren zonder PR-draaikon."@nl . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mentorschap, kennisoverdracht en visievorming"@nl . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Intergenerationele kennisoverdracht"@nl ;
+    skos:definition "Kritieke overlevings- en ecologische wijsheid doorgeven van ouderen aan jongeren."@nl . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Peer-to-peer (P2P) vaardigheidsdeling en gilden"@nl ;
+    skos:definition "Horizontale mentorschapsmodellen gebaseerd op wederzijdse hulp in plaats van institutioneel onderwijs."@nl . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecopsychologie en natuurverbonden coaching"@nl ;
+    skos:definition "Trauma helen door een wederkerige relatie met het lokale ecosysteem te herstellen."@nl . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Regeneratief verhalen vertellen en orale tradities"@nl ;
+    skos:definition "Verhalen gebruiken om identiteit op te bouwen, geschiedenis te bewaren en rentmeesterschap te inspireren."@nl . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Collectieve visievorming en deep time-planning"@nl ;
+    skos:definition "Samen langetermijntoekomsten ontwerpen door sociale planning te combineren met permacultuur."@nl . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cognitieve verdediging en bewustzijn van propaganda"@nl . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Retorische drogredenen en uitbuiting van cognitieve vooroordelen"@nl ;
+    skos:definition "Foutieve logica (stroman, valse dilemma's) herkennen die wordt gebruikt om kritisch denken te omzeilen."@nl . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dark PR en gecreëerde instemming"@nl ;
+    skos:definition "Methoden analyseren waarmee extractieve instellingen de publieke opinie vormgeven (astroturfing, twijfel zaaien)."@nl . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Massamediageletterdheid en algoritmische manipulatie"@nl ;
+    skos:definition "Ontcijferen hoe platforms verontwaardigingsstatistieken en variabele beloningen gebruiken om individuen te isoleren."@nl . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Interpersoonlijke en institutionele manipulatie"@nl . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dark psychology en dwingende controle"@nl ;
+    skos:definition "Gaslighting, love-bombing en trauma-bonding bestuderen."@nl . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mechanismen van hoogcontrolerende groepen (cultdeconstructie)"@nl ;
+    skos:definition "Gedragscontrolemodelen (BITE-model) analyseren om autoritair leiderschap vroegtijdig te herkennen."@nl . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DARVO en herkenning van verantwoordelijke omkering"@nl ;
+    skos:definition "Het patroon van Deny, Attack, Reverse Victim and Offender herkennen."@nl . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Digitale dark patterns en psychologische immuniteit"@nl . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dark patterns in gebruikersinterfaces (UI)"@nl ;
+    skos:definition "Gebruikers misleiden via vermomde advertenties, verborgen kosten of geforceerde continuïteit."@nl . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aandachtextractie en gamificatietheorie"@nl ;
+    skos:definition "Begrijpen hoe meldingen en digitale streaks de bewuste wilskracht omzeilen."@nl . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Inoculatietheorie (psychologische weerbaarheid)"@nl ;
+    skos:definition "Weerstand tegen overtuiging opbouwen door individuen bloot te stellen aan verzwakte manipulatieve argumenten."@nl . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Somatisch bewustzijn en grenscoaching"@nl ;
+    skos:definition "Fysieke signalen van manipulatie herkennen en stevige grenzen stellen."@nl . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Taalkundige misleiding en geavanceerde datamanipulatie"@nl . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Orwelliaanse taalkunde en semantische vertekening"@nl ;
+    skos:definition "Door gesanitiseerd bedrijfsjargon heen kijken naar de werkelijke materiële gevolgen."@nl . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Greenwashing en ecogespreksarchitectuur"@nl ;
+    skos:definition "Vage claims en symbolische beelden identificeren waarmee ecologische verantwoordelijkheid wordt voorgewend."@nl . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Wapengemaakte narratieven en polarisatie tussen groepen"@nl ;
+    skos:definition "Herkennen hoe angst wordt aangewakkerd om samenwerking tussen gemeenschappen te voorkomen."@nl . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Double-bindcommunicatie en toonpolitie"@nl ;
+    skos:definition "Paradoxale eisen herkennen en het afwijzen van argumenten op basis van emotionele toon."@nl . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Wapengemaakte altruïsme en schulduitbuiting"@nl ;
+    skos:definition "Echte gemeenschapsdienst onderscheiden van emotionele uitbuiting."@nl . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deepfakes, synthetische media en statistische manipulatie"@nl ;
+    skos:definition "Herkomst van informatie verifiëren en vertekende data/grafieken identificeren."@nl . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Astroturfing en synthetische grassroots-campagnes"@nl ;
+    skos:definition "Geautomatiseerde netwerken en bots herkennen die echte publieke verontwaardiging nabootsen."@nl . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deprogrammering en theorie van exitbegeleiding"@nl ;
+    skos:definition "Individuen ondersteunen die zich losmaken uit hoogcontrolerende groepen of geradicaliseerde echokamers."@nl . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bestuur en besluitvorming"@nl ;
+    skos:definition "Dit domein beschrijft hoe autonome individuen, soevereine netwerken en gemeenschappen overeenkomsten bereiken, middelen toewijzen en problemen oplossen zonder top-down bedrijfshiërarchieën. Omvat ook: 30. Bestuur en metasystemen: richt zich op de systemen die worden gebruikt om systemen te ontwerpen. | 17. Bestuur en institutionele evolutie: richt zich op de overgang van gecentraliseerde, top-down sturing naar polycentrische, aanpasbare en door de gemeenschap bepaalde bestuursstructuren."@nl . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Decentralized Autonomous Organizations (DAO's)"@nl ;
+    skos:definition "Hulpbronnenpools transparant beheren via smart contracts."@nl . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Liquid democracy (delegatieve democratie)"@nl ;
+    skos:definition "Een hybride model van direct stemmen of macht delegeren aan een vertrouwde peer."@nl . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zero-knowledge-polling en soeverein stemmen"@nl ;
+    skos:definition "Cryptografische systemen die verifieerbaar stemmen mogelijk maken zonder identiteit prijs te geven."@nl . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mechanism design en cryptoeconomische speltheorie"@nl ;
+    skos:definition "Regels ontwerpen zodat eigenbelanggerichte acties positieve gemeenschapsuitkomsten opleveren."@nl . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sociocratie (dynamische governance)"@nl ;
+    skos:definition "Instemming (geen zwaarwegende bezwaren) gebruiken in plaats van meerderheidsstemming om wendbaarheid te behouden en minderheden niet het zwijgen op te leggen."@nl . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Consensus versus instemmingsmodellen"@nl ;
+    skos:definition "Begrijpen dat consensus de beste optie zoekt, terwijl instemming opties zoekt die veilig genoeg zijn om te proberen."@nl . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Polycentrische governance"@nl ;
+    skos:definition "Overlappende bestuursorganen op verschillende schaalniveaus waarmee lokale gemeenschappen lokale hulpbronnen beheren."@nl . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permacultuur-ontwerpmethoden (SADIMET)"@nl ;
+    skos:definition "Ecologische ontwerplogica (Survey, Assess, Design, Implement, Maintain, Evaluate, Tweak) toepassen op beslissingen."@nl . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aardse jurisprudentie en rechten van de natuur"@nl ;
+    skos:definition "Ecosystemen wettelijke rechtspersoonlijkheid verlenen, beheerd door juridisch gebonden menselijke vertegenwoordigers."@nl . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hefbomen van Meadows"@nl ;
+    skos:definition "Plaatsen in complexe systemen vinden waar kleine verschuivingen grote structurele veranderingen teweegbrengen."@nl . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Federatief kennisbeheer"@nl ;
+    skos:definition "Onderling verbonden, gedecentraliseerde repositories die hulpbronnen delen zonder centrale autoriteit."@nl . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Node-to-node-consensusprotocollen"@nl ;
+    skos:definition "Autonome netwerken die overeenstemming bereiken over gedeelde informatie om datapermanentie te waarborgen en censuur te weerstaan."@nl . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Epistemische soevereiniteit en gegrond zingeving"@nl ;
+    skos:definition "Collectief beoordelen van waarheid op basis van verifieerbare, gelokaliseerde kennis in plaats van algoritmische curatie."@nl . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Het voorzorgsbeginsel"@nl ;
+    skos:definition "De bewijslast dat een handeling onschadelijk is, ligt bij degenen die ervoor pleiten."@nl . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Archieftriage en meer-generatiecuratie"@nl ;
+    skos:definition "Ethische kaders om het behoud van vitale kennis en hulpbronnen te prioriteren."@nl . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Red teaming en constructieve dissent"@nl ;
+    skos:definition "Uitdagers institutionaliseren om voorstellen te stresstesten en groupthink te voorkomen."@nl . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bioregionale raadskartering"@nl ;
+    skos:definition "Beslissingen delegeren op basis van ecologische grenzen (stroomgebieden, biomen) in plaats van politieke grenzen."@nl . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Proof-of-humanity en verificatie van auteurschap"@nl ;
+    skos:definition "Authenticeren van door mensen geschreven kennis ten opzichte van synthetische inhoud."@nl . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Datagovernance zonder monetisering"@nl ;
+    skos:definition "Beheren van privacy-by-default-platforms waar gebruikersgegevens niet tot handelswaar kunnen worden gemaakt."@nl . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onveranderlijke opslagtoewijzing"@nl ;
+    skos:definition "Afwegen van historisch behoud tegen netwerkopblazing op permanente ledgers."@nl . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Forken en netwerkscheuringen"@nl ;
+    skos:definition "Gemeenschappen in staat stellen opensourcedata vreedzaam te dupliceren en uiteen te gaan bij onverzoenlijke meningsverschillen."@nl . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Open-source UI/UX-beheer"@nl ;
+    skos:definition "Gezamenlijk onderhouden van responsieve, toegankelijke digitale ruimtes voor toekomstige generaties."@nl . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gracieuze degradatie en analoge terugvalopties"@nl ;
+    skos:definition "Ontwerpen van systemen die tijdens crises veilig terugvallen op lowtech-werking."@nl . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Commonsgebaseerde treasurytoewijzing"@nl ;
+    skos:definition "Gedecentraliseerde activa beheren om infrastructuurverbeteringen en publieke goederen te financieren."@nl . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecologisch bouwen"@nl ;
+    skos:definition "Dit domein richt zich op autonoom wonen, open-source blauwdrukken en het creëren van levende structuren die steunen op lokaal gewonnen, niet-toxische materialen die veilig kunnen terugkeren naar de aarde. Omvat ook: 27. Architectuur en ruimtelijk ontwerp (gevorderd): richt zich op de wisselwerking tussen gebouwde vorm en menselijk bewustzijn, met voorrang voor zintuiglijk en evolutionair ontwerp."@nl . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Natuurlijke en geo-gewonnen materialen"@nl . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aardse en geowinningsarchitectuur"@nl ;
+    skos:definition "Rechtstreeks met ondergrond bouwen met cob, gestampte aarde en adobe voor enorme thermische weerstand."@nl . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biogebaseerde composieten"@nl ;
+    skos:definition "Hempcrete en strobalen gebruiken om actief koolstof vast te leggen."@nl . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Upcycled en hergebruikte biotectuur"@nl ;
+    skos:definition "\"Earthship\"-modellen met afgedankte autobanden, glazen flessen en teruggewonnen hout."@nl . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Klimaatresponsief ontwerp en soevereine systemen"@nl . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Passief zonne-ontwerp"@nl ;
+    skos:definition "Zonbanen en thermische massa gebruiken om te verwarmen/koelen zonder mechanische HVAC."@nl . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bioklimatische architectuur"@nl ;
+    skos:definition "Ontwerpen aangepast aan microklimaten (windvangers, paalfunderingen, diepe dakoversteken)."@nl . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gesloten-kringloopwaterintegratie"@nl ;
+    skos:definition "Regenwateropvang, botanische grijswaterfilters en composterende menselijke meststoffen-systemen."@nl . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Open-source-architectuur (WikiHouse)"@nl ;
+    skos:definition "Downloadbare, modulaire blauwdrukken die gemeenschappen zelf kunnen snijden (CNC) en assembleren."@nl . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ruimtelijke planning van ecodorpen"@nl ;
+    skos:definition "Particuliere woningen in balans brengen met gemeenschappelijke infrastructuur (keukens, microgrids, landbouw)."@nl . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bouwbiologie (Baubiologie) en DfD"@nl ;
+    skos:definition "Ademende, niet-toxische interieurs ontwerpen en gebouwen assembleren met mechanische bevestigingsmiddelen (Design for Deconstruction) voor hergebruik in de toekomst."@nl . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geavanceerde structurele ambachten"@nl . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rondhout-timberframing en wederkerige daken"@nl ;
+    skos:definition "Bouwen met bomen met continue nerf, zelfdragende daken creëren zonder centrale pilaren."@nl . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Erfgoedtimmerwerk (pen-en-gatverbinding)"@nl ;
+    skos:definition "Balken verbinden met gesneden houten pennen in plaats van roestende stalen bevestigingsmiddelen."@nl . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Earthbag- (Superadobe-)architectuur"@nl ;
+    skos:definition "Aangestampte rollen vochtige aarde creëren zeer veerkrachtige koepels en bogen."@nl . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ecologische integratie en afwerkingen"@nl . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Groene daken & biofiltratiewanden"@nl ;
+    skos:definition "Actieve bodemecosystemen op daken die isoleren en verloren habitat vervangen."@nl . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Natuurlijke pleisters & aarden vloeren"@nl ;
+    skos:definition "Waterdicht tadelakt, kleislib en gepolijste vloeren gebonden met drogende oliën (lijnzaad)."@nl . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aarde-omhulde & ondergrondse woningen"@nl ;
+    skos:definition "Gebruik van de constante ondergrondse temperatuur van de aarde voor verwarming en koeling zonder actieve systemen."@nl . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Autonome energie en verwarming"@nl . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Raketmassa-kachels"@nl ;
+    skos:definition "Zeer efficiënte houtstooksystemen die via een grote thermische massa uitmonden en dagenlang stralingswarmte leveren."@nl . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trombe-wanden & thermische corridors"@nl ;
+    skos:definition "Donkere, massieve wanden achter zuidelijk georiënteerd glas die 's nachts langzaam opgevangen zonnestraling afgeven."@nl . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bamboe, grassen en biotechnieken"@nl . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Structurele bamboe & bindtechnieken (Guadua-architectuur)"@nl ;
+    skos:definition "Gebruik van snelgroeiende bouwbamboe met wrijvingsverbindingen en touwbindingen."@nl . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vlechtwerk en leem (wattle and daub)"@nl ;
+    skos:definition "Gevlochten buigzame twijgen bestreken met een ademende matrix van klei, mest en stro."@nl . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mycelium-biofabricage"@nl ;
+    skos:definition "Kweken van lichtgewicht, sterk isolerende stenen of akoestische panelen met schimmelsporen en landbouwafval."@nl . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Licht stroklei (slipstraw)"@nl ;
+    skos:definition "Los stro met kleislib aangestampt in bekistingen voor een hoge isolatiewaarde."@nl . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Conservering, dakbedekking en gemeenschapsproces"@nl . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Riet- & waterrietdaken"@nl ;
+    skos:definition "Zeer dikke, waterdichte daken van lokaal wetlandriet die na 50-70 jaar gecomposteerd kunnen worden."@nl . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Droog steenmetselwerk"@nl ;
+    skos:definition "Structurele wanden volledig zonder mortel gebouwd, steunend op zwaartekracht en wrijving."@nl . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Herstel van vernaculaire architectuur"@nl ;
+    skos:definition "Herleven van traditionele, lokale bouwmethoden die passen bij afzonderlijke bioregio's."@nl . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Schuur-opbouw & economie van gemeenschapsbouw"@nl ;
+    skos:definition "Onderdak bouwen als schuldenvrije collectieve gebeurtenis in plaats van als uitbestede dienst."@nl . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eco-scholen en institutioneel ontwerp"@nl . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "De \"school als leraar\""@nl ;
+    skos:definition "Pedagogische architectuur waarbij infrastructuur (waterfiltratie, zonne-energie) zichtbaar en interactief is."@nl . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Buitenklassen & infrastructuur voor bosonderwijs"@nl ;
+    skos:definition "Schuilplaatsen zonder wanden (vuurplaatsen, zware houten paviljoens) die onderwijs in het lokale bioom mogelijk maken."@nl . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energieoogst via bewegende speeltoestellen"@nl ;
+    skos:definition "Waterpompen of laagspanningsgeneratoren koppelen aan wipwappen en draaimolens."@nl . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fundamentele, sanitaire en loodgieterssystemen"@nl . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Betonvrije funderingen"@nl ;
+    skos:definition "Funderingen in puinsleuven (steen en funderingsbalk) en verwijderbare grondenkers/schroefpalen."@nl . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Regeneratieve sanitaire systemen"@nl ;
+    skos:definition "Droogcomposterende toiletten voor menselijke mest, fytoremediatie van grijs water (rietvelden) en micro-biogasvergisters voor kookbrandstof."@nl . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soevereine loodgieterssystemen & vloeistofdynamica"@nl ;
+    skos:definition "Flexibele, niet-giftige HDPE-leidingen en zwaartekracht- of hydraulische ram-pompen die geen elektriciteit nodig hebben."@nl . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedecentraliseerde elektriciteit, thermodynamica en diepgaande retrofit"@nl . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Decentrale elektriciteit"@nl ;
+    skos:definition "Gelijkstroom (DC) zonne-architectuur, pico-hydro kinetische generatoren en gedeelde gemeenschapsmicrogrids."@nl . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thermische & dampdynamica"@nl ;
+    skos:definition "Dampdoorlatende \"ademende\" gebouwschillen, aardbuizen (geothermische luchtuitwisseling) en lokale bio-isolatie (schapenwol, houtvezel)."@nl . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chemie van natuurlijke afwerkingen"@nl ;
+    skos:definition "Aarden pleisters, natuurlijke oliën (tung, lijnzaad, citrusoplosmiddel) en antischimmel-kalkverf/mineraal-silicaatverf."@nl . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Passende technologieën & herstel van locaties"@nl ;
+    skos:definition "Regeneratieve bosbouw (hakhoutbeheer), lowtech mechanisch voordeel (takelblok), diepgaande ecologische renovaties en fytoremediatie van verontreinigde bouwlocaties."@nl . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Extreme klimaatbestendigheid en ruimtelijke wijsheid"@nl . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seismische veerkracht in natuurlijke structuren"@nl ;
+    skos:definition "Flexibele, doorlopende horizontale \"seismische banden\" rond aarden wanden om trillingen te absorberen."@nl . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Brand- & overstromingsbestendige biotectuur"@nl ;
+    skos:definition "Dikke aarden brandwerende wanden en drooggestapelde steenpijlers voor stijgend water."@nl . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zonnegeometrie & microklimaatkartering"@nl ;
+    skos:definition "Berekenen van zonnepaden om dakoverstekdiepten te optimaliseren voor passieve thermische regulering."@nl . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zonneschoorstenen & convectieve koelcircuits"@nl ;
+    skos:definition "Gebruik van thermodynamische principes om koele lucht door leefruimten te trekken."@nl . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cruck-frame-constructie"@nl ;
+    skos:definition "Gebogen lokaal hout splitsen tot A-frames om de behoefte aan recht, oerbos-hout te omzeilen."@nl . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Drooggestapelde keermuren & bio-ontworpen terrassen"@nl ;
+    skos:definition "Hydrostatische druk op natuurlijke wijze verlichten en hellingen verankeren met diepwortelende inheemse struiken."@nl . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Akoestische ecologie & aarde-stro-schotten"@nl ;
+    skos:definition "Pleisters en zichtbaar hout gebruiken om natuurlijke akoestische diffusoren in scholen te creëren."@nl . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Natuurlijke beglazing & hoogwaardig schrijnwerk"@nl ;
+    skos:definition "Op maat gemaakte houten kozijnen afgedicht met natuurlijke glasstopverf in plaats van afbrekend PVC en siliconen."@nl . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Levende machines\" op locatie"@nl ;
+    skos:definition "Geavanceerde biologische waterfiltratie via doorschijnende tanks gevuld met bacteriën en planten."@nl . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vernaculaire normen & veldtesten door de gemeenschap"@nl ;
+    skos:definition "Lokale bodems wetenschappelijk testen (potjestest) om veiligheidsnormen vast te stellen onafhankelijk van gepatenteerde laboratoriumcertificeringen."@nl . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energiesystemen en soevereine energie"@nl ;
+    skos:definition "Dit domein verkent gelokaliseerde, veerkrachtige en langdurige energieopwekking en -opslag. Het legt de nadruk op technologieën die kunnen functioneren en worden onderhouden over een horizon van 250 jaar, en beweegt weg van gecentraliseerde netten en geplande veroudering naar energie-infrastructuur in gemeenschapsbezit voor de lange termijn."@nl . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Opslag voor de lange termijn en niet-afbrekende opslag"@nl . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nikkel-ijzer (Edison)-batterijen"@nl ;
+    skos:definition "Zeer duurzame, zwaar uitgevoerde batterijchemie die decennia meegaat zonder noemenswaardige degradatie, met eenvoudig vervangbare alkalische elektrolyten."@nl . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zwaartekracht- & pompaccumulatie-opslag"@nl ;
+    skos:definition "Overtollige kinetische energie opslaan door water of zware massa's bergop te verplaatsen en ze bij behoefte via turbines vrij te geven."@nl . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thermische massa-energieopslag"@nl ;
+    skos:definition "Zonne- of overtollige elektrische warmte opvangen in sterk geïsoleerde aarde-, zand- of waterbatterijen voor vertraagde stralingsafgifte."@nl . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Persluchtenergieopslag (CAES)"@nl ;
+    skos:definition "Overtollig vermogen gebruiken om lucht in ondergrondse holten of tanks te comprimeren en vrij te geven voor pneumatische motoren of turbines."@nl . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energie voor soevereine digitale infrastructuur"@nl . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gelijkstroom (DC)-microgrids"@nl ;
+    skos:definition "Efficiëntieverliezen van DC-naar-AC-omzetting vermijden door digitale opslagknooppunten, netwerkhardware en laagspanningsverlichting rechtstreeks op zonnepanelen aan te sluiten."@nl . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Off-grid knooppuntarchitectuur"@nl ;
+    skos:definition "Laagverbruikende, lokale serverclusters ontwerpen op onafhankelijke hernieuwbare bronnen voor permanente beschikbaarheid van gedecentraliseerde kennisbanken."@nl . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "EMP-bestendige & analoge afscherming"@nl ;
+    skos:definition "Fysieke infrastructuur en Faraday-afscherming om kritieke energiecontrollers en datahostinghardware te beschermen tegen zonnevlammen of elektromagnetische verstoring."@nl . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Decentrale opwekking & microgrids"@nl . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zonneparken in gemeenschapsbezit"@nl ;
+    skos:definition "Zonne-energieopwekking op buurtniveau onder coöperatief eigendom, met lokaal gedeelde stroom zonder afhankelijkheid van commerciële nutsnetten."@nl . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pico-hydro & micro-hydro kinetiek"@nl ;
+    skos:definition "Continu basisvermogen oogsten uit kleine, lokale waterstromen zonder ecologisch schadelijke dammen."@nl . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kleinschalige windenergieopwekking"@nl ;
+    skos:definition "Open-source, eenvoudig repareerbare windturbines (bijv. axiaalfluxgeneratoren met gesneden houten bladen) voor lokale stroomopwekking."@nl . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Peer-to-peer (P2P)-energiehandel"@nl ;
+    skos:definition "Gedecentraliseerde grootboeken waarmee naburige gebouwen overtollige elektrische belasting automatisch onderling verdelen en balanceren."@nl . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mechanische & passende technologieën"@nl . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hydraulische ram-pompen"@nl ;
+    skos:definition "De kinetische energie van stromend water gebruiken om een deel ervan bergop te pompen zonder externe elektrische toevoer."@nl . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fiets- & kinetische machines"@nl ;
+    skos:definition "Menselijke kinetische energie gebruiken om mechanische apparaten (blenders, graanmolens, wasmachines) via directe aandrijfriemen aan te drijven."@nl . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Windgedreven mechanisch pompen"@nl ;
+    skos:definition "Traditionele meerbladige windmolens direct gebruiken voor het oppompen van putwater of het beluchten van vijvers, zonder elektrische omzetting."@nl . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Huishoudelijke apparaten & energielastsoevereiniteit"@nl . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mechanisch aangedreven apparaten"@nl ;
+    skos:definition "\"Slimme\" apparaten herontwerpen voor directe mechanische aandrijving (bijv. voetpedaalwasmachines, handgraanmolens) om netafhankelijkheid te elimineren."@nl . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Voedselconservering met thermische massa"@nl ;
+    skos:definition "Afstappen van energie-intensieve compressor-koeling naar passieve \"Zeer\"-potten (verdampingskoeling) en diepe aardkelders voor bederfelijke opslag."@nl . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zonthermische kookhubs"@nl ;
+    skos:definition "Vacuümbuiscollectoren of parabolische concentratoren gebruiken voor hoogwaardige warmte bij bakken en koken, zonder elektrische weerstandsverwarming."@nl . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Houtgestookte hydronische verwarming"@nl ;
+    skos:definition "Secundaire watercircuits integreren in houtkachels voor warm tapwater en vloerverwarming als bijproduct van essentiële winterverwarming."@nl . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Warmteterugwinningsapparaten"@nl ;
+    skos:definition "Warmtewisselaars plaatsen op afvoeren van vaatwassers en douches om thermische energie die normaal via het riool verloren gaat op te vangen en te hergebruiken."@nl . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ombouw naar laagspannings-DC-apparaten"@nl ;
+    skos:definition "Huishoudinfrastructuur standaardiseren op 12V/24V DC om LED-verlichting, koeling en laptops rechtstreeks op zonnebatterijen aan te sluiten zonder verspillende AC/DC-omvorming."@nl . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thermische faseveranderingsmateriaal (PCM)-opslag"@nl ;
+    skos:definition "Zouthydraten of specifieke paraffinewassen integreren in kook- en verwarmingsapparatuur om thermische energie op te slaan voor gelijkmatige afgifte gedurende de nacht."@nl . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zwaartekrachtgevoede waterverwarming"@nl ;
+    skos:definition "Zonverwarmde daktanks met zwaartekrachttoevoer gebruiken, waardoor elektrische waterpompen en druksystemen overbodig worden."@nl . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Blower-Door & thermische schil-afdichting"@nl ;
+    skos:definition "De \"apparatuur\" van de gebouwschil; maximaliseren van energie-efficiëntie door luchtinfiltratie te elimineren en de primaire verwarmings-/koellast te verlagen voordat er überhaupt energie wordt opgewekt."@nl . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cycloon- en mechanische centrifugatie"@nl ;
+    skos:definition "Inzet van hoogrendements-, menskracht- of laagtoerige motorcentrifuges voor het ontwateren van wasgoed, waardoor de energie voor de daaropvolgende mechanische droging wordt verminderd."@nl . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biomassa & regeneratieve thermische energie"@nl . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Micro-biogasvergisters"@nl ;
+    skos:definition "Het afvangen van methaan uit de anaerobe afbraak van voedselresten en menselijke uitwerpselen om te voorzien in een soevereine, off-grid kookbrandstof."@nl . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hakhout-agroforestry voor brandhout"@nl ;
+    skos:definition "Beheer van snelgroeiende boomsoorten (zoals wilg of hazelaar) die op een rotatiebasis kunnen worden geoogst voor brandstof zonder het wortelstelsel te doden."@nl . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Houtgasgeneratoren (syngas)"@nl ;
+    skos:definition "Omzetting van afvalbiomassa in brandbaar gas via pyrolyse, geschikt voor gemodificeerde verbrandingsmotoren of generatoren tijdens ernstige stroomtekorten."@nl . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biologische & thermische integratie"@nl . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Algenbiobrandstoffen & fotobioreactoren"@nl ;
+    skos:definition "Het kweken van lipidenrijke algenstammen in gesloten aquatische systemen om duurzaam brandbare biodiesel te produceren zonder de teellaag uit te putten."@nl . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Microbiële brandstofcellen (plantenergie)"@nl ;
+    skos:definition "Het oogsten van continue, laagspanningsbio-elektriciteit rechtstreeks uit de elektronenoverdracht van bodemmicroben en levende plantenwortelstelsels."@nl . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Landschapsthermodynamica"@nl ;
+    skos:definition "Het ontwerpen van fysieke topografie (met thermische massa, waterlichamen en windschermen) om thermische energie te sturen en passieve koude-putten en zonnevallen te creëren."@nl . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thermische synergieën met dieren"@nl ;
+    skos:definition "Het structureel integreren van veestallingen met menselijke woningen om de omgevingswarmte van metabolisme van dieren veilig af te vangen en te benutten."@nl . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geavanceerde organische isolatie"@nl ;
+    skos:definition "Het benutten van de ingesloten lucht in biomaterialen (schapenwol, hennep, stro) om de thermische energie die nodig is om een ruimte te verwarmen of te koelen drastisch te minimaliseren."@nl . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geavanceerde mechanische & kinetische energieoogst"@nl . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Piëzo-elektrische energieoogst"@nl ;
+    skos:definition "Het integreren van drukgevoelige materialen in looppaden, wegen of drukke zones om fysieke voetstappen en beweging om te zetten in bruikbare elektrische pulsen."@nl . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thermo-elektrische generatoren (TEG's)"@nl ;
+    skos:definition "Het benutten van Seebeck-effectmodules om temperatuurverschillen (bijv. tussen het hete oppervlak van een kachel en een koude waterleiding) rechtstreeks om te zetten in gelijkstroom."@nl . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Atmosferische energieoogst"@nl ;
+    skos:definition "Onderzoek naar methoden om statische elektrische ladingen uit de atmosfeer of potentiaalverschillen tussen de grond en geleidende verhoogde constructies af te vangen."@nl . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hydraulische drukversterking"@nl ;
+    skos:definition "Het gebruik van kleinschalige, passieve vloeistofcilinders om mechanische kracht te versterken voor gespecialiseerde taken zoals zwaar houtkloven of pletten zonder elektriciteit."@nl . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Windenergieoogst met variabele geometrie"@nl ;
+    skos:definition "Het ontwerpen van windturbinebladinstellingen die mechanisch — niet elektronisch — worden aangepast om optimale toerentallen te behouden bij sterk wisselende windsnelheden."@nl . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Systeemoptimalisatie & distributie"@nl . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Thermische cascadering (exergiebeheer)"@nl ;
+    skos:definition "Het plannen van infrastructuur zodat hoogwaardige warmte eerst voor industriële processen wordt gebruikt, vervolgens gecascadeerd naar middelwaardige warmte voor verwarming en laagwaardige warmte voor klimaatbeheersing in kassen."@nl . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energiedichte natuurlijke isolatie (vacuüm & aerogel)"@nl ;
+    skos:definition "Innovatie op traditionele isolatie door stro/vezel te combineren met hoogwaardige aerogelachtige materialen (bijv. silica-rijke klei) om \"superisolatie\"-waarden te bereiken."@nl . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Passieve stralingskoeling (hemelradiatoren)"@nl ;
+    skos:definition "Het gebruik van selectieve-oppervlakpanelen gericht op de koude-put van de diepe ruimte om vloeistoffen passief te koelen, zelfs op hete, zonnige dagen."@nl . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Regeneratief remmen voor mechanische systemen"@nl ;
+    skos:definition "Het ontwerpen van katrol- en tandwielsystemen die de energie afvangen die gewoonlijk verloren gaat bij het stoppen of dalen van vrachtvervoermechanismen."@nl . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Elektrolytische waterstofopslag"@nl ;
+    skos:definition "Het creëren van lokale, off-grid systemen die overtollige zonne-/windenergie gebruiken om water te splitsen in waterstof voor langdurige brandstofopslag, te gebruiken in brandstofcellen of branders."@nl . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hergebruikte hardware & energie uit afval"@nl . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hergebruikte alternatoren & stator-herwikkeling"@nl ;
+    skos:definition "Het ombouwen van afgedankte auto-alternatoren tot permanent-magneetgeneratoren (PMG's) voor off-grid wind- of waterkrachtopwekking."@nl . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Afval-naar-energie-pyrolyse"@nl ;
+    skos:definition "Het verwerken van agrarisch, biologisch en niet-recyclebaar afval in zuurstofarme, hete omgevingen om brandbaar syngas en bio-olie te winnen."@nl . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geothermische luchtuitwisseling (aarde-buizen)"@nl ;
+    skos:definition "Het diep onder de vorstgrens begraven van ventilatiebuizen om de constante ondergrondse temperatuur van de aarde te benutten voor passieve, energievrije klimaatbeheersing."@nl . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maximalisatie van fotosynthetische biomassa"@nl ;
+    skos:definition "Het opzettelijk kweken van snelgroeiende C4-planten specifiek als een dichte, regeneratieve biologische batterij voor thermische verwarming."@nl . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinetische vliegwielbatterijen"@nl ;
+    skos:definition "Het gebruik van zware, wrijvingsarme roterende stalen of betonnen wielen om mechanische kinetische energie op te slaan voor kortdurende mechanische taken met hoog vermogen."@nl . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Watersoevereiniteit en hydrologie"@nl ;
+    skos:definition "Dit domein omvat de gedecentraliseerde winning, zuivering en instandhouding van waterbronnen. Het legt de nadruk op passieve systemen en ecologische integratie om permanente waterzekerheid te waarborgen, onafhankelijk van gemeentelijke leidingnetten."@nl . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Passieve wateroogst & grondwerken"@nl . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Keyline-ontwerp & greppels (swales)"@nl ;
+    skos:definition "Landvormgevingstechnieken die regenwater vertragen, laten wegzakken en verspreiden over landschappen om bodems passief te hydrateren en watervoerende lagen aan te vullen."@nl . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Regenwateropvangarchitectuur"@nl ;
+    skos:definition "Het ontwerpen van dakoppervlakken, first-flush-omleiders en lokale regenwaterputten om neerslag op te vangen en op te slaan voor huishoudelijk gebruik."@nl . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dauwvijvers & mistoogst"@nl ;
+    skos:definition "Laagtechnologische infrastructuur die condensatie en lokale topografie benut om atmosferisch vocht in droge klimaten af te vangen."@nl . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Natuurlijke zuivering & filtratie"@nl . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biologische zand- en houtskoolfilters"@nl ;
+    skos:definition "Meerlaagse, niet-elektrische filtersystemen met grind, zand en geactiveerde biochar om pathogenen en zware metalen te verwijderen."@nl . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fytoremediatie & rietvelden"@nl ;
+    skos:definition "Het benutten van specifieke waterplanten en wetland-ecologieën om grijs water veilig te filteren en te verwerken voor agrarisch hergebruik."@nl . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zonne-ontzilting & -destillatie"@nl ;
+    skos:definition "Het gebruik van passieve thermische zonne-energie om zuiver water te verdampen en te condenseren uit zoute of verontreinigde bronnen."@nl . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Voedselsystemen en agro-ecologie"@nl ;
+    skos:definition "Gericht op veerkrachtige voedselproductie met lage inputs die de bovengrond herstelt en toeleveringsketens lokaliseert. Dit domein verwerpt petrochemische landbouw ten gunste van gesloten kringlopen en voedselzekerheid over meerdere generaties. Omvat ook: 16. Landbouw en agro-ecologie: evolutionaire teelt: dit domein richt zich op de stille, stapsgewijze evolutie van voedselsystemen — de verschuiving van kwetsbare, geïndustrialiseerde landbouw naar robuuste, meerjarige polyculturen. Het geeft voorrang aan bodembiologie, genetische diversiteit en de integratie van landbouw in de natuurlijke evolutionaire koers van het landschap."@nl . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meerjarige landbouw & voedselbossen"@nl . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Syntropische landbouw & successiebeplanting"@nl ;
+    skos:definition "Het nabootsen van de architectuur van een natuurlijk bos om hoogproductieve, gemengde voedselsystemen te telen die geen externe meststoffen nodig hebben."@nl . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Boomgaardbeheer & silvopastoralisme"@nl ;
+    skos:definition "Het integreren van boomgewassen met grazende dieren om landefficiëntie te maximaliseren en voortdurend organische stof in de bodem op te bouwen."@nl . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Stedelijke & kleinschalige permacultuur"@nl ;
+    skos:definition "Hoogdichte, gesloten-kringloopvoedselproductie voor beperkte ruimtes, inclusief verticale teelt en lokale nutriëntenkringlopen."@nl . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Conservering & diepe opslag"@nl . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Wortelkelders & aardegekoelde opslag"@nl ;
+    skos:definition "Ondergrondse constructies die de omgevingstemperatuur van de aarde benutten om wortelgroenten en winterharde gewassen de winter door te bewaren."@nl . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lactofermentatie & conservering"@nl ;
+    skos:definition "Traditionele, energiearme conserveringsmethoden die gunstige bacteriën benutten om oogsten veilig op te slaan en de voedingswaarde te verhogen."@nl . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zonnedroging & roken"@nl ;
+    skos:definition "Passieve technieken voor vochtvermindering om fruit, vlees en kruiden meerdere jaren houdbaar te maken."@nl . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Informatietechnologie en datasoevereiniteit"@nl ;
+    skos:definition "Dit domein legt de digitale infrastructuur vast die nodig is voor permanente, onveranderlijke kennisdistributie. Het verwerpt surveillancekapitalisme en geeft voorrang aan privacy, cryptografische permanentie en door mensen geschreven waarheden."@nl . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permanente archivering & gedecentraliseerde opslag"@nl . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permanente dataledgers"@nl ;
+    skos:definition "Gebruik van gedecentraliseerde blockweave-technologieën (zoals Arweave) om het behoud van kritieke kennis gedurende 250+ jaar te waarborgen zonder degradatie van gecentraliseerde servers."@nl . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infrastructuur zonder monetisering"@nl ;
+    skos:definition "Platforms die strikt zijn gebouwd op privacy-by-default-architectuur, volgens de filosofie dat gebruikersgegevens geen product zijn."@nl . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soevereine digitale bibliotheken (D-Libraries)"@nl ;
+    skos:definition "Niet-censureerbare, wereldwijd toegankelijke repositories voor bibliothecarissen, auteurs en data-archivarissen om publiek domein en historische teksten te beschermen."@nl . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Epistemische integriteit & netwerkarchitectuur"@nl . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Door mensen geschreven herkomst (D-SAFE)"@nl ;
+    skos:definition "Verificatiekaders om te waarborgen dat platforms uitsluitend door mensen geschreven inhoud verspreiden, als toevluchtsoorden vrij van synthetische of AI-gegenereerde vervuiling."@nl . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Local-first en offline-capabele software"@nl ;
+    skos:definition "Applicaties die volledig offline kunnen functioneren en alleen synchroniseren met gedecentraliseerde peer-to-peer-netwerken wanneer connectiviteit dit toelaat."@nl . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zelfgehoste nodes en mesh-netwerken"@nl ;
+    skos:definition "Gemeenschappen in staat stellen hun eigen lokale data-infrastructuur te hosten en te communiceren via lokale radio en mesh-routers."@nl . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gezondheid en holistische geneeskunde"@nl ;
+    skos:definition "Verschuiving van sterk gecentraliseerde, van toeleveringsketens afhankelijke medische systemen naar gelokaliseerde preventieve zorg, kruidengeneeskunde en door de gemeenschap beheerde genezingspraktijken."@nl . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Botanische geneeskunde & apotheek"@nl . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teelt van medicinale kruiden"@nl ;
+    skos:definition "Telen, verzamelen en verwerken van lokale farmacopeeën (tincturen, zalven, omslagen) voor eerstelijns medische interventie."@nl . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mycomedicine"@nl ;
+    skos:definition "Gebruik van specifieke schimmelsoorten voor immuunondersteuning, cognitieve gezondheid en antibacteriële toepassingen."@nl . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Intergenerationele genezingskennis"@nl ;
+    skos:definition "Behouden en beoefenen van traditionele, bioregio-specifieke medische kennis en volksremedies."@nl . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Preventieve zorg & somatische gezondheid"@nl . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Voedsel als medicijn (nutritionele autonomie)"@nl ;
+    skos:definition "Gebruik van voedingsstofrijke, lokaal gefermenteerde en ongeraffineerde voeding om de basale metabole gezondheid te behouden."@nl . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Somatische ervaring en traumabeëindiging"@nl ;
+    skos:definition "Gemeenschapsgerichte praktijken om ontregeling van het zenuwstelsel aan te pakken en collectief of individueel trauma te verwerken."@nl . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedecentraliseerde verloskunde en palliatieve zorg"@nl ;
+    skos:definition "Ondersteunen van geboorte en levenseinde binnen de gemeenschap, met lokale zorgverleners in plaats van institutionele voorzieningen."@nl . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onderwijs en gedecentraliseerde pedagogiek"@nl ;
+    skos:definition "Herdefiniëring van de manier waarop kennis en vaardigheden over generaties worden overgedragen: van gestandaardiseerd, geïndustrialiseerd onderwijs naar ervaringsgericht, zelfgestuurd en in de gemeenschap geïntegreerd leren. Omvat ook: 34. Onderwijs en vaardigheidsoverdracht: richt zich op hoe kennis effectief kan worden doorgegeven."@nl . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ervaringsgericht & soeverein leren"@nl . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onschooling en zelfgestuurd onderwijs"@nl ;
+    skos:definition "Lerenden hun aangeboren nieuwsgierigheid laten volgen, met onderwijs direct geïntegreerd in het dagelijkse gemeenschapsleven en ondernemerschap."@nl . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bosscholen en plaatsgebonden leren"@nl ;
+    skos:definition "Onderwijs volledig verankeren in het lokale bioom, met ecologie, plantkunde en overleving als fundamentele kennis."@nl . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gilde-leerlingplaatsen"@nl ;
+    skos:definition "Herleven van directe, praktische meester-leerlingbegeleiding waarbij ambachten (bouw, landbouw, code) worden onderwezen via praktische toepassing in de echte wereld."@nl . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Open-sourcecurricula"@nl . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedecentraliseerde kennisdeling"@nl ;
+    skos:definition "Platforms en gemeenschapshubs gewijd aan het uitwisselen van praktische kennis zonder institutionele poortwachters of financiële drempels."@nl . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Intergenerationele kennisoverdracht"@nl ;
+    skos:definition "Creëren van gestructureerde mogelijkheden voor ouderen om diepgaande historische, culturele en praktische kennis over te dragen aan jongeren."@nl . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Materiaalkunde en lowtech-fabricage"@nl ;
+    skos:definition "Vaststellen van gelokaliseerde productiemethoden voor noodzakelijke gereedschappen en materialen, met voorrang voor natuurlijke elementen, hergebruik van afval en processen die kunnen worden onderhouden zonder wereldwijde toeleveringsketens. Omvat ook: 35. Materiaalkunde en lowtech-fabricage (gevorderd): richt zich op de synthese en verfijning van materialen op lokale schaal."@nl . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lokale metallurgie & smeden"@nl . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Schrootterugwinning en microsmelten"@nl ;
+    skos:definition "Terugwinnen en omsmelten van afgedankte metalen (aluminium, staal) tot bruikbare voorraad met lokale, zeer hete zonne- of biomassasmidsen."@nl . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Smeden en gereedschapsfabricage"@nl ;
+    skos:definition "Handmatig smeden van essentiële handgereedschappen, landbouwwerktuigen en structurele ijzerwaren met minimale energie-invoer."@nl . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Koud metaalbewerken"@nl ;
+    skos:definition "Vormgeven en gebruiken van metalen via fysieke hefboomwerking, klinken en vouwen in plaats van energie-intensief lassen."@nl . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Natuurlijke polymeren & aardewerk"@nl . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bioplastics en myceliumfabricage"@nl ;
+    skos:definition "Het ontwikkelen van biologisch afbreekbare alternatieven voor aardolieplastics met behulp van zetmeel, landbouwafval en schimmelnetwerken."@nl . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Glasblazen en zandgieten"@nl ;
+    skos:definition "Lokale glasproductie voor passieve zonnevensters, vloeistofopslag en thermische massa's."@nl . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Keramiek en aardewerk"@nl ;
+    skos:definition "Het benutten van lokale kleiafzettingen voor voedselopslag, waterfiltratie en hittebestendige vuurvaste stenen."@nl . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Textiel en ethische kledingproductie"@nl ;
+    skos:definition "Beweging weg van fast fashion en microplastics naar gelokaliseerde, biologisch afbreekbare stofproductie, met de nadruk op duurzaamheid, reparatie en natuurlijke verwerking."@nl . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Regeneratieve vezels"@nl . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bastvezels (hennep, vlas, brandnetel)"@nl ;
+    skos:definition "Het telen en verwerken van hoogproductieve, duurzame plantvezels die geen petrochemische meststoffen en minimaal water vereisen."@nl . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ethische dierlijke vezels"@nl ;
+    skos:definition "Het benutten van wol, alpaca en zijde, veilig geïntegreerd in holistische begrazings- en agroforestrysystemen."@nl . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lederbewerking en natuurlijk looien"@nl ;
+    skos:definition "Het verwerken van huiden met hersenlooien of lokale boomschors (tanninen) zonder sterk giftige chroomchemicaliën."@nl . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vervaardiging & circulariteit"@nl . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Weven op weefgetouw en handweven"@nl ;
+    skos:definition "Gedecentraliseerde, mechanische stofproductie met handgebouwde houten weefgetouwen."@nl . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Natuurlijk plantaardig verven"@nl ;
+    skos:definition "Het gebruik van wortels, bladeren en mineralen (bijv. meekrap, indigo, ijzer) om textiel te kleuren zonder giftige afvalstromen."@nl . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zichtbaar repareren en upcycling"@nl ;
+    skos:definition "Kledingreparatie (zoals sashiko-steken) als kunstvorm behandelen, waardoor de levensduur van textiel onbeperkt wordt verlengd."@nl . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vervoer en langzame mobiliteit"@nl ;
+    skos:definition "Herontwerp van logistiek en menselijke verplaatsing zonder afhankelijkheid van fossiele brandstoffen of zeer complexe, niet-repareerbare EV-infrastructuur."@nl . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kleinschalige maritieme & waterwegtransport"@nl . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zeilvracht en windgedreven logistiek"@nl ;
+    skos:definition "Het vervoeren van bulkgoods over oceanen en rivieren met geavanceerde, emissievrije zeil- en tuigagetechnologie."@nl . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kanaalnetwerken en door mensen aangedreven vaartuigen"@nl ;
+    skos:definition "Het benutten van lokale waterwegen, kano's en binnenvaartschepen voor energie-efficiënt zwaar transport."@nl . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mechanische & dierlijke tractie"@nl . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vrachtfietsen en velomobielen"@nl ;
+    skos:definition "Door mensen aangedreven transport, aangepast voor zware ladingen, gereedschap en lokale handel."@nl . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trekdierkracht"@nl ;
+    skos:definition "Het inzetten van ossen, paarden of muilezels voor zwaar transport over korte afstanden en landbouwploegen waar mechanische tractoren niet duurzaam zijn."@nl . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zwaartekracht- en kabelbaanvervoer"@nl ;
+    skos:definition "Het benutten van natuurlijke topografie om goederen bergafwaarts te vervoeren of tegengewichten te gebruiken om materialen steile hellingen op te bewegen."@nl . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Valorisatie van afval en diepe circulariteit"@nl ;
+    skos:definition "Al het afval behandelen als input voor een nieuw systeem. Dit domein richt zich op het saneren van bestaande vervuiling en het waarborgen dat menselijke nederzettingen geen toxische output produceren. Omvat ook: 36. Valorisatie van afval en diepe circulariteit (gevorderd): richt zich op de hoogontwikkelde, geïntegreerde systemen die de kringloop sluiten voor alle outputs. | 25. Valorisatie van afval en diepe circulariteit (gevorderd): richt zich op de hoogontwikkelde, geïntegreerde systemen die de kringloop sluiten voor alle outputs."@nl . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biologische sanering"@nl . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mycoremediatie"@nl ;
+    skos:definition "Het inzetten van specifieke schimmels (bijv. oesterzwammen) om petrochemische lekkages, plastics en zware metaalverontreiniging in de bodem af te breken."@nl . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biocharproductie"@nl ;
+    skos:definition "Het pyrolyseren van organisch afval tot een stabiel koolstofrooster dat koolstof millennia lang vastlegt en tegelijkertijd dient als dicht leefgebied voor bodemmicroben."@nl . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Black Soldier Fly (BSF)-vergisters"@nl ;
+    skos:definition "Het gebruik van specifieke insectenlarven om grote hoeveelheden voedselafval snel om te zetten in hoogwaardige eiwitten (voor pluimvee) en vruchtbare frass."@nl . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Structurele circulariteit"@nl . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ontwerp voor demontage (DfD)"@nl ;
+    skos:definition "Het specifiek zo ontwerpen van fysieke producten en gebouwen dat ze aan het einde van hun levensduur gemakkelijk kunnen worden gedemonteerd en hun grondstoffen perfect kunnen worden teruggewonnen."@nl . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Het \"Zero-Landfill\"-protocol"@nl ;
+    skos:definition "Gemeenschapsafspraken en fysieke infrastructuur die erop zijn gericht 100% van het gemeentelijk afval volledig op te vangen, te sorteren en te verwerken."@nl . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gemeenschapsveiligheid en rampenbestendigheid"@nl ;
+    skos:definition "Kaders voor het beschermen van gemeenschappen, kennis en infrastructuur tegen systeemschokken, natuurrampen en externe agressie zonder afhankelijkheid van gemilitariseerde staatsmachten. Omvat ook: 26. Veerkracht en crisiscontinuïteit: richt zich op het in stand houden van kritieke activiteiten onder ernstige, aanhoudende omstandigheden. | 19. Rampenbestendigheid en noodvoorbereiding: richt zich op het in stand houden van gemeenschapsfuncties tijdens crises door gedecentraliseerde, lowtech-voorbereiding."@nl . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Autonome respons"@nl . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedecentraliseerde spoedeisende triage (CERT)"@nl ;
+    skos:definition "Door de gemeenschap geleide opleidingen voor eerstehulpverleners bij medische noodgevallen, branden en instortingen van gebouwen."@nl . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Wederzijdse verdediging en de-escalatie"@nl ;
+    skos:definition "Het organiseren van geweldloze gemeenschapsverdedigingsstructuren, met sterke nadruk op het de-escaleren van dreigingen, situationeel bewustzijn en handhaving van grenzen."@nl . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Voedsel- en energievoorraden"@nl ;
+    skos:definition "Het aanleggen van sterk beveiligde, gedecentraliseerde reserves van erfgoedzaden, medische benodigdheden en langdurige energieopslag voor acute systeemstoringen."@nl . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Veerkrachtige communicatie"@nl . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Amateurradio en off-grid-relais"@nl ;
+    skos:definition "Het onderhouden van fysieke apparatuur en bedieningskennis om wereldwijd te communiceren wanneer digitale netwerken instorten."@nl . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dead-drop- en analoge berichtgeving"@nl ;
+    skos:definition "Veilige, niet-digitale methoden om kritieke informatie binnen een lokaal gebied te delen tijdens zware surveillance of technologische uitval."@nl . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permacultuurontwerp & ethiek"@nl . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "De kernethiek (zorg voor de aarde, zorg voor mensen, eerlijk delen)"@nl ;
+    skos:definition "Alle agrarische en sociale ontwerpen sturen door ecologische gezondheid, menselijke waardigheid en de herverdeling van overschotten terug in het systeem te waarborgen."@nl . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zone- & sectorplanning"@nl ;
+    skos:definition "Het ruimtelijk ordenen van boerderijelementen op basis van gebruiksfrequentie (zone 0 tot 5) en het strategisch beheren van binnenkomende wilde energieën (sectoren voor zon, wind, vuur en water)."@nl . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Observatie & terreinlezing (SADIMET)"@nl ;
+    skos:definition "De fundamentele praktijk van langdurige en doordachte observatie (Survey, Assess, Design, Implement, Maintain, Evaluate, Tweak) vóór elke fysieke ingreep."@nl . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Functiestapeling (multifunctionele elementen)"@nl ;
+    skos:definition "Het landschap zo ontwerpen dat elk element ten minste drie functies vervult (bijv. een vijver biedt irrigatie, thermische massa en aquatisch habitat)."@nl . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maximalisatie van het randeffect"@nl ;
+    skos:definition "Het ontwerpen van complexe, golvende grenzen tussen verschillende ecosystemen (zoals bos en weiland) om de biodiversiteit en biologische opbrengst op het snijvlak exponentieel te vergroten."@nl . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Relatieve ligging & componentconnectiviteit"@nl ;
+    skos:definition "Het plaatsen van boerderijelementen zodat de afvaloutput van het ene onmiddellijk de benodigde input van het andere wordt (bijv. een kippenhok direct boven een composthoop plaatsen)."@nl . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sturing van biologische successie"@nl ;
+    skos:definition "Het bewust ontwerpen van de evolutie van een landschap van kale grond via pioniersonkruiden en struiklagen tot uiteindelijk een climax-boskronendak."@nl . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Microklimaatmanipulatie"@nl ;
+    skos:definition "Het benutten van grondwerken, dichte beplanting en waterlichamen om lokale zones van warmere, koelere of vochtigere lucht te creëren ter ondersteuning van de overleving van diverse gewassen."@nl . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energie opvangen & opslaan"@nl ;
+    skos:definition "Het onderscheppen van water, zonlicht en biomassa wanneer ze overvloedig zijn en ze passief in het landschap opslaan voor perioden van droogte of winter."@nl . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Diversiteit benutten en waarderen"@nl ;
+    skos:definition "Het opbouwen van zeer veerkrachtige boerderijsystemen door te steunen op een grote verscheidenheid aan plant- en diergenetica, zodat één ziekte of klimaatevenement de gehele voedselvoorziening niet kan doen instorten."@nl . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Praktische toepassing van permacultuur"@nl . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zone- & sectorkartering"@nl ;
+    skos:definition "Handleidingen en casestudy's over het ordenen van boerderijelementen op basis van gebruiksfrequentie en binnenkomende wilde energieën."@nl . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Stedelijke & kleinschalige permacultuur"@nl ;
+    skos:definition "Handleidingen voor hoogdichte, gesloten-kringloopvoedselproductie, toegesneden op beperkte ruimtes en kleinschalige erven."@nl . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Veeteelt & integratie"@nl . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Holistisch weidebeheer"@nl ;
+    skos:definition "Teksten over mobiel begrazen, silvopastoralisme en het inzetten van herkauwers om de teellaagdikte op te bouwen en koolstof vast te leggen."@nl . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pluimveetractoren & plaagbeheersing"@nl ;
+    skos:definition "Literatuur over het inzetten van verplaatsbare pluimveesystemen om levenscycli van plagen te beheersen en vruchtbaarheid organisch te verspreiden."@nl . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bijenteelt & bestuiversteelt"@nl ;
+    skos:definition "De praktijk van het houden van bijen, kastbeheer en het ontwerpen van landschappen die wilde bestuiverpopulaties ondersteunen."@nl . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geavanceerde teelttechnieken"@nl . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Boomgaardteelt & entmateriaal-uitwisseling"@nl ;
+    skos:definition "Gedetailleerde methodologieën voor het enten en snoeien van fruit- en notenbomen en het behoud van erfgoedgenetica die aan het klimaat is aangepast."@nl . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mycocultuur & schimmelinpassing"@nl ;
+    skos:definition "De wetenschap en praktijk van het inoculeren van substraten en bosbodems met eetbare en medicinale paddenstoelsoorten."@nl . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Markttuinbouw & bio-intensieve eenjarigen"@nl ;
+    skos:definition "Grondbewerkingarme, hoogproductieve groenteteelttechnieken met permanente verhoogde bedden en dichte successiebeplanting."@nl . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Grondwerken & bodemvruchtbaarheid"@nl . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hydrologische grondwerken"@nl ;
+    skos:definition "Technische handleidingen voor de aanleg van greppels (swales), keyline-ploegen en terrassen om water passief op te vangen en in het landschap op te slaan."@nl . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Compostering & biologische bodemverbeteraars"@nl ;
+    skos:definition "De chemie en biologie van hete compostering, vermicultuur (wormen), biochar-inoculatie en beluchte compostthee."@nl . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bodem & biologische basis"@nl . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Beheer van mycorrhizanetwerken"@nl ;
+    skos:definition "Het opzettelijk bevorderen van symbiotische schimmelrelaties in de bodem om de biobeschikbaarheid van nutriënten en de veerkracht van boomwortels te maximaliseren."@nl . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vloeibare biologische bodemverbeteraars (compostthee)"@nl ;
+    skos:definition "Het brouwen van beluchte, microbenrijke inoculanten om aangetaste bodembiologie snel te herstellen zonder afhankelijkheid van kunstmest."@nl . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vruchtbaarheidskringlopen in situ"@nl ;
+    skos:definition "Het benutten van biomassa op het bedrijf (hakhout, groenbemesters) om alle benodigde vruchtbaarheid binnen de perceelsgrens te genereren en zo af te stappen van externe inputs."@nl . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meerjarige & successionele systemen"@nl . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Evolutie van voedselbossen"@nl ;
+    skos:definition "Beheer van eetbare landschappen via successionele aanplant, waarbij eenjarige gewassen geleidelijk worden vervangen naarmate de meerjarige lagen van noten, fruit en medicinale planten volwassen worden."@nl . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Syntropische agroforestry"@nl ;
+    skos:definition "Afstemmen van aanplantpatronen op de natuurlijke rijpingcycli van het bos, met hoogdichte, hoogproductieve voedselsystemen die de bodem in de loop der tijd verbeteren."@nl . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soevereiniteit en adaptatie van erfgoedzaden"@nl ;
+    skos:definition "Bewaren en herplanten van zaden die lokale klimaatadaptatie bevorderen, waardoor robuuste genetische voorraden voor de specifieke bioregio stapsgewijs evolueren."@nl . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geïntegreerd landschapsbeheer"@nl . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Holistisch beheerd begrazen (mob grazing)"@nl ;
+    skos:definition "Nabootsen van het gedrag van wilde kuddes met vee om herstel van weiland te stimuleren, koolstof vast te leggen en de teellaag te verdiepen via gecontroleerde, hoogdichte begrazingscycli."@nl . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Silvopastorale systemen"@nl ;
+    skos:definition "Gelijktijdig ontwikkelen van veehouderij en houtproductie op dezelfde grond om landproductiviteit, dierenwelzijn en microklimaatstabiliteit te verbeteren."@nl . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gesloten kringlopen in aquaponics"@nl ;
+    skos:definition "Integreren van aquatische eiwitproductie (vis, schaaldieren) met hydroponische plantengroei tot een symbiotische voedselhub met hercirculatie van voedingsstoffen."@nl . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Evolutionaire werktuigen & infrastructuur"@nl . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kleinschalige passende mechanisatie"@nl ;
+    skos:definition "Gebruik van kleinschalig, brandstofzuinig of door menskracht aangedreven gereedschap dat precisielandbouw mogelijk maakt zonder de bodem te verdichten of grote kapitaalinvesteringen te vereisen."@nl . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Slimme bioomsensoren"@nl ;
+    skos:definition "Gebruik van energiezuinige, lokale milieumonitoring om irrigatie en plantdichtheid stapsgewijs af te stemmen op realtime microklimaatfeedback."@nl . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geïntegreerde plaag- & ziektebeheersing (IPDM)"@nl . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Werving van biologische roofvijanden"@nl ;
+    skos:definition "Actief creëren van habitat voor nuttige insecten (zoals zweefvliegen, gaasvliegen en roofkevers) om plaagpopulaties op natuurlijke wijze te beheersen."@nl . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Botanische immuunondersteuning"@nl ;
+    skos:definition "Gebruik van gefermenteerde plantenextracten (bijv. silica uit heermoes, salicylzuur uit wilg) om de weerstand van gewassen tegen pathogenen en omgevingsstress te versterken."@nl . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Refugia en vanggewassen"@nl ;
+    skos:definition "Strategisch aanplanten van laagwaardige gewassen om plagen weg te lokken van primaire voedselgewassen, met behoud van ecologisch evenwicht zonder chemische ingrepen."@nl . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Genetische & zaadsoevereiniteit"@nl . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Participatieve plantenveredeling"@nl ;
+    skos:definition "Samenwerken binnen gemeenschapsnetwerken om gewasvariëteiten te selecteren en verfijnen die uitzonderlijk goed presteren in specifieke lokale microklimaten."@nl . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Klonale vermeerdering en entmateriaal-uitwisseling"@nl ;
+    skos:definition "Systematisch documenteren en delen van succesvolle fruitboom-enten en plantendelingen om locatie-aangepast erfgoedgenetisch materiaal te behouden."@nl . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kringloop van hulpbronnen & energie"@nl . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ontwerp van zwaartekrachtgevoede irrigatie"@nl ;
+    skos:definition "Gebruik van natuurlijke topografie en wadi-netwerken om water via zwaartekracht naar gewassen te brengen, waardoor elektrische pompsystemen overbodig worden."@nl . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zonne-energiegedreven geautomatiseerde bodemmonitoring"@nl ;
+    skos:definition "Inzetten van energiezuinige sensoren om vocht- en voedingsstoffenniveaus in realtime te volgen, wat precisie-irrigatie met minimaal waterverbruik mogelijk maakt."@nl . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gespecialiseerde productiesystemen"@nl . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Myco-agroforestry"@nl ;
+    skos:definition "Inenten van bosbodems en boomwortelzones met eetbare paddenstoelensoorten om houtafval om te zetten in hoogwaardige eiwitgewassen."@nl . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integratie van bijenhouderij en bestuivers"@nl ;
+    skos:definition "Ontwerpen van landbouwlandschappen die gezonde, zelfvoorzienende bijen- en wilde bestuiverspopulaties ondersteunen, voor consistente fruit- en groenteopbrengsten."@nl . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ondergrondse microklimaatlandbouw"@nl ;
+    skos:definition "Gebruik van in de aarde ingebedde structuren (zoals walipini's) om het groeiseizoen het hele jaar door te verlengen via passieve geothermische stabiliteit."@nl . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geavanceerde agroforestry & houtteelt"@nl . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Beheer van hakhout en knotbomen"@nl ;
+    skos:definition "Roterend oogsten van specifieke boomsoorten (bijv. wilg, hazelaar, kastanje) boven de grond om continu hout voor ambacht, gereedschapsstelen en brandstof te produceren zonder de moederboom te doden."@nl . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Grootschalige strokenteelt met bomen"@nl ;
+    skos:definition "Integreren van breed uit elkaar geplaatste rijen diepwortelende hout- of notenbomen met traditionele graan- of weidesystemen om landgebruiksefficiëntie te maximaliseren, verdamping te verminderen en windbeschutting te bieden."@nl . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Voederbomsystemen (silvopastoraal voeder)"@nl ;
+    skos:definition "Telen van eiwitrijke boomgewassen (zoals moerbei, tagasaste of honinglocust) specifiek om te begrazen of te \"snoeien en laten vallen\" voor vee tijdens droogte of winter wanneer het weiland rust."@nl . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Complexe polyculturen & microklimaten"@nl . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ontwerp van plantgilden"@nl ;
+    skos:definition "Ontwerpen van sterk gespecialiseerde, meerlagige plantengroepen waarbij elke plant een onderscheidende ecologische dienst levert (bijv. stikstoffixatie, dynamische accumulatie, plaagverwarring) aan de centrale vruchtdragende soort."@nl . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integratie van terra preta en biochar"@nl ;
+    skos:definition "Actief creëren van diepe, veerkrachtige \"zwarte aarde\" met geïnoculeerde biochar, beendermeel en compost om de hypervruchtbare, koolstofnegatieve bodems van het oude Amazonebekken na te bootsen."@nl . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oogsten van dynamische accumulatoren"@nl ;
+    skos:definition "Systematisch telen van diepwortelende planten (zoals smeerwortel, bernagie of cichorei) specifiek om sporenmineralen uit de ondergrond te winnen, die vervolgens regelmatig worden afgemaaid om ondiepwortelende gewassen te bemesten."@nl . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Passieve zonne-energie voor seizoensverlenging"@nl ;
+    skos:definition "Ontwerpen van sterk geïsoleerde, onverwarmde kassen of hoge tunnels afgestemd op de zonnehoeken in de winter om door vriesomstandigheden heen continu winterharde gewassen te produceren."@nl . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aquatische & topografische integratie"@nl . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chinampa's en verhoogde wetlandlandbouw"@nl ;
+    skos:definition "Herleven van oude Meso-Amerikaanse methoden om zeer vruchtbare, zelf-irrigierende verhoogde landbouweilanden in ondiepe zoetwatermeren of kanaalsystemen aan te leggen voor zeer productieve aquatisch-terrestrische randen."@nl . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mobiele pluimveetractoren"@nl ;
+    skos:definition "Gebruik van verplaatsbare, bodemloze kippenhokken over akkers of boomgaarden om achtereenvolgens plaagcycli aan te pakken, onkruidzaden te elimineren en stikstofrijke mest precies daar te verspreiden waar die nodig is."@nl . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Herstellende aquacultuurvijvers"@nl ;
+    skos:definition "Ontwerpen van multitrofische boerderijvijvers die fytoplankton, diverse vissoorten, tweekleppigen en waterplanten natuurlijk in balans brengen om voedsel te leveren en tegelijk als enorme thermische massa en waterbatterij voor het omliggende landschap te dienen."@nl . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Adaptieve beleidskaders"@nl ;
+    skos:definition "Governanceregels ontwerpen die inherent bedoeld zijn om te worden herzien en te evolueren op basis van ecologische feedback uit de praktijk."@nl . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Decentrale conflictbeslechting"@nl ;
+    skos:definition "Niet-adversariële, herstelgerichte trajecten opzetten voor het oplossen van interpersoonlijke en gemeenschapsgeschillen."@nl . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kunst, cultuur en regeneratieve expressie"@nl ;
+    skos:definition "Richt zich op de rol van kunst, muziek en cultureel ritueel bij het verankeren van een gemeenschap in haar bio-regio en waarden."@nl . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bioregionale kunsten"@nl . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Natuurlijke pigment- en materiaalkunst"@nl ;
+    skos:definition "Het nieuw leven inblazen van traditionele kunsten met lokaal gewonnen mineralen, klei en plantaardige kleurstoffen om lokale identiteit uit te drukken."@nl . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eco-akoestische expressie"@nl ;
+    skos:definition "Het ontwikkelen van muziek- en voorstellingsruimten die de natuurlijke akoestiek van het landschap benutten, waardoor elektronische versterking tot een minimum wordt beperkt."@nl . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Culturele continuïteit"@nl . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Overgangsrituelen"@nl ;
+    skos:definition "Het instellen van door de gemeenschap geleide ceremonies die levensovergangen markeren en individuen verankeren in hun sociale en ecologische rollen."@nl . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Regeneratief verhalen vertellen en mythos"@nl ;
+    skos:definition "Het creëren van nieuwe verhalen die rentmeesterschap, samenwerking en langdurig ecologisch evenwicht eren."@nl . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Communitytriage"@nl . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedecentraliseerde netwerken voor wederzijdse hulp"@nl ;
+    skos:definition "Vooraf georganiseerde netwerken voor het distribueren van voedsel, medische benodigdheden en onderdak tijdens systeemschokken."@nl . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lowtech-noodcommunicatie"@nl ;
+    skos:definition "Training in niet-digitale signalering, semafoor en fysieke berichtbezorging voor communicatie tijdens internet- of netstroomuitval."@nl . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Veerkrachtinfrastructuur"@nl . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Redundante overlevingsvoorraden"@nl ;
+    skos:definition "Gedecentraliseerde opslag van kritieke niet-bederfelijke goederen (erfgoedzaden, medische kits), beveiligd tegen overstroming, brand en diefstal."@nl . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Door de gemeenschap geleide opleiding voor eerstehulpverleners"@nl ;
+    skos:definition "Brede training in veldgeneeskunde, structurele reparatie en crisisde-escalatie voor alle leden van de gemeenschap."@nl . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logistiek en evolutie van toeleveringsketens"@nl ;
+    skos:definition "Richt zich op het creëren van lokaal, ethisch en efficiënt goederenvervoer. Omvat ook: 33. Logistiek en infrastructuurveerkracht: richt zich op het waarborgen van betrouwbare stromen en opslag tijdens langdurige stress."@nl . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gelokaliseerde logistiek"@nl . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Door mensen aangedreven vrachtvervoer"@nl ;
+    skos:definition "Het gebruik van vrachtfietsen, velomobielen en wandelaanhangwagens voor goederenlevering over korte afstanden met hoge dichtheid."@nl . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Coöperatieve logistieke hubs"@nl ;
+    skos:definition "Gedeelde, door de gemeenschap beheerde magazijnen die bestellingen bundelen en zo de energiekosten van individuele leveringen verlagen."@nl . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ethische toeleveringsketens"@nl . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Directheid van producent naar consument"@nl ;
+    skos:definition "Het minimaliseren van tussenpersonen via marktplaatsen met open registers die eerlijke vergoeding voor producenten garanderen."@nl . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transparante etikettering van werkelijke kosten"@nl ;
+    skos:definition "Het ontwikkelen van etiketteringsnormen die de totale ecologische, sociale en energiekosten van een product bekendmaken."@nl . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Natuurlijke habitat en ecologisch herstel"@nl ;
+    skos:definition "Richt zich op actieve herwildering, sanering en uitbreiding van habitat voor niet-menselijke soorten."@nl . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Habitatuitbreiding"@nl . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Corridorconnectiviteit"@nl ;
+    skos:definition "Het aanplanten en beheren van \"wildlife corridors\" die niet-menselijke soorten in staat stellen zich tussen beschermde leefgebieden te verplaatsen."@nl . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infrastructuur voor inheemse bestuivers"@nl ;
+    skos:definition "Het creëren van specifieke leefgebieden (heggen, insectenhotels) die het herstel van de regionale achteruitgang van bestuivers ondersteunen."@nl . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Actief herstel"@nl . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fytoremediatie van verontreinigde locaties"@nl ;
+    skos:definition "Het gebruik van hyperaccumulerende planten om gifstoffen te onttrekken aan industriële of verwaarloosde brownfieldlocaties."@nl . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vernaculaire herwildering"@nl ;
+    skos:definition "Het aanplanten en koesteren van lokaal endemische soorten om de historische gezondheid van ecosystemen te herstellen."@nl . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mens-dier-synergie"@nl ;
+    skos:definition "Richt zich op ethische, niet-extractieve en wederzijds voordelige relaties met vee en wilde dieren."@nl . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ethische integratie"@nl . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dierondersteunde vruchtbaarheid"@nl ;
+    skos:definition "Het gebruik van kippen, geiten of koeien in gecontroleerde rotatiecycli om de bodemgezondheid op te bouwen als onderdeel van hun natuurlijke beweging."@nl . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hulp van trekdieren"@nl ;
+    skos:definition "Het inzetten van paarden of ossen voor taken die langdurige, niet-elektrische kracht vereisen in gespecialiseerd terrein."@nl . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Samenleven met wilde dieren"@nl . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Niet-dodelijke afschrikking"@nl ;
+    skos:definition "Het ontwerpen van landbouwsystemen die gewassen beschermen met natuurlijke barrières en slimme afschrikking in plaats van dodelijke bestrijding."@nl . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Leefgebiedvoorziening"@nl ;
+    skos:definition "Het actief ontwerpen van landschappen die zowel de behoeften van huisdieren als de diversiteit van wilde soorten ondersteunen."@nl . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Wetenschappelijk onderzoek en open onderzoek"@nl ;
+    skos:definition "Richt zich op burgerwetenschap, doe-het-zelf-laboratoriumwerk en gelokaliseerd empirisch onderzoek."@nl . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DIY & open onderzoek"@nl . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bioregionaal empirisch toetsen"@nl ;
+    skos:definition "Het toepassen van de \"wetenschappelijke methode\" op dorpsniveau om bodemgezondheid, waterkwaliteit en gewasprestaties lokaal te toetsen."@nl . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Open-source laboratoriumapparatuur"@nl ;
+    skos:definition "Het bouwen en delen van ontwerpen voor goedkope, hoogprecieze instrumenten (microscopen, incubatoren) voor gezondheids- en landbouwtoetsing in de gemeenschap."@nl . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Burgerwetenschap"@nl . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Door de gemeenschap geleide langetermijnstudies"@nl ;
+    skos:definition "Het opzetten van meer-generatie-datasets over lokaal klimaat, soortenaantallen en ecosysteemveranderingen."@nl . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedistribueerde peerreview"@nl ;
+    skos:definition "Het peerreviewen van wetenschappelijke output binnen gedecentraliseerde gemeenschappen om strengheid te waarborgen zonder uitbuitende uitgeverijen."@nl . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Spiritualiteit en filosofie van de plaats"@nl ;
+    skos:definition "Richt zich op het ontwikkelen van de filosofische en spirituele grondslag die nodig is voor rentmeesterschap over meerdere generaties."@nl . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Filosofie van de plaats"@nl . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bioregionale ethiek"@nl ;
+    skos:definition "Het ontwikkelen van ethische kaders die expliciet de rechten, gezondheid en waardigheid van de niet-menselijke bewoners van een plaats waarderen."@nl . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meditatie over de diepe tijd"@nl ;
+    skos:definition "Praktijken die het tijdsbesef van een individu verbreden en rentmeesterschap bevorderen voor generaties duizenden jaren vooruit."@nl . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Spiritueel rentmeesterschap"@nl . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Verering van de commons"@nl ;
+    skos:definition "Culturele en spirituele praktijken die gedeelde hulpbronnen als heilig beschouwen en ze beschermen tegen privatisering."@nl . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Heilige arbeid"@nl ;
+    skos:definition "Het cultiveren van een houding van aandacht en toewijding ten aanzien van onderhoud, reparatie en rentmeesterschap als spirituele praktijk."@nl . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kritieke veerkracht"@nl . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protocollen voor geleidelijke degradatie"@nl ;
+    skos:definition "Systemen die zijn geprogrammeerd of ontworpen om terug te vallen op functionaliteit met lager vermogen of handmatige bediening wanneer hogere invoerniveaus uitvallen."@nl . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Analoge terugvalopties"@nl ;
+    skos:definition "Het behouden van essentiële kennis, besturingssystemen en kritieke gegevens op niet-digitale, niet-afbreekbare dragers (bijv. steen, microfilm, drukwerk)."@nl . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Systemische continuïteit"@nl . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedecentraliseerde schatkistback-ups"@nl ;
+    skos:definition "Geografisch verspreide redundante kopieën van gedeelde activa en essentiële grondstoffenregisters."@nl . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Modularisering van noodinfrastructuur"@nl ;
+    skos:definition "Het ontwerpen van kritieke systemen (water, energie) in onafhankelijke, verwisselbare modules die afzonderlijk kunnen worden gerepareerd of vervangen."@nl . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biofiele en evolutionaire ruimten"@nl . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ontwerp van akoestische ecologie"@nl ;
+    skos:definition "Interieurruimten ontwerpen om geluidslandschappen actief te moduleren en rust, concentratie of gemeenschapsinteractie te bevorderen."@nl . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Circadiaans afgestemde lichtlandschappen"@nl ;
+    skos:definition "Architectonische openingen en binnenverlichting ontwerpen naar natuurlijke lichtcycli ter ondersteuning van de menselijke stofwisseling."@nl . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ruimtelijke flexibiliteit"@nl . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Adaptieve interieurlandschappen"@nl ;
+    skos:definition "Interieurruimten creëren met modulaire, eenvoudig herconfigureerbare wanden en meubels voor veranderende gemeenschapsbehoeften zonder structurele renovatie."@nl . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vernaculaire ruimtelijke logica"@nl ;
+    skos:definition "Putten uit historische precedenten voor woonarrangementen die van nature sociale samenhang en thermische efficiëntie bevorderen."@nl . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Reparatie- en onderhoudscultuur"@nl ;
+    skos:definition "Richt zich op de filosofie en praktijk van het langdurig onderhouden van infrastructuur."@nl . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onderhoudseconomie"@nl . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Het \"recht op onderhoud\""@nl ;
+    skos:definition "Het vaststellen van door de gemeenschap gedragen protocollen en gedeelde hulpbronnen (gereedschapsbibliotheken, reserveonderdelen) om reparatie gemakkelijker te maken dan vervanging."@nl . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Predictieve onderhoudsgegevens"@nl ;
+    skos:definition "Het gebruik van door de gemeenschap gedeelde dagboeken en logboeken om storingen van apparatuur te voorspellen en voor te zijn."@nl . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Reparatie als gemeenschapspraktijk"@nl . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Reparatiecafés en gilden"@nl ;
+    skos:definition "Het creëren van gemeenschapsruimten voor de overdracht van mechanische, elektrische en structurele reparatievaardigheden."@nl . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onderhoud als ritueel"@nl ;
+    skos:definition "Het framen van het consistent onderhouden van gedeelde infrastructuur als een fundamentele culturele en sociale verantwoordelijkheid."@nl . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kennisbeheer en archieven"@nl ;
+    skos:definition "Richt zich op de langdurige bescherming, vertaling en toegankelijkheid van essentiële kennis."@nl . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Archiefsouvereiniteit"@nl . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Analoge back-upprotocollen"@nl ;
+    skos:definition "Het waarborgen dat essentiële kennis bestaat op niet-afbreekbare fysieke media (bijv. hoogwaardig papier, zuurvrije druk) als buffer tegen digitaal falen."@nl . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meertalig behoud van kennis"@nl ;
+    skos:definition "Het proactief vertalen en behouden van vitale technische en ecologische kennis in diverse menselijke talen om wereldwijde toegankelijkheid te waarborgen."@nl . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rentmeesterschapspraktijken"@nl . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "De consensus van de archivaris"@nl ;
+    skos:definition "Een gedistribueerd netwerk van vertrouwde gemeenschapsleden dat verantwoordelijk is voor het beoordelen, bijwerken en migreren van vitale digitale assets over opslagmedia."@nl . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bescherming van het publieke domein"@nl ;
+    skos:definition "Het agressief catalogiseren en juridisch beschermen van essentiële blauwdrukken en ecologische gegevens binnen het publieke domein."@nl . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Feedbackloopkartering"@nl ;
+    skos:definition "Visuele kaarten maken van alle gemeenschapssystemen om te identificeren waar inputs (energie, hulpbronnen) kunnen worden geoptimaliseerd."@nl . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Complexiteitsmanagement"@nl ;
+    skos:definition "Principes van \"graceful degradation\" toepassen op alle institutionele systemen om totale instorting bij afzonderlijke storingen te voorkomen."@nl . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Patroontalen voor leven"@nl ;
+    skos:definition "Gedeelde, modulaire architectonische en sociale ontwerppatronen ontwikkelen die aan verschillende bioregio's kunnen worden aangepast."@nl . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Door de gemeenschap geleide auditing"@nl ;
+    skos:definition "Transparante processen opzetten waarmee gemeenschappen hun eigen bestuursstructuren kunnen beoordelen en doorontwikkelen."@nl . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biomimetische technologie en innovatie"@nl ;
+    skos:definition "Richt zich op het oplossen van menselijke uitdagingen met evolutionaire strategieën die de natuur al heeft geperfectioneerd."@nl . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biomimetische techniek"@nl . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Structurele efficiëntie"@nl ;
+    skos:definition "Het toepassen van de geometrie van botten en bomen om de draagcapaciteit te maximaliseren met minimaal materiaalgebruik."@nl . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vloeistofdynamica en warmteoverdracht"@nl ;
+    skos:definition "Het lenen van de ventilatie van termietenheuvels om passieve, zelfregulerende HVAC voor gebouwen te creëren."@nl . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Evolutionaire innovatie"@nl . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Door de natuur geïnspireerde R&D"@nl ;
+    skos:definition "Het gebruiken van biologische processen (zoals groei, verval en regeneratie) als primair model voor alle nieuwe mechanische of chemische ontwikkelingen."@nl . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hulpbronneneconomie"@nl ;
+    skos:definition "Het ontwerpen van elk product zodat het alleen lokaal overvloedige materialen en energie-inputs gebruikt, naar het voorbeeld van natuurlijke hulpbronnencycli."@nl . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gemeenschapsgezondheid en sociale samenhang"@nl ;
+    skos:definition "Richt zich op de psychologische en sociale gezondheid die nodig is voor het voortbestaan van gemeenschappen op lange termijn."@nl . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cohesiestrategieën"@nl . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Facilitering van herstelcirkels"@nl ;
+    skos:definition "Het inrichten van regelmatige, niet-punitieve ruimten voor open communicatie en gemeenschapsbrede emotionele check-ins."@nl . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Training in conflictdescalatie"@nl ;
+    skos:definition "Wijdverbreide gemeenschapsgeletterdheid in het herkennen en afkoelen van hooggespannen interacties voordat ze escaleren."@nl . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Psychologische immuniteit"@nl . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mediageletterdheid en waarheidsvinding"@nl ;
+    skos:definition "Het trainen van gemeenschapsleden om synthetische, algoritmische of manipulatieve informatie te herkennen en te filteren."@nl . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Somatische grensgeletterdheid"@nl ;
+    skos:definition "Het onderwijzen van het stellen van fysieke en psychologische grenzen als voorwaarde voor gezamenlijke veiligheid."@nl . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logistieke veerkracht"@nl . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedistribueerd voorraadbeheer"@nl ;
+    skos:definition "Het beheren van essentiële voorraden over vele kleine, verborgen en onafhankelijke knooppunten in plaats van één centraal magazijn."@nl . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lowtech-aanpassing van transport"@nl ;
+    skos:definition "Het benutten van niet-gemotoriseerd transport (trekdieren, pakdiersystemen) als primaire logistieke back-up."@nl . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infrastructuur-redundantie"@nl . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Modulaire infrastructuur"@nl ;
+    skos:definition "Het ontwerpen van water-, energie- en communicatienetten in geïsoleerde segmenten die onafhankelijk kunnen functioneren als een deel van het net uitvalt."@nl . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zelfherstellende materialen"@nl ;
+    skos:definition "Het benutten van opkomende biomaterialen (zoals zelfherstellend beton of mycelium) die kleine structurele schade automatisch kunnen herstellen."@nl . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Leerlingmodellen"@nl . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Iteratieve vaardigheidsoverdracht"@nl ;
+    skos:definition "Gebruik van een \"zie één, doe één, leer één\"-model om te waarborgen dat kennis verankerd blijft in de dagelijkse praktijk van de gemeenschap."@nl . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gildegebaseerde kennishubs"@nl ;
+    skos:definition "Organiseren van vaardigheidsoverdracht rond gespecialiseerde gilden die zowel de praktijk als de documentatie beheren."@nl . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ervaringsgerichte documentatie"@nl . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gedocumenteerde praktijk"@nl ;
+    skos:definition "Vereisen dat elk gemeenschapsbouwproject of -initiatief wordt vastgelegd in een open, doorzoekbaar formaat voor toekomstige bouwers."@nl . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Verhaalgebaseerd onderwijs"@nl ;
+    skos:definition "Gebruik van orale traditie en performance als aanvulling op technische documentatie, zodat kennis emotioneel verankerd wordt."@nl . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Materiaalsynthese"@nl . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gelokaliseerde mineraalwinning"@nl ;
+    skos:definition "Het veilig oogsten en raffineren van essentiële mineralen en zouten uit lokale geologische afzettingen voor industrieel en medisch gebruik."@nl . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Natuurlijke katalyse"@nl ;
+    skos:definition "Het ontwikkelen van energiezuinige, enzymgebaseerde methoden voor chemische verwerking en industriële synthese."@nl . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Precisiehandwerk"@nl . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vervaardiging van traditioneel gereedschap"@nl ;
+    skos:definition "Verfijning, harding en slijpen van handgereedschap als kernvaardigheid voor alle gemeenschapsbouwers."@nl . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Standaardisatie voor interoperabiliteit"@nl ;
+    skos:definition "Het opstellen van gedeelde, door de gemeenschap overeengekomen normen voor onderdelen en bevestigingsmiddelen, zodat alle gereedschappen op alle locaties werken."@nl . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geïntegreerde systemen"@nl . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gesloten-kringloop nutriëntenwinning"@nl ;
+    skos:definition "Het onttrekken van mineralen en nutriënten aan afvalwater om de landbouw te voeden en elders de grondstofwinning te minimaliseren."@nl . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energie uit afval"@nl ;
+    skos:definition "Het implementeren van geavanceerde thermische of biologische processen om hoogwaardige energie te winnen uit onvermijdelijk gemeentelijk afval."@nl . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Circulaire engineering"@nl . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ontwerp voor demontage"@nl ;
+    skos:definition "Het zo ontwerpen van alle producten en gebouwen dat ze aan het einde van hun levensduur gemakkelijk kunnen worden teruggebracht tot de grondstofstaat."@nl . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Materiaalstroomboekhouding"@nl ;
+    skos:definition "Het bijhouden van realtime registers van al het materiaalgebruik om te waarborgen dat geen enkele grondstof werkelijk verloren gaat."@nl . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bestuursstructuren en instellingen"@nl ;
+    skos:definition "Wie autoriteit bezit, op welke schaal, en hoe instellingen, regels en gedeelde hulpbronnen worden opgezet en veranderd."@nl . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Besluitvormingsmethoden"@nl ;
+    skos:definition "Hoe een groep tot een besluit komt: stemming, instemming en consensus, overlegvormen en de controles die besluiten degelijk houden."@nl . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Participatief begroten"@nl ;
+    skos:definition "Gemeenschapsleden bepalen rechtstreeks hoe gedeelde publieke budgetten worden toegewezen."@nl . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mechanisme- en systeemontwerp"@nl ;
+    skos:definition "Het ontwerpen van de regels en feedback van een systeem zodat het zichzelf stuurt naar goede uitkomsten."@nl . # wire:9223360844356626396

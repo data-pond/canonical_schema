@@ -1,0 +1,2427 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (tur / tr)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 505
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İş, Ekonomi ve Finans"@tr ;
+    skos:definition "Bu alan, iniş-çıkış döngülerini ve sonsuz büyüme paradigmalarını aşan ekonomik modellere odaklanır. Merkeziyetsizliği, karşılıklı yardımı, sürdürülebilir üretimi ve uzun vadeli sistem tasarımını vurgular."@tr . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alternatif ve Merkeziyetsiz Ekonomiler"@tr . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zaman Bankacılığı ve Beceri Takasları"@tr ;
+    skos:definition "Zamanın para birimi olduğu, sıkı topluluk dayanışmasını güçlendiren sistemler (ör. marangozluğun web geliştirmeyle takas edilmesi)."@tr . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerel ve Tamamlayıcı Para Birimleri"@tr ;
+    skos:definition "Servetin coğrafi olarak yerelde kalması için yerel olarak harcanan, topluluk tarafından çıkarılan ticaret senetleri veya dijital jetonlar."@tr . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karşılıklı Kredi Ağları"@tr ;
+    skos:definition "Ortak bir kredi defteri kullanarak mal/hizmet ticareti yapan küçük işletme ağları; geleneksel başlangıç sermayesi ihtiyacını azaltır."@tr . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kooperatif ve Etik Girişim"@tr . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İşçi ve Tüketici Kooperatifleri"@tr ;
+    skos:definition "Çalışanların veya tüketicilerin sahip olduğu ve demokratik olarak yönettiği işletmeler."@tr . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Arazi Vakıfları (CLT)"@tr ;
+    skos:definition "Bir topluluk adına araziyi elinde tutan, böylece araziyi spekülatif piyasalardan çıkararak uygun fiyatlı konut ve eko-köyler için kullanılabilir kılan kâr amacı gütmeyen yapılar."@tr . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Döngüsel Ekonomi"@tr ;
+    skos:definition "Sıfır atık (onarım, yenileme ve kaynak geri kazanımı) etrafında tasarlanmış iş modelleri."@tr . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zanaatlar ve Rejeneratif Üretim"@tr . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rejeneratif Tarım İşletmeciliği"@tr ;
+    skos:definition "Toprak biyolojisini yeniden canlandırmak ve gıda güvencesi sağlamak için permakültür fidanlıkları, kompost üretimi ve atalık tohum saklama."@tr . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İleri Dönüşüm ve Kaynak Geri Kazanımı"@tr ;
+    skos:definition "Atıkları bertaraf etmek için mobilya restorasyonu, geri dönüştürülmüş tekstiller ve elektronik onarım kafeleri."@tr . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zanaat ve Lonca Meslekleri"@tr ;
+    skos:definition "Sürdürülebilir ormancılık marangozluğu, doğal boyalı giyim ve doğal yapı."@tr . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eko-Turizm ve Eğitim"@tr ;
+    skos:definition "Yabani bitki toplama atölyeleri, şebekeden bağımsız yaşam inzivaları ve doğada hayatta kalma kursları."@tr . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Altyapı ve Kaynak Paylaşımı"@tr . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alet Kütüphaneleri ve Ekipman Kolektifleri"@tr ;
+    skos:definition "Yüksek kaliteli aletler için paylaşım ve onarım modeliyle yönetilen, toplulukça bir araya getirilmiş kaynaklar."@tr . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Sahipliğinde Yenilenebilir Enerji"@tr ;
+    skos:definition "Kendi mikro şebekelerini (güneş, rüzgâr, mikro hidro) yöneten mahalleler."@tr . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Veri Koruyuculuğu"@tr ;
+    skos:definition "Kamu malı bilgiyi ve açık kaynak yazılımı korumak için fiziksel altyapı; reklam güdümlü para kazanmaya bağımlılığı kırar."@tr . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Düşük Etkili Üretim ve Lojistik"@tr . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Açık Kaynak Ekoloji ve Donanım Üretimi"@tr ;
+    skos:definition "Tamamen açık kaynak taslaklara dayanarak çevre dostu makineler üretme."@tr . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onarım Hakkı ve Yedek Parça Üretimi"@tr ;
+    skos:definition "3D yazıcılar ve CNC makineleriyle yedek parça üreterek mevcut ürünleri çöplüklerden uzak tutma."@tr . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Düşük Karbonlu Lojistik ve Yelkenli Yük Taşımacılığı"@tr ;
+    skos:definition "Kargo bisikletleri veya rüzgârla çalışan yelkenli yük gemileri gibi sıfır emisyonlu yöntemlerle mal taşıma."@tr . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onarıcı Tarım ve Ekoloji"@tr . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Etik Yabani Bitki Toplama ve Odun Dışı Orman Ürünleri (NTFP)"@tr ;
+    skos:definition "Ağaçları kesmeden kaynakları (çam reçinesi, yabani mantarlar, şuruplar) hasat etme."@tr . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Atalık Tohum Ticareti ve Bölgesel Genetik"@tr ;
+    skos:definition "Gıda egemenliğini korumak için bölgeye uyarlanmış, açık tozlaşan tohumları ıslah etme, saklama ve satma."@tr . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alternatif Finansal Hizmetler"@tr . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dayanışma Kredisi ve Eşler Arası Mikrofinans"@tr ;
+    skos:definition "Kredi notu yerine toplumsal güvene dayalı olarak sıfır veya düşük faizle borç veren topluluk havuzları."@tr . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gerçek Maliyet Muhasebesi Danışmanlığı"@tr ;
+    skos:definition "Geleneksel işletmelerin dönüşümüne yardımcı olmak için tam ekolojik ve toplumsal etkiyi (karbon, atık, etik) ölçme."@tr . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Makroekonomik Paradigmalar ve Değer Teorileri"@tr . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekolojik ve Biyofiziksel Ekonomi"@tr ;
+    skos:definition "Ekonomiyi Dünya'nın sınırlı biyosferinin bir alt sistemi olarak inceleme."@tr . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Büyüme Sonrası ve Küçülme Teorisi"@tr ;
+    skos:definition "Yıkıcı üretimin kasıtlı olarak küçültülmesi, refahın GSYİH büyümesinden ayrıştırılması."@tr . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Durağan Durum Ekonomisi"@tr ;
+    skos:definition "Taşıma kapasitesi içinde istikrarlı bir nüfus ve sabit bir fiziksel servet stokunu sürdürme."@tr . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Müştereklere Dayalı Eş Üretim"@tr ;
+    skos:definition "Hiyerarşik yönetim olmadan ortak kaynaklar (ör. açık kaynak yazılım) üretmek için iş birliği yapan ağlar."@tr . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Armağan Ekonomisi ve Karşılıklılık"@tr ;
+    skos:definition "Toplumsal ilişkiler yoluyla servet inşa etmek için ertelenmiş karşılıklılık ve karşılıklı yardıma dayanma."@tr . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bakım Ekonomisi / Feminist Ekonomi"@tr ;
+    skos:definition "Çocuk büyütme ve yaşlı bakımı gibi toplulukları ayakta tutan \"görünmez\" emeğin yapısal olarak değerlendirilmesi."@tr . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Yönetişimi, Servet Dağılımı ve Çerçeveler"@tr . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ostrom'un Müşterekler İlkeleri"@tr ;
+    skos:definition "Ortak kaynakların devlet denetimi veya şirket özelleştirmesi olmadan başarıyla yönetilmesi için çerçeve."@tr . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rejeneratif Finans (ReFi) Teorisi"@tr ;
+    skos:definition "Ekolojik restorasyonu otomatik olarak ödüllendiren para sistemleri ve defterler tasarlama."@tr . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permakültür Ekonomisi"@tr ;
+    skos:definition "Ekonomik sistemleri dayanıklı doğal ekosistemler (kapalı döngü enerji, sıfır atık) örnek alarak modelleme."@tr . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Yönetişim ve Kriptoekonomi"@tr ;
+    skos:definition "Özerk aktörleri ortak kamusal mallara yönlendirmek için oyun teorisi ve kriptografiden yararlanma."@tr . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Serveti İnşası (CWB) ve Dağıtımcılık"@tr ;
+    skos:definition "Servet sızıntısını durdurma ve üretim araçlarının yaygın mülkiyetini güvence altına alma."@tr . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Georgizm"@tr ;
+    skos:definition "Emek değerinin tamamen sahiplenilmesi, toprak ve doğal kaynaklardan elde edilen ekonomik rantın eşit paylaşılması."@tr . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çörek Ekonomisi"@tr ;
+    skos:definition "İnsanlık için toplumsal bir taban ile ekolojik bir tavan arasında güvenli bir alan tanımlama."@tr . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kutsal ve Budist Ekonomi"@tr ;
+    skos:definition "İstifçiliği önlemek için demuraj gibi yapısal değişiklikler ve ekonomiyi insan refahı ile farkındalıkla değerlendirme."@tr . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaynak Temelli Ekonomi ve Yetki İkamesi"@tr ;
+    skos:definition "Fiziksel kaynakların bilimsel değerlendirmeye dayalı verimli tahsisi; ekonomik konuların en küçük yetkili birime devredilmesi."@tr . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çok Kuşaklı ve Derin Zaman Çerçeveleri"@tr . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Derin Zaman Ekonomisi (Yedinci Kuşak İlkesi)"@tr ;
+    skos:definition "Kararların yedi kuşak sonrasında sürdürülebilir bir dünyayla sonuçlanması."@tr . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arşiv Ekonomisi"@tr ;
+    skos:definition "Egemen kamusal malların yüzyıllar boyunca finanse edilmesi ve sürdürülmesi."@tr . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tarihsel Merkeziyetsiz Değer Transferi (Hawala/Hundi)"@tr ;
+    skos:definition "Yalnızca onur ve karşılıklı güvene dayalı olarak işleyen kadim ağlar."@tr . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Egemen Kimlik ve Açık Değer Ağları"@tr ;
+    skos:definition "Kullanıcı verilerini gözetim kapitalizminden ayrıştırma ve eş değerlendirmesine dayalı olarak getirileri programlı biçimde dağıtma."@tr . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyobölgesel ve Biyomimetik Ekonomi"@tr ;
+    skos:definition "Ekonomileri coğrafi sınırlar etrafında örgütleme ve evrimsel doğa stratejilerini iş ağlarına uygulama."@tr . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karşılıklılaştırılmış ve Rejeneratif Risk Teorisi"@tr ;
+    skos:definition "Sigortayı doğrudan rejeneratif uygulamalara bağlı, toplulukça havuzlanmış riske yönlendirme."@tr . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İletişim ve Koçluk"@tr ;
+    skos:definition "Bu alan, manipülatif pazarlamadan ve hiyerarşik koçluktan uzaklaşır. Çatışma çözümüne, egemen dijital iletişime, eşler arası bilgi aktarımına ve yapısal manipülasyona karşı psikolojik bağışıklığa odaklanır."@tr . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kişilerarası ve Topluluk Uyumu"@tr . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Şiddetsiz İletişim (NVC) ve Empati"@tr ;
+    skos:definition "Zorlama olmadan ihtiyaçları ifade etme ve çatışmaları çözme."@tr . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onarıcı Adalet ve Arabuluculuk Kolaylaştırıcılığı"@tr ;
+    skos:definition "Cezalandırıcı adalet sistemleri yerine ilişkileri onarma ve topluluk dengesini yeniden kurma."@tr . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Uzlaşma Oluşturma ve Sosyokratik Kolaylaştırıcılık"@tr ;
+    skos:definition "Merkeziyetsiz grupları kolektif kararları hakkaniyetle almaları için yönlendirme."@tr . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Egemen ve Etik Dijital İletişim"@tr . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gizlilik Öncelikli ve Egemen Mesajlaşma Ağları"@tr ;
+    skos:definition "Kullanıcı verilerinin açıkça para kazanma amacından korunduğu altyapılar üzerinden iletişim kurma."@tr . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Şeffaf Yönetişim ve Açık Defter İletişimi"@tr ;
+    skos:definition "İç kararları ve hazine kullanımını üyelere halkla ilişkiler süsü olmadan şeffaf biçimde iletme."@tr . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mentorluk, Bilgi Aktarımı ve Vizyon Geliştirme"@tr . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuşaklar Arası Bilgi Aktarımı"@tr ;
+    skos:definition "Kritik hayatta kalma ve ekolojik bilgeliğin yaşlılardan gençlere aktarılması."@tr . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eşler Arası (P2P) Beceri Paylaşımı ve Loncalar"@tr ;
+    skos:definition "Kurumsal eğitim yerine karşılıklı yardıma dayanan yatay mentorluk modelleri."@tr . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eko-Psikoloji ve Doğayla Bağlantılı Koçluk"@tr ;
+    skos:definition "Yerel ekosistemle karşılıklı bir ilişkiyi yeniden kurarak travmayı iyileştirme."@tr . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rejeneratif Hikâye Anlatımı ve Sözlü Gelenekler"@tr ;
+    skos:definition "Kimlik inşa etmek, tarihi korumak ve doğaya özen göstermeyi ilham etmek için anlatıyı kullanma."@tr . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kolektif Gelecek Tasavvuru ve Derin Zaman Planlaması"@tr ;
+    skos:definition "Sosyal planlamayı permakültürle harmanlayarak uzun vadeli gelecekleri işbirliğiyle tasarlama."@tr . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bilişsel Savunma ve Propaganda Farkındalığı"@tr . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Retorik Safsatalar ve Bilişsel Önyargı Sömürüsü"@tr ;
+    skos:definition "Eleştirel düşünmeyi devre dışı bırakmak için kullanılan hatalı mantığı (saman adam, yanlış ikilemler) tanıma."@tr . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karanlık Halkla İlişkiler ve İmal Edilmiş Rıza"@tr ;
+    skos:definition "Sömürücü kurumların kamuoyunu şekillendirmek için kullandığı yöntemleri (yapay taban hareketleri, şüphe imalatı) çözümleme."@tr . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kitle Medyası Okuryazarlığı ve Algoritmik Manipülasyon"@tr ;
+    skos:definition "Platformların bireyleri yalnızlaştırmak için öfke ölçütlerini ve değişken ödülleri nasıl kullandığını çözümleme."@tr . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kişilerarası ve Kurumsal Manipülasyon"@tr . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karanlık Psikoloji ve Zorlayıcı Kontrol"@tr ;
+    skos:definition "Gaz ışığı yapma, aşırı ilgi yağdırma ve travma bağı kurma üzerine çalışma."@tr . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yüksek Kontrollü Grup Mekanikleri (Kült Yapısökümü)"@tr ;
+    skos:definition "Otoriter liderliği erken fark etmek için davranışsal kontrol modellerini (BITE Modeli) çözümleme."@tr . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DARVO ve Sorumluluktan Kaçan Tersine Çevirme Tanıma"@tr ;
+    skos:definition "İnkâr Et, Saldır, Kurbanı ve Faili Tersine Çevir (DARVO) örüntüsünü fark etme."@tr . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dijital Karanlık Desenler ve Psikolojik Bağışıklık"@tr . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kullanıcı Arayüzü (UI) Karanlık Örüntüleri"@tr ;
+    skos:definition "Gizlenmiş reklamlar, gizli maliyetler veya zorunlu süreklilik yoluyla kullanıcıları kandırma."@tr . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dikkat Sömürüsü ve Oyunlaştırma Kuramı"@tr ;
+    skos:definition "Bildirimlerin ve dijital serilerin bilinçli iradeyi nasıl devre dışı bıraktığını anlama."@tr . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aşılama Kuramı (Psikolojik Direnç)"@tr ;
+    skos:definition "Bireyleri zayıflatılmış manipülatif argümanlara maruz bırakarak iknaya karşı direnç geliştirme."@tr . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Somatik Farkındalık ve Sınır Koçluğu"@tr ;
+    skos:definition "Manipülasyonun bedensel işaretlerini tanıma ve sağlam sınırlar oluşturma."@tr . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dilsel Aldatma ve İleri Düzey Veri Manipülasyonu"@tr . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Orwellvari Dilbilim ve Anlamsal Çarpıtma"@tr ;
+    skos:definition "Arındırılmış kurumsal jargonun ötesine bakarak gerçek maddi sonuçları görme."@tr . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yeşil Aklama ve Ekolojik Gaz Işığı Mimarisi"@tr ;
+    skos:definition "Ekolojik sorumluluk taslamak için kullanılan belirsiz iddiaları ve sembolik görselleri belirleme."@tr . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Silahlandırılmış Anlatı ve Grup Dışı Kutuplaştırma"@tr ;
+    skos:definition "Topluluklar arası işbirliğini engellemek için korkunun nasıl körüklendiğini tanıma."@tr . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çift Bağ İletişimi ve Ton Denetimi"@tr ;
+    skos:definition "Paradoksal talepleri ve argümanların duygusal tona dayanarak reddedilmesini tanıma."@tr . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Silahlandırılmış Özgecilik ve Suçluluk Sömürüsü"@tr ;
+    skos:definition "Gerçek topluluk hizmetini duygusal sömürüden ayırma."@tr . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deepfake, Sentetik Medya ve İstatistiksel Manipülasyon"@tr ;
+    skos:definition "Bilgi kaynağını doğrulama ve çarpıtılmış veri/grafikleri belirleme."@tr . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yapay Taban Hareketleri ve Sentetik Taban Kampanyaları"@tr ;
+    skos:definition "Gerçek kamu tepkisini taklit eden otomatik ağları ve botları fark etme."@tr . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Programdan Çıkarma ve Çıkış Kolaylaştırma Kuramı"@tr ;
+    skos:definition "Yüksek kontrollü gruplardan veya radikalleşmiş yankı odalarından ayrılan bireyleri destekleme."@tr . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yönetişim ve Karar Alma"@tr ;
+    skos:definition "Bu alan, özerk bireylerin, egemen ağların ve toplulukların yukarıdan aşağıya kurumsal hiyerarşiler olmadan nasıl anlaşmaya vardığını, kaynakları tahsis ettiğini ve sorunları çözdüğünü ana hatlarıyla ortaya koyar. Ayrıca şunları kapsar: 30. Yönetişim ve Meta-Sistemler: Sistemleri tasarlamak için kullanılan sistemlere odaklanır. | 17. Yönetişim ve Kurumsal Evrim: Merkezi, yukarıdan aşağıya kontrolden çok merkezli, uyarlanabilir ve topluluk tarafından tanımlanan yönetişim yapılarına geçişe odaklanır."@tr . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Özerk Organizasyonlar (DAO'lar)"@tr ;
+    skos:definition "Kaynak havuzlarını akıllı sözleşmeler aracılığıyla şeffaf biçimde yönetme."@tr . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Akışkan Demokrasi (Devredici Demokrasi)"@tr ;
+    skos:definition "Doğrudan oylama ile güvenilen bir akrana yetki devretmenin melez modeli."@tr . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sıfır Bilgi Anketleri ve Egemen Oylama"@tr ;
+    skos:definition "Kimliği açığa çıkarmadan doğrulanabilir oylamaya olanak tanıyan kriptografik sistemler."@tr . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekanizma Tasarımı ve Kriptoekonomik Oyun Kuramı"@tr ;
+    skos:definition "Kendi çıkarını gözeten eylemlerin olumlu topluluk sonuçları doğuracak biçimde kurallar tasarlama."@tr . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sosyokrasi (Dinamik Yönetişim)"@tr ;
+    skos:definition "Çevikliği korumak ve azınlıkların susturulmasını önlemek için çoğunluk oyu yerine rıza (aşılamaz itiraz olmaması) kullanma."@tr . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oydaşma ve Rıza Modelleri"@tr ;
+    skos:definition "Oydaşmanın en iyi seçeneği, rızanın ise denemek için yeterince güvenli seçenekleri aradığını anlama."@tr . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çok Merkezli Yönetişim"@tr ;
+    skos:definition "Yerel toplulukların yerel kaynakları yönetmesine olanak tanıyan, farklı ölçeklerde örtüşen yönetim organları."@tr . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permakültür Tasarım Matrisleri (SADIMET)"@tr ;
+    skos:definition "Ekolojik tasarım mantığını (İncele, Değerlendir, Tasarla, Uygula, Sürdür, Değerlendir, İnce Ayar Yap) kararlara uygulama."@tr . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dünya Hukuku ve Doğanın Hakları"@tr ;
+    skos:definition "Ekosistemlere, yasal olarak bağlı insan vekilleri tarafından yönetilen tüzel kişilik hakları tanıma."@tr . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meadows'un Kaldıraç Noktaları"@tr ;
+    skos:definition "Karmaşık sistemlerde küçük değişimlerin büyük yapısal dönüşümler yarattığı noktaları bulma."@tr . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Federe Bilgi Yönetişimi"@tr ;
+    skos:definition "Merkezi bir otorite olmadan kaynakları paylaşan birbirine bağlı, merkeziyetsiz depolar."@tr . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Düğümden Düğüme Uzlaşı Protokolleri"@tr ;
+    skos:definition "Veri kalıcılığını sağlamak ve sansüre direnmek için ortak bilgi üzerinde anlaşan özerk ağlar."@tr . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Epistemik Egemenlik ve Yere Dayalı Anlamlandırma"@tr ;
+    skos:definition "Gerçeğin algoritmik seçki yerine doğrulanabilir, yerelleştirilmiş bilgiye dayanarak kolektif olarak değerlendirilmesi."@tr . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İhtiyat İlkesi"@tr ;
+    skos:definition "Bir eylemin zararsız olduğunu kanıtlama yükü, onu savunanların üzerindedir."@tr . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arşivsel Triyaj ve Nesiller Boyu Küratörlük"@tr ;
+    skos:definition "Hayati bilgi ve kaynakların korunmasına öncelik vermeye yönelik etik çerçeveler."@tr . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187054> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Açık Alan Teknolojisi"@tr ;
+    skos:definition "Katılımcıların gündemleri dinamik olarak oluşturduğu kendi kendini örgütleyen sempozyumlar."@tr . # wire:9223370815298978551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çok Kriterli Karar Analizi (MCDA)"@tr ;
+    skos:definition "Birbiriyle çelişen birden çok değişkeni şeffaf biçimde tartarak rakip çözümleri değerlendirme."@tr . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kırmızı Takım ve Yapıcı Muhalefet"@tr ;
+    skos:definition "Önerileri stres testinden geçirmek ve grup düşüncesini önlemek için muhalifleri kurumsallaştırma."@tr . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyobölgesel Konsey Haritalaması"@tr ;
+    skos:definition "Kararları siyasi sınırlar yerine ekolojik sınırlara (havzalar, biyomlar) dayanarak devretme."@tr . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İnsanlık Kanıtı ve Yazarlık Doğrulaması"@tr ;
+    skos:definition "İnsan yazarlı bilginin sentetik içeriğe karşı kimlik doğrulaması."@tr . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sıfır Para Kazanma Veri Yönetişimi"@tr ;
+    skos:definition "Kullanıcı verilerinin metalaştırılamadığı, varsayılan gizlilik ilkesine dayalı platformların yönetimi."@tr . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Değiştirilemez Depolama Tahsisi"@tr ;
+    skos:definition "Kalıcı defterlerde ağ şişkinliğine karşı tarihsel korumayı dengeleme."@tr . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çatallanma ve Ağ Bölünmeleri"@tr ;
+    skos:definition "Toplulukların açık kaynak verileri barışçıl biçimde çoğaltmasına ve uzlaştırılamaz anlaşmazlıklarda ayrışmasına izin verme."@tr . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Açık Kaynak Arayüz/Deneyim Yönetişimi"@tr ;
+    skos:definition "Gelecek nesiller için duyarlı, erişilebilir dijital alanların işbirliğiyle sürdürülmesi."@tr . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zarif Bozulma ve Analoga Geri Dönüş"@tr ;
+    skos:definition "Kriz dönemlerinde güvenli biçimde düşük teknolojili işleyişe dönen sistemlerin tasarlanması."@tr . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Müştereklere Dayalı Hazine Tahsisi"@tr ;
+    skos:definition "Altyapı iyileştirmelerini ve kamusal malları finanse etmek için merkeziyetsiz varlıkları yönetme."@tr . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekolojik Yapı"@tr ;
+    skos:definition "Bu alan, özerk barınmaya, açık kaynaklı planlara ve güvenle toprağa geri dönebilecek yerel kaynaklı, toksik olmayan malzemelere dayanan yaşayan yapılar oluşturmaya odaklanır. Ayrıca şunları kapsar: 27. Mimarlık ve Mekânsal Tasarım (İleri Düzey): Yapılı biçim ile insan bilinci arasındaki etkileşime odaklanır; duyusal ve evrimsel tasarımı önceliklendirir."@tr . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal ve Yer Kaynaklı Malzemeler"@tr . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Toprak ve Yer Kaynaklı Mimarlık"@tr ;
+    skos:definition "Yüksek ısı direnci için Cob, Sıkıştırılmış Toprak ve Kerpiç kullanarak doğrudan alt toprakla inşa etme."@tr . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyo-Bazlı Kompozitler"@tr ;
+    skos:definition "Karbonu etkin biçimde tutmak için Kenevir Betonu ve Saman Balyası kullanma."@tr . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İleri Dönüştürülmüş ve Kurtarılmış Biyomimarlık"@tr ;
+    skos:definition "Atılmış lastikler, cam şişeler ve geri kazanılmış kereste kullanan \"Earthship\" modelleri."@tr . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İklime Duyarlı Tasarım ve Egemen Sistemler"@tr . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pasif Güneş Tasarımı"@tr ;
+    skos:definition "Mekanik HVAC olmadan ısıtma/soğutma için güneş yörüngelerini ve ısıl kütleyi kullanma."@tr . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyoiklimsel Mimarlık"@tr ;
+    skos:definition "Mikro iklimlere uyarlanmış tasarımlar (rüzgâr tutucular, kazık temeller, derin saçaklar)."@tr . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kapalı Döngü Su Entegrasyonu"@tr ;
+    skos:definition "Yağmur suyu toplama, bitkisel gri su filtreleri ve kompostlaştırmalı insan gübresi sistemleri."@tr . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Açık Kaynak Mimarlık (WikiHouse)"@tr ;
+    skos:definition "Toplulukların kendilerinin kesebileceği (CNC) ve monte edebileceği indirilebilir, modüler planlar."@tr . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eko-Köy Mekânsal Planlaması"@tr ;
+    skos:definition "Özel konutları ortak altyapıyla (mutfaklar, mikro şebekeler, tarım) dengeleme."@tr . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yapı Biyolojisi (Baubiologie) ve DfD"@tr ;
+    skos:definition "Nefes alabilen, toksik olmayan iç mekânlar tasarlama ve binaları gelecekte yeniden kullanım için mekanik bağlantı elemanlarıyla (Yapısöküm İçin Tasarım) monte etme."@tr . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İleri Düzey Yapısal Zanaatlar"@tr . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yuvarlak Kereste Çatı Karkası ve Karşılıklı Çatılar"@tr ;
+    skos:definition "Merkezî direk olmadan kendini taşıyan çatılar oluşturarak sürekli damarlı ağaçlarla inşa etme."@tr . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geleneksel Ahşap Birleştirme (Geçme ve Zıvana)"@tr ;
+    skos:definition "Paslanan çelik donanım yerine oyulmuş ahşap kamalar kullanarak keresteleri birleştirme."@tr . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Toprak Torba (Süperkerpiç) Mimarisi"@tr ;
+    skos:definition "Nemlendirilmiş toprağın sıkıştırılmış halkalarıyla son derece dayanıklı kubbeler ve kemerler oluşturma."@tr . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekolojik Bütünleşme ve Yüzey İşlemleri"@tr . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yaşayan Çatılar ve Biyo-Filtrasyon Duvarları"@tr ;
+    skos:definition "Yalıtım sağlayan ve kaybedilen habitatı yerine koyan, çatılardaki etkin toprak ekosistemleri."@tr . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Sıvalar ve Toprak Zeminler"@tr ;
+    skos:definition "Su geçirmez Tadelakt, kil şerbeti ve kurutucu yağlarla (keten tohumu) bağlanmış cilalı zeminler."@tr . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Toprağa Gömülü ve Yeraltı Konutları"@tr ;
+    skos:definition "Sıfır aktif ısıtma/soğutma için toprağın sabit yeraltı sıcaklığından yararlanma."@tr . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Özerk Enerji ve Isıtma"@tr . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Roket Kütle Isıtıcıları"@tr ;
+    skos:definition "Günlerce süren ışınım ısısı için büyük bir termal kütleden baca çıkışı yapan ultra verimli odun yakma sistemleri."@tr . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Trombe Duvarları ve Termal Koridorlar"@tr ;
+    skos:definition "Gece boyunca hapsedilen güneş ışınımını yavaşça serbest bırakan, güneye bakan camın arkasındaki koyu renkli, ağır kütleli duvarlar."@tr . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bambu, Otlar ve Biyo-Teknikler"@tr . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yapısal Bambu ve Bağlama (Guadua Mimarisi)"@tr ;
+    skos:definition "Sürtünmeli birleşimler ve halat bağlama ile hızlı büyüyen yapı bambusunun kullanımı."@tr . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çit ve Sıva (Wattle and Daub)"@tr ;
+    skos:definition "Nefes alabilen kil/gübre/saman karışımıyla sıvanmış, örülmüş esnek fidanlar."@tr . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Miselyum Biyo-Üretimi"@tr ;
+    skos:definition "Mantar sporları ve tarımsal atıklarla hafif, yüksek yalıtımlı tuğlalar veya akustik paneller yetiştirme."@tr . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hafif Saman-Kil (Slipstraw)"@tr ;
+    skos:definition "Yüksek yalıtım değeri için kalıplara sıkıştırılmış, kil şerbetine batırılmış gevşek saman."@tr . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Koruma, Çatı Kaplama ve Topluluk Süreci"@tr . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Saz ve Su Kamışı Çatı Kaplaması"@tr ;
+    skos:definition "50-70 yıl sonra kompostlanabilen, yerel sulak alan kamışlarından yapılmış ultra kalın, su geçirmez çatılar."@tr . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuru Taş Duvar İşçiliği"@tr ;
+    skos:definition "Tamamen harçsız, yerçekimi ve sürtünmeye dayanan yapısal duvarlar."@tr . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerel Mimarlığın Canlandırılması"@tr ;
+    skos:definition "Farklı biyobölgelere uygun geleneksel, yerel yapı yöntemlerini yeniden canlandırma."@tr . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ahır Kaldırma ve Topluluk Yapı Ekonomisi"@tr ;
+    skos:definition "Barınmayı sözleşmeli bir hizmet yerine borçsuz kolektif bir etkinlik olarak inşa etme."@tr . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eko-Okullar ve Kurumsal Tasarım"@tr . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Okulun Öğretmen Olması\""@tr ;
+    skos:definition "Altyapının (su filtrasyonu, güneş enerjisi) açıkta ve etkileşimli olduğu pedagojik mimarlık."@tr . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Açık Hava Sınıfları ve Orman Okulu Altyapısı"@tr ;
+    skos:definition "Yerel biyomda eğitime olanak tanıyan duvarsız barınaklar (ateş çemberleri, ağır ahşap pavyonlar)."@tr . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinetik ve Oyun Parkı Enerji Hasadı"@tr ;
+    skos:definition "Tahterevallilere ve atlıkarıncalara su pompaları veya düşük voltajlı jeneratörler bağlama."@tr . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Temel, Sıhhi ve Tesisat Sistemleri"@tr . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Betonarme Olmayan Temeller"@tr ;
+    skos:definition "Moloz hendek temelleri (taş ve zemin kirişi) ile sökülebilir toprak ankrajları/vidalı kazıklar."@tr . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rejeneratif Sıhhi Sistemler"@tr ;
+    skos:definition "İnsan gübresi/kuru kompost tuvaletleri, gri su fitoremediasyonu (saz yatakları) ve yemek pişirme yakıtı için mikro biyogaz çürütücüleri."@tr . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Egemen Tesisat ve Akışkanlar Dinamiği"@tr ;
+    skos:definition "Esnek, toksik olmayan HDPE borular ile sıfır elektrik gerektiren yerçekimiyle beslenen veya hidrolik koç pompaları."@tr . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Elektrik, Isıl Dinamikler ve Derin Güçlendirme"@tr . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkezi Olmayan Elektrik"@tr ;
+    skos:definition "Doğru Akım (DC) güneş mimarisi, piko-hidro kinetik jeneratörler ve ortak topluluk mikro şebekeleri."@tr . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Termal ve Buhar Dinamiği"@tr ;
+    skos:definition "Buhar geçirgen \"nefes alan\" yapı kabukları, toprak borular (jeotermal hava değişimi) ve yerel biyo-yalıtım (koyun yünü, ahşap lifi)."@tr . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Yüzey Kimyası"@tr ;
+    skos:definition "Toprak sıvalar, doğal yağlar (tung, keten tohumu, narenciye çözücüsü) ve mantar önleyici kireç badanası/mineral-silikat boyalar."@tr . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Uygun Teknolojiler ve Alan Restorasyonu"@tr ;
+    skos:definition "Rejeneratif orman işletmeciliği (baltalık), düşük teknolojili mekanik avantaj (palanga), derin ekolojik iyileştirmeler ve kirlenmiş yapı alanlarının fitoremediasyonu."@tr . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aşırı İklim Dayanıklılığı ve Mekânsal Bilgelik"@tr . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Yapılarda Sismik Dayanıklılık"@tr ;
+    skos:definition "Sarsıntıları emmek için toprak duvarları saran esnek, sürekli yatay \"sismik kuşaklar\"."@tr . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Orman Yangını ve Sel Dayanıklı Biyomimarlık"@tr ;
+    skos:definition "Yükselen sular için kalın toprak yangın dayanımlı duvarlar ve kuru istif taş ayaklar."@tr . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Güneş Geometrisi ve Mikro-İklim Haritalaması"@tr ;
+    skos:definition "Pasif termal düzenleme için çatı saçak derinliklerini optimize etmek üzere güneş yollarını hesaplama."@tr . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Güneş Bacaları ve Konvektif Soğutma Döngüleri"@tr ;
+    skos:definition "Yaşam alanlarından serin hava çekmek için termodinamik ilkeleri kullanma."@tr . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çatal Kiriş (Cruck) Çerçeve Yapımı"@tr ;
+    skos:definition "Düz, yaşlı orman kerestesine duyulan ihtiyacı ortadan kaldırmak için kavisli yerel kütükleri A-çerçevelere yarma."@tr . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuru İstif İstinat Duvarları ve Biyo-Mühendislik Teraslama"@tr ;
+    skos:definition "Hidrostatik basıncı doğal olarak azaltma ve yamaçları derin köklü yerli çalılarla sabitleme."@tr . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Akustik Ekoloji ve Toprak-Saman Ses Bariyerleri"@tr ;
+    skos:definition "Okullarda doğal akustik difüzörler oluşturmak için sıvalar ve açıkta bırakılmış ahşaptan yararlanma."@tr . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Camlama ve Yüksek Performanslı Doğrama"@tr ;
+    skos:definition "Bozunan PVC ve silikon yerine doğal cam macunuyla sızdırmaz hale getirilmiş özel ahşap pencere çerçeveleri."@tr . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerinde \"Yaşayan Makineler\""@tr ;
+    skos:definition "Bakteri ve bitkilerle dolu yarı saydam tanklar aracılığıyla gelişmiş biyolojik su filtrasyonu."@tr . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerel Yönetmelikler ve Topluluk Saha Testleri"@tr ;
+    skos:definition "Tescilli laboratuvar sertifikalarından bağımsız güvenlik temelleri oluşturmak için yerel toprakların bilimsel olarak test edilmesi (Kavanoz Testi)."@tr . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Enerji Sistemleri ve Egemen Güç"@tr ;
+    skos:definition "Bu alan, yerelleştirilmiş, dayanıklı ve uzun vadeli enerji üretimi ve depolamayı araştırır. Merkezi şebekelerden ve planlı eskimeye doğru değil, topluluk sahipliğindeki derin zamanlı güç altyapısına doğru ilerleyerek 250 yıllık bir ufukta işlev görebilen ve bakımı yapılabilen teknolojileri vurgular."@tr . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Derin Zamanlı ve Bozulmayan Depolama"@tr . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nikel-Demir (Edison) Piller"@tr ;
+    skos:definition "Kolayca değiştirilebilen alkali elektrolitler kullanan, önemli bozulma olmadan onlarca yıl dayanabilen son derece dayanıklı, ağır hizmet pili kimyası."@tr . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerçekimi ve Pompajlı Hidroelektrik Depolama"@tr ;
+    skos:definition "Fazla kinetik enerjiyi suyu veya ağır fiziksel kütleleri yukarı taşıyarak depolama, güç gerektiğinde türbinlerden serbest bırakma."@tr . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Termal Kütle Enerji Depolama"@tr ;
+    skos:definition "Gecikmeli ışınım salımı için güneş veya fazla elektrik ısısını yüksek yalıtımlı toprak, kum veya su pillerinde yakalama."@tr . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sıkıştırılmış Hava Enerji Depolama (CAES)"@tr ;
+    skos:definition "Fazla gücü yeraltı mağaralarında veya tanklarda havayı sıkıştırmak için kullanma, pnömatik motorları veya türbinleri çalıştırmak üzere serbest bırakma."@tr . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Egemen Dijital Altyapı Gücü"@tr . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğru Akım (DC) Mikro Şebekeler"@tr ;
+    skos:definition "Dijital depolama düğümlerini, ağ donanımını ve düşük voltajlı aydınlatmayı doğrudan güneş panellerinden besleyerek DC-AC dönüşümündeki verim kayıplarını ortadan kaldırma."@tr . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Şebekeden Bağımsız Düğüm Mimarisi"@tr ;
+    skos:definition "Merkezi olmayan bilgi tabanları için kalıcı çalışma süresini sağlamak üzere bağımsız yenilenebilir kaynaklarla beslenen düşük tüketimli, yerel sunucu kümeleri tasarlama."@tr . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "EMP Dayanıklılığı ve Analog Zırh"@tr ;
+    skos:definition "Kritik enerji denetleyicilerini ve veri barındırma donanımını güneş patlamalarından veya elektromanyetik kesintilerden korumak için tasarlanmış fiziksel altyapı ve Faraday zırhı."@tr . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Üretim ve Mikro Şebekeler"@tr . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Sahipliğinde Güneş Paneli Dizileri"@tr ;
+    skos:definition "Kurumsal şebekelere bağlı kalmadan yerel gücü paylaşan, kooperatif sahipliğiyle yönetilen mahalle düzeyinde güneş enerjisi üretimi."@tr . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Piko-Hidro ve Mikro-Hidro Kinetik"@tr ;
+    skos:definition "Ekolojik açıdan yıkıcı barajlara gerek kalmadan küçük, yerel su akışlarından sürekli baz yük gücü elde etme."@tr . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Küçük Ölçekli Rüzgâr Üretimi"@tr ;
+    skos:definition "Yerel güç üretimi için açık kaynaklı, kolayca onarılabilir rüzgâr türbinlerinden (ör. oyma ahşap kanatlı eksenel akı jeneratörleri) yararlanma."@tr . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eşler Arası (P2P) Enerji Ticareti"@tr ;
+    skos:definition "Komşu yapıların fazla elektrik yüklerini kendi aralarında otomatik olarak dağıtmasına ve dengelemesine olanak tanıyan merkezi olmayan defterler."@tr . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekanik ve Uygun Teknolojiler"@tr . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hidrolik Koç Pompaları"@tr ;
+    skos:definition "Akarsuyun kinetik enerjisini kullanarak suyun bir kısmını hiçbir dış elektrik girdisi olmadan yukarı pompalamak."@tr . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bisikletle Çalışan ve Kinetik Makineler"@tr ;
+    skos:definition "İnsan kinetik enerjisini doğrudan tahrik kayışlarıyla mekanik cihazları (blenderlar, tahıl değirmenleri, çamaşır makineleri) çalıştırmak için kullanma."@tr . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rüzgârla Çalışan Mekanik Pompalama"@tr ;
+    skos:definition "Elektrik dönüşümünü tamamen atlayarak kuyu suyunu çekmek veya göletleri havalandırmak için doğrudan kullanılan geleneksel çok kanatlı yel değirmenleri."@tr . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ev Aletleri ve Yük Egemenliği"@tr . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekanik Tahrikli Cihazlar"@tr ;
+    skos:definition "Şebeke bağımlılığını ortadan kaldırmak için \"akıllı\" cihazları doğrudan mekanik girdiyle (ör. ayak pedallı çamaşır makineleri, elle çevrilen tahıl değirmenleri) çalışacak şekilde yeniden tasarlama."@tr . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Termal Kütleyle Gıda Muhafazası"@tr ;
+    skos:definition "Enerji yoğun kompresörlü soğutmadan uzaklaşarak bozulabilir gıdaların depolanması için pasif \"Zeer\" kaplarına (buharlaşmalı soğutma) ve derin toprak kök mahzenlerine yönelme."@tr . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Güneş-Termal Pişirme Merkezleri"@tr ;
+    skos:definition "Elektrikli dirençli ısıtmayı atlayarak fırınlama ve kaynatma için yüksek ısı enerjisi sağlamak üzere vakumlu tüp toplayıcılar veya parabolik yoğunlaştırıcılar kullanma."@tr . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Odun Yakan Hidronik Isıtma"@tr ;
+    skos:definition "Zorunlu kış mekân ısıtmasının yan ürünü olarak evsel sıcak su ve ışınımlı zemin ısıtması sağlamak üzere odun sobalarına ikincil su döngüleri entegre etme."@tr . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Atık Isı Geri Kazanım Cihazları"@tr ;
+    skos:definition "Genellikle kanalizasyona kaybedilen termal enerjiyi yakalamak ve yeniden kullanmak için bulaşık makinesi ve duş giderlerine ısı eşanjörleri yerleştirme."@tr . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Düşük Voltajlı DC Cihaz Dönüşümü"@tr ;
+    skos:definition "LED aydınlatma, soğutma ve dizüstü bilgisayarları israflı AC/DC invertör dönüşümü olmadan doğrudan güneş pili banklarından beslemek için ev altyapısını 12V/24V DC'ye göre standartlaştırma."@tr . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Termal Faz Değiştiren Malzeme (PCM) Depolama"@tr ;
+    skos:definition "Tutarlı, gece boyu salım için termal enerji depolamak üzere tuz hidratlarını veya belirli parafin mumlarını pişirme ve ısıtma ekipmanlarına entegre etme."@tr . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerçekimiyle Beslenen Su Isıtma"@tr ;
+    skos:definition "Elektrikli su pompalarına ve basınç sistemlerine olan ihtiyacı ortadan kaldırarak güneşle ısıtılan çatı tanklarını yerçekimiyle beslenen dağıtımla kullanma."@tr . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Blower-Door ve Isı Zarfı Sızdırmazlığı"@tr ;
+    skos:definition "Bina kabuğunun \"cihazı\"; hava sızmasını ortadan kaldırarak, herhangi bir enerji üretilmeden önce birincil ısıtma/soğutma yükünü azaltıp enerji verimliliğini en üst düzeye çıkarma."@tr . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Siklonik ve Mekanik Santrifüjleme"@tr ;
+    skos:definition "Çamaşır suyunun uzaklaştırılması için yüksek verimli, insan gücüyle veya düşük devirli motorla çalışan santrifüjlerin kullanılması; böylece sonraki mekanik kurutma için gereken enerjinin azaltılması."@tr . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyokütle ve Rejeneratif Termal Enerji"@tr . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikro Biyogaz Çürütücüleri"@tr ;
+    skos:definition "Yemek artıklarının ve insan dışkısının anaerobik ayrışmasından metan yakalayarak egemen, şebekeden bağımsız bir pişirme yakıtı sağlama."@tr . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yakacak Odun İçin Baltalık Agroormancılığı"@tr ;
+    skos:definition "Kök sistemini öldürmeden dönüşümlü olarak hasat edilebilen hızlı büyüyen ağaç türlerinin (söğüt veya fındık gibi) yakacak odun amacıyla yönetilmesi."@tr . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Odun Gazı (Sentez Gazı) Jeneratörleri"@tr ;
+    skos:definition "Atık biyokütlenin piroliz yoluyla yanıcı gaza dönüştürülmesi; şiddetli elektrik kesintileri sırasında modifiye içten yanmalı motorları veya jeneratörleri çalıştırabilme."@tr . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyolojik ve Termal Entegrasyon"@tr . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alg Biyoyakıtları ve Fotobiyoreaktörler"@tr ;
+    skos:definition "Üst toprağı tüketmeden sürdürülebilir biçimde yanıcı biyodizel üretmek için kapalı döngülü su sistemlerinde yüksek lipitli alg suşlarının yetiştirilmesi."@tr . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikrobiyal Yakıt Hücreleri (Bitki Enerjisi)"@tr ;
+    skos:definition "Toprak mikroplarının ve canlı bitki kök sistemlerinin elektron transferinden doğrudan sürekli, düşük voltajlı biyoelektrik hasadı."@tr . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Peyzaj Termodinamiği"@tr ;
+    skos:definition "Termal enerjiyi yönlendirmek için fiziksel topografyanın (termal kütle, su kütleleri ve rüzgâr perdeleri kullanılarak) tasarlanması; pasif soğuk kuyular ve güneş tuzakları oluşturma."@tr . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hayvan Kaynaklı Termal Sinerjiler"@tr ;
+    skos:definition "Hayvanların ürettiği ortam metabolik ısısını güvenli biçimde yakalamak ve kullanmak için hayvan barınaklarının insan konutlarıyla yapısal olarak bütünleştirilmesi."@tr . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İleri Organik Yalıtım"@tr ;
+    skos:definition "Bir mekânı ısıtmak veya soğutmak için gereken termal enerjiyi büyük ölçüde azaltmak amacıyla biyomalzemelerin (koyun yünü, kenevir, saman) içinde hapsolan havadan yararlanma."@tr . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İleri Mekanik ve Kinetik Hasat"@tr . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Piezoelektrik Enerji Hasadı"@tr ;
+    skos:definition "Fiziksel ayak seslerini ve hareketi kullanılabilir elektrik darbelerine dönüştürmek için basınca duyarlı malzemelerin yürüyüş yollarına, yollara veya yoğun trafik alanlarına entegre edilmesi."@tr . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Termoelektrik Jeneratörler (TEG'ler)"@tr ;
+    skos:definition "Isı farklarını (ör. bir sobanın sıcak yüzeyi ile soğuk su borusu arasında) doğrudan DC elektriğe dönüştürmek için Seebeck etkisi modüllerinin kullanılması."@tr . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Atmosferik Enerji Hasadı"@tr ;
+    skos:definition "Atmosferden statik elektrik yüklerini veya zemin ile iletken yükseltilmiş yapılar arasındaki potansiyel farklarını yakalama yöntemlerinin araştırılması."@tr . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hidrolik Basınç Yükseltme"@tr ;
+    skos:definition "Elektrik kullanmadan ağır hizmet tipi odun yarma veya kırma gibi özel görevler için mekanik kuvveti yükseltmek amacıyla küçük ölçekli, pasif akışkan silindirlerinin kullanılması."@tr . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Değişken Geometrili Rüzgâr Hasadı"@tr ;
+    skos:definition "Çok değişken rüzgâr hızlarında optimum devir sayısını korumak için rüzgâr türbini kanat hatvelerinin elektronik değil mekanik olarak ayarlanacak biçimde tasarlanması."@tr . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Optimizasyonu ve Dağıtım"@tr . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Termal Kaskadlama (Ekserji Yönetimi)"@tr ;
+    skos:definition "Altyapının, yüksek kaliteli ısının önce endüstriyel süreçlerde kullanılması, ardından ısıtma için orta kaliteye ve sera iklim kontrolü için düşük kaliteye kaskadlanması biçiminde planlanması."@tr . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Enerji Yoğun Doğal Yalıtım (Vakum ve Aerojel)"@tr ;
+    skos:definition "Saman/lifin yüksek performanslı aerojel benzeri malzemelerle (ör. silika bakımından zengin kil) birleştirilerek \"süper yalıtım\" değerlerine ulaşılmasıyla geleneksel yalıtımda yenilik yapma."@tr . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pasif Işınımsal Soğutma (Gökyüzü Radyatörleri)"@tr ;
+    skos:definition "Sıcak ve güneşli günlerde bile akışkanları pasif olarak soğutmak için derin uzay soğuk kuyusuna yönlendirilmiş seçici yüzeyli panellerin kullanılması."@tr . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekanik Sistemler İçin Rejeneratif Frenleme"@tr ;
+    skos:definition "Yük taşıma mekanizmalarında durma veya iniş sırasında tipik olarak kaybedilen enerjiyi yakalayan makara ve dişli sistemlerinin tasarlanması."@tr . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Elektrolitik Hidrojen Depolama"@tr ;
+    skos:definition "Fazla güneş/rüzgâr enerjisini kullanarak suyu hidrojene ayıran ve yakıt hücrelerinde veya brülörlerde kullanılmak üzere uzun süreli yakıt depolaması sağlayan yerel, şebekeden bağımsız sistemler oluşturma."@tr . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yeniden Kullanılan Donanım ve Atıktan Enerjiye"@tr . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hurda Alternatörler ve Stator Yeniden Sargısı"@tr ;
+    skos:definition "Kullanımdan kalkmış otomotiv alternatörlerinin şebekeden bağımsız rüzgâr veya hidroelektrik üretimi için kalıcı mıknatıslı jeneratörlere (PMG) dönüştürülmesi."@tr . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Atıktan Enerjiye Piroliz"@tr ;
+    skos:definition "Yanıcı sentez gazı ve biyoyağ çıkarmak için tarımsal, biyolojik ve geri dönüştürülemeyen atıkların düşük oksijenli, yüksek ısılı ortamlarda işlenmesi."@tr . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jeotermal Hava Değişimi (Toprak Boruları)"@tr ;
+    skos:definition "Pasif, sıfır enerjili iklim kontrolü için toprağın sabit yeraltı sıcaklığından yararlanmak amacıyla havalandırma borularının donma hattının derinine gömülmesi."@tr . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fotosentetik Biyokütle Maksimizasyonu"@tr ;
+    skos:definition "Termal ısıtma için yoğun, rejeneratif bir biyolojik batarya olarak hızlı büyüyen C4 bitkilerinin bilinçli olarak yetiştirilmesi."@tr . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinetik Volan Bataryaları"@tr ;
+    skos:definition "Kısa süreli, yüksek çıktılı mekanik görevler için mekanik kinetik enerji depolamak amacıyla büyük, düşük sürtünmeli dönen çelik veya beton tekerleklerin kullanılması."@tr . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Su Egemenliği ve Hidroloji"@tr ;
+    skos:definition "Bu alan, su kaynaklarının merkeziyetsiz hasadını, arıtılmasını ve korunmasını kapsar. Belediye boru hatlarından bağımsız kalıcı su güvenliğini sağlamak için pasif sistemleri ve ekolojik bütünleşmeyi vurgular."@tr . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pasif Hasat ve Toprak İşleri"@tr . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Keyline Tasarımı ve Hendekler (Swales)"@tr ;
+    skos:definition "Yağmur suyunu peyzaj boyunca yavaşlatan, toprağa sızdıran ve yayan; böylece toprakları pasif olarak nemlendiren ve akiferleri besleyen arazi şekillendirme teknikleri."@tr . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yağmur Suyu Toplama Mimarisi"@tr ;
+    skos:definition "Evsel kullanım için yağışı yakalamak ve depolamak üzere çatı yüzeylerinin, ilk akış yönlendiricilerinin ve yerel sarnıçların tasarlanması."@tr . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çiy Havuzları ve Sis Hasadı"@tr ;
+    skos:definition "Kurak iklimlerde atmosferik nemi yakalamak için yoğuşma ve yerel topografyadan yararlanan düşük teknolojili altyapı."@tr . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Arıtma ve Filtrasyon"@tr . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyolojik Kum ve Kömür Filtreleri"@tr ;
+    skos:definition "Patojenleri ve ağır metalleri uzaklaştırmak için çakıl, kum ve aktive biyokömür kullanan çok katmanlı, elektriksiz filtreleme sistemleri."@tr . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fitoremediasyon ve Saz Yatakları"@tr ;
+    skos:definition "Gri suyu tarımsal yeniden kullanım için güvenli biçimde filtrelemek ve işlemek amacıyla belirli su bitkilerinden ve sulak alan ekosistemlerinden yararlanma."@tr . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Güneş Enerjili Tuzdan Arındırma ve Damıtma"@tr ;
+    skos:definition "Tuzlu veya kirli kaynaklardan saf suyu buharlaştırıp yoğuşturmak için pasif termal güneş enerjisinin kullanılması."@tr . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gıda Sistemleri ve Agroekoloji"@tr ;
+    skos:definition "Üst toprağı yenileyen ve tedarik zincirlerini yerelleştiren dayanıklı, düşük girdili gıda üretimine odaklanır. Bu alan, petrokimyasal tarımı reddederek kapalı döngülü, çok kuşaklı gıda güvenliğini savunur. Ayrıca şunları kapsar: 16. Çiftçilik ve Agroekoloji: Evrimsel Yetiştiricilik: Bu alan, gıda sistemlerinin sessiz, kademeli evrimine odaklanır—kırılgan, sanayileşmiş tarımdan sağlam, çok yıllık polikültürlere geçiş. Toprak biyolojisini, genetik çeşitliliği ve tarımın peyzajın doğal evrimsel yörüngesine entegrasyonunu önceliklendirir."@tr . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çok Yıllık Tarım ve Gıda Ormanları"@tr . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sintropik Tarım ve Ardışık Dikim"@tr ;
+    skos:definition "Dış gübre gerektirmeyen, yüksek verimli, birlikte ekilen gıda sistemleri yetiştirmek için doğal orman mimarisinin taklit edilmesi."@tr . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meyve Bahçesi Yönetimi ve Silvopastoralizm"@tr ;
+    skos:definition "Arazi verimliliğini en üst düzeye çıkarmak ve toprak organik maddesini sürekli artırmak için ağaç ürünlerinin otlayan hayvanlarla bütünleştirilmesi."@tr . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kentsel ve Mikro Ölçekli Permakültür"@tr ;
+    skos:definition "Dikey yetiştirme ve yerel besin döngüsü dâhil olmak üzere kısıtlı alanlar için yüksek yoğunluklu, kapalı döngülü gıda üretimi."@tr . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Koruma ve Derin Depolama"@tr . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kök Mahzenleri ve Toprakla Soğutulan Depolama"@tr ;
+    skos:definition "Kök sebzeleri ve dayanıklı ürünleri kış boyunca korumak için toprağın ortam sıcaklığından yararlanan yeraltı yapıları."@tr . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lakto-Fermantasyon ve Kurutma"@tr ;
+    skos:definition "Hasatları güvenle depolamak ve besin değerini artırmak için yararlı bakterilerden yararlanan geleneksel, düşük enerjili koruma yöntemleri."@tr . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Güneşle Kurutma ve Tütsüleme"@tr ;
+    skos:definition "Meyveleri, etleri ve otları çok yıllık dayanıklılık için korumaya yönelik pasif nem azaltma teknikleri."@tr . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bilgi Teknolojisi ve Veri Egemenliği"@tr ;
+    skos:definition "Bu alan, kalıcı ve değiştirilemez bilgi dağıtımı için gereken dijital altyapıyı kurar. Gözetim kapitalizmini reddeder; gizliliği, kriptografik kalıcılığı ve insan tarafından yazılmış doğruları önceliklendirir."@tr . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kalıcı Arşivleme ve Merkeziyetsiz Depolama"@tr . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kalıcı Veri Defterleri"@tr ;
+    skos:definition "Merkezi sunucu bozulması olmadan kritik bilginin 250+ yıl korunmasını sağlamak için merkeziyetsiz blok örgü teknolojilerinin (ör. Arweave) kullanımı."@tr . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sıfır Para Kazanma Altyapısı"@tr ;
+    skos:definition "Kullanıcı verilerinin bir ürün olmadığı felsefesiyle çalışan, kesinlikle varsayılan gizlilik mimarisi üzerine kurulu platformlar."@tr . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Egemen Dijital Kütüphaneler (D-Kütüphaneler)"@tr ;
+    skos:definition "Kamu malı ve tarihi metinleri korumak için kütüphaneciler, yazarlar ve veri arşivcilerine özel, sansürlenemez, küresel olarak erişilebilir depolar."@tr . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Epistemik Bütünlük ve Ağ Mimarisi"@tr . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İnsan Yazarlı Köken Doğrulaması (D-SAFE)"@tr ;
+    skos:definition "Platformların yalnızca insan yazarlı içerik dağıtmasını sağlayan, sentetik veya yapay zekâ kaynaklı kirlilikten arınmış sığınaklar oluşturan doğrulama çerçeveleri."@tr . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerel Öncelikli ve Çevrimdışı Çalışabilen Yazılım"@tr ;
+    skos:definition "Tamamen çevrimdışı çalışacak, yalnızca bağlantı izin verdiğinde merkeziyetsiz eşler arası ağlarla eşitlenecek şekilde tasarlanmış uygulamalar."@tr . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kendi Barındırılan Düğümler ve Örgü Ağları"@tr ;
+    skos:definition "Toplulukların kendi yerelleştirilmiş veri altyapılarını barındırmalarını ve yerel radyo ile örgü yönlendiricileri aracılığıyla iletişim kurmalarını güçlendirme."@tr . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sağlık ve Bütüncül Tıp"@tr ;
+    skos:definition "Yüksek düzeyde merkezileşmiş, tedarik zincirine bağımlı tıbbi sistemlerden yerelleştirilmiş koruyucu bakıma, bitkisel tedaviye ve topluluk tarafından yönetilen iyileştirme uygulamalarına geçiş."@tr . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bitkisel Tıp ve Eczacılık"@tr . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tıbbi Bitki Yetiştiriciliği"@tr ;
+    skos:definition "İlk basamak tıbbi müdahale için yerelleştirilmiş farmakopelerin (tentürler, merhemler, lapalar) yetiştirilmesi, toplanması ve işlenmesi."@tr . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Miko-Tıp"@tr ;
+    skos:definition "Bağışıklık desteği, bilişsel sağlık ve antibakteriyel uygulamalar için belirli mantar türlerinin kullanımı."@tr . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuşaklar Arası Şifa Bilgisi"@tr ;
+    skos:definition "Geleneksel, biyobölgesel tıbbi bilginin ve halk ilaçlarının korunması ve uygulanması."@tr . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Koruyucu Bakım ve Somatik Sağlık"@tr . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İlaç Olarak Gıda (Beslenme Özerkliği)"@tr ;
+    skos:definition "Temel metabolik sağlığı korumak için besin yoğun, yerel olarak fermente edilmiş ve rafine edilmemiş gıdaların kullanımı."@tr . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Somatik Deneyimleme ve Travma Salınımı"@tr ;
+    skos:definition "Sinir sistemi düzensizliğini ele almak ve kolektif veya bireysel travmayı işlemek için topluluk temelli uygulamalar."@tr . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Ebelik ve Palyatif Bakım"@tr ;
+    skos:definition "Kurumsal tesisler yerine yerel uygulayıcılara dayanarak doğum ve yaşam sonu geçişlerinin topluluk içinde desteklenmesi."@tr . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eğitim ve Merkeziyetsiz Pedagoji"@tr ;
+    skos:definition "Bilgi ve becerilerin kuşaklar arasında nasıl aktarıldığını yeniden tanımlar; standartlaştırılmış, sanayileşmiş okul eğitiminden deneyimsel, öz yönlendirmeli ve toplulukla bütünleşik öğrenmeye geçer. Ayrıca şunları kapsar: 34. Eğitim ve Beceri Aktarımı: Bilginin ileriye nasıl etkili biçimde aktarılacağına odaklanır."@tr . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deneyimsel ve Egemen Öğrenme"@tr . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Okulsuzlaştırma ve Öz Yönelimli Eğitim"@tr ;
+    skos:definition "Öğrenenlerin doğuştan gelen meraklarını izlemesine izin vererek eğitimi doğrudan günlük topluluk yaşamı ve girişimiyle bütünleştirme."@tr . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Orman Okulları ve Yere Dayalı Öğrenme"@tr ;
+    skos:definition "Eğitimi tamamen yerel biyoma dayandırarak ekoloji, botanik ve hayatta kalma becerilerini temel bilgi olarak öğretme."@tr . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lonca Çıraklıkları"@tr ;
+    skos:definition "Zanaatların (inşaat, tarım, kodlama) pratik, gerçek dünya uygulamasıyla öğretildiği doğrudan, uygulamalı mentorluğun canlandırılması."@tr . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Açık Kaynak Müfredatlar"@tr . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Beceri Paylaşımı"@tr ;
+    skos:definition "Kurumsal engeller veya mali bariyerler olmadan pratik bilgi alışverişine adanmış platformlar ve topluluk merkezleri."@tr . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuşaklar Arası Bilgi Aktarımı"@tr ;
+    skos:definition "Yaşlıların derin tarihsel, kültürel ve pratik bilgiyi gençlere aktarması için yapılandırılmış fırsatlar yaratma."@tr . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Malzeme Bilimi ve Düşük Teknoloji Üretim"@tr ;
+    skos:definition "Gerekli araç ve malzemeler için yerelleştirilmiş üretim yöntemleri oluşturur; doğal elementleri, hurda geri kazanımını ve küresel tedarik zincirleri olmadan sürdürülebilen süreçleri önceliklendirir. Ayrıca şunları kapsar: 35. Malzeme Bilimi ve Düşük Teknoloji Üretim (İleri Düzey): Malzemelerin yerel ölçekte sentezine ve rafinasyonuna odaklanır."@tr . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerel Metalürji ve Dövme"@tr . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hurda Geri Kazanımı ve Mikro Eritme"@tr ;
+    skos:definition "Terk edilmiş metallerin (alüminyum, çelik) yerelleştirilmiş, yüksek ısılı güneş veya biyokütle ocakları kullanılarak kullanılabilir stoğa geri kazanılması ve eritilmesi."@tr . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Demircilik ve Alet İmalatı"@tr ;
+    skos:definition "Temel el aletlerinin, tarım aletlerinin ve yapısal donanımın minimum enerji girdisiyle elde dövülmesi."@tr . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Soğuk Metal İşleme"@tr ;
+    skos:definition "Enerji yoğun kaynak yerine fiziksel kaldıraç, perçinleme ve katlama yoluyla metallerin şekillendirilmesi ve kullanılması."@tr . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Polimerler ve Toprak El Sanatları"@tr . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyoplastikler ve Miselyumla Üretim"@tr ;
+    skos:definition "Nişasta, tarım atıkları ve mantar ağları kullanarak petrol bazlı plastiklere biyolojik olarak parçalanabilir alternatifler geliştirme."@tr . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cam Üfleme ve Kum Döküm"@tr ;
+    skos:definition "Pasif güneş pencereleri, sıvı depolama ve termal kütleler için yerelleştirilmiş cam üretimi."@tr . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seramik ve Toprak Kaplar"@tr ;
+    skos:definition "Gıda depolama, su filtrasyonu ve yüksek ısıya dayanıklı refrakter tuğlalar için yerel kil yataklarından yararlanma."@tr . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tekstil ve Etik Giysi Üretimi"@tr ;
+    skos:definition "Hızlı modadan ve mikroplastiklerden uzaklaşarak yerelleştirilmiş, biyolojik olarak parçalanabilir kumaş üretimine geçer; uzun ömürlülüğü, onarımı ve doğal işlemeyi vurgular."@tr . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rejeneratif Lifler"@tr . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sert Lifler (Kenevir, Keten, Isırgan)"@tr ;
+    skos:definition "Petrokimyasal gübre gerektirmeyen ve minimum su kullanan yüksek verimli, dayanıklı bitki liflerini yetiştirme ve işleme."@tr . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Etik Hayvan Lifleri"@tr ;
+    skos:definition "Yün, alpaka ve ipeğin bütüncül otlatma ve tarım ormancılığı sistemlerine güvenli biçimde entegre edilmesi."@tr . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deri İşçiliği ve Doğal Tabaklama"@tr ;
+    skos:definition "Yüksek toksik krom kimyasalları kullanmadan beyin tabaklama veya yerel ağaç kabukları (tanenler) ile derileri işleme."@tr . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Üretim ve Döngüsellik"@tr . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dokuma Tezgâhı ve El Dokumacılığı"@tr ;
+    skos:definition "El yapımı ahşap tezgâhlar kullanarak merkeziyetsiz, mekanik kumaş üretimi."@tr . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Bitkisel Boyama"@tr ;
+    skos:definition "Toksik atık su oluşturmadan tekstilleri renklendirmek için kök, yaprak ve minerallerden (ör. kökboya, çivit, demir) yararlanma."@tr . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Görünür Onarım ve İleri Dönüşüm"@tr ;
+    skos:definition "Giysi onarımını (Sashiko dikişi gibi) bir sanat biçimi olarak ele alarak tekstillerin ömrünü süresiz uzatma."@tr . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ulaşım ve Yavaş Hareketlilik"@tr ;
+    skos:definition "Fosil yakıtlara veya son derece karmaşık, onarılamayan elektrikli araç altyapısına dayanmadan lojistiği ve insan hareketini yeniden hayal eder."@tr . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Düşük Etkili Denizcilik ve Suyolları"@tr . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yelkenli Yük Taşımacılığı ve Rüzgâr Gücüyle Lojistik"@tr ;
+    skos:definition "Gelişmiş, sıfır emisyonlu yelken ve arma teknolojisi kullanarak okyanus ve nehirlerde dökme mal taşıma."@tr . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kanal Ağları ve İnsan Gücüyle Çalışan Tekneler"@tr ;
+    skos:definition "Enerji verimli ağır taşımacılık için yerel su yolları, kanolar ve mavnalardan yararlanma."@tr . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekanik ve Hayvan Çekişi"@tr . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yük Bisikletleri ve Velomobiller"@tr ;
+    skos:definition "Ağır yükler, aletler ve yerel ticaret için uyarlanmış insan gücüyle çalışan ulaşım."@tr . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çeki Hayvanı Gücü"@tr ;
+    skos:definition "Mekanik traktörlerin sürdürülemez olduğu yerlerde kısa mesafeli ağır taşıma ve tarımsal sürüm için öküz, at veya katır entegrasyonu."@tr . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerçekimi ve Füniküler Ulaşım"@tr ;
+    skos:definition "Malları yokuş aşağı taşımak için doğal topoğrafyadan yararlanma veya dik yamaçlarda malzemeleri yukarı taşımak için karşı ağırlık kullanma."@tr . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Atık Değerlendirme ve Derin Döngüsellik"@tr ;
+    skos:definition "Tüm atıkları yeni bir sistemin girdisi olarak ele alır. Bu alan, mevcut kirliliğin giderilmesine ve insan yerleşimlerinin sıfır toksik çıktı üretmesini sağlamaya odaklanır. Ayrıca şunları kapsar: 36. Atık Değerlendirme ve Derin Döngüsellik (İleri Düzey): Tüm çıktıların döngüsünü kapatan üst düzey, bütünleşik sistemlere odaklanır. | 25. Atık Değerlendirme ve Derin Döngüsellik (İleri Düzey): Tüm çıktıların döngüsünü kapatan üst düzey, bütünleşik sistemlere odaklanır."@tr . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyolojik İyileştirme"@tr . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikoremediasyon"@tr ;
+    skos:definition "Petrokimyasal sızıntıları, plastikleri ve topraktaki ağır metal kirliliğini parçalamak için belirli mantarları (ör. istiridye mantarı) kullanma."@tr . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyokömür Üretimi"@tr ;
+    skos:definition "Organik atıkları, binlerce yıl karbon tutan ve toprak mikropları için yüksek yoğunluklu bir yaşam alanı sağlayan kararlı bir karbon kafesine pirolizle dönüştürme."@tr . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Siyah Asker Sineği (BSF) Sindiricileri"@tr ;
+    skos:definition "Büyük miktarlarda gıda atığını yüksek kaliteli proteine (kanatlılar için) ve verimli frassa hızla dönüştürmek için belirli böcek larvalarından yararlanma."@tr . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yapısal Döngüsellik"@tr . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Söküm için Tasarım (DfD)"@tr ;
+    skos:definition "Fiziksel ürünleri ve binaları, ömürlerinin sonunda kolayca sökülebilmeleri ve ham maddelerinin kusursuz biçimde geri kazanılabilmesi için özel olarak tasarlama."@tr . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Sıfır Düzenli Depolama\" Protokolü"@tr ;
+    skos:definition "Belediye atıklarının %100'ünü tamamen durdurmak, ayırmak ve işlemek üzere tasarlanmış topluluk anlaşmaları ve fiziksel altyapı."@tr . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Güvenliği ve Afet Dayanıklılığı"@tr ;
+    skos:definition "Toplulukları, bilgiyi ve altyapıyı sistemik şoklara, doğal afetlere ve dış saldırılara karşı askerileşmiş devlet güçlerine dayanmadan korumaya yönelik çerçeveler. Ayrıca şunları kapsar: 26. Dayanıklılık ve Kriz Sürekliliği: Ağır, kalıcı koşullar altında kritik operasyonları sürdürmeye odaklanır. | 19. Afet Dayanıklılığı ve Acil Durum Hazırlığı: Krizler sırasında topluluk işlevlerini merkeziyetsiz, düşük teknolojili hazırlık yoluyla sürdürmeye odaklanır."@tr . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Özerk Müdahale"@tr . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Acil Durum Triyajı (CERT)"@tr ;
+    skos:definition "Tıbbi acil durumlar, yangınlar ve yapısal çökmeler için topluluk öncülüğünde ilk müdahale eğitimi."@tr . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karşılıklı Savunma ve Gerilim Azaltma"@tr ;
+    skos:definition "Şiddetsiz topluluk savunma yapıları örgütleme; tehdit gerilimini azaltma, durumsal farkındalık ve sınır uygulamaya ağırlık verme."@tr . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gıda ve Enerji Zula Stokları"@tr ;
+    skos:definition "Akut sistemik arızalar için yüksek korumalı, merkeziyetsiz atalık tohum, tıbbi malzeme ve uzun vadeli enerji depolama rezervleri oluşturma."@tr . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dayanıklı İletişim"@tr . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Amatör Telsiz ve Şebekeden Bağımsız Röleler"@tr ;
+    skos:definition "Dijital ağlar çöktüğünde küresel iletişim kurmak için fiziksel donanımı ve işletim bilgisini sürdürme."@tr . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ölü Bırakma ve Analog Mesajlaşma"@tr ;
+    skos:definition "Yoğun gözetim veya teknolojik arıza sırasında yerel bir alanda kritik bilgi paylaşımı için güvenli, dijital olmayan yöntemler."@tr . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permakültür Tasarımı ve Etiği"@tr . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Temel Etik (Dünya Bakımı, İnsan Bakımı, Adil Paylaşım)"@tr ;
+    skos:definition "Ekolojik sağlığı, insan onurunu ve artı ürünün sisteme yeniden dağıtılmasını güvence altına alarak tüm tarımsal ve toplumsal tasarımları yönetme."@tr . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zon ve Sektör Planlaması"@tr ;
+    skos:definition "Çiftlik ögelerini kullanım sıklığına göre (Zon 0'dan 5'e) mekânsal olarak düzenleme ve gelen doğal enerjileri (güneş, rüzgâr, ateş ve su sektörleri) stratejik olarak yönetme."@tr . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gözlem ve Alan Okuma (SADIMET)"@tr ;
+    skos:definition "Herhangi bir fiziksel müdahaleden önce uzun süreli ve düşünceli gözlemin (Araştır, Değerlendir, Tasarla, Uygula, Sürdür, Değerlendir, İyileştir) temel uygulaması."@tr . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İşlev Yığma (Çok İşlevli Ögeler)"@tr ;
+    skos:definition "Peyzajı her ögenin en az üç işlev göreceği biçimde tasarlama (ör. bir gölet sulama, termal kütle ve sucul yaşam alanı sağlar)."@tr . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kenar Etkisinin En Üst Düzeye Çıkarılması"@tr ;
+    skos:definition "Kesişim noktasında biyoçeşitliliği ve biyolojik verimi katlanarak artırmak için farklı ekosistemler (orman ve mera gibi) arasında karmaşık, dalgalı sınırlar tasarlama."@tr . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Göreli Konum ve Bileşen Bağlantılılığı"@tr ;
+    skos:definition "Çiftlik ögelerini, birinin atık çıktıları hemen diğerinin gerekli girdileri olacak biçimde yerleştirme (ör. tavuk kümesini kompost alanının doğrudan yukarısına konumlandırma)."@tr . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyolojik Süksesyonun Yönlendirilmesi"@tr ;
+    skos:definition "Bir peyzajın çıplak topraktan öncü yabancı otlara, çalı katmanlarına ve nihayetinde klimaks orman örtüsüne doğru evrimini bilinçli olarak tasarlama."@tr . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikro İklim Manipülasyonu"@tr ;
+    skos:definition "Çeşitli ürünlerin hayatta kalmasını desteklemek için toprak işleri, yoğun dikimler ve su kütleleri kullanarak daha sıcak, daha serin veya daha nemli hava cepleri oluşturma."@tr . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Enerjiyi Yakalama ve Depolama"@tr ;
+    skos:definition "Su, güneş ışığı ve biyokütleyi bol oldukları dönemde yakalayıp kuraklık veya kış zamanları için peyzajda pasif olarak depolama."@tr . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çeşitliliği Kullanma ve Değer Verme"@tr ;
+    skos:definition "Tek bir hastalık veya iklim olayının tüm gıda arzını çökertemeyeceğinden emin olmak için çok çeşitli bitki ve hayvan genetiğine dayanan son derece dayanıklı çiftlik sistemleri kurma."@tr . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pratik Permakültür Uygulaması"@tr . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zon ve Sektör Haritalama"@tr ;
+    skos:definition "Çiftlik ögelerini kullanım sıklığına ve gelen doğal enerjilere göre düzenlemeye ilişkin kılavuzlar ve vaka çalışmaları."@tr . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kentsel ve Mikro Ölçekli Permakültür"@tr ;
+    skos:definition "Kısıtlı alanlar ve küçük arazili yerleşimler için uyarlanmış yüksek yoğunluklu, kapalı döngülü gıda üretimi el kitapları."@tr . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hayvancılık ve Entegrasyon"@tr . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bütüncül Mera Yönetimi"@tr ;
+    skos:definition "Sürü otlatma, silvopastoralizm ve geviş getiren hayvanlardan yararlanarak üst toprak derinliğini artırma ve karbon tutma konularını kapsayan metinler."@tr . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Taşınabilir Kümes Sistemleri ve Zararlı Yönetimi"@tr ;
+    skos:definition "Zararlı yaşam döngülerini yönetmek ve verimliliği organik olarak dağıtmak için hareketli kanatlı hayvan sistemlerinden yararlanmaya ilişkin literatür."@tr . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arıcılık ve Tozlaştırıcı Yetiştirme"@tr ;
+    skos:definition "Arıcılık, kovan yönetimi ve yabani tozlaştırıcı popülasyonlarını destekleyen peyzajlar tasarlama uygulaması."@tr . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İleri Yetiştirme Teknikleri"@tr . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meyve Bahçeciliği ve Kalem Değişimi"@tr ;
+    skos:definition "Meyve/fındık ağacı aşılama, budama ve miras niteliğindeki, iklime uyarlanmış genetiğin korunmasına ilişkin ayrıntılı yöntemler."@tr . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikokültür ve Mantar Entegrasyonu"@tr ;
+    skos:definition "Substratların ve orman tabanlarının yenilebilir ve tıbbi mantar türleriyle aşılanmasının bilimi ve uygulaması."@tr . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pazar Bahçeciliği ve Biyo-Yoğun Yıllık Bitkiler"@tr ;
+    skos:definition "Kalıcı yükseltilmiş yataklar ve yoğun ardışık dikim kullanan düşük toprak işlemeli, yüksek verimli sebze üretim teknikleri."@tr . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Toprak İşleri ve Verimlilik"@tr . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hidrolojik Toprak İşleri"@tr ;
+    skos:definition "Suyu peyzajda pasif olarak yakalamak ve depolamak için hendek (swale), keyline sürümü ve teraslama inşasına yönelik mühendislik el kitapları."@tr . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kompostlama ve Biyolojik İyileştiriciler"@tr ;
+    skos:definition "Sıcak kompostlama, solucan kültürü (vermikültür), biyokömür aşılaması ve havalandırılmış kompost çaylarının kimyası ve biyolojisi."@tr . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Toprak ve Biyolojik Temel"@tr . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikorizal Ağ Yönetimi"@tr ;
+    skos:definition "Besin biyoyararlanımını ve ağaç kökü dayanıklılığını en üst düzeye çıkarmak için toprakta mantar simbiyotik ilişkilerini bilinçli olarak destekleme."@tr . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sıvı Biyolojik İyileştiriciler (Kompost Çayı)"@tr ;
+    skos:definition "Sentetik gübrelere bağımlı olmadan bozulmuş toprak biyolojisini hızla onarmak için havalandırılmış, mikrop bakımından zengin aşılayıcılar hazırlama."@tr . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerinde Verimlilik Döngüleri"@tr ;
+    skos:definition "Çiftlik dışı girdilerden uzaklaşarak, gerekli tüm verimliliği mülk sınırları içinde üretmek için çiftlik içi biyokütleden (baltalık, yeşil gübre) yararlanma."@tr . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çok Yıllık ve Süksesyonel Sistemler"@tr . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gıda Ormanı Evrimi"@tr ;
+    skos:definition "Yıllık bitkilerin, çok yıllık sert kabuklu yemiş, meyve ve tıbbi bitki katmanları olgunlaştıkça aşamalı olarak devre dışı bırakıldığı, ardışık dikim yoluyla yenilebilir peyzajların yönetimi."@tr . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sintropik Tarımsal Ormancılık"@tr ;
+    skos:definition "Dikim desenlerini ormanın doğal olgunlaşma döngüleriyle uyumlayarak, zamanla toprağı iyileştiren yüksek yoğunluklu, yüksek verimli gıda sistemleri oluşturma."@tr . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ata Tohumu Egemenliği ve Uyumlanma"@tr ;
+    skos:definition "Yerel iklime uyumlanmayı destekleyen tohumların saklanması ve yeniden ekilmesiyle, belirli biyobölge için dayanıklı genetik stokların kademeli olarak geliştirilmesi."@tr . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bütünleşik Peyzaj Yönetimi"@tr . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bütüncül Yönetimli Otlatma (Sürü Otlatma)"@tr ;
+    skos:definition "Kontrollü, yüksek yoğunluklu otlatma döngüleriyle çayırların yenilenmesini teşvik etmek, karbon tutmak ve üst toprak derinliğini artırmak için çiftlik hayvanlarıyla yabani sürü davranışlarının taklit edilmesi."@tr . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Silvopastoral Sistemler"@tr ;
+    skos:definition "Aynı arazide hayvancılık ve kereste üretiminin eşzamanlı olarak geliştirilmesiyle arazi verimliliği, hayvan refahı ve mikro iklim kararlılığının iyileştirilmesi."@tr . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kapalı Döngülü Akvaponik Döngüler"@tr ;
+    skos:definition "Suda protein üretiminin (balık, kabuklular) hidroponik bitkisel üretimle bütünleştirilerek simbiyotik, besin döngüsü sağlayan bir gıda merkezi oluşturulması."@tr . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Evrimsel Araçlar ve Altyapı"@tr . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikro Ölçekli Uygun Mekanizasyon"@tr ;
+    skos:definition "Toprağı sıkıştırmadan veya büyük sermaye yatırımı gerektirmeden hassas tarıma olanak tanıyan küçük ölçekli, yakıt verimli veya insan gücüyle çalışan aletlerin kullanımı."@tr . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Akıllı Biyom Sensörleri"@tr ;
+    skos:definition "Gerçek zamanlı mikro iklim geri bildirimine dayanarak sulama ve dikim yoğunluğunu kademeli olarak ayarlamak için düşük güçlü, yerelleştirilmiş çevresel izlemenin kullanımı."@tr . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bütünleşik Zararlı ve Hastalık Yönetimi (IPDM)"@tr . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyolojik Yırtıcı Toplama"@tr ;
+    skos:definition "Zararlı popülasyonlarını doğal yollarla yönetmek için faydalı böcekler (ör. çiçek sinekleri, altın gözlü böcekler ve yırtıcı kınkanatlılar) için yaşam alanının etkin biçimde geliştirilmesi."@tr . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bitkisel Bağışıklık Desteği"@tr ;
+    skos:definition "Mahsullerin patojenlere ve çevresel strese dayanıklılığını artırmak için fermente bitki özleri (ör. atkuyruğu silikası, söğüt salisilik asidi) kullanımı."@tr . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sığınak ve Tuzak Bitki Ekimi"@tr ;
+    skos:definition "Kimyasal müdahale olmadan ekolojik dengeyi korumak amacıyla zararlıları ana gıda mahsullerinden uzaklaştırmak için stratejik olarak düşük değerli bitkilerin ekilmesi."@tr . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Genetik ve Tohum Egemenliği"@tr . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Katılımcı Bitki Islahı"@tr ;
+    skos:definition "Belirli yerel mikro iklimlerde olağanüstü iyi performans gösteren mahsul çeşitlerini seçmek ve iyileştirmek için topluluk ağları içinde işbirliği yapılması."@tr . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Klonla Çoğaltma ve Kalem Değişimi"@tr ;
+    skos:definition "Yere uyumlanmış miras genetiğini korumak için başarılı meyve ağacı aşılarının ve bitki bölmelerinin sistematik olarak belgelenmesi ve paylaşılması."@tr . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaynak ve Enerji Döngüsü"@tr . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerçekimiyle Beslenen Sulama Tasarımı"@tr ;
+    skos:definition "Elektrikli pompa sistemlerine olan ihtiyacı ortadan kaldırmak için suyu yerçekimiyle mahsullere ulaştırmak amacıyla doğal topografya ve teras kanalı ağlarının kullanımı."@tr . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Güneş Enerjili Otomatik Toprak İzleme"@tr ;
+    skos:definition "Hassas, minimum su kullanan sulama stratejilerine olanak tanımak için nem ve besin düzeylerini gerçek zamanlı izlemek üzere düşük enerjili sensörlerin konuşlandırılması."@tr . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Özelleşmiş Üretim Sistemleri"@tr . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Miko-Agromorfoloji"@tr ;
+    skos:definition "Odun atıklarını yüksek değerli protein mahsullerine dönüştürmek için orman tabanlarının ve ağaç kök bölgelerinin yenilebilir mantar türleriyle aşılanması."@tr . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arılık ve Tozlaştırıcı Bütünleşmesi"@tr ;
+    skos:definition "İstikrarlı meyve ve sebze verimini güvence altına almak için sağlıklı, kendi kendini sürdüren arı ve yabani tozlaştırıcı popülasyonlarını destekleyen çiftlik peyzajlarının tasarlanması."@tr . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yeraltı Mikro İklim Tarımı"@tr ;
+    skos:definition "Pasif jeotermal kararlılıktan yararlanarak büyüme mevsimini yıl boyunca uzatmak için toprakla örtülü yapıların (ör. walipini) kullanımı."@tr . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İleri Agroormancılık ve Kereste Yetiştiriciliği"@tr . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Balyozlama ve Tepe Budama Yönetimi"@tr ;
+    skos:definition "Ana ağacı öldürmeden sürekli zanaat odunu, alet sapı ve yakıt verimi elde etmek için belirli ağaç türlerinin (ör. söğüt, fındık, kestane) yer seviyesinin üzerinden dönüşümlü hasadı."@tr . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geniş Alanlı Şerit Ekim"@tr ;
+    skos:definition "Arazi kullanım verimliliğini en üst düzeye çıkarmak, buharlaşmayı azaltmak ve rüzgâr siperi sağlamak için derin köklü kereste veya sert kabuklu yemiş ağaçlarının geniş aralıklı sıralarının geleneksel tahıl veya mera sistemleriyle bütünleştirilmesi."@tr . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yem Ağacı Sistemleri (Silvopastoral Yem)"@tr ;
+    skos:definition "Mera uykuda olduğunda kuraklık veya kış döneminde çiftlik hayvanları için otlatılmak ya da \"kesilip bırakılmak\" üzere özellikle yüksek proteinli ağaç mahsullerinin (ör. dut, tagasaste veya bal keçiboynuzu) yetiştirilmesi."@tr . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karmaşık Polikültürler ve Mikro İklimler"@tr . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bitki Loncası Mühendisliği"@tr ;
+    skos:definition "Her bitkinin merkezi meyve veren türe ayrı bir ekolojik hizmet (ör. azot bağlama, dinamik biriktirme, zararlı kafa karıştırma) sağladığı, son derece özelleşmiş çok katmanlı bitki gruplarının tasarlanması."@tr . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Terra Preta ve Biyokömür Bütünleşmesi"@tr ;
+    skos:definition "Antik Amazon havzasının aşırı verimli, karbon negatif topraklarını taklit etmek için aşılanmış biyokömür, kemik unu ve kompost kullanarak derin, dayanıklı \"kara toprak\"ın etkin biçimde oluşturulması."@tr . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinamik Biriktirici Hasadı"@tr ;
+    skos:definition "Alt topraktan eser mineralleri çıkarmak için derin köklü bitkilerin (ör. karakafes, hodan veya hindiba) sistematik olarak yetiştirilmesi ve bunların düzenli olarak biçilerek sığ köklü mahsulleri gübrelemesi."@tr . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pasif Güneşle Mevsim Uzatma"@tr ;
+    skos:definition "Donma koşullarında dayanıklı gıdaları sürekli üretmek için kış güneş açılarına özel olarak hizalanmış, yüksek yalıtımlı, ısıtmasız seraların veya yüksek tünellerin tasarlanması."@tr . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Su ve Topografya Entegrasyonu"@tr . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Chinampa ve Yükseltilmiş Sulak Alan Tarımı"@tr ;
+    skos:definition "Yüksek verimli su-kara kenarları oluşturmak için sığ tatlı su gölleri veya kanal sistemleri içinde son derece verimli, kendini sulayan yükseltilmiş tarım adaları inşa etmenin antik Mezoamerikan yöntemlerinin canlandırılması."@tr . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mobil Kanatlı Taşıyıcıları"@tr ;
+    skos:definition "Zararlı yaşam döngülerini sırayla hedeflemek, yabancı ot tohumlarını yok etmek ve yüksek azotlu gübreyi tam gereken yere dağıtmak için tarlalar veya meyve bahçeleri boyunca taşınabilir, tabansız kümes kafeslerinin kullanımı."@tr . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onarıcı Su Ürünleri Yetiştiriciliği Havuzları"@tr ;
+    skos:definition "Fitoplankton, çeşitli balık türleri, çift kabuklular ve su bitkilerini doğal olarak dengeleyen, gıda üretirken çevredeki peyzaj için devasa termal kütle ve su bataryası işlevi gören çok trofikli çiftlik havuzlarının tasarlanması."@tr . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Uyarlanabilir Politika Çerçeveleri"@tr ;
+    skos:definition "Gerçek dünya ekolojik geri bildirimlerine dayanarak gözden geçirilmek ve geliştirilmek üzere tasarlanmış yönetişim kuralları oluşturma."@tr . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Çatışma Çözümü"@tr ;
+    skos:definition "Kişiler arası ve topluluk içi anlaşmazlıkları çözmek için çatışmacı olmayan, onarıcı yollar oluşturma."@tr . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sanat, Kültür ve Rejeneratif İfade"@tr ;
+    skos:definition "Sanatın, müziğin ve kültürel ritüelin bir topluluğu biyobölgesine ve değerlerine bağlamadaki rolüne odaklanır."@tr . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyobölgesel Sanatlar"@tr . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Pigment ve Malzeme Sanatları"@tr ;
+    skos:definition "Yerel kimliği ifade etmek için yerel kaynaklı mineral, kil ve bitkisel boyalarla geleneksel sanatları canlandırma."@tr . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eko-Akustik İfade"@tr ;
+    skos:definition "Elektronik yükseltme ihtiyacını en aza indirerek peyzajın doğal akustiğinden yararlanan müzik ve performans mekânları geliştirme."@tr . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kültürel Süreklilik"@tr . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geçiş Törenleri"@tr ;
+    skos:definition "Yaşamdaki geçişleri işaretleyen, bireyleri toplumsal ve ekolojik rollerine bağlayan topluluk öncülüğünde törenler oluşturma."@tr . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yenileyici Hikâye Anlatımı ve Mitos"@tr ;
+    skos:definition "Koruma, işbirliği ve uzun vadeli ekolojik dengeyi onurlandıran yeni anlatılar yaratma."@tr . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Triyajı"@tr . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Karşılıklı Yardım Ağları"@tr ;
+    skos:definition "Sistemik şoklar sırasında gıda, tıbbi malzeme ve barınak dağıtmak için önceden örgütlenmiş ağlar."@tr . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Düşük Teknolojili Acil Durum İletişimi"@tr ;
+    skos:definition "İnternet/şebeke arızası sırasında iletişim için dijital olmayan işaretleşme, semafor ve fiziksel mesaj iletimi eğitimi."@tr . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dayanıklılık Altyapısı"@tr . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yedekli Hayatta Kalma Zula Stokları"@tr ;
+    skos:definition "Kritik bozulmayan malzemelerin (atalık tohumlar, tıbbi kitler) sel, yangın ve hırsızlığa karşı güvenceye alınmış merkeziyetsiz depolanması."@tr . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Öncülüğünde İlk Müdahale Eğitimi"@tr ;
+    skos:definition "Tüm topluluk üyeleri için saha tıbbı, yapısal onarım ve kriz gerilimi azaltma konularında yaygın eğitim."@tr . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lojistik ve Tedarik Zinciri Evrimi"@tr ;
+    skos:definition "Malların yerel, etik ve verimli hareketini yaratmaya odaklanır. Ayrıca şunları kapsar: 33. Lojistik ve Altyapı Dayanıklılığı: Uzun süreli stres dönemlerinde güvenilir akış ve depolamayı sağlamaya odaklanır."@tr . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerelleşmiş Lojistik"@tr . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İnsan Gücüyle Yük Taşımacılığı"@tr ;
+    skos:definition "Yüksek yoğunluklu, kısa mesafeli mal teslimi için yük bisikletleri, velomobiller ve yürüyüş römorkları kullanma."@tr . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kooperatif Lojistik Merkezleri"@tr ;
+    skos:definition "Siparişleri birleştirerek bireysel teslimatların enerji maliyetini azaltan, topluluk tarafından işletilen ortak depolar."@tr . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Etik Tedarik Zincirleri"@tr . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Üreticiden Tüketiciye Doğrudanlık"@tr ;
+    skos:definition "Üreticiler için adil ücreti garanti eden açık defterli pazar yerleri aracılığıyla aracıları en aza indirme."@tr . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gerçek Maliyet Şeffaf Etiketleme"@tr ;
+    skos:definition "Bir ürünün toplam ekolojik, sosyal ve enerji maliyetini açıklayan etiketleme standartları geliştirme."@tr . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Habitat ve Ekolojik Restorasyon"@tr ;
+    skos:definition "İnsan dışı türler için habitatın aktif olarak yeniden yabanileştirilmesine, iyileştirilmesine ve genişletilmesine odaklanır."@tr . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Habitat Genişlemesi"@tr . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Koridor Bağlantısı"@tr ;
+    skos:definition "İnsan dışı türlerin korunan habitat parçaları arasında hareket etmesine olanak tanıyan \"yaban hayatı koridorları\" dikme ve yönetme."@tr . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerli Tozlaştırıcı Altyapısı"@tr ;
+    skos:definition "Bölgesel tozlaştırıcı azalmasının iyileşmesini destekleyen özel habitatlar (çit sıraları, böcek otelleri) oluşturma."@tr . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aktif Restorasyon"@tr . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kirlenmiş Alanların Fitoremediasyonu"@tr ;
+    skos:definition "Endüstriyel veya ihmal edilmiş kahverengi alanlardan toksinleri çekmek için hiper biriktirici bitkiler kullanma."@tr . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerel Yeniden Yabanlaştırma"@tr ;
+    skos:definition "Tarihsel ekosistem sağlığını yeniden kurmak için yerel endemik türleri dikme ve yetiştirme."@tr . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "İnsan-Hayvan Sinerjisi"@tr ;
+    skos:definition "Çiftlik hayvanları ve yaban hayatıyla etik, sömürücü olmayan ve karşılıklı yarar sağlayan ilişkilere odaklanır."@tr . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Etik Entegrasyon"@tr . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hayvan Destekli Verimlilik"@tr ;
+    skos:definition "Doğal hareketlerinin bir parçası olarak toprak sağlığını geliştirmek için tavuk, keçi veya inekleri kontrollü, dönüşümlü döngülerde kullanma."@tr . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çeki Hayvanı Desteği"@tr ;
+    skos:definition "Özel arazilerde uzun vadeli, elektriksiz güç gerektiren işler için at veya öküz entegrasyonu."@tr . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yaban Hayatıyla Birlikte Yaşam"@tr . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Öldürücü Olmayan Caydırma"@tr ;
+    skos:definition "Öldürücü kontrol yerine doğal bariyerler ve akıllı caydırma kullanarak mahsulleri koruyan tarım sistemleri tasarlama."@tr . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Habitat Sağlama"@tr ;
+    skos:definition "Hem evcil hayvan ihtiyaçlarını hem de yabani tür çeşitliliğini destekleyen peyzajları etkin biçimde tasarlama."@tr . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bilimsel Araştırma ve Açık Araştırma"@tr ;
+    skos:definition "Vatandaş bilimine, kendin yap laboratuvar çalışmalarına ve yerelleştirilmiş ampirik araştırmaya odaklanır."@tr . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kendin Yap ve Açık Araştırma"@tr . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyobölgesel Ampirik Test"@tr ;
+    skos:definition "Toprak sağlığı, su kalitesi ve mahsul performansını yerel düzeyde test etmek için köy ölçeğinde \"Bilimsel Yöntem\"in kullanılması."@tr . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Açık Kaynaklı Laboratuvar Ekipmanı"@tr ;
+    skos:definition "Topluluk sağlığı ve tarım testleri için düşük maliyetli, yüksek hassasiyetli araçların (mikroskoplar, inkübatörler) tasarımlarının yapılması ve paylaşılması."@tr . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Vatandaş Bilimi"@tr . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Öncülüğünde Uzun Vadeli Çalışmalar"@tr ;
+    skos:definition "Yerel iklim, tür sayımları ve ekosistem değişimleri üzerine nesiller boyu süren veri kümeleri oluşturulması."@tr . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dağıtık Hakem Değerlendirmesi"@tr ;
+    skos:definition "Sömürücü yayınevleri olmadan titizliği korumak için bilimsel çıktıların merkeziyetsiz topluluklar içinde hakem değerlendirmesinden geçirilmesi."@tr . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maneviyat ve Yer Felsefesi"@tr ;
+    skos:definition "Çok kuşaklı vesayet için gereken felsefi ve manevi temeli geliştirmeye odaklanır."@tr . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yer Felsefesi"@tr . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyobölgesel Etik"@tr ;
+    skos:definition "Bir yerin insan olmayan sakinlerinin haklarını, sağlığını ve onurunu açıkça değerli gören etik çerçeveler geliştirilmesi."@tr . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Derin Zaman Meditasyonu"@tr ;
+    skos:definition "Bireyin zaman algısını genişleterek binlerce yıl sonraki nesiller için koruyuculuk duygusunu geliştirmeye yönelik uygulamalar."@tr . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ruhsal Koruyuculuk"@tr . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Müştereklere Saygı"@tr ;
+    skos:definition "Ortak kaynakları kutsal gören ve onları özelleştirmeden koruyan kültürel ve manevi uygulamalar."@tr . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kutsal Emek"@tr ;
+    skos:definition "Bakım, onarım ve koruyuculuğa yönelik farkındalık ve adanmışlık tutumunun manevi bir uygulama olarak geliştirilmesi."@tr . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kritik Dayanıklılık"@tr . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Zarif Bozulma Protokolleri"@tr ;
+    skos:definition "Üst düzey girdiler başarısız olduğunda daha düşük güçlü, manuel işlevselliğe dönecek biçimde programlanmış veya tasarlanmış sistemler."@tr . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Analog Yedekler"@tr ;
+    skos:definition "Temel bilgi, işletim sistemleri ve kritik kayıtları dijital olmayan, bozulmayan biçimlerde (ör. taş, mikrofilm, basılı) sürdürme."@tr . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistemik Süreklilik"@tr . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Merkeziyetsiz Hazine Yedekleri"@tr ;
+    skos:definition "Paylaşılan varlıkların ve temel kaynak defterlerinin coğrafi olarak dağıtılmış yedek kopyaları."@tr . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Acil Durum Altyapısının Modülerleştirilmesi"@tr ;
+    skos:definition "Kritik sistemleri (su, enerji) tek başına onarılabilen veya değiştirilebilen bağımsız, takılıp çıkarılabilir modüller olarak tasarlama."@tr . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyofilik ve Evrimsel Mekânlar"@tr . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Akustik Ekoloji Tasarımı"@tr ;
+    skos:definition "Sakinliği, odaklanmayı veya topluluk etkileşimini teşvik ederek ses peyzajlarını etkin biçimde düzenlemek üzere iç mekânlar tasarlama."@tr . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirkadiyen Uyumlu Işık Peyzajları"@tr ;
+    skos:definition "İnsan metabolik sağlığını desteklemek için doğal ışık döngülerini yansıtacak mimari açıklıklar ve iç aydınlatma tasarlama."@tr . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekânsal Esneklik"@tr . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Uyarlanabilir İç Mekân Peyzajları"@tr ;
+    skos:definition "Yapısal tadilat olmadan gelişen topluluk ihtiyaçlarına hizmet etmek için modüler, kolayca yeniden yapılandırılabilir duvar ve mobilyalara sahip iç mekânlar oluşturma."@tr . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerel Mekân Mantığı"@tr ;
+    skos:definition "Sosyal uyumu ve termal verimliliği doğal olarak destekleyen yaşam düzenlemeleri için tarihsel örneklerden yararlanma."@tr . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onarım ve Bakım Kültürü"@tr ;
+    skos:definition "Altyapıyı uzun vadede sürdürme felsefesi ve uygulamasına odaklanır."@tr . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bakım Ekonomisi"@tr . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Onarım Hakkı\""@tr ;
+    skos:definition "Onarımı değiştirmeden daha kolay hale getirmek için toplulukça benimsenen protokoller ve ortak kaynakların (alet kütüphaneleri, yedek parçalar) oluşturulması."@tr . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kestirimci Bakım Verileri"@tr ;
+    skos:definition "Ekipman arızalarını öngörmek ve önlemek için toplulukça paylaşılan günlüklerin ve kayıtların kullanılması."@tr . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Pratiği Olarak Onarım"@tr . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onarım Kafeleri ve Loncaları"@tr ;
+    skos:definition "Mekanik, elektriksel ve yapısal onarım becerilerinin aktarılması için topluluk mekânları oluşturulması."@tr . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ritüel Olarak Bakım"@tr ;
+    skos:definition "Ortak altyapının düzenli bakımının temel bir kültürel ve toplumsal sorumluluk olarak çerçevelenmesi."@tr . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bilgi Vesayeti ve Arşivler"@tr ;
+    skos:definition "Hayati bilginin uzun vadeli korunması, çevirisi ve erişilebilirliğine odaklanır."@tr . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arşiv Egemenliği"@tr . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Analog Yedekleme Protokolleri"@tr ;
+    skos:definition "Dijital arızalara karşı bir güvence olarak temel bilginin bozulmayan fiziksel ortamlarda (ör. yüksek kaliteli kâğıt, asitsiz baskı) bulunmasının sağlanması."@tr . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çok Dilli Bilgi Koruma"@tr ;
+    skos:definition "Küresel erişilebilirliği sağlamak için hayati teknik ve ekolojik bilginin farklı insan dilleri arasında proaktif olarak çevrilmesi ve korunması."@tr . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Koruyuculuk Uygulamaları"@tr . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arşivcinin Uzlaşısı"@tr ;
+    skos:definition "Hayati dijital varlıkları depolama ortamları arasında denetlemek, güncellemek ve taşımakla sorumlu, güvenilir topluluk üyelerinden oluşan dağıtık bir ağ."@tr . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kamu Malı Koruması"@tr ;
+    skos:definition "Temel planların ve ekolojik verilerin kamu malı alanında agresif biçimde kataloglanması ve yasal olarak korunması."@tr . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geri Bildirim Döngüsü Haritalaması"@tr ;
+    skos:definition "Girdilerin (enerji, kaynaklar) nerede iyileştirilebileceğini belirlemek için tüm topluluk sistemlerinin görsel haritalarını oluşturma."@tr . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karmaşıklık Yönetimi"@tr ;
+    skos:definition "Tekil arızalarda topyekûn çöküşü önlemek için tüm kurumsal sistemlere \"zarif bozulma\" ilkelerini uygulama."@tr . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yaşam İçin Örüntü Dilleri"@tr ;
+    skos:definition "Farklı biyobölgelerde uyarlanabilen ortak, modüler mimari ve sosyal tasarım örüntüleri geliştirme."@tr . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Liderliğinde Denetim"@tr ;
+    skos:definition "Toplulukların kendi yönetişim yapılarını gözden geçirmesi ve yinelemesi için şeffaf süreçler oluşturma."@tr . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyomimetik Teknoloji ve İnovasyon"@tr ;
+    skos:definition "İnsan sorunlarını, doğanın zaten mükemmelleştirdiği evrimsel stratejileri kullanarak çözmeye odaklanır."@tr . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biyomimetik Mühendislik"@tr . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yapısal Verimlilik"@tr ;
+    skos:definition "Minimum malzeme kullanımıyla taşıma kapasitesini en üst düzeye çıkarmak için kemik ve ağaç geometrisinin uygulanması."@tr . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Akışkanlar Dinamiği ve Isı Transferi"@tr ;
+    skos:definition "Binalar için pasif, kendini düzenleyen HVAC sistemleri oluşturmak üzere termit höyüğü havalandırmasından yararlanılması."@tr . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Evrimsel İnovasyon"@tr . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğadan Esinlenen Ar-Ge"@tr ;
+    skos:definition "Tüm yeni mekanik veya kimyasal gelişmeler için birincil model olarak biyolojik süreçlerin (büyüme, çürüme ve yenilenme gibi) kullanılması."@tr . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaynak Ekonomisi"@tr ;
+    skos:definition "Doğal kaynak döngülerini örnek alarak her ürünün yalnızca yerel olarak bol bulunan malzemeler ve enerji girdileriyle tasarlanması."@tr . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Topluluk Sağlığı ve Sosyal Uyum"@tr ;
+    skos:definition "Uzun vadeli topluluk varlığı için gereken psikolojik ve sosyal sağlığa odaklanır."@tr . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Uyum Stratejileri"@tr . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Onarıcı Çember Kolaylaştırıcılığı"@tr ;
+    skos:definition "Açık iletişim ve topluluk genelinde duygusal yoklamalar için düzenli, cezalandırıcı olmayan alanlar oluşturulması."@tr . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çatışma Yatıştırma Eğitimi"@tr ;
+    skos:definition "Yüksek gerilimli etkileşimleri tırmanmadan önce tanımlama ve yatıştırma konusunda topluluk genelinde yaygın okuryazarlık."@tr . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Psikolojik Bağışıklık"@tr . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Medya Okuryazarlığı ve Hakikati Bulma"@tr ;
+    skos:definition "Topluluk üyelerinin sentetik, algoritmik veya manipülatif bilgileri tanıması ve filtrelemesi için eğitilmesi."@tr . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Somatik Sınır Okuryazarlığı"@tr ;
+    skos:definition "İşbirlikçi güvenliğin ön koşulu olarak fiziksel ve psikolojik sınır koymanın öğretilmesi."@tr . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lojistik Dayanıklılığı"@tr . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dağıtılmış Envanter Yönetimi"@tr ;
+    skos:definition "Temel malzemeleri tek bir merkezi depo yerine çok sayıda küçük, gizli ve bağımsız düğüm arasında yönetme."@tr . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Düşük Teknolojili Ulaşım Uyarlaması"@tr ;
+    skos:definition "Birincil lojistik yedeği olarak mekanize olmayan ulaşımdan (çeki hayvanları, yük taşıma sistemleri) yararlanma."@tr . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Altyapı Yedekliliği"@tr . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Modüler Altyapı"@tr ;
+    skos:definition "Su, enerji ve iletişim şebekelerini, şebekenin bir bölümü arızalandığında bağımsız çalışabilen izole segmentler olarak tasarlama."@tr . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kendini Onaran Malzemeler"@tr ;
+    skos:definition "Küçük yapısal arızaları otomatik olarak yamayabilen gelişmekte olan biyomalzemelerden (kendini onaran beton veya miselyum gibi) yararlanma."@tr . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Çıraklık Modelleri"@tr . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yinelemeli Beceri Aktarımı"@tr ;
+    skos:definition "Bilginin topluluğun günlük pratiğine gömülü kalmasını sağlamak için \"birini gör, birini yap, birine öğret\" modelinin kullanımı."@tr . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lonca Temelli Bilgi Merkezleri"@tr ;
+    skos:definition "Beceri aktarımını hem uygulamayı hem de belgelemeyi yöneten özelleşmiş loncalar etrafında örgütleme."@tr . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deneyimsel Dokümantasyon"@tr . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Belgelenmiş Uygulama"@tr ;
+    skos:definition "Gelecekteki uygulayıcılar için her topluluk yapısının veya projesinin açık, aranabilir bir biçimde kaydedilmesini zorunlu kılma."@tr . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Öykü Temelli Eğitim"@tr ;
+    skos:definition "Bilginin duygusal olarak demirlenmesini sağlamak için teknik belgelemeyi sözlü gelenek ve performansla destekleme."@tr . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Malzeme Sentezi"@tr . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yerelleştirilmiş Mineral Çıkarımı"@tr ;
+    skos:definition "Endüstriyel ve tıbbi kullanım için yerel jeolojik yataklardan temel mineralleri ve tuzları güvenli biçimde toplama ve rafine etme."@tr . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Doğal Kataliz"@tr ;
+    skos:definition "Kimyasal işleme ve endüstriyel sentez için düşük enerjili, enzim tabanlı yöntemler geliştirme."@tr . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hassas Zanaat"@tr . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geleneksel Alet Yapımı"@tr ;
+    skos:definition "Tüm topluluk inşaatçıları için temel bir beceri olarak el aletlerinin iyileştirilmesi, sertleştirilmesi ve bilenmesi."@tr . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Birlikte Çalışabilirlik için Standartlaştırma"@tr ;
+    skos:definition "Tüm araçların tüm sahalarda çalışabilmesi için parçalar ve bağlantı elemanlarına yönelik toplulukça üzerinde uzlaşılmış ortak standartlar oluşturma."@tr . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bütünleşik Sistemler"@tr . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kapalı Döngü Besin Madenciliği"@tr ;
+    skos:definition "Tarımı beslemek için atık sudan mineral ve besin maddeleri çıkararak başka yerlerdeki kaynak çıkarımını en aza indirme."@tr . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Atıktan Enerji Geri Kazanımı"@tr ;
+    skos:definition "Kaçınılmaz belediye atıklarından yüksek kaliteli enerji elde etmek için gelişmiş termal veya biyolojik süreçler uygulama."@tr . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Döngüsel Mühendislik"@tr . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Söküm için Tasarım"@tr ;
+    skos:definition "Tüm ürün ve binaları, kullanım ömürlerinin sonunda kolayca ham madde durumuna dönebilecek biçimde tasarlama."@tr . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Malzeme Akışı Muhasebesi"@tr ;
+    skos:definition "Hiçbir kaynağın gerçekten israf edilmemesini sağlamak için tüm malzeme kullanımının gerçek zamanlı kayıtlarını tutma."@tr . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yönetişim Yapıları ve Kurumlar"@tr ;
+    skos:definition "Yetkinin kimde olduğu, hangi ölçekte olduğu ve kurumların, kuralların ve ortak kaynakların nasıl kurulup değiştirildiği."@tr . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karar Yöntemleri"@tr ;
+    skos:definition "Bir grubun karara nasıl vardığı: oylama, rıza ve uzlaşı, müzakere biçimleri ve kararları sağlam tutan denetimler."@tr . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Katılımcı Bütçeleme"@tr ;
+    skos:definition "Topluluk üyelerinin ortak kamu bütçelerinin nasıl tahsis edileceğini doğrudan belirlemesi."@tr . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekanizma ve Sistem Tasarımı"@tr ;
+    skos:definition "Bir sistemin kurallarını ve geri bildirimini, kendisini iyi sonuçlara yönlendirecek biçimde tasarlamak."@tr . # wire:9223360844356626396

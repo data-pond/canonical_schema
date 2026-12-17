@@ -10,9 +10,9 @@ export interface ConceptTreeProps {
 
 function treeConceptCode(concept: SkosConcept, schemeUri: string): string {
   const fullCode = shortConceptCode(concept);
-  if (!schemeUri.endsWith('/origin/')) return fullCode;
+  if (!schemeUri.endsWith('/proto/')) return fullCode;
 
-  // Origin IDs keep their padded canonical form in the data and URI. Compact
+  // Prototype Taxonomy IDs keep their padded canonical form in the data and URI. Compact
   // only the tree label so the numeric sequence is easier to scan.
   const match = (concept.notation ?? concept.uid).match(/^TG(\d{12})([A-Z0-9]{2})$/);
   if (!match) return fullCode;

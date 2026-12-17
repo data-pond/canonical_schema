@@ -8,6 +8,7 @@ import '@fontsource/noto-serif-thai/400.css';
 import '@fontsource/noto-serif-thai/600.css';
 import './styles/tokens.css';
 import './styles/explorer.css';
+import './styles/welcome.css';
 
 import { render } from 'solid-js/web';
 import { App } from './App';
