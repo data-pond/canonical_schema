@@ -66,10 +66,13 @@ export function detectBrowserLocale(): BrowserLocale {
   return resolveLocale(languages, timeZone);
 }
 
-export function countryName(code: string, lang: string): string {
+function displayName(type: 'region' | 'language', code: string, lang: string): string {
   try {
-    return new Intl.DisplayNames([lang, 'en'], { type: 'region' }).of(code) ?? code;
+    return new Intl.DisplayNames([lang, 'en'], { type }).of(code) ?? code;
   } catch {
     return code;
   }
 }
+
+export const countryName = (code: string, lang: string) => displayName('region', code, lang);
+export const languageName = (code: string, lang: string) => displayName('language', code, lang);

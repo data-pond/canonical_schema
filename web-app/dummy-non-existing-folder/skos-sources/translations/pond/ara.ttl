@@ -1,0 +1,2432 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (ara / ar)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 506
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأعمال والاقتصاد والمالية"@ar ;
+    skos:definition "يركز هذا المجال على النماذج الاقتصادية التي تتجاوز دورات الازدهار والكساد ونماذج النمو اللانهائي. ويشدد على اللامركزية والتعاضد والمساعدة المتبادلة والإنتاج المستدام وتصميم الأنظمة طويلة الأمد."@ar . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاقتصاد البديل واللامركزي"@ar . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بنوك الوقت وتبادل المهارات"@ar ;
+    skos:definition "أنظمة يكون فيها الوقت هو العملة، مما يبني اعتمادًا مجتمعيًا وثيقًا (مثل مقايضة النجارة بتطوير الويب)."@ar . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العملات المحلية والتكميلية"@ar ;
+    skos:definition "سندات تجارية أو رموز رقمية تصدرها المجتمعات وتُنفق محليًا لإبقاء الثروة مرتبطة جغرافيًا."@ar . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شبكات الائتمان المتبادل"@ar ;
+    skos:definition "شبكات من الأعمال الصغيرة تتبادل السلع والخدمات باستخدام دفتر ائتمان مشترك، مما يقلل الحاجة إلى رأس المال التقليدي للبدء."@ar . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المشاريع التعاونية والأخلاقية"@ar . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التعاونيات العمالية والاستهلاكية"@ar ;
+    skos:definition "أعمال مملوكة ومُدارة ديمقراطيًا من قبل العمال أو المستهلكين."@ar . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "صناديق الأراضي المجتمعية (CLTs)"@ar ;
+    skos:definition "هياكل غير ربحية تحتفظ بالأراضي نيابة عن المجتمع، وتُخرجها من الأسواق المضاربية لأغراض الإسكان الميسور والقرى البيئية."@ar . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاقتصاد الدائري"@ar ;
+    skos:definition "نماذج أعمال مصممة حول انعدام النفايات (الإصلاح، والتجديد، واستعادة الموارد)."@ar . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحرف والإنتاج التجديدي"@ar . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أعمال الزراعة التجديدية"@ar ;
+    skos:definition "مشاتل الزراعة الدائمة، وإنتاج السماد، وحفظ البذور التراثية لاستعادة بيولوجيا التربة وتوفير الأمن الغذائي."@ar . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إعادة التدوير الإبداعي واستعادة الموارد"@ar ;
+    skos:definition "ترميم الأثاث، والمنسوجات المعاد تدويرها، ومقاهي إصلاح الإلكترونيات لتحويل النفايات عن مسارها."@ar . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحرف اليدوية والمهن النقابية"@ar ;
+    skos:definition "النجارة بالحراجة المستدامة، وملابس الصباغة الطبيعية، والبناء الطبيعي."@ar . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "السياحة البيئية والتعليم"@ar ;
+    skos:definition "ورش جمع النباتات البرية، وخلوات الحياة خارج الشبكة، ودورات البقاء في البرية."@ar . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البنية التحتية وتقاسم الموارد"@ar . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مكتبات الأدوات وجمعيات المعدات"@ar ;
+    skos:definition "موارد مجتمعية مشتركة لأدوات عالية الجودة، تُدار عبر نموذج المشاركة والإصلاح."@ar . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الطاقة المتجددة المملوكة للمجتمع"@ar ;
+    skos:definition "أحياء تدير شبكاتها المصغرة الخاصة (الشمسية، والريحية، والكهرومائية الصغيرة)."@ar . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الرعاية اللامركزية للبيانات"@ar ;
+    skos:definition "بنية تحتية مادية لحفظ المعرفة في الملك العام والبرمجيات مفتوحة المصدر، مما يكسر الاعتماد على تحقيق الدخل القائم على الإعلانات."@ar . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التصنيع والخدمات اللوجستية منخفضة الأثر"@ar . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإيكولوجيا مفتوحة المصدر وتصنيع العتاد"@ar ;
+    skos:definition "تصنيع آلات صديقة للبيئة استنادًا بالكامل إلى مخططات مفتوحة المصدر."@ar . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحق في الإصلاح وتصنيع قطع الغيار"@ar ;
+    skos:definition "إبقاء السلع القائمة خارج مكبات النفايات عبر تصنيع قطع الغيار بطابعات ثلاثية الأبعاد وآلات CNC."@ar . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اللوجستيات منخفضة الكربون والشحن الشراعي"@ar ;
+    skos:definition "نقل السلع بوسائل عديمة الانبعاثات مثل دراجات الشحن أو الشحن الشراعي المدعوم بالرياح."@ar . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الزراعة الترميمية والإيكولوجيا"@ar . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الجمع البري الأخلاقي والمنتجات الحرجية غير الخشبية (NTFPs)"@ar ;
+    skos:definition "حصاد الموارد (راتنج الصنوبر، والفطر البري، والشراب) دون قطع الأشجار."@ar . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تجارة البذور التراثية والوراثة الإقليمية"@ar ;
+    skos:definition "استيلاد البذور المكيفة إقليميًا والمُلقحة مفتوحًا وحفظها وبيعها لحماية السيادة الغذائية."@ar . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الخدمات المالية البديلة"@ar . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإقراض التضامني والتمويل الأصغر بين الأقران (P2P)"@ar ;
+    skos:definition "مجمعات مجتمعية تُقرض بفائدة صفرية أو منخفضة استنادًا إلى الثقة الاجتماعية بدلًا من درجات الائتمان."@ar . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استشارات محاسبة التكلفة الحقيقية"@ar ;
+    skos:definition "قياس الأثر البيئي والاجتماعي الكامل (الكربون، والنفايات، والأخلاقيات) لمساعدة الأعمال التقليدية على التحول."@ar . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "النماذج الاقتصادية الكلية ونظريات القيمة"@ar . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاقتصاد البيئي والفيزيائي الحيوي"@ar ;
+    skos:definition "دراسة الاقتصاد كنظام فرعي داخل المحيط الحيوي المحدود للأرض."@ar . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظرية ما بعد النمو والانكماش"@ar ;
+    skos:definition "التقليص المتعمد للإنتاج المدمّر، وفصل الرفاه عن نمو الناتج المحلي الإجمالي."@ar . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد الحالة المستقرة"@ar ;
+    skos:definition "الحفاظ على سكان مستقرين ومخزون ثابت من الثروة المادية ضمن القدرة الاستيعابية."@ar . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإنتاج بين الأقران القائم على المشاعات"@ar ;
+    skos:definition "شبكات تتعاون لإنتاج موارد مشتركة (مثل البرمجيات مفتوحة المصدر) دون إدارة هرمية."@ar . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد الهبة والتبادلية"@ar ;
+    skos:definition "الاعتماد على المعاملة بالمثل المؤجلة والمساعدة المتبادلة لبناء الثروة عبر العلاقات الاجتماعية."@ar . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد الرعاية / الاقتصاد النسوي"@ar ;
+    skos:definition "التقييم البنيوي للعمل \"غير المرئي\" الذي يدعم المجتمعات، مثل تربية الأطفال ورعاية المسنين."@ar . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حوكمة الأنظمة وتوزيع الثروة والأطر"@ar . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مبادئ أوستروم للمشاعات"@ar ;
+    skos:definition "إطار لحوكمة الموارد المشتركة بنجاح دون سيطرة الدولة أو الخصخصة المؤسسية."@ar . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظرية التمويل التجديدي (ReFi)"@ar ;
+    skos:definition "تصميم أنظمة نقدية ودفاتر تُكافئ تلقائيًا الترميم البيئي."@ar . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد الزراعة الدائمة"@ar ;
+    skos:definition "نمذجة الأنظمة الاقتصادية على النظم البيئية الطبيعية المرنة (طاقة مغلقة الحلقة، انعدام النفايات)."@ar . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحوكمة اللامركزية والاقتصاد التشفيري"@ar ;
+    skos:definition "استخدام نظرية الألعاب والتشفير لمواءمة الفاعلين المستقلين نحو المنافع العامة المشتركة."@ar . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بناء الثروة المجتمعية (CWB) والتوزيعية"@ar ;
+    skos:definition "وقف تسرب الثروة وضمان الملكية الواسعة لوسائل الإنتاج."@ar . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الجورجية"@ar ;
+    skos:definition "التملك الكامل لقيمة العمل مع تقاسم الريع الاقتصادي المستمد من الأرض والموارد الطبيعية بالتساوي."@ar . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد الكعكة (الدونات)"@ar ;
+    skos:definition "تحديد مساحة آمنة للبشرية بين أساس اجتماعي وسقف بيئي."@ar . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاقتصاد المقدس والبوذي"@ar ;
+    skos:definition "تغييرات بنيوية مثل رسم الاحتفاظ لمنع الاكتناز، وتقييم الاقتصاد برفاه الإنسان واليقظة الذهنية."@ar . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاقتصاد القائم على الموارد ومبدأ التفويض"@ar ;
+    skos:definition "التخصيص الكفء للموارد المادية بناءً على تقييم علمي؛ وتفويض الشؤون الاقتصادية إلى أصغر سلطة مختصة."@ar . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أطر متعددة الأجيال وطويلة الأمد"@ar . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد الزمن العميق (مبدأ الجيل السابع)"@ar ;
+    skos:definition "يجب أن تؤدي القرارات إلى عالم مستدام بعد سبعة أجيال في المستقبل."@ar . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد الأرشيف"@ar ;
+    skos:definition "تمويل المنافع العامة السيادية وصيانتها عبر القرون."@ar . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التحويل التاريخي اللامركزي للقيمة (الحوالة/الهندي)"@ar ;
+    skos:definition "شبكات قديمة تعمل بالشرف والثقة المتبادلة فقط."@ar . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الهوية السيادية وشبكات القيمة المفتوحة"@ar ;
+    skos:definition "فصل بيانات المستخدم عن رأسمالية المراقبة والتوزيع البرمجي للعوائد بناءً على تقييم الأقران."@ar . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاقتصاد الأحيائي الإقليمي والمحاكي للطبيعة"@ar ;
+    skos:definition "تنظيم الاقتصادات حول الحدود الجغرافية وتطبيق الاستراتيجيات الطبيعية التطورية على شبكات الأعمال."@ar . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظرية المخاطر المتضامنة والتجديدية"@ar ;
+    skos:definition "توجيه التأمين نحو المخاطر المجمّعة مجتمعيًا والمرتبطة مباشرة بالممارسات التجديدية."@ar . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التواصل والتدريب"@ar ;
+    skos:definition "ينتقل هذا المجال بعيدًا عن التسويق التلاعبي والتدريب الهرمي. ويركز على حل النزاعات والتواصل الرقمي السيادي ونقل المعرفة بين الأقران والمناعة النفسية ضد التلاعب البنيوي."@ar . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التماسك بين الأفراد والمجتمع"@ar . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التواصل اللاعنفي (NVC) والتعاطف"@ar ;
+    skos:definition "التعبير عن الاحتياجات وحل النزاعات دون إكراه."@ar . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العدالة التصالحية وتيسير الوساطة"@ar ;
+    skos:definition "إصلاح العلاقات واستعادة التوازن المجتمعي بدلًا من استخدام أنظمة العدالة العقابية."@ar . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بناء التوافق والتيسير السوسيوقراطي"@ar ;
+    skos:definition "توجيه المجموعات اللامركزية لاتخاذ قرارات جماعية بإنصاف."@ar . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التواصل الرقمي السيادي والأخلاقي"@ar . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شبكات المراسلة السيادية والخصوصية أولاً"@ar ;
+    skos:definition "التواصل عبر بنى تحتية تُحمى فيها بيانات المستخدمين صراحةً من الاستغلال التجاري."@ar . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحوكمة الشفافة والتواصل عبر السجلات المفتوحة"@ar ;
+    skos:definition "إبلاغ الأعضاء بالقرارات الداخلية واستخدام الخزانة بشفافية دون تلميع إعلامي."@ar . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإرشاد ونقل المعرفة والتصور المستقبلي"@ar . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نقل المعرفة بين الأجيال"@ar ;
+    skos:definition "تمرير حكمة البقاء والمعرفة الإيكولوجية الحيوية من كبار السن إلى الشباب."@ar . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تبادل المهارات بين الأقران (P2P) والنقابات الحرفية"@ar ;
+    skos:definition "نماذج إرشاد أفقية قائمة على المساعدة المتبادلة بدلاً من التعليم المؤسسي."@ar . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "علم النفس الإيكولوجي والإرشاد المرتبط بالطبيعة"@ar ;
+    skos:definition "شفاء الصدمات عبر إعادة إقامة علاقة تبادلية مع النظام البيئي المحلي."@ar . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "السرد التجديدي والتقاليد الشفهية"@ar ;
+    skos:definition "استخدام السرد لبناء الهوية وحفظ التاريخ وإلهام رعاية البيئة."@ar . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التصور الجماعي والتخطيط بعيد المدى"@ar ;
+    skos:definition "التصميم التشاركي لمستقبل طويل الأمد يمزج التخطيط الاجتماعي بالزراعة الدائمة."@ar . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الدفاع المعرفي والوعي بالدعاية"@ar . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المغالطات البلاغية واستغلال التحيزات المعرفية"@ar ;
+    skos:definition "التعرف على المنطق المعيب (رجل القش، الثنائيات الزائفة) المستخدم لتجاوز التفكير النقدي."@ar . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العلاقات العامة الخفية وصناعة الرضا"@ar ;
+    skos:definition "تحليل الأساليب التي تستخدمها المؤسسات الاستغلالية لتشكيل الرأي العام (التظاهر الشعبي المصطنع، صناعة الشك)."@ar . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "محو الأمية الإعلامية الجماهيرية والتلاعب الخوارزمي"@ar ;
+    skos:definition "فك شفرة استخدام المنصات لمقاييس الغضب والمكافآت المتغيرة لعزل الأفراد."@ar . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التلاعب بين الأفراد والمؤسسات"@ar . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "علم النفس الخفي والسيطرة القسرية"@ar ;
+    skos:definition "دراسة التلاعب النفسي (الغاسلايتنغ) والإغراق العاطفي والارتباط بالصدمة."@ar . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "آليات الجماعات عالية السيطرة (تفكيك الطوائف)"@ar ;
+    skos:definition "تحليل نماذج السيطرة السلوكية (نموذج BITE) لاكتشاف القيادة الاستبدادية مبكراً."@ar . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التعرف على نمط DARVO وقلب الأدوار بمساءلة"@ar ;
+    skos:definition "اكتشاف نمط الإنكار والهجوم وقلب أدوار الضحية والجاني."@ar . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأنماط الرقمية المظلمة والمناعة النفسية"@ar . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأنماط الخفية في واجهة المستخدم (UI)"@ar ;
+    skos:definition "خداع المستخدمين عبر الإعلانات المقنّعة أو التكاليف المخفية أو الاستمرارية القسرية."@ar . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظرية استخلاص الانتباه والتلعيب"@ar ;
+    skos:definition "فهم كيف تتجاوز الإشعارات والسلاسل الرقمية الإرادة الواعية."@ar . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظرية التحصين (المقاومة النفسية)"@ar ;
+    skos:definition "بناء مقاومة للإقناع عبر تعريض الأفراد لحجج تلاعبية مُضعّفة."@ar . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الوعي الجسدي وإرشاد الحدود"@ar ;
+    skos:definition "التعرف على الإشارات الجسدية للتلاعب وإقامة حدود راسخة."@ar . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الخداع اللغوي والتلاعب المتقدم بالبيانات"@ar . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اللغة الأورويلية والتشويه الدلالي"@ar ;
+    skos:definition "النظر إلى ما وراء المصطلحات المؤسسية المنمّقة لرؤية العواقب المادية الفعلية."@ar . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الغسل الأخضر وهندسة التضليل البيئي"@ar ;
+    skos:definition "تحديد الادعاءات الغامضة والصور الرمزية المستخدمة لادعاء المسؤولية الإيكولوجية."@ar . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "السرد المسلّح والاستقطاب ضد الجماعات الخارجية"@ar ;
+    skos:definition "التعرف على كيفية إثارة الخوف لمنع التعاون بين المجتمعات."@ar . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التواصل المزدوج الإلزام وضبط النبرة"@ar ;
+    skos:definition "التعرف على المطالب المتناقضة ورفض الحجج بناءً على النبرة العاطفية."@ar . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإيثار المسلّح واستغلال الشعور بالذنب"@ar ;
+    skos:definition "الفصل بين الخدمة المجتمعية الحقيقية والاستغلال العاطفي."@ar . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التزييف العميق والوسائط الاصطناعية والتلاعب الإحصائي"@ar ;
+    skos:definition "التحقق من مصدر المعلومات وتحديد البيانات والرسوم البيانية المنحازة."@ar . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التظاهر الشعبي المصطنع وحملات القواعد الشعبية الاصطناعية"@ar ;
+    skos:definition "اكتشاف الشبكات الآلية والروبوتات التي تحاكي الغضب العام الحقيقي."@ar . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نظرية إعادة البرمجة وتيسير الخروج"@ar ;
+    skos:definition "دعم الأفراد المنسحبين من الجماعات عالية السيطرة أو غرف الصدى المتطرفة."@ar . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحوكمة وصنع القرار"@ar ;
+    skos:definition "يحدد هذا المجال كيف يتوصل الأفراد المستقلون والشبكات السيادية والمجتمعات إلى الاتفاقات، ويخصصون الموارد، ويحلون المشكلات دون تسلسلات هرمية مؤسسية من الأعلى إلى الأسفل. ويغطي أيضًا: 30. الحوكمة والأنظمة الفوقية: يركز على الأنظمة المستخدمة لتصميم الأنظمة. | 17. الحوكمة والتطور المؤسسي: يركز على الانتقال من السيطرة المركزية من الأعلى إلى الأسفل نحو هياكل حوكمة متعددة المراكز وقابلة للتكيف ومحددة من قبل المجتمع."@ar . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المنظمات المستقلة اللامركزية (DAOs)"@ar ;
+    skos:definition "إدارة مجمعات الموارد بشفافية عبر العقود الذكية."@ar . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الديمقراطية السائلة (الديمقراطية التفويضية)"@ar ;
+    skos:definition "نموذج هجين للتصويت المباشر أو تفويض السلطة إلى قرين موثوق."@ar . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاستطلاع بمعرفة صفرية والتصويت السيادي"@ar ;
+    skos:definition "أنظمة تشفيرية تتيح تصويتاً قابلاً للتحقق دون الكشف عن الهوية."@ar . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تصميم الآليات ونظرية الألعاب التشفيرية الاقتصادية"@ar ;
+    skos:definition "تصميم القواعد بحيث تؤدي الأفعال ذات المصلحة الذاتية إلى نتائج مجتمعية إيجابية."@ar . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "السوسيوقراطية (الحوكمة الديناميكية)"@ar ;
+    skos:definition "استخدام الموافقة (غياب الاعتراضات الجوهرية) بدلاً من تصويت الأغلبية للحفاظ على المرونة ومنع إسكات الأقليات."@ar . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نماذج التوافق مقابل الموافقة"@ar ;
+    skos:definition "فهم أن التوافق يسعى إلى الخيار الأفضل، بينما تسعى الموافقة إلى خيارات آمنة بما يكفي للتجربة."@ar . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحوكمة متعددة المراكز"@ar ;
+    skos:definition "هيئات حاكمة متداخلة على مستويات مختلفة تتيح للمجتمعات المحلية إدارة مواردها المحلية."@ar . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مصفوفات تصميم الزراعة الدائمة (SADIMET)"@ar ;
+    skos:definition "تطبيق منطق التصميم الإيكولوجي (المسح، التقييم، التصميم، التنفيذ، الصيانة، التقييم، التعديل) على القرارات."@ar . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الفقه الأرضي وحقوق الطبيعة"@ar ;
+    skos:definition "منح النظم البيئية حقوقاً قانونية كشخصيات اعتبارية تديرها وكلاء بشريون ملزمون قانونياً."@ar . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نقاط الرافعة لدى ميدوز"@ar ;
+    skos:definition "إيجاد مواضع في الأنظمة المعقدة تُحدث فيها تحولات صغيرة تغييرات هيكلية هائلة."@ar . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حوكمة المعرفة الاتحادية"@ar ;
+    skos:definition "مستودعات مترابطة ولامركزية تتشارك الموارد دون سلطة مركزية."@ar . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بروتوكولات التوافق بين العقد"@ar ;
+    skos:definition "شبكات مستقلة تتفق على المعلومات المشتركة لضمان ديمومة البيانات ومقاومة الرقابة."@ar . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "السيادة المعرفية وفهم المعنى المُرسّى"@ar ;
+    skos:definition "تقييم الحقيقة جماعيًا استنادًا إلى معرفة محلية قابلة للتحقق بدلًا من التنسيق الخوارزمي."@ar . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مبدأ الحيطة"@ar ;
+    skos:definition "يقع عبء إثبات أن الفعل غير ضار على من يدعو إليه."@ar . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فرز الأرشيف والرعاية متعددة الأجيال"@ar ;
+    skos:definition "أطر أخلاقية لتحديد أولويات الحفاظ على المعرفة والموارد الحيوية."@ar . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187054> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تقنية الفضاء المفتوح"@ar ;
+    skos:definition "ندوات ذاتية التنظيم يولّد المشاركون فيها جداول أعمالها ديناميكياً."@ar . # wire:9223370815298978551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تحليل القرار متعدد المعايير (MCDA)"@ar ;
+    skos:definition "موازنة الحلول المتنافسة بمتغيرات متعددة متعارضة بشفافية."@ar . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الفريق الأحمر والاعتراض البنّاء"@ar ;
+    skos:definition "إضفاء الطابع المؤسسي على المعارضين لاختبار المقترحات تحت الضغط ومنع التفكير الجماعي."@ar . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "رسم خرائط المجالس الأحيائية الإقليمية"@ar ;
+    skos:definition "تفويض القرارات بناءً على الحدود الإيكولوجية (مستجمعات المياه، المناطق الحيوية) بدلاً من الحدود السياسية."@ar . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إثبات الإنسانية والتحقق من التأليف"@ar ;
+    skos:definition "توثيق المعرفة المؤلفة بشريًا في مواجهة المحتوى الاصطناعي."@ar . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حوكمة البيانات الخالية من التسليع"@ar ;
+    skos:definition "إدارة منصات الخصوصية افتراضيًا حيث لا يمكن تحويل بيانات المستخدم إلى سلعة."@ar . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخصيص التخزين غير القابل للتغيير"@ar ;
+    skos:definition "الموازنة بين الحفظ التاريخي وتضخم الشبكة على السجلات الدائمة."@ar . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التفريع والانشقاقات الشبكية"@ar ;
+    skos:definition "السماح للمجتمعات بتكرار البيانات مفتوحة المصدر سلميًا والتباعد عند الخلافات غير القابلة للتسوية."@ar . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإشراف على واجهات وتجربة المستخدم مفتوحة المصدر"@ar ;
+    skos:definition "صيانة المساحات الرقمية المتجاوبة وسهلة الوصول بشكل تعاوني للأجيال القادمة."@ar . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التدهور التدريجي والبدائل التناظرية"@ar ;
+    skos:definition "تصميم أنظمة تعود بأمان إلى العمليات منخفضة التقنية أثناء الأزمات."@ar . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخصيص الخزانة القائم على المشاعات"@ar ;
+    skos:definition "إدارة الأصول اللامركزية لتمويل تحديث البنية التحتية والمنافع العامة."@ar . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البناء البيئي"@ar ;
+    skos:definition "يركز هذا المجال على الإسكان المستقل والمخططات مفتوحة المصدر وإنشاء مبانٍ حية تعتمد على مواد محلية المصدر وغير سامة قادرة على العودة بأمان إلى الأرض. ويغطي أيضًا: 27. العمارة والتصميم المكاني (متقدم): يركز على التفاعل بين الشكل المبني والوعي الإنساني، مع إعطاء الأولوية للتصميم الحسي والتطوري."@ar . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المواد الطبيعية والمستخرجة من الأرض"@ar . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العمارة الترابية والجيولوجية المصدر"@ar ;
+    skos:definition "البناء مباشرة بالتربة التحتية باستخدام الكوب والتراب المدكوك والطين لمقاومة حرارية هائلة."@ar . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المركبات الحيوية الأساس"@ar ;
+    skos:definition "استخدام الخرسانة القنبية والقش المضغوط لعزل الكربون فعلياً."@ar . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العمارة الحيوية المعاد تدويرها والمنتشلة"@ar ;
+    skos:definition "نماذج \"السفينة الأرضية\" باستخدام الإطارات المهملة والزجاجات والأخشاب المستعادة."@ar . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التصميم المستجيب للمناخ والأنظمة السيادية"@ar . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التصميم الشمسي السلبي"@ar ;
+    skos:definition "استخدام مسارات الشمس والكتلة الحرارية للتدفئة والتبريد دون أنظمة تكييف ميكانيكية."@ar . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العمارة المناخية الحيوية"@ar ;
+    skos:definition "تصاميم مكيفة مع المناخات الدقيقة (مصائد الرياح، الأساسات على ركائز، الأفاريز العميقة)."@ar . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تكامل المياه في الحلقة المغلقة"@ar ;
+    skos:definition "حصاد مياه الأمطار، ومرشحات المياه الرمادية النباتية، وأنظمة السماد البشري."@ar . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العمارة مفتوحة المصدر (WikiHouse)"@ar ;
+    skos:definition "مخططات معيارية قابلة للتنزيل يمكن للمجتمعات قصّها (CNC) وتجميعها بنفسها."@ar . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التخطيط المكاني للقرى الإيكولوجية"@ar ;
+    skos:definition "الموازنة بين المساكن الخاصة والبنية التحتية المشتركة (المطابخ، الشبكات المصغرة، الزراعة)."@ar . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بيولوجيا البناء (Baubiologie) والتصميم للتفكيك (DfD)"@ar ;
+    skos:definition "تصميم مساحات داخلية متنفسة وغير سامة وتجميع المباني بمثبتات ميكانيكية (التصميم للتفكيك) لإعادة استخدامها مستقبلاً."@ar . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحرف الإنشائية المتقدمة"@ar . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الهياكل الخشبية المستديرة والأسقف التبادلية"@ar ;
+    skos:definition "البناء بأشجار ذات ألياف متصلة، وإنشاء أسقف ذاتية الدعم دون أعمدة مركزية."@ar . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "النجارة التراثية (النقر واللسان)"@ar ;
+    skos:definition "ربط الأخشاب بأوتاد خشبية منحوتة بدلاً من العتاد الفولاذي القابل للصدأ."@ar . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العمارة بالأكياس الترابية (السوبر أدوب)"@ar ;
+    skos:definition "لفائف مدكوكة من التراب المرطب تصنع قباباً وأقواساً عالية المتانة."@ar . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التكامل الإيكولوجي والتشطيبات"@ar . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأسطح الحية وجدران الترشيح الحيوي"@ar ;
+    skos:definition "أنظمة تربة نشطة على الأسطح توفر العزل الحراري وتعوّض الموائل المفقودة."@ar . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الجص الطبيعي والأرضيات الترابية"@ar ;
+    skos:definition "تادلاكت مقاوم للماء، وطين سائل، وأرضيات مصقولة مربوطة بزيوت مجففة (زيت بذر الكتان)."@ar . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المساكن المدفونة والجوفية"@ar ;
+    skos:definition "استخدام درجة حرارة الأرض الثابتة تحت السطح للتدفئة والتبريد دون أي طاقة نشطة."@ar . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الطاقة المستقلة والتدفئة"@ar . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مدافئ الكتلة الصاروخية"@ar ;
+    skos:definition "أنظمة حرق خشب فائقة الكفاءة تصرّف العادم عبر كتلة حرارية كبيرة لتوفير حرارة إشعاعية لأيام."@ar . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جدران ترومب والممرات الحرارية"@ar ;
+    skos:definition "جدران داكنة ضخمة خلف زجاج مواجه للجنوب تطلق ببطء الإشعاع الشمسي المحتجز ليلاً."@ar . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الخيزران والأعشاب والتقنيات الحيوية"@ar . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الخيزران الإنشائي والربط (عمارة الغوادوا)"@ar ;
+    skos:definition "استخدام خيزران الأخشاب سريع النمو مع وصلات احتكاكية وربط بالحبال."@ar . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البناء بالتشبيك والطين (الواتل أند دوب)"@ar ;
+    skos:definition "أغصان مرنة منسوجة مغطاة بمزيج طيني متنفس من الطين والروث والقش."@ar . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التصنيع الحيوي بالميسيليوم"@ar ;
+    skos:definition "إنشاء طوب خفيف عالي العزل أو ألواح صوتية باستخدام أبواغ الفطريات والمخلفات الزراعية."@ar . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "القش الخفيف المطلي بالطين (سليبسترو)"@ar ;
+    skos:definition "قش مفكوك مطلي بالطين يُدكّ في قوالب لقيمة عزل حراري كبيرة."@ar . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحفظ والتسقيف والعملية المجتمعية"@ar . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187096> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شو سوجي بان (ياكيسوغي)"@ar ;
+    skos:definition "تفحيم الخشب الخارجي لجعله مقاوماً للتعفن والحشرات والأشعة فوق البنفسجية دون مواد عازلة سامة."@ar . # wire:9223357665985452442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تسقيف القش والقصب المائي"@ar ;
+    skos:definition "أسطح فائقة السماكة ومقاومة للماء من قصب الأراضي الرطبة المحلية يمكن تحويلها إلى سماد بعد 50-70 عاماً."@ar . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البناء الحجري الجاف"@ar ;
+    skos:definition "جدران إنشائية مبنية بالكامل دون ملاط، تعتمد على الجاذبية والاحتكاك."@ar . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استعادة العمارة المحلية التقليدية"@ar ;
+    skos:definition "إحياء أساليب البناء التقليدية المحلية الملائمة لكل منطقة حيوية."@ar . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بناء الحظائر واقتصاديات البناء المجتمعي"@ar ;
+    skos:definition "بناء المأوى كحدث جماعي بلا ديون بدلاً من خدمة تعاقدية."@ar . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المدارس البيئية والتصميم المؤسسي"@ar . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "«المدرسة كمعلّم»"@ar ;
+    skos:definition "عمارة تربوية تُظهر فيها البنية التحتية (ترشيح المياه، الطاقة الشمسية) وتكون تفاعلية."@ar . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الفصول الدراسية الخارجية وبنية مدارس الغابة"@ar ;
+    skos:definition "مآوٍ بلا جدران (حلقات النار، أجنحة الأخشاب الثقيلة) تتيح التعليم في المنطقة الحيوية المحلية."@ar . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حصاد الطاقة من الألعاب الحركية والملاعب"@ar ;
+    skos:definition "ربط مضخات المياه أو مولدات الجهد المنخفض بالمراجيح والدوّارات."@ar . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأنظمة الأساسية والصحية وأنظمة السباكة"@ar . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أساسات خالية من الخرسانة"@ar ;
+    skos:definition "أساسات خنادق الأنقاض (حجر وعتبة مستوية) ومراسي ترابية قابلة للإزالة أو خوازيق لولبية."@ar . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأنظمة الصحية المتجددة"@ar ;
+    skos:definition "مراحيض التسميد الجاف/السماد البشري، والمعالجة النباتية للمياه الرمادية (أحواض القصب)، ومفاعلات الغاز الحيوي الصغيرة لوقود الطهي."@ar . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "السباكة السيادية وديناميكا الموائع"@ar ;
+    skos:definition "أنابيب HDPE مرنة وغير سامة، ومضخات تعمل بالجاذبية أو الكبش الهيدروليكي دون أي كهرباء."@ar . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الكهرباء اللامركزية والديناميكا الحرارية والتحديث العميق"@ar . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الكهرباء اللامركزية"@ar ;
+    skos:definition "عمارة شمسية بالتيار المباشر (DC)، ومولدات حركية مائية صغيرة، وشبكات مصغرة مجتمعية مشتركة."@ar . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ديناميكا الحرارة والبخار"@ar ;
+    skos:definition "أغلفة مبنى «متنفسة» منفذة للبخار، وأنابيب أرضية (تبادل هوائي جيوحراري)، وعزل حيوي موضعي (صوف الأغنام، ألياف الخشب)."@ar . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "كيمياء التشطيبات الطبيعية"@ar ;
+    skos:definition "جص ترابي، وزيوت طبيعية (التنغ، بذر الكتان، مذيب الحمضيات)، وطلاءات جيرية/سيليكات معدنية مضادة للفطريات."@ar . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التقنيات الملائمة واستعادة المواقع"@ar ;
+    skos:definition "حراجة متجددة (القطع الدوري)، ورفع ميكانيكي منخفض التقنية (البكرة والحبل)، وتحديثات بيئية عميقة، والمعالجة النباتية لمواقع البناء الملوثة."@ar . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المرونة في المناخات القاسية والحكمة المكانية"@ar . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المرونة الزلزالية في المنشآت الطبيعية"@ar ;
+    skos:definition "«أحزمة زلزالية» أفقية مستمرة ومرنة تلتف حول الجدران الترابية لامتصاص الهزات."@ar . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العمارة الحيوية المقاومة للحرائق والفيضانات"@ar ;
+    skos:definition "جدران ترابية سميكة مقاومة للحريق ودعامات حجرية مكدسة جافاً لمواجهة ارتفاع المياه."@ar . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الهندسة الشمسية ورسم المناخ المحلي"@ar ;
+    skos:definition "حساب مسارات الشمس لتحسين أعماق بروز الأسقف للتنظيم الحراري السلبي."@ar . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المداخن الشمسية وحلقات التبريد بالحمل الحراري"@ar ;
+    skos:definition "استخدام مبادئ الديناميكا الحرارية لسحب الهواء البارد عبر المساحات المعيشية."@ar . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البناء بإطارات الكروك"@ar ;
+    skos:definition "تقسيم الأخشاب المحلية المنحنية إلى إطارات على شكل حرف A لتجاوز الحاجة إلى أخشاب مستقيمة من الغابات القديمة."@ar . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جدران الاستناد المكدسة جافاً والمدرجات الهندسية الحيوية"@ar ;
+    skos:definition "تخفيف الضغط الهيدروستاتيكي طبيعياً وتثبيت المنحدرات بشجيرات محلية عميقة الجذور."@ar . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإيكولوجيا الصوتية وحواجز القش والتراب"@ar ;
+    skos:definition "استخدام الجص والأخشاب المكشوفة لإنشاء موزعات صوتية طبيعية في المدارس."@ar . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التزجيج الطبيعي والنجارة عالية الأداء"@ar ;
+    skos:definition "إطارات نوافذ خشبية مخصصة محكمة بمعجون تزجيج طبيعي بدلاً من PVC والسيليكون المتحللين."@ar . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "«الآلات الحية» في الموقع"@ar ;
+    skos:definition "ترشيح بيولوجي متقدم للمياه عبر خزانات شبه شفافة مملوءة بالبكتيريا والنباتات."@ar . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأكواد المحلية والاختبار الميداني المجتمعي"@ar ;
+    skos:definition "اختبار الترب المحلية علمياً (اختبار الجرة) لتحديد حدود السلامة بمعزل عن شهادات المختبرات الخاصة."@ar . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أنظمة الطاقة والطاقة السيادية"@ar ;
+    skos:definition "يستكشف هذا المجال توليد الطاقة وتخزينها محليًا وبمرونة وعلى المدى الطويل. ويشدد على التقنيات القادرة على العمل والصيانة على مدى 250 عامًا، مبتعدًا عن الشبكات المركزية والتقادم المخطط له نحو بنية تحتية للطاقة مملوكة للمجتمع وطويلة الأمد."@ar . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التخزين طويل الأمد وغير المتدهور"@ar . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بطاريات النيكل والحديد (إديسون)"@ar ;
+    skos:definition "كيمياء بطاريات شديدة المتانة وعالية التحمل قادرة على الصمود لعقود دون تدهور كبير، باستخدام إلكتروليتات قلوية سهلة الاستبدال."@ar . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخزين الطاقة بالجاذبية والضخ المائي"@ar ;
+    skos:definition "تخزين الطاقة الحركية الفائضة برفع المياه أو كتل ثقيلة إلى أعلى، وإطلاقها عبر التوربينات عند الحاجة."@ar . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخزين الطاقة بالكتلة الحرارية"@ar ;
+    skos:definition "احتجاز الحرارة الشمسية أو الكهربائية الفائضة في بطاريات ترابية أو رملية أو مائية عالية العزل لإطلاق إشعاعي مؤجل."@ar . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخزين الطاقة بالهواء المضغوط (CAES)"@ar ;
+    skos:definition "استخدام الطاقة الفائضة لضغط الهواء في كهوف جوفية أو خزانات، ثم إطلاقه لتشغيل محركات هوائية أو توربينات."@ar . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طاقة البنية التحتية الرقمية السيادية"@ar . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الشبكات المصغرة بالتيار المباشر (DC)"@ar ;
+    skos:definition "إزالة خسائر الكفاءة الناتجة عن التحويل من DC إلى AC بتغذية عقد التخزين الرقمي وأجهزة الشبكات والإضاءة منخفضة الجهد مباشرة من المصفوفات الشمسية."@ar . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بنية العقد خارج الشبكة"@ar ;
+    skos:definition "تصميم عناقيد خوادم محلية منخفضة الاستهلاك تعمل بمصادر متجددة مستقلة لضمان استمرارية التشغيل الدائم لقواعد المعرفة اللامركزية."@ar . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحصانة ضد النبضات الكهرومغناطيسية والتدريع التناظري"@ar ;
+    skos:definition "بنية تحتية مادية وتدريع فاراداي مصممان لحماية وحدات التحكم الحيوية في الطاقة وأجهزة استضافة البيانات من التوهجات الشمسية أو الاضطراب الكهرومغناطيسي."@ar . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التوليد اللامركزي والشبكات المصغرة"@ar . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المصفوفات الشمسية المملوكة للمجتمع"@ar ;
+    skos:definition "توليد شمسي على مستوى الأحياء تحكمه ملكية تعاونية، يتقاسم الطاقة المحلية دون الاعتماد على شبكات المرافق التجارية."@ar . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الطاقة الحركية المائية الصغيرة والمتناهية الصغر"@ar ;
+    skos:definition "حصاد طاقة أساسية مستمرة من تدفقات مائية صغيرة محلية دون الحاجة إلى سدود مدمّرة بيئياً."@ar . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "توليد طاقة الرياح على نطاق صغير"@ar ;
+    skos:definition "استخدام توربينات رياح مفتوحة المصدر سهلة الإصلاح (مثل مولدات التدفق المحوري بشفرات خشبية منحوتة) للتوليد المحلي."@ar . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تداول الطاقة بين الأقران (P2P)"@ar ;
+    skos:definition "سجلات لامركزية تتيح للمنشآت المجاورة توزيع الأحمال الكهربائية الفائضة وموازنتها تلقائياً فيما بينها."@ar . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التقنيات الميكانيكية والملائمة"@ar . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مضخات الكبش الهيدروليكي"@ar ;
+    skos:definition "استخدام الطاقة الحركية للمياه الجارية لضخ جزء منها إلى أعلى دون أي مدخل كهربائي خارجي."@ar . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الآلات التي تعمل بالدراجات والحركة"@ar ;
+    skos:definition "استخدام الطاقة الحركية البشرية لتشغيل الأجهزة الميكانيكية (الخلاطات، مطاحن الحبوب، الغسالات) عبر سيور نقل مباشرة."@ar . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الضخ الميكانيكي بطاقة الرياح"@ar ;
+    skos:definition "طواحين هواء تقليدية متعددة الشفرات تُستخدم مباشرة لرفع مياه الآبار أو تهوية البرك، متجاوزة التحويل الكهربائي كلياً."@ar . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سيادة الأجهزة المنزلية والأحمال"@ar . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأجهزة ذات الإدارة الميكانيكية"@ar ;
+    skos:definition "إعادة تصميم الأجهزة «الذكية» لتعمل بمدخل ميكانيكي مباشر (مثل غسالات بدواسة القدم، ومطاحن حبوب يدوية) لإزالة الاعتماد على الشبكة."@ar . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حفظ الطعام بالكتلة الحرارية"@ar ;
+    skos:definition "الانتقال من التبريد المضغوط كثيف الطاقة إلى أواني «زير» السلبية (التبريد التبخيري) وأقبية الجذور العميقة لتخزين المواد القابلة للتلف."@ar . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مراكز الطهي بالطاقة الشمسية الحرارية"@ar ;
+    skos:definition "استخدام مجمعات الأنابيب المفرغة أو المركّزات القطعية المكافئة لتوفير طاقة حرارية عالية للخبز والغليان، متجاوزة التدفئة الكهربائية بالمقاومة."@ar . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التدفئة المائية بالحرق الخشبي"@ar ;
+    skos:definition "دمج حلقات مياه ثانوية في مواقد الخشب لتوفير الماء الساخن المنزلي وتدفئة الأرضيات الإشعاعية كمنتج ثانوي للتدفئة الشتوية الأساسية."@ar . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أجهزة استعادة الحرارة المهدرة"@ar ;
+    skos:definition "تركيب مبادلات حرارية على مصارف غسالات الأطباق والدش لالتقاط الطاقة الحرارية وإعادة استخدامها بدلاً من فقدها في المجاري."@ar . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تحويل الأجهزة إلى التيار المباشر منخفض الجهد"@ar ;
+    skos:definition "توحيد البنية التحتية المنزلية على 12V/24V DC لتشغيل إضاءة LED والتبريد والحواسيب المحمولة مباشرة من بنوك البطاريات الشمسية دون تحويل مبدد عبر عاكسات AC/DC."@ar . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التخزين بمواد تغيير الطور الحرارية (PCM)"@ar ;
+    skos:definition "دمج هيدرات الأملاح أو شموع البارافين المحددة في معدات الطهي والتدفئة لتخزين الطاقة الحرارية وإطلاقها بثبات طوال الليل."@ar . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تسخين المياه بالجاذبية"@ar ;
+    skos:definition "استخدام خزانات سطحية مسخّنة شمسياً مع توصيل بالجاذبية، مما يلغي الحاجة إلى مضخات المياه الكهربائية وأنظمة الضغط."@ar . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جهاز اختبار تسرب الهواء وإحكام الغلاف الحراري"@ar ;
+    skos:definition "\"جهاز\" غلاف المبنى؛ تعظيم كفاءة الطاقة عبر إزالة تسرب الهواء وتقليل حمل التدفئة/التبريد الأساسي قبل إنتاج أي طاقة."@ar . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الطرد المركزي الإعصاري والميكانيكي"@ar ;
+    skos:definition "استخدام أجهزة طرد مركزي عالية الكفاءة تعمل بالقوة البشرية أو بمحركات منخفضة الدوران لاستخلاص الماء من الغسيل، مما يقلل الطاقة اللازمة للتجفيف الميكانيكي اللاحق."@ar . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الكتلة الحيوية والطاقة الحرارية التجديدية"@ar . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الهاضمات الحيوية الصغيرة للغاز الحيوي"@ar ;
+    skos:definition "التقاط الميثان من التحلل اللاهوائي لبقايا الطعام والفضلات البشرية لتوفير وقود طهي ذاتي السيادة خارج الشبكة."@ar . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحراجة الزراعية بالقطع الدوري لإنتاج حطب الوقود"@ar ;
+    skos:definition "إدارة أنواع الأشجار سريعة النمو (مثل الصفصاف أو البندق) التي يمكن حصادها دوريًا للوقود دون قتل الجذور."@ar . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مولدات غاز الخشب (الغاز التخليقي)"@ar ;
+    skos:definition "تحويل الكتلة الحيوية المهدرة إلى غاز قابل للاحتراق عبر الانحلال الحراري، قادر على تشغيل محركات الاحتراق الداخلي المعدلة أو المولدات أثناء فترات انقطاع الكهرباء الشديد."@ar . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التكامل البيولوجي والحراري"@ar . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الوقود الحيوي الطحلبي والمفاعلات الحيوية الضوئية"@ar ;
+    skos:definition "زراعة سلالات طحالب عالية الدهون في أنظمة مائية مغلقة لإنتاج وقود الديزل الحيوي القابل للاحتراق بشكل مستدام دون استنزاف التربة السطحية."@ar . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "خلايا الوقود الميكروبية (طاقة النبات)"@ar ;
+    skos:definition "حصاد كهرباء حيوية منخفضة الجهد ومستمرة مباشرة من نقل الإلكترونات لدى ميكروبات التربة وأنظمة جذور النباتات الحية."@ar . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الديناميكا الحرارية للمناظر الطبيعية"@ar ;
+    skos:definition "تصميم التضاريس الفيزيائية (باستخدام الكتلة الحرارية والمسطحات المائية ومصدات الرياح) لتوجيه الطاقة الحرارية وإنشاء مصارف تبريد سلبية ومصائد شمسية."@ar . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التآزر الحراري الحيواني"@ar ;
+    skos:definition "دمج إسكان الماشية هيكليًا مع المساكن البشرية لالتقاط الحرارة الأيضية المحيطة الناتجة عن الحيوانات واستخدامها بأمان."@ar . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العزل العضوي المتقدم"@ar ;
+    skos:definition "استخدام الهواء المحتجز داخل المواد الحيوية (صوف الأغنام، القنب، القش) لتقليل الطاقة الحرارية اللازمة لتدفئة أو تبريد المساحة بشكل كبير."@ar . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحصاد الميكانيكي والحركي المتقدم"@ar . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حصاد الطاقة الكهروضغطية"@ar ;
+    skos:definition "دمج مواد حساسة للضغط في الممرات والطرق والمناطق عالية الحركة لتحويل خطوات المشي والحركة إلى نبضات كهربائية قابلة للاستخدام."@ar . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المولدات الكهروحرارية (TEGs)"@ar ;
+    skos:definition "استخدام وحدات تأثير سيبييك لتحويل فروق الحرارة (مثلًا بين السطح الساخن للموقد وأنبوب ماء بارد) مباشرة إلى كهرباء تيار مستمر."@ar . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حصاد الطاقة الجوية"@ar ;
+    skos:definition "بحث طرق التقاط الشحنات الكهربائية الساكنة من الغلاف الجوي أو فروق الجهد بين الأرض والهياكل المرتفعة الموصلة."@ar . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تضخيم الضغط الهيدروليكي"@ar ;
+    skos:definition "استخدام أسطوانات سائلة سلبية صغيرة الحجم لتضخيم القوة الميكانيكية لمهام متخصصة مثل تقطيع جذوع الأشجار الثقيلة أو السحق دون كهرباء."@ar . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حصاد طاقة الرياح متغير الهندسة"@ar ;
+    skos:definition "تصميم زوايا شفرات توربينات الرياح التي تتكيف ميكانيكيًا — لا إلكترونيًا — للحفاظ على سرعة دوران مثالية عبر سرعات رياح متباينة بشدة."@ar . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تحسين الأنظمة وتوزيعها"@ar . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التدرج الحراري (إدارة الإكسيرجي)"@ar ;
+    skos:definition "تخطيط البنية التحتية بحيث تُستخدم الحرارة عالية الجودة أولًا في العمليات الصناعية، ثم تتدرج إلى متوسطة الجودة للتدفئة، ومنخفضة الجودة للتحكم في مناخ البيوت المحمية."@ar . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العزل الطبيعي عالي كثافة الطاقة (الفراغ والأيروجيل)"@ar ;
+    skos:definition "الابتكار في العزل التقليدي عبر الجمع بين القش/الألياف ومواد شبيهة بالأيروجيل عالية الأداء (مثل الطين الغني بالسيليكا) لتحقيق تصنيفات \"العزل الفائق\"."@ar . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التبريد الإشعاعي السلبي (مشعات السماء)"@ar ;
+    skos:definition "استخدام ألواح ذات أسطح انتقائية موجهة نحو مصدر البرد في الفضاء العميق لتبريد السوائل سلبيًا حتى في الأيام الحارة المشمسة."@ar . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الكبح التجديدي للأنظمة الميكانيكية"@ar ;
+    skos:definition "تصميم أنظمة البكرات والتروس لالتقاط الطاقة المفقودة عادةً أثناء التوقف أو الهبوط في آليات نقل الأحمال."@ar . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخزين الهيدروجين بالتحليل الكهربائي"@ar ;
+    skos:definition "إنشاء أنظمة محلية خارج الشبكة تستخدم فائض طاقة الشمس/الرياح لتفكيك الماء إلى هيدروجين لتخزين الوقود طويل الأمد، لاستخدامه في خلايا الوقود أو المواقد."@ar . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأجهزة المعاد توظيفها وتحويل النفايات إلى طاقة"@ar . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المولدات المستصلحة وإعادة لف العضو الثابت"@ar ;
+    skos:definition "تحويل مولدات السيارات المهملة إلى مولدات مغناطيسية دائمة (PMGs) لتوليد طاقة الرياح أو الطاقة المائية خارج الشبكة."@ar . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الانحلال الحراري لتحويل النفايات إلى طاقة"@ar ;
+    skos:definition "معالجة النفايات الزراعية والبيولوجية وغير القابلة لإعادة التدوير في بيئات منخفضة الأكسجين وعالية الحرارة لاستخلاص الغاز التخليقي القابل للاحتراق والزيت الحيوي."@ar . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تبادل الهواء الجيوحراري (الأنابيب الأرضية)"@ar ;
+    skos:definition "دفن أنابيب التهوية بعمق تحت خط الصقيع للاستفادة من درجة حرارة الأرض الثابتة تحت السطحية في التحكم السلبي في المناخ دون طاقة."@ar . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تعظيم الكتلة الحيوية الضوئية"@ar ;
+    skos:definition "زراعة نباتات C4 سريعة النمو عمدًا لتكون بمثابة بطارية بيولوجية كثيفة ومتجددة للتدفئة الحرارية."@ar . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بطاريات الحدافة الحركية"@ar ;
+    skos:definition "استخدام عجلات دوارة ضخمة منخفضة الاحتكاك من الفولاذ أو الخرسانة لتخزين الطاقة الحركية الميكانيكية للمهام الميكانيكية قصيرة الأمد وعالية الإنتاج."@ar . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سيادة المياه والهيدرولوجيا"@ar ;
+    skos:definition "يغطي هذا المجال الحصاد اللامركزي للموارد المائية وتنقيتها والحفاظ عليها. ويشدد على الأنظمة السلبية والتكامل البيئي لضمان أمن مائي دائم مستقل عن شبكات الأنابيب البلدية."@ar . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحصاد السلبي والأعمال الترابية"@ar . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تصميم خطوط المفتاح والأخاديد المائية"@ar ;
+    skos:definition "تقنيات تشكيل الأرض التي تبطئ مياه الأمطار وتُغرقها وتنشرها عبر المناظر الطبيعية لترطيب التربة سلبيًا وتغذية طبقات المياه الجوفية."@ar . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "عمارة تجميع مياه الأمطار"@ar ;
+    skos:definition "تصميم أسطح المنازل ومحوّلات الدفقة الأولى والصهاريج المحلية لالتقاط الأمطار وتخزينها للاستخدام المنزلي."@ar . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "برك الندى وحصاد الضباب"@ar ;
+    skos:definition "بنية تحتية منخفضة التقنية تستخدم التكاثف والتضاريس المحلية لالتقاط الرطوبة الجوية في المناخات القاحلة."@ar . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التنقية والترشيح الطبيعيان"@ar . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المرشحات البيولوجية الرملية والفحمية"@ar ;
+    skos:definition "أنظمة ترشيح متعددة الطبقات غير كهربائية تستخدم الحصى والرمل والفحم الحيوي المنشط لإزالة مسببات الأمراض والمعادن الثقيلة."@ar . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المعالجة النباتية وأحواض القصب"@ar ;
+    skos:definition "استخدام نباتات مائية محددة ونظم بيئية للأراضي الرطبة لترشيح المياه الرمادية ومعالجتها بأمان لإعادة الاستخدام الزراعي."@ar . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تحلية وتقطير المياه بالطاقة الشمسية"@ar ;
+    skos:definition "استخدام الطاقة الشمسية الحرارية السلبية لتبخير وتكثيف مياه نقية من مصادر مالحة أو ملوثة."@ar . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أنظمة الغذاء والزراعة الإيكولوجية"@ar ;
+    skos:definition "يركز على إنتاج غذائي مرن ومنخفض المدخلات يعيد بناء الطبقة السطحية للتربة ويوطّن سلاسل الإمداد. ويرفض هذا المجال الزراعة البتروكيميائية لصالح أمن غذائي متعدد الأجيال ومغلق الحلقة. ويغطي أيضًا: 16. الزراعة والزراعة الإيكولوجية: الزراعة التطورية: يركز هذا المجال على التطور الهادئ والتدريجي لأنظمة الغذاء — بالانتقال من الزراعة الصناعية الهشة نحو زراعات متعددة متعددة السنوات قوية. ويعطي الأولوية لبيولوجيا التربة والتنوع الجيني ودمج الزراعة في المسار التطوري الطبيعي للمنظر الطبيعي."@ar . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الزراعة المعمرة وغابات الغذاء"@ar . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الزراعة السينتروبية والزراعة التعاقبية"@ar ;
+    skos:definition "محاكاة بنية الغابة الطبيعية لزراعة أنظمة غذائية عالية الإنتاج ومتداخلة المحاصيل لا تحتاج إلى أسمدة خارجية."@ar . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إدارة البساتين والرعي الحرجي"@ar ;
+    skos:definition "دمج محاصيل الأشجار مع الحيوانات الراعية لتعظيم كفاءة الأرض وبناء المادة العضوية في التربة باستمرار."@ar . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الزراعة الدائمة الحضرية والمتناهية الصغر"@ar ;
+    skos:definition "إنتاج غذائي عالي الكثافة ومغلق الحلقة للمساحات المحدودة، بما في ذلك الزراعة الرأسية وتدوير المغذيات محليًا."@ar . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحفظ والتخزين العميق"@ar . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أقبية الجذور والتخزين المبرد أرضيًا"@ar ;
+    skos:definition "منشآت تحت سطح الأرض تستخدم درجة الحرارة المحيطة للأرض لحفظ الخضروات الجذرية والمحاصيل المتحملة طوال الشتاء."@ar . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التخمير اللبني والتمليح"@ar ;
+    skos:definition "طرق حفظ تقليدية منخفضة الطاقة تستخدم البكتيريا النافعة لتخزين المحاصيل بأمان وتعزيز قيمتها الغذائية."@ar . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التجفيف والتدخين بالطاقة الشمسية"@ar ;
+    skos:definition "تقنيات سلبية لتقليل الرطوبة لحفظ الفواكه واللحوم والأعشاب لاستقرار متعدد السنوات."@ar . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تقنية المعلومات وسيادة البيانات"@ar ;
+    skos:definition "يؤسس هذا المجال البنية التحتية الرقمية اللازمة لتوزيع المعرفة بشكل دائم وغير قابل للتغيير. ويرفض رأسمالية المراقبة، مع إعطاء الأولوية للخصوصية والاستمرارية التشفيرية والحقائق التي يصوغها الإنسان."@ar . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأرشفة الدائمة والتخزين اللامركزي"@ar . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سجلات البيانات الدائمة"@ar ;
+    skos:definition "استخدام تقنيات النسيج الكتلي اللامركزية (مثل Arweave) لضمان حفظ المعرفة الحيوية لأكثر من 250 عامًا دون تدهور الخوادم المركزية."@ar . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البنية التحتية الخالية من التسليع"@ar ;
+    skos:definition "منصات مبنية صرامة على معمارية الخصوصية افتراضيًا، وتعمل وفق فلسفة أن بيانات المستخدم ليست سلعة."@ar . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المكتبات الرقمية السيادية (D-Libraries)"@ar ;
+    skos:definition "مستودعات غير قابلة للرقابة ومتاحة عالميًا، مصممة لأمناء المكتبات والمؤلفين وأمناء الأرشيف الرقمي لحماية النصوص العامة والتاريخية."@ar . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "النزاهة المعرفية وبنية الشبكات"@ar . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إثبات المصدر البشري (D-SAFE)"@ar ;
+    skos:definition "أطر تحقق تضمن أن المنصات تنشر محتوى من تأليف بشري حصرًا، مما يخلق ملاذات خالية من التلوث الاصطناعي أو المولّد بالذكاء الاصطناعي."@ar . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البرمجيات المحلية أولًا والقادرة على العمل دون اتصال"@ar ;
+    skos:definition "تطبيقات مصممة للعمل دون اتصال بالكامل، وتتزامن مع الشبكات اللامركزية النظيرة فقط عندما يسمح الاتصال بذلك."@ar . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العقد المستضافة ذاتيًا والشبكات الشبكية"@ar ;
+    skos:definition "تمكين المجتمعات من استضافة بنيتها التحتية المحلية للبيانات والتواصل عبر أجهزة راديو محلية وموجهات شبكية."@ar . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الصحة والطب الشمولي"@ar ;
+    skos:definition "الانتقال بعيدًا عن الأنظمة الطبية شديدة المركزية والمعتمدة على سلاسل الإمداد نحو الرعاية الوقائية المحلية والعلاج بالأعشاب وممارسات الشفاء التي يديرها المجتمع."@ar . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الطب النباتي والصيدلة"@ar . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زراعة الأعشاب الطبية"@ar ;
+    skos:definition "زراعة وجمع ومعالجة الأدوية النباتية المحلية (الصبغات والمراهم والكمادات) للتدخل الطبي الأولي."@ar . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الطب الفطري"@ar ;
+    skos:definition "استخدام أنواع فطرية محددة لدعم المناعة والصحة الإدراكية والتطبيقات المضادة للبكتيريا."@ar . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معرفة الشفاء بين الأجيال"@ar ;
+    skos:definition "الحفاظ على المعرفة الطبية التقليدية للمنطقة الحيوية والعلاجات الشعبية وممارستها."@ar . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الرعاية الوقائية والصحة الجسدية"@ar . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الغذاء دواء (الاستقلالية التغذوية)"@ar ;
+    skos:definition "استخدام الأغذية الغنية بالمغذيات والمخمّرة محليًا وغير المكررة للحفاظ على الصحة الأيضية الأساسية."@ar . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التجربة الجسدية وتحرير الصدمات"@ar ;
+    skos:definition "ممارسات مجتمعية لمعالجة اضطراب الجهاز العصبي ومعالجة الصدمات الجماعية أو الفردية."@ar . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "القبالة اللامركزية والرعاية الملطّفة"@ar ;
+    skos:definition "دعم التحولات في الولادة ونهاية الحياة داخل المجتمع، بالاعتماد على ممارسين محليين بدلًا من المرافق المؤسسية."@ar . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التعليم والتربية اللامركزية"@ar ;
+    skos:definition "إعادة تعريف كيفية نقل المعرفة والمهارات عبر الأجيال، بالانتقال من التعليم المدرسي الموحد والمصنّع نحو التعلم التجريبي والموجه ذاتيًا والمندمج مع المجتمع. ويغطي أيضًا: 34. التعليم ونقل المهارات: يركز على كيفية نقل المعرفة إلى الأمام بفعالية."@ar . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التعلم التجريبي والسيادي"@ar . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التعليم غير المدرسي والتعليم الذاتي التوجيه"@ar ;
+    skos:definition "السماح للمتعلمين باتباع فضولهم الفطري، ودمج التعليم مباشرة في بقاء المجتمع اليومي ومشاريعه."@ar . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المدارس الغابوية والتعلم القائم على المكان"@ar ;
+    skos:definition "تأسيس التعليم بالكامل داخل المنطقة الحيوية المحلية، وتعليم الإيكولوجيا وعلم النبات والبقاء كمعرفة أساسية."@ar . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تلمذة النقابات"@ar ;
+    skos:definition "إحياء الإرشاد المباشر والعملي حيث تُعلَّم الحرف (البناء والزراعة والبرمجة) عبر التطبيق العملي في العالم الواقعي."@ar . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المناهج مفتوحة المصدر"@ar . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تبادل المهارات اللامركزي"@ar ;
+    skos:definition "منصات ومراكز مجتمعية مكرسة لتبادل المعرفة العملية دون حواجز مؤسسية أو عوائق مالية."@ar . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نقل المعرفة بين الأجيال"@ar ;
+    skos:definition "خلق فرص منظمة لكبار السن لنقل المعرفة التاريخية والثقافية والعملية العميقة إلى الشباب."@ar . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "علم المواد والتصنيع منخفض التقنية"@ar ;
+    skos:definition "إنشاء أساليب إنتاج محلية للأدوات والمواد الضرورية، مع إعطاء الأولوية للعناصر الطبيعية واستعادة الخردة والعمليات التي يمكن صيانتها دون سلاسل إمداد عالمية. ويغطي أيضًا: 35. علم المواد والتصنيع منخفض التقنية (متقدم): يركز على تركيب المواد وتنقيتها على المستوى المحلي."@ar . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "علم المعادن والتشكيل المعدني المحلي"@ar . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استعادة الخردة والصهر المصغّر"@ar ;
+    skos:definition "استعادة المعادن المهجورة (الألومنيوم والصلب) وصهرها إلى مخزون قابل للاستخدام باستخدام أفران محلية عالية الحرارة تعمل بالطاقة الشمسية أو الكتلة الحيوية."@ar . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحدادة وتصنيع الأدوات"@ar ;
+    skos:definition "طرق الأدوات اليدوية الأساسية والأدوات الزراعية والتجهيزات الإنشائية يدويًا باستخدام مدخلات طاقة دنيا."@ar . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تشكيل المعادن على البارد"@ar ;
+    skos:definition "تشكيل المعادن واستخدامها عبر الرافعة الفيزيائية والتثبيت بالبرشام والطي بدلًا من اللحام كثيف الطاقة."@ar . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البوليمرات الطبيعية والحرف الترابية"@ar . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البلاستيك الحيوي وتصنيع الميسيليوم"@ar ;
+    skos:definition "هندسة بدائل قابلة للتحلل الحيوي للبلاستيك البترولي باستخدام النشويات والمخلفات الزراعية والشبكات الفطرية."@ar . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نفخ الزجاج والصب الرملي"@ar ;
+    skos:definition "إنتاج الزجاج محلياً لنوافذ الطاقة الشمسية السلبية وخزن السوائل والكتل الحرارية."@ar . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الخزف والفخار"@ar ;
+    skos:definition "استخدام رواسب الطين المحلية لتخزين الطعام وترشيح المياه وصنع الطوب الحراري عالي الحرارة."@ar . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المنسوجات وإنتاج الملابس الأخلاقي"@ar ;
+    skos:definition "الانتقال بعيدًا عن الموضة السريعة واللدائن الدقيقة نحو إنتاج أقمشة محلية قابلة للتحلل الحيوي، مع التشديد على طول العمر والإصلاح والمعالجة الطبيعية."@ar . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الألياف التجديدية"@ar . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ألياف اللحاء (القنب، الكتان، القراص)"@ar ;
+    skos:definition "زراعة ومعالجة ألياف نباتية عالية الإنتاجية ومتينة لا تحتاج إلى أسمدة بتروكيميائية وتستهلك مياهاً ضئيلة."@ar . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الألياف الحيوانية الأخلاقية"@ar ;
+    skos:definition "استخدام الصوف والألبكة والحرير ضمن أنظمة الرعي الشامل والحراجة الزراعية بشكل آمن."@ar . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "صناعة الجلود والدباغة الطبيعية"@ar ;
+    skos:definition "معالجة الجلود بالدباغة الدماغية أو بلحاء الأشجار المحلي (التانينات) دون كيماويات الكروم شديدة السمية."@ar . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التصنيع والاقتصاد الدائري"@ar . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "النسج على الأنوال والحياكة اليدوية"@ar ;
+    skos:definition "إنتاج الأقمشة لامركزياً بوسائل ميكانيكية باستخدام أنوال خشبية مصنوعة يدوياً."@ar . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الصباغة النباتية الطبيعية"@ar ;
+    skos:definition "استخدام الجذور والأوراق والمعادن (مثل الفوة والنيلة والحديد) لتلوين المنسوجات دون جريان سام."@ar . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الترقيع الظاهر وإعادة التدوير"@ar ;
+    skos:definition "اعتبار إصلاح الملابس (مثل خياطة الساشيكو) فناً بحد ذاته، بما يمد عمر المنسوجات إلى ما لا نهاية."@ar . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "النقل والتنقل البطيء"@ar ;
+    skos:definition "إعادة تصور الخدمات اللوجستية وحركة الإنسان دون الاعتماد على الوقود الأحفوري أو البنية التحتية المعقدة للغاية وغير القابلة للإصلاح للسيارات الكهربائية."@ar . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "النقل البحري والمجاري المائية منخفضة الأثر"@ar . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الشحن الشراعي واللوجستيات المدفوعة بالرياح"@ar ;
+    skos:definition "نقل البضائع السائبة عبر المحيطات والأنهار باستخدام تقنيات شراع وتجهيزات متقدمة عديمة الانبعاثات."@ar . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شبكات القنوات والمراكب المدفوعة بالقوة البشرية"@ar ;
+    skos:definition "استخدام الممرات المائية المحلية والزوارق والصنادل للنقل الثقيل الموفّر للطاقة."@ar . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الجر الميكانيكي والحيواني"@ar . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دراجات الشحن والمركبات ذاتية الدفع"@ar ;
+    skos:definition "وسائل نقل مدفوعة بالقوة البشرية معدّلة للأحمال الثقيلة والأدوات والتجارة المحلية."@ar . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "قوة حيوانات الجر"@ar ;
+    skos:definition "دمج الثيران أو الخيول أو البغال في النقل الثقيل لمسافات قصيرة والحراثة الزراعية حيث تكون الجرارات الميكانيكية غير مستدامة."@ar . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "النقل بالجاذبية والسكك المعلقة"@ar ;
+    skos:definition "استخدام التضاريس الطبيعية لإنزال البضائع أو استخدام الأثقال الموازنة لرفع المواد على المنحدرات الشديدة."@ar . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تثمين النفايات والاستدامة الدائرية العميقة"@ar ;
+    skos:definition "معالجة جميع النفايات باعتبارها مدخلًا لنظام جديد. يركز هذا المجال على معالجة التلوث القائم وضمان ألا تنتج المستوطنات البشرية أي مخرجات سامة. ويغطي أيضًا: 36. تثمين النفايات والاستدامة الدائرية العميقة (متقدم): يركز على الأنظمة المتكاملة عالية المستوى التي تغلق الحلقة على جميع المخرجات. | 25. تثمين النفايات والاستدامة الدائرية العميقة (متقدم): يركز على الأنظمة المتكاملة عالية المستوى التي تغلق الحلقة على جميع المخرجات."@ar . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المعالجة البيولوجية"@ar . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المعالجة الفطرية"@ar ;
+    skos:definition "استخدام فطريات محددة (مثل فطر المحار) لتفكيك الانسكابات البتروكيميائية والبلاستيك وتلوث المعادن الثقيلة في التربة."@ar . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إنتاج الفحم الحيوي"@ar ;
+    skos:definition "تحلل المخلفات العضوية حرارياً إلى شبكة كربونية مستقرة تعزل الكربون لآلاف السنين وتوفر موطناً عالي الكثافة لميكروبات التربة."@ar . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هاضمات ذبابة الجندي الأسود (BSF)"@ar ;
+    skos:definition "استخدام يرقات حشرية محددة لمعالجة كميات هائلة من مخلفات الطعام بسرعة إلى بروتين عالي الجودة (للدواجن) وسماد عضوي خصب."@ar . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الدائرية الهيكلية"@ar . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التصميم للتفكيك (DfD)"@ar ;
+    skos:definition "هندسة المنتجات المادية والمباني خصيصاً بحيث يمكن تفكيكها بسهولة واستعادة موادها الخام بالكامل عند نهاية عمرها."@ar . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بروتوكول \"صفر مكب نفايات\""@ar ;
+    skos:definition "اتفاقات مجتمعية وبنية تحتية مادية مصممة لاعتراض وفرز ومعالجة 100% من النفايات البلدية بالكامل."@ar . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أمن المجتمع والمرونة في مواجهة الكوارث"@ar ;
+    skos:definition "أطر لحماية المجتمعات والمعرفة والبنية التحتية من الصدمات النظامية والكوارث الطبيعية والعدوان الخارجي دون الاعتماد على القوات العسكرية للدولة. ويغطي أيضًا: 26. المرونة واستمرارية الأزمات: يركز على الحفاظ على العمليات الحرجة في ظل ظروف قاسية ومستمرة. | 19. المرونة في مواجهة الكوارث والتأهب للطوارئ: يركز على الحفاظ على وظائف المجتمع أثناء الأزمات من خلال التأهب اللامركزي منخفض التقنية."@ar . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاستجابة الذاتية"@ar . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الفرز الطبي الطارئ اللامركزي (CERT)"@ar ;
+    skos:definition "تدريب مجتمعي للمستجيبين الأوائل للطوارئ الطبية والحرائق والانهيارات الإنشائية."@ar . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الدفاع المتبادل وتهدئة النزاعات"@ar ;
+    skos:definition "تنظيم هياكل دفاع مجتمعية غير عنيفة، مع التركيز الشديد على تهدئة التهديدات والوعي بالموقف وإنفاذ الحدود."@ar . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مخازن الغذاء والطاقة"@ar ;
+    skos:definition "إنشاء احتياطيات لامركزية محمية بشدة من البذور التراثية والإمدادات الطبية وتخزين الطاقة طويل الأمد لمواجهة الأعطال النظامية الحادة."@ar . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاتصالات المرنة"@ar . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الراديو الهاوي والمرحلات خارج الشبكة"@ar ;
+    skos:definition "صيانة الأجهزة المادية ومعرفة التشغيل للتواصل عالمياً عند انهيار الشبكات الرقمية."@ar . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الرسائل عبر نقاط التسليم السرية والرسائل التناظرية"@ar ;
+    skos:definition "أساليب آمنة غير رقمية لتبادل المعلومات الحرجة داخل منطقة محلية أثناء المراقبة المكثفة أو الفشل التقني."@ar . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تصميم الزراعة الدائمة وأخلاقياتها"@ar . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأخلاقيات الأساسية (رعاية الأرض، رعاية الناس، المشاركة العادلة)"@ar ;
+    skos:definition "حكم جميع التصاميم الزراعية والاجتماعية بضمان الصحة البيئية وكرامة الإنسان وإعادة توزيع الفائض إلى النظام."@ar . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخطيط المناطق والقطاعات"@ar ;
+    skos:definition "تنظيم عناصر المزرعة مكانيًا وفقًا لتكرار الاستخدام (المنطقة 0 إلى 5) وإدارة الطاقات الطبيعية الواردة استراتيجيًا (قطاعات الشمس والرياح والنار والماء)."@ar . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الملاحظة وقراءة الموقع (SADIMET)"@ar ;
+    skos:definition "الممارسة التأسيسية للملاحظة المطولة والمتأنية (المسح، التقييم، التصميم، التنفيذ، الصيانة، التقييم، التعديل) قبل أي تدخل مادي."@ar . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تكديس الوظائف (العناصر متعددة الوظائف)"@ar ;
+    skos:definition "تصميم المشهد بحيث يؤدي كل عنصر ثلاث وظائف على الأقل (مثلًا، البركة توفر الري والكتلة الحرارية والموئل المائي)."@ar . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تعظيم تأثير الحافة"@ar ;
+    skos:definition "تصميم حدود معقدة ومتعرجة بين النظم البيئية المختلفة (كالغابة والمرعى) لزيادة التنوع البيولوجي والإنتاج البيولوجي بشكل أسي عند التقاطع."@ar . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الموقع النسبي وترابط المكونات"@ar ;
+    skos:definition "وضع عناصر المزرعة بحيث تصبح مخرجات نفايات أحدها مدخلات ضرورية لعنصر آخر فورًا (مثل وضع قن الدجاج أعلى منحدر حوض السماد مباشرة)."@ar . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "توجيه التعاقب البيولوجي"@ar ;
+    skos:definition "تصميم تطور المشهد عمدًا من التربة العارية عبر الأعشاب الرائدة وطبقات الشجيرات وصولًا إلى مظلة الغابة الذروية."@ar . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التلاعب بالمناخ المحلي"@ar ;
+    skos:definition "استخدام الأعمال الترابية والزراعات الكثيفة والمسطحات المائية لإنشاء جيوب محلية من هواء أدفأ أو أبرد أو أكثر رطوبة لدعم بقاء محاصيل متنوعة."@ar . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التقاط الطاقة وتخزينها"@ar ;
+    skos:definition "اعتراض الماء وضوء الشمس والكتلة الحيوية أثناء وفرة وتخزينها سلبيًا في المشهد لأوقات الجفاف أو الشتاء."@ar . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استخدام التنوع وتقديره"@ar ;
+    skos:definition "بناء أنظمة زراعية شديدة المرونة بالاعتماد على تنوع واسع من الجينات النباتية والحيوانية، بما يضمن ألا يتسبب مرض واحد أو حدث مناخي في انهيار الإمداد الغذائي بأكمله."@ar . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التطبيق العملي للزراعة الدائمة"@ar . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "رسم خرائط المناطق والقطاعات"@ar ;
+    skos:definition "أدلة ودراسات حالة حول تنظيم عناصر المزرعة وفقًا لتكرار الاستخدام والطاقات الطبيعية الواردة."@ar . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الزراعة الدائمة الحضرية والمتناهية الصغر"@ar ;
+    skos:definition "أدلة للإنتاج الغذائي عالي الكثافة ومغلق الحلقة المصمم للمساحات المحدودة والمزارع الصغيرة."@ar . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تربية الحيوانات وتكاملها"@ar . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإدارة الشاملة للمراعي"@ar ;
+    skos:definition "نصوص تغطي الرعي المكثف والرعي الحرجي واستخدام المجترات لبناء عمق التربة السطحية وعزل الكربون."@ar . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جرارات الدواجن وإدارة الآفات"@ar ;
+    skos:definition "أدبيات حول استخدام أنظمة الدواجن المتحركة لإدارة دورات حياة الآفات وتوزيع الخصوبة عضويًا."@ar . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المناحل وزراعة الملقحات"@ar ;
+    skos:definition "ممارسة تربية النحل وإدارة الخلايا وتصميم المناظر الطبيعية التي تدعم أعداد الملقحات البرية."@ar . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تقنيات الزراعة المتقدمة"@ar . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البستنة وتبادل الطعوم"@ar ;
+    skos:definition "منهجيات مفصلة حول تطعيم أشجار الفاكهة/المكسرات وتقليمها والحفاظ على الجينات التراثية المتكيفة مع المناخ."@ar . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الزراعة الفطرية والدمج الفطري"@ar ;
+    skos:definition "علم وممارسة تلقيح الركائز وأرضيات الغابات بأنواع الفطر الصالحة للأكل والطبية."@ar . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البستنة السوقية والمحاصيل السنوية المكثفة حيويًا"@ar ;
+    skos:definition "تقنيات إنتاج خضروات عالية الإنتاج ومنخفضة الحراثة تستخدم الأحواض المرتفعة الدائمة والزراعة التعاقبية الكثيفة."@ar . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأعمال الترابية والخصوبة"@ar . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأعمال الترابية الهيدرولوجية"@ar ;
+    skos:definition "أدلة هندسية لإنشاء الأخاديد المائية والحراثة على خطوط المفتاح والمدرجات لالتقاط الماء وتخزينه سلبيًا في المشهد."@ar . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التسميد والمحسنات البيولوجية"@ar ;
+    skos:definition "كيمياء وبيولوجيا التسميد الساخن وتربية الديدان وتلقيح الفحم الحيوي وشاي السماد المهوّى."@ar . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأساس الترابي والبيولوجي"@ar . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إدارة شبكات الفطريات الجذرية"@ar ;
+    skos:definition "تعزيز العلاقات التكافلية الفطرية في التربة عمدًا لتعظيم التوافر الحيوي للمغذيات ومرونة جذور الأشجار."@ar . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المحسنات البيولوجية السائلة (شاي السماد)"@ar ;
+    skos:definition "تحضير لقاحات مهوّاة غنية بالميكروبات لاستعادة بيولوجيا التربة المتدهورة بسرعة دون الاعتماد على الأسمدة المصنعة."@ar . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دورات الخصوبة في الموقع"@ar ;
+    skos:definition "استخدام الكتلة الحيوية داخل المزرعة (القطع الدوري، الأسمدة الخضراء) لتوليد كل الخصوبة اللازمة داخل حدود العقار، والتحول بعيدًا عن المدخلات الخارجية."@ar . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأنظمة المعمرة والتعاقبية"@ar . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تطور الغابات الغذائية"@ar ;
+    skos:definition "إدارة المناظر الطبيعية الصالحة للأكل من خلال الزراعة التعاقبية، حيث تُستبعد المحاصيل الحولية تدريجيًا مع نضوج طبقات المكسرات والفواكه والنباتات الطبية المعمرة."@ar . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحراجة الزراعية السينتروبية"@ar ;
+    skos:definition "مواءمة أنماط الزراعة مع دورات النضج الطبيعية للغابة، مما يخلق أنظمة غذائية عالية الكثافة وعالية الإنتاجية تحسّن التربة بمرور الوقت."@ar . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سيادة البذور التراثية وتكيّفها"@ar ;
+    skos:definition "حفظ البذور وإعادة زراعتها بما يعزز التكيّف المناخي المحلي، وتطوير مخزونات وراثية قوية تدريجيًا للمنطقة الحيوية المحددة."@ar . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإدارة المتكاملة للمناظر الطبيعية"@ar . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الرعي المُدار الشامل (الرعي الجماعي)"@ar ;
+    skos:definition "محاكاة سلوك القطعان البرية بالماشية لتحفيز تعافي المراعي، وعزل الكربون، وبناء عمق التربة السطحية من خلال دورات رعي مُتحكَّم بها وعالية الكثافة."@ar . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أنظمة الحراجة الرعوية"@ar ;
+    skos:definition "تطوير الإنتاج الحيواني وإنتاج الأخشاب في الوقت نفسه على الأرض ذاتها لتحسين إنتاجية الأرض ورفاهية الحيوان واستقرار المناخ المحلي."@ar . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دورات الاستزراع المائي النباتي المغلقة"@ar ;
+    skos:definition "دمج إنتاج البروتين المائي (الأسماك والقشريات) مع النمو النباتي المائي لإنشاء مركز غذائي تبادلي يعيد تدوير المغذيات."@ar . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأدوات والبنى التحتية التطورية"@ar . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الميكنة المناسبة على النطاق الصغير"@ar ;
+    skos:definition "استخدام أدوات صغيرة الحجم وموفرة للوقود أو تعمل بالقوة البشرية تتيح الزراعة الدقيقة دون ضغط التربة أو الحاجة إلى استثمارات رأسمالية ضخمة."@ar . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مستشعرات المناطق الحيوية الذكية"@ar ;
+    skos:definition "استخدام مراقبة بيئية محلية منخفضة الطاقة لضبط الري وكثافة الزراعة تدريجيًا استنادًا إلى تغذية راجعة فورية من المناخ المحلي."@ar . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإدارة المتكاملة للآفات والأمراض (IPDM)"@ar . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استقطاب المفترسات البيولوجية"@ar ;
+    skos:definition "زراعة موائل نشطة للحشرات النافعة (مثل ذباب السرفس وأسود المن وأبي العيد الحمراء والخنافس المفترسة) لإدارة أعداد الآفات طبيعيًا."@ar . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الدعم المناعي النباتي"@ar ;
+    skos:definition "استخدام مستخلصات نباتية مخمّرة (مثل سيليكا ذيل الحصان وحمض الصفصاف الساليسيلي) لتعزيز مقاومة المحاصيل لمسببات الأمراض والإجهاد البيئي."@ar . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الملاجئ ومحاصيل الإغراء"@ar ;
+    skos:definition "زراعة محاصيل منخفضة القيمة بشكل استراتيجي لصرف الآفات عن المحاصيل الغذائية الرئيسية، والحفاظ على التوازن البيئي دون تدخل كيميائي."@ar . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سيادة الجينات والبذور"@ar . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التربية النباتية التشاركية"@ar ;
+    skos:definition "التعاون ضمن شبكات مجتمعية لانتقاء أصناف المحاصيل وتحسينها لتؤدي أداءً استثنائيًا في مناخات محلية دقيقة محددة."@ar . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإكثار الاستنساخي وتبادل الطعوم"@ar ;
+    skos:definition "توثيق وتبادل تطعيمات أشجار الفاكهة الناجحة وتقسيمات النباتات بشكل منهجي للحفاظ على السلالات الوراثية التراثية المتكيفة مع الموقع."@ar . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تدوير الموارد والطاقة"@ar . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تصميم الري بالجاذبية"@ar ;
+    skos:definition "استخدام التضاريس الطبيعية وشبكات الأخاديد المائية لإيصال المياه إلى المحاصيل بالجاذبية، وإلغاء الحاجة إلى أنظمة الضخ الكهربائية."@ar . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المراقبة الآلية للتربة بالطاقة الشمسية"@ar ;
+    skos:definition "نشر مستشعرات منخفضة الطاقة لتتبع مستويات الرطوبة والمغذيات في الوقت الفعلي، مما يتيح استراتيجيات ري دقيقة بأقل كمية مياه."@ar . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أنظمة الإنتاج المتخصصة"@ar . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحراجة الزراعية الفطرية"@ar ;
+    skos:definition "تلقيح أرضيات الغابات ومناطق جذور الأشجار بأنواع الفطر الصالح للأكل لتحويل مخلفات الخشب إلى محاصيل بروتينية عالية القيمة."@ar . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دمج المناحل والملقحات"@ar ;
+    skos:definition "تصميم مناظر المزارع لدعم أعداد صحية ومكتفية ذاتيًا من النحل والملقحات البرية، بما يضمن ثبات إنتاج الفواكه والخضروات."@ar . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الزراعة تحت السطحية بالمناخ المحلي"@ar ;
+    skos:definition "استخدام المنشآت المدفونة في الأرض (مثل الوالبينيات) لإطالة موسم النمو على مدار السنة بالاستفادة من الاستقرار الحراري الأرضي السلبي."@ar . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحراجة الزراعية المتقدمة وزراعة الأخشاب"@ar . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إدارة القطع الدوري والتقليم الرأسي"@ar ;
+    skos:definition "الحصاد الدوري لأنواع أشجار محددة (مثل الصفصاف والبندق والكستناء) فوق مستوى سطح الأرض لإنتاج محاصيل مستمرة من خشب الحرف ومقابض الأدوات والوقود دون قتل الشجرة الأم."@ar . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الزراعة الشريطية على مساحات واسعة"@ar ;
+    skos:definition "دمج صفوف متباعدة من أشجار الأخشاب أو المكسرات العميقة الجذور مع أنظمة الحبوب أو المراعي التقليدية لتعظيم كفاءة استخدام الأرض وتقليل التبخر وتوفير الحماية كمصدات رياح."@ar . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أنظمة أشجار العلف (العلف الحراجي الرعوي)"@ar ;
+    skos:definition "زراعة محاصيل شجرية عالية البروتين (مثل التوت أو التاغاساستي أو الخرنوب العسلي) خصيصًا للرعي أو للقطع والإسقاط لتغذية الماشية خلال الجفاف أو الشتاء حين تكون المراعي خامدة."@ar . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الزراعات المختلطة المعقدة والمناخات المصغرة"@ar . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هندسة نقابات النباتات"@ar ;
+    skos:definition "تصميم تجمعات نباتية متعددة الطبقات ومتخصصة للغاية، حيث يقدم كل نبات خدمة بيئية متميزة (مثل تثبيت النيتروجين والتراكم الديناميكي وتشتيت الآفات) للنوع المركزي المثمر."@ar . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دمج التيرا بريتا والفحم الحيوي"@ar ;
+    skos:definition "إنشاء \"تربة سوداء\" عميقة ومرنة بشكل نشط باستخدام الفحم الحيوي الملقّح ودقيق العظام والسماد العضوي لمحاكاة الترب فائقة الخصوبة سالبة الكربون في حوض الأمازون القديم."@ar . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حصاد النباتات المتراكمة ديناميكيًا"@ar ;
+    skos:definition "زراعة النباتات العميقة الجذور (مثل السنسفيتين أو لسان الثور أو الهندباء) بشكل منهجي خصيصًا لاستخراج المعادن النادرة من باطن التربة، ثم قطعها بانتظام لتسميد المحاصيل ضحلة الجذور."@ar . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إطالة الموسم بالطاقة الشمسية السلبية"@ar ;
+    skos:definition "تصميم بيوت محمية أو أنفاق مرتفعة معزولة جيدًا وغير مدفأة، موجّهة تحديدًا وفق زوايا شمس الشتاء لإنتاج أغذية متحملة باستمرار في ظروف التجمد."@ar . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التكامل المائي والطبوغرافي"@ar . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "زراعة الشينامبا والأراضي الرطبة المرتفعة"@ar ;
+    skos:definition "إحياء الأساليب الميزوأمريكية القديمة لبناء جزر زراعية مرتفعة فائقة الخصوبة وذاتية الري داخل البحيرات العذبة الضحلة أو شبكات القنوات لإنشاء حواف مائية-أرضية عالية الإنتاجية."@ar . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "جرارات الدواجن المتنقلة"@ar ;
+    skos:definition "استخدام أقفاص دواجن متحركة بلا أرضية عبر الحقول أو البساتين لاستهداف دورات حياة الآفات بالتتابع، والقضاء على بذور الأعشاب الضارة، وتوزيع السماد عالي النيتروجين بدقة حيثما دعت الحاجة."@ar . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أحواض الاستزراع المائي الترميمية"@ar ;
+    skos:definition "تصميم أحواض مزرعية متعددة المستويات الغذائية توازن طبيعيًا بين العوالق النباتية وأنواع الأسماك المتنوعة والرخويات والنباتات المائية لإنتاج الغذاء مع العمل ككتلة حرارية ضخمة وبطاريات مياه للمناظر المحيطة."@ar . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أطر السياسات التكيفية"@ar ;
+    skos:definition "تصميم قواعد حوكمة قابلة بطبيعتها للمراجعة والتطور بناءً على التغذية الراجعة الإيكولوجية الواقعية."@ar . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حل النزاعات اللامركزي"@ar ;
+    skos:definition "إقامة مسارات ترميمية غير تصادمية لتسوية الخلافات بين الأفراد والمجتمع."@ar . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الفنون والثقافة والتعبير التجديدي"@ar ;
+    skos:definition "يركز على دور الفن والموسيقى والطقوس الثقافية في تثبيت المجتمع في منطقته الحيوية وقيمه."@ar . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الفنون الأحيائية الإقليمية"@ar . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فنون الأصباغ والمواد الطبيعية"@ar ;
+    skos:definition "إحياء الفنون التقليدية باستخدام المعادن والطين والأصباغ النباتية المحلية للتعبير عن الهوية المحلية."@ar . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التعبير الصوتي البيئي"@ar ;
+    skos:definition "تطوير مساحات للموسيقى والعروض تستفيد من الصوتيات الطبيعية للمناظر الطبيعية، مع تقليل الحاجة إلى التضخيم الإلكتروني."@ar . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاستمرارية الثقافية"@ar . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "طقوس العبور"@ar ;
+    skos:definition "إقامة مراسم مجتمعية تحتفل بانتقالات الحياة، وترسّخ الأفراد في أدوارهم الاجتماعية والبيئية."@ar . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "السرد والأساطير التجديدية"@ar ;
+    skos:definition "ابتكار روايات جديدة تحتفي بالرعاية والتعاون والتوازن البيئي طويل الأمد."@ar . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الفرز المجتمعي"@ar . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "شبكات المساعدة المتبادلة اللامركزية"@ar ;
+    skos:definition "شبكات منظمة مسبقاً لتوزيع الغذاء والإمدادات الطبية والمأوى أثناء الصدمات النظامية."@ar . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاتصال الطارئ منخفض التقنية"@ar ;
+    skos:definition "التدريب على الإشارات غير الرقمية والإشارات المرئية وتسليم الرسائل المادية للتواصل أثناء انقطاع الإنترنت أو الشبكة."@ar . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البنى التحتية للمرونة"@ar . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مخازن البقاء المكررة"@ar ;
+    skos:definition "تخزين لامركزي للمواد غير القابلة للتلف الحرجة (البذور التراثية والحقائب الطبية) مؤمّن ضد الفيضانات والحرائق والسرقة."@ar . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تدريب المستجيبين الأوائل بقيادة المجتمع"@ar ;
+    skos:definition "تدريب واسع النطاق في الطب الميداني والإصلاح الإنشائي وتهدئة الأزمات لجميع أفراد المجتمع."@ar . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الخدمات اللوجستية وتطور سلاسل الإمداد"@ar ;
+    skos:definition "يركز على إنشاء حركة محلية وأخلاقية وفعالة للسلع. ويغطي أيضًا: 33. الخدمات اللوجستية ومرونة البنية التحتية: يركز على ضمان التدفق والتخزين الموثوقين خلال فترات الضغط المطولة."@ar . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اللوجستيات المحلية"@ar . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الشحن المدفوع بالقوة البشرية"@ar ;
+    skos:definition "استخدام دراجات الشحن والمركبات ذاتية الدفع وعربات المشي لتوصيل البضائع عالية الكثافة لمسافات قصيرة."@ar . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مراكز اللوجستيات التعاونية"@ar ;
+    skos:definition "مستودعات مشتركة يديرها المجتمع تجمع الطلبات، مما يقلل تكلفة الطاقة للتوصيلات الفردية."@ar . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سلاسل التوريد الأخلاقية"@ar . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المباشرة من المنتج إلى المستهلك"@ar ;
+    skos:definition "تقليل الوسطاء عبر أسواق ذات سجلات مفتوحة تضمن تعويضاً عادلاً للمنتجين."@ar . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "وسم شفاف بالتكلفة الحقيقية"@ar ;
+    skos:definition "تطوير معايير وسم تكشف التكلفة البيئية والاجتماعية والطاقية الإجمالية للمنتج."@ar . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الموائل الطبيعية والاستعادة الإيكولوجية"@ar ;
+    skos:definition "يركز على إعادة الحياة البرية ومعالجة الموائل وتوسيعها بشكل نشط للأنواع غير البشرية."@ar . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "توسيع الموائل"@ar . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اتصال الممرات البيئية"@ar ;
+    skos:definition "زراعة وإدارة \"ممرات الحياة البرية\" التي تتيح للأنواع غير البشرية التنقل بين رقع الموائل المحمية."@ar . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البنية التحتية للملقحات المحلية"@ar ;
+    skos:definition "إنشاء موائل محددة (أسيجة حية وفنادق حشرات) تدعم تعافي تراجع الملقحات الإقليمية."@ar . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الترميم النشط"@ar . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المعالجة النباتية للمواقع الملوثة"@ar ;
+    skos:definition "استخدام نباتات فائقة التراكم لاستخلاص السموم من المواقع الصناعية أو الأراضي البور المهملة."@ar . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إعادة الحياة البرية المحلية"@ar ;
+    skos:definition "زراعة ورعاية الأنواع المستوطنة محلياً لاستعادة صحة النظم البيئية التاريخية."@ar . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التآزر بين الإنسان والحيوان"@ar ;
+    skos:definition "يركز على علاقات أخلاقية وغير استخراجية ومفيدة للطرفين مع الماشية والحياة البرية."@ar . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الدمج الأخلاقي"@ar . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الخصوبة بمساعدة الحيوانات"@ar ;
+    skos:definition "استخدام الدجاج أو الماعز أو الأبقار في دورات رعي دورية مضبوطة لبناء صحة التربة كجزء من حركتها الطبيعية."@ar . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مساعدة حيوانات الجر"@ar ;
+    skos:definition "دمج الخيول أو الثيران في المهام التي تتطلب طاقة طويلة الأمد غير كهربائية في تضاريس متخصصة."@ar . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التعايش مع الحياة البرية"@ar . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الردع غير القاتل"@ar ;
+    skos:definition "تصميم أنظمة زراعية تحمي المحاصيل باستخدام حواجز طبيعية وردع ذكي بدلاً من المكافحة القاتلة."@ar . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "توفير الموائل"@ar ;
+    skos:definition "تصميم المناظر الطبيعية بفعالية لدعم احتياجات الحيوانات المستأنسة وتنوع الأنواع البرية معاً."@ar . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاستقصاء العلمي والبحث المفتوح"@ar ;
+    skos:definition "يركز على علم المواطن والعمل المخبري بنفسك والاستقصاء التجريبي المحلي."@ar . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البحث الحر والبحث المفتوح"@ar . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاختبار التجريبي الإقليمي الحيوي"@ar ;
+    skos:definition "استخدام \"المنهج العلمي\" على مستوى القرية لاختبار صحة التربة وجودة المياه وأداء المحاصيل محليًا."@ar . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "معدات المختبرات مفتوحة المصدر"@ar ;
+    skos:definition "بناء وتشارك تصاميم لأدوات منخفضة التكلفة وعالية الدقة (المجاهر، الحاضنات) لاختبارات صحة المجتمع والزراعة."@ar . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "علوم المواطن"@ar . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "دراسات طويلة الأمد بقيادة المجتمع"@ar ;
+    skos:definition "إنشاء مجموعات بيانات متعددة الأجيال حول المناخ المحلي وأعداد الأنواع والتغيرات في النظم البيئية."@ar . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مراجعة الأقران الموزعة"@ar ;
+    skos:definition "مراجعة الأقران للإنتاج العلمي داخل مجتمعات لامركزية للحفاظ على الصرامة دون دور نشر استغلالية."@ar . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الروحانية وفلسفة المكان"@ar ;
+    skos:definition "يركز على تطوير الأساس الفلسفي والروحي اللازم للرعاية متعددة الأجيال."@ar . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "فلسفة المكان"@ar . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأخلاقيات الإقليمية الحيوية"@ar ;
+    skos:definition "تطوير أطر أخلاقية تُقدّر صراحةً حقوق المقيمين من غير البشر في المكان وصحتهم وكرامتهم."@ar . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تأمل الزمن العميق"@ar ;
+    skos:definition "ممارسات مصممة لتوسيع إحساس الفرد بالزمن، وتعزيز الرعاية لأجيال تبعد آلاف السنين في المستقبل."@ar . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الرعاية الروحية"@ar . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تبجيل المشاعات"@ar ;
+    skos:definition "ممارسات ثقافية وروحية تنظر إلى الموارد المشتركة باعتبارها مقدسة، وتحميها من الخصخصة."@ar . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "العمل المقدس"@ar ;
+    skos:definition "تنمية موقف من اليقظة والتفاني تجاه الصيانة والإصلاح والرعاية باعتبارها ممارسة روحية."@ar . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المرونة الحرجة"@ar . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بروتوكولات التدهور التدريجي"@ar ;
+    skos:definition "أنظمة مبرمجة أو مصممة للعودة إلى وظائف منخفضة الطاقة ويدوية عند فشل المدخلات عالية المستوى."@ar . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البدائل التناظرية"@ar ;
+    skos:definition "الحفاظ على المعرفة الأساسية وأنظمة التشغيل والسجلات الحرجة على وسائط غير رقمية وغير قابلة للتلف (مثل الحجر والميكروفيلم والطباعة)."@ar . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الاستمرارية النظامية"@ar . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نسخ احتياطية لامركزية للخزينة"@ar ;
+    skos:definition "نسخ مكررة موزعة جغرافياً من الأصول المشتركة وسجلات الموارد الأساسية."@ar . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تقسيم البنية التحتية الطارئة إلى وحدات"@ar ;
+    skos:definition "تصميم الأنظمة الحرجة (المياه والطاقة) في وحدات مستقلة قابلة للتبديل يمكن إصلاحها أو استبدالها بمعزل عن غيرها."@ar . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المساحات المحبة للحياة والتطورية"@ar . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تصميم الإيكولوجيا الصوتية"@ar ;
+    skos:definition "تصميم المساحات الداخلية لتعديل المشاهد الصوتية بفعالية، وتعزيز الهدوء أو التركيز أو التفاعل المجتمعي."@ar . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المشاهد الضوئية المتوافقة مع الإيقاع اليومي"@ar ;
+    skos:definition "تصميم الفتحات المعمارية والإضاءة الداخلية لمحاكاة دورات الضوء الطبيعية، دعماً للصحة الأيضية للإنسان."@ar . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المرونة المكانية"@ar . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المشاهد الداخلية التكيفية"@ar ;
+    skos:definition "إنشاء مساحات داخلية بجدران وأثاث معياري سهل إعادة التشكيل لتلبية احتياجات المجتمع المتطورة دون تجديد إنشائي."@ar . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المنطق المكاني المحلي"@ar ;
+    skos:definition "الاستناد إلى سوابق تاريخية لترتيبات معيشية تعزز التماسك الاجتماعي والكفاءة الحرارية تلقائياً."@ar . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ثقافة الإصلاح والصيانة"@ar ;
+    skos:definition "يركز على فلسفة وممارسة صيانة البنية التحتية على المدى الطويل."@ar . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاديات الصيانة"@ar . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"الحق في الصيانة\""@ar ;
+    skos:definition "إنشاء بروتوكولات مجتمعية وموارد مشتركة (مكتبات الأدوات، قطع الغيار) لجعل الإصلاح أسهل من الاستبدال."@ar . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بيانات الصيانة التنبؤية"@ar ;
+    skos:definition "استخدام السجلات والدفاتر المشتركة مجتمعيًا للتنبؤ بأعطال المعدات واستباقها."@ar . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الإصلاح كممارسة مجتمعية"@ar . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مقاهي الإصلاح والنقابات"@ar ;
+    skos:definition "إنشاء مساحات مجتمعية لنقل مهارات الإصلاح الميكانيكي والكهربائي والإنشائي."@ar . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الصيانة كطقس"@ar ;
+    skos:definition "تأطير الصيانة المنتظمة للبنية التحتية المشتركة باعتبارها مسؤولية ثقافية واجتماعية أساسية."@ar . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "رعاية المعرفة والمحفوظات"@ar ;
+    skos:definition "يركز على الحماية طويلة الأمد للمعرفة الحيوية وترجمتها وإتاحتها."@ar . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "سيادة الأرشيف"@ar . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "بروتوكولات النسخ الاحتياطي التناظري"@ar ;
+    skos:definition "ضمان وجود المعرفة الأساسية على وسائط مادية غير قابلة للتدهور (مثل الورق عالي الجودة، والطباعة الخالية من الأحماض) كتحوط ضد الفشل الرقمي."@ar . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحفاظ على المعرفة متعددة اللغات"@ar ;
+    skos:definition "الترجمة والحفظ الاستباقيان للمعرفة التقنية والبيئية الحيوية عبر لغات بشرية متنوعة لضمان إمكانية الوصول العالمي."@ar . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ممارسات الرعاية"@ar . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "توافق الأرشيفيين"@ar ;
+    skos:definition "شبكة موزعة من أعضاء المجتمع الموثوقين المسؤولين عن تدقيق الأصول الرقمية الحيوية وتحديثها وترحيلها عبر وسائط التخزين."@ar . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "حماية الملك العام"@ar ;
+    skos:definition "الفهرسة الحثيثة والحماية القانونية للمخططات الأساسية والبيانات البيئية الحيوية ضمن الملك العام."@ar . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "رسم خرائط حلقات التغذية الراجعة"@ar ;
+    skos:definition "إنشاء خرائط بصرية لجميع أنظمة المجتمع لتحديد مواضع تحسين المدخلات (الطاقة، الموارد)."@ar . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إدارة التعقيد"@ar ;
+    skos:definition "تطبيق مبادئ \"التدهور الرشيق\" على جميع الأنظمة المؤسسية لمنع الانهيار الكامل عند حدوث إخفاقات منفردة."@ar . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "لغات الأنماط للحياة"@ar ;
+    skos:definition "تطوير أنماط تصميم معمارية واجتماعية مشتركة ومعيارية قابلة للتكيف عبر الأقاليم الحيوية المختلفة."@ar . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التدقيق بقيادة المجتمع"@ar ;
+    skos:definition "إقامة عمليات شفافة للمجتمعات لمراجعة هياكلها الحاكمة وتطويرها."@ar . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التقنية المحاكية للطبيعة والابتكار"@ar ;
+    skos:definition "يركز على حل التحديات البشرية باستخدام استراتيجيات تطورية أتقنتها الطبيعة بالفعل."@ar . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الهندسة المحاكية للطبيعة"@ar . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الكفاءة الإنشائية"@ar ;
+    skos:definition "تطبيق هندسة العظام والأشجار لتعظيم قدرة التحمل بأقل استخدام للمواد."@ar . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "ديناميكا الموائع وانتقال الحرارة"@ar ;
+    skos:definition "الاستفادة من تهوية أكوام النمل الأبيض لإنشاء أنظمة تدفئة وتهوية وتكييف سلبية ذاتية التنظيم للمباني."@ar . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الابتكار التطوري"@ar . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البحث والتطوير المستوحى من الطبيعة"@ar ;
+    skos:definition "استخدام العمليات البيولوجية (مثل النمو والتحلل والتجدد) كنموذج أساسي لجميع التطورات الميكانيكية أو الكيميائية الجديدة."@ar . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "اقتصاد الموارد"@ar ;
+    skos:definition "تصميم كل منتج لاستخدام المواد المتوفرة محليًا بوفرة ومدخلات الطاقة المحلية فقط، محاكاةً لدورات الموارد الطبيعية."@ar . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "صحة المجتمع والتماسك الاجتماعي"@ar ;
+    skos:definition "يركز على الصحة النفسية والاجتماعية اللازمة لبقاء المجتمع على المدى الطويل."@ar . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استراتيجيات التماسك"@ar . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تيسير الدوائر التصالحية"@ar ;
+    skos:definition "إنشاء مساحات منتظمة غير عقابية للتواصل المفتوح والتحقق العاطفي على مستوى المجتمع."@ar . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التدريب على تهدئة النزاعات"@ar ;
+    skos:definition "إلمام مجتمعي واسع بتحديد التفاعلات عالية التوتر وتهدئتها قبل أن تتصاعد."@ar . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المناعة النفسية"@ar . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "محو الأمية الإعلامية والتحقق من الحقيقة"@ar ;
+    skos:definition "تدريب أفراد المجتمع على التعرف على المعلومات الاصطناعية أو الخوارزمية أو التلاعبية وتصفيتها."@ar . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إلمام الحدود الجسدية"@ar ;
+    skos:definition "تعليم وضع الحدود الجسدية والنفسية كشرط مسبق للسلامة التعاونية."@ar . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مرونة اللوجستيات"@ar . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "إدارة المخزون الموزعة"@ar ;
+    skos:definition "إدارة الإمدادات الأساسية عبر عقد صغيرة ومخفية ومستقلة عديدة بدلاً من مستودع مركزي واحد."@ar . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تكييف النقل منخفض التقنية"@ar ;
+    skos:definition "استخدام النقل غير الميكانيكي (حيوانات الجر وأنظمة الحمل) كاحتياطي لوجستي رئيسي."@ar . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التكرار الاحتياطي للبنى التحتية"@ar . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "البنية التحتية المعيارية"@ar ;
+    skos:definition "تصميم شبكات المياه والطاقة والاتصالات في مقاطع معزولة يمكنها العمل بشكل مستقل إذا فشل جزء من الشبكة."@ar . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "المواد ذاتية الإصلاح"@ar ;
+    skos:definition "استخدام مواد حيوية ناشئة (مثل الخرسانة ذاتية الإصلاح أو الميسيليوم) يمكنها رتق الأعطال الإنشائية الصغيرة تلقائياً."@ar . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "نماذج التلمذة المهنية"@ar . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "النقل التكراري للمهارات"@ar ;
+    skos:definition "استخدام نموذج \"شاهد مرة، نفّذ مرة، علّم مرة\" لضمان بقاء المعرفة متجذرة في الممارسة اليومية للمجتمع."@ar . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "مراكز المعرفة القائمة على النقابات"@ar ;
+    skos:definition "تنظيم نقل المهارات حول نقابات متخصصة تدير الممارسة والتوثيق معًا."@ar . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التوثيق التجريبي"@ar . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الممارسة الموثّقة"@ar ;
+    skos:definition "اشتراط تسجيل كل بناء أو مشروع مجتمعي بصيغة مفتوحة قابلة للبحث للبُناة المستقبليين."@ar . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التعليم القائم على السرد"@ar ;
+    skos:definition "استخدام التراث الشفهي والأداء لتكميل التوثيق التقني، بما يضمن ترسيخ المعرفة عاطفيًا."@ar . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تخليق المواد"@ar . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استخراج المعادن الموضعي"@ar ;
+    skos:definition "الحصاد والتنقية الآمنان للمعادن والأملاح الأساسية من الرواسب الجيولوجية المحلية للاستخدام الصناعي والطبي."@ar . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحفز الطبيعي"@ar ;
+    skos:definition "تطوير أساليب منخفضة الطاقة قائمة على الإنزيمات للمعالجة الكيميائية والتخليق الصناعي."@ar . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الحرف الدقيقة"@ar . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تصنيع الأدوات التراثية"@ar ;
+    skos:definition "صقل الأدوات اليدوية وتقسيتها وشحذها كمهارة أساسية لجميع بناة المجتمع."@ar . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التوحيد القياسي للتشغيل البيني"@ar ;
+    skos:definition "إنشاء معايير مشتركة متفق عليها مجتمعياً للقطع والمثبتات بحيث تعمل جميع الأدوات في جميع المواقع."@ar . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الأنظمة المتكاملة"@ar . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استخراج المغذيات في الحلقة المغلقة"@ar ;
+    skos:definition "استخلاص المعادن والمغذيات من مياه الصرف الصحي لتغذية الزراعة، مع تقليل استخراج الموارد في أماكن أخرى."@ar . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "استعادة الطاقة من النفايات"@ar ;
+    skos:definition "تنفيذ عمليات حرارية أو حيوية متقدمة لاستخلاص طاقة عالية الجودة من النفايات البلدية الحتمية."@ar . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الهندسة الدائرية"@ar . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "التصميم للتفكيك"@ar ;
+    skos:definition "هندسة جميع المنتجات والمباني بحيث يمكن إعادتها بسهولة إلى حالتها كمادة خام عند نهاية عمرها."@ar . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "محاسبة تدفق المواد"@ar ;
+    skos:definition "الاحتفاظ بسجلات آنية لجميع استخدامات المواد لضمان عدم هدر أي مورد فعلياً."@ar . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "هياكل الحوكمة والمؤسسات"@ar ;
+    skos:definition "من يملك السلطة، وعلى أي مستوى، وكيف تُنشأ المؤسسات والقواعد والموارد المشتركة وتُغيَّر."@ar . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "أساليب اتخاذ القرار"@ar ;
+    skos:definition "كيف تتوصل المجموعة إلى قرار: التصويت والموافقة والتوافق وصيغ المداولة والضوابط التي تحافظ على سلامة القرارات."@ar . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "الميزانية التشاركية"@ar ;
+    skos:definition "يحدد أعضاء المجتمع مباشرة كيفية تخصيص الميزانيات العامة المشتركة."@ar . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "تصميم الآليات والأنظمة"@ar ;
+    skos:definition "تصميم قواعد النظام وتغذيته الراجعة بحيث يوجّه نفسه نحو نتائج جيدة."@ar . # wire:9223360844356626396

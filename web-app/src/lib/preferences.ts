@@ -1,6 +1,8 @@
 /** The visitor's own choices, kept in this browser only. */
 const KEYS = {
   lang: 'canonical-schemas.lang',
+  /** Languages the visitor reads, favourite first, comma-separated. */
+  languages: 'canonical-schemas.languages',
   system: 'canonical-schemas.favourite-system',
 } as const;
 

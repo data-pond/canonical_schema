@@ -1,0 +1,22 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Linkset: cc -> pond
+# Assertions: 5
+# Source Model: deepseek-chat
+# Generated At: 2026-12-17T04:32:44.215Z
+
+<https://w3id.org/worldbibliotech/schemes/cc/J3>
+    skos:exactMatch <https://w3id.org/worldbibliotech/taxonomy/3231187284> . # wire:9223362119733682760->9223362638328807586 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/cc/J5>
+    skos:narrowMatch <https://w3id.org/worldbibliotech/taxonomy/3231187318> . # wire:9223362421965785053->9223357995254637816 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/cc/M4>
+    skos:exactMatch <https://w3id.org/worldbibliotech/taxonomy/3231187236> . # wire:9223370038591919666->9223368764866945497 conf=0.82
+
+<https://w3id.org/worldbibliotech/schemes/cc/NC>
+    skos:exactMatch <https://w3id.org/worldbibliotech/taxonomy/3231187235> . # wire:9223367428631125340->9223355881162839191 conf=0.80
+
+<https://w3id.org/worldbibliotech/schemes/cc/T>
+    skos:exactMatch <https://w3id.org/worldbibliotech/taxonomy/3231187219> . # wire:9223369693159415407->9223359588380896494 conf=0.88

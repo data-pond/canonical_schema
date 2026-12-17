@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:27:26.867Z",
+  "generatedAt": "2026-12-17T05:18:52.511Z",
   "taxonomies": [
     {
       "id": "proto",
@@ -168,11 +168,142 @@
       "status": "active",
       "skosPath": "files/pond/pond-2026-12-17-cbf47d29.ttl",
       "localUrl": "/skos-sources/files/pond/pond-2026-12-17-cbf47d29.ttl",
-      "arweaveTxId": null,
+      "arweaveTxId": "GU8ERUcNVaTLWktiV9d0Bg_2gSB7MwEP_Wv4N61ELL8",
       "sha256": "cbf47d29dea5b0fd7fd0d101994f5256f40317a70970997cfa67b96605a8b17d",
       "bytes": 592435,
       "conceptCount": 506,
-      "translations": []
+      "translations": [
+        {
+          "lang": "amh",
+          "localUrl": "/skos-sources/translations/pond/amh.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ara",
+          "localUrl": "/skos-sources/translations/pond/ara.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "cat",
+          "localUrl": "/skos-sources/translations/pond/cat.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "deu",
+          "localUrl": "/skos-sources/translations/pond/deu.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "fas",
+          "localUrl": "/skos-sources/translations/pond/fas.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "fra",
+          "localUrl": "/skos-sources/translations/pond/fra.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "gez",
+          "localUrl": "/skos-sources/translations/pond/gez.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "heb",
+          "localUrl": "/skos-sources/translations/pond/heb.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "hin",
+          "localUrl": "/skos-sources/translations/pond/hin.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ind",
+          "localUrl": "/skos-sources/translations/pond/ind.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ita",
+          "localUrl": "/skos-sources/translations/pond/ita.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "jpn",
+          "localUrl": "/skos-sources/translations/pond/jpn.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "kor",
+          "localUrl": "/skos-sources/translations/pond/kor.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "nld",
+          "localUrl": "/skos-sources/translations/pond/nld.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "orm",
+          "localUrl": "/skos-sources/translations/pond/orm.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "pol",
+          "localUrl": "/skos-sources/translations/pond/pol.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "por",
+          "localUrl": "/skos-sources/translations/pond/por.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "rus",
+          "localUrl": "/skos-sources/translations/pond/rus.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "spa",
+          "localUrl": "/skos-sources/translations/pond/spa.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "swe",
+          "localUrl": "/skos-sources/translations/pond/swe.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "tha",
+          "localUrl": "/skos-sources/translations/pond/tha.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "tir",
+          "localUrl": "/skos-sources/translations/pond/tir.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "tur",
+          "localUrl": "/skos-sources/translations/pond/tur.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "ukr",
+          "localUrl": "/skos-sources/translations/pond/ukr.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "vie",
+          "localUrl": "/skos-sources/translations/pond/vie.ttl",
+          "arweaveTxId": null
+        },
+        {
+          "lang": "zho",
+          "localUrl": "/skos-sources/translations/pond/zho.ttl",
+          "arweaveTxId": null
+        }
+      ]
     },
     {
       "id": "bbk",
@@ -957,6 +1088,16 @@
       "bytes": 69911
     },
     {
+      "id": "bbk-pond",
+      "fileName": "bbk-pond.ttl",
+      "sourceSystem": "bbk",
+      "targetSystem": "pond",
+      "localUrl": "/skos-sources/bridges/bbk-pond.ttl",
+      "arweaveTxId": null,
+      "sha256": "ab5934168fb0a602ce9766c4c150df6ab53238b0b5fdcba365c45c297348c2e1",
+      "bytes": 1535
+    },
+    {
       "id": "bbk-proto",
       "fileName": "bbk-proto.ttl",
       "sourceSystem": "bbk",
@@ -1005,6 +1146,16 @@
       "arweaveTxId": null,
       "sha256": "b2a24d0134b0ba1be86f0270cbb42068e03ccc1379db3f52358cddae155fbe90",
       "bytes": 28250
+    },
+    {
+      "id": "cc-pond",
+      "fileName": "cc-pond.ttl",
+      "sourceSystem": "cc",
+      "targetSystem": "pond",
+      "localUrl": "/skos-sources/bridges/cc-pond.ttl",
+      "arweaveTxId": null,
+      "sha256": "63fe0068aec74028166b6c9bf34a2294dd74c05c7e1e87f9b3e30da698a8c844",
+      "bytes": 1151
     },
     {
       "id": "cc-proto",
@@ -1057,6 +1208,16 @@
       "bytes": 30239
     },
     {
+      "id": "clc-pond",
+      "fileName": "clc-pond.ttl",
+      "sourceSystem": "clc",
+      "targetSystem": "pond",
+      "localUrl": "/skos-sources/bridges/clc-pond.ttl",
+      "arweaveTxId": null,
+      "sha256": "8124cbdddb4026ce3b1a52aeac5c077c06e5c294d2d1b407a11c41672d6e212e",
+      "bytes": 2237
+    },
+    {
       "id": "clc-proto",
       "fileName": "clc-proto.ttl",
       "sourceSystem": "clc",
@@ -1087,6 +1248,66 @@
       "bytes": 47588
     },
     {
+      "id": "pond-bbk",
+      "fileName": "pond-bbk.ttl",
+      "sourceSystem": "pond",
+      "targetSystem": "bbk",
+      "localUrl": "/skos-sources/bridges/pond-bbk.ttl",
+      "arweaveTxId": null,
+      "sha256": "6e604698bfd2ce43c1bf371903f01be88b833e09650edece5f6ef5d812e20d20",
+      "bytes": 1533
+    },
+    {
+      "id": "pond-cc",
+      "fileName": "pond-cc.ttl",
+      "sourceSystem": "pond",
+      "targetSystem": "cc",
+      "localUrl": "/skos-sources/bridges/pond-cc.ttl",
+      "arweaveTxId": null,
+      "sha256": "2eaca70b44fc5460af52cb2950f35ce280bdb21c9b05b93e8c2f70ac03ec6aba",
+      "bytes": 1150
+    },
+    {
+      "id": "pond-clc",
+      "fileName": "pond-clc.ttl",
+      "sourceSystem": "pond",
+      "targetSystem": "clc",
+      "localUrl": "/skos-sources/bridges/pond-clc.ttl",
+      "arweaveTxId": null,
+      "sha256": "f93d911fd48ffcff8fc28424e1d7ecb440fd6b439878141408a4f458f8affb1c",
+      "bytes": 2279
+    },
+    {
+      "id": "pond-proto",
+      "fileName": "pond-proto.ttl",
+      "sourceSystem": "pond",
+      "targetSystem": "proto",
+      "localUrl": "/skos-sources/bridges/pond-proto.ttl",
+      "arweaveTxId": null,
+      "sha256": "2469b3b4f66174d721e39fd3707d376a9225d3e23f6019a6e1beb115d0d073ad",
+      "bytes": 11625
+    },
+    {
+      "id": "pond-tlc",
+      "fileName": "pond-tlc.ttl",
+      "sourceSystem": "pond",
+      "targetSystem": "tlc",
+      "localUrl": "/skos-sources/bridges/pond-tlc.ttl",
+      "arweaveTxId": null,
+      "sha256": "84bec3b4cc8df40a55ef8f59444bba80ad963dc7b3856f0fac9a5a28fca327a2",
+      "bytes": 1542
+    },
+    {
+      "id": "pond-udc",
+      "fileName": "pond-udc.ttl",
+      "sourceSystem": "pond",
+      "targetSystem": "udc",
+      "localUrl": "/skos-sources/bridges/pond-udc.ttl",
+      "arweaveTxId": null,
+      "sha256": "c549aa4d2ed3ae7ca0b21b7f600e498f1d69134706a25e8977c0e7607ac2feda",
+      "bytes": 4901
+    },
+    {
       "id": "proto-bbk",
       "fileName": "proto-bbk.ttl",
       "sourceSystem": "proto",
@@ -1115,6 +1336,16 @@
       "arweaveTxId": null,
       "sha256": "4af8a433a964482e8432e684220fa458b80fdbee747ff5ad2983eee61aada3b6",
       "bytes": 2210
+    },
+    {
+      "id": "proto-pond",
+      "fileName": "proto-pond.ttl",
+      "sourceSystem": "proto",
+      "targetSystem": "pond",
+      "localUrl": "/skos-sources/bridges/proto-pond.ttl",
+      "arweaveTxId": null,
+      "sha256": "aa3cea70aedb7be29e48fa597677f9f12db5fb26fcc71cbc10c2eaa2eff461a4",
+      "bytes": 11621
     },
     {
       "id": "proto-tlc",
@@ -1155,6 +1386,16 @@
       "arweaveTxId": null,
       "sha256": "6208e5eb543f224ce1f1cb0036f23335e6084c559d634c11d6ea9e44bc97e06a",
       "bytes": 59246
+    },
+    {
+      "id": "tlc-pond",
+      "fileName": "tlc-pond.ttl",
+      "sourceSystem": "tlc",
+      "targetSystem": "pond",
+      "localUrl": "/skos-sources/bridges/tlc-pond.ttl",
+      "arweaveTxId": null,
+      "sha256": "e8f7ca01788fa4dc6e59e527060d2c4aca172b16119061f1c7aef6728364d77c",
+      "bytes": 1544
     },
     {
       "id": "tlc-proto",
@@ -1205,6 +1446,16 @@
       "arweaveTxId": null,
       "sha256": "9ebaf0652c003701ed7bd56f6ad6106a2fd682a29bca94ea760baff923c6c633",
       "bytes": 44628
+    },
+    {
+      "id": "udc-pond",
+      "fileName": "udc-pond.ttl",
+      "sourceSystem": "udc",
+      "targetSystem": "pond",
+      "localUrl": "/skos-sources/bridges/udc-pond.ttl",
+      "arweaveTxId": null,
+      "sha256": "a68d9c6613a5b89724bbb3c17beecc5035c6857fbb153cb089a371c8488d5c63",
+      "bytes": 4652
     },
     {
       "id": "udc-proto",

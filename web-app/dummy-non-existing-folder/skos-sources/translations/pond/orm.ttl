@@ -1,0 +1,2407 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (orm / om)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 501
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Daldala, Dinagdee fi Faayinaansii"@om ;
+    skos:definition "Kunniin dirree kanaa moodeelota dinagdee naanna'aa fi guddina daangaa hin qabne irraa fagaatan irratti xiyyeeffata. Gargar-baasummaa, gargaarsa walii, oomisha itti fufiinsa qabu, fi dizaayinii sirna yeroo dheeraa irratti xiyyeeffata."@om . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Filannoo fi Gargar-ba'e"@om . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baankii Yeroo fi Jijjiirraa Dandeettii"@om ;
+    skos:definition "Sirna yeroon maallaqa ta'u, hirmaannaa hawaasaa cimsu (fkn. hojii mukaa fi ijaarsa weebii jijjiiruu)."@om . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maallaqa Naannoo fi Maallaqa Dabalataa"@om ;
+    skos:definition "Waraqaa daldalaa hawaasaan baasu yookaan tokenii dijitaalaa naannoo keessatti fayyadamu, qabeenya bakka irratti dhaabachuu."@om . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Networkii Liqii Walii"@om ;
+    skos:definition "Networkii daldaltoota xixiqqaa oomisha/taaja fayyadamuun galmee liqii waliinii fayyadamu, kaappitaala jalqabaa barbaachisummaa hir'isu."@om . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dhaabbata Waliinii fi Naamusa Qabu"@om . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kooperaativii Hojjettootaa fi Fayyadamtootaa"@om ;
+    skos:definition "Daldaltoota hojjettoonni yookaan fayyadamtoonni abbummaa fi bulchiinsa dimokraatawaa qaban."@om . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Amantii Lafaa Hawaasaa (CLTs)"@om ;
+    skos:definition "Caasaa daldala hin taane kan lafa hawaasa bakka bu'ee qabatu, gurraacha gurgurtaa irraa fudhatee mana gatii madaalawaa fi ganda ekooloojii."@om . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Marsaa"@om ;
+    skos:definition "Moodeela daldalaa kan hafuura hin qabne (suphaa, haaromsa, fi deebisuu qabeenyaa)."@om . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ogummaa Harkaa fi Oomisha Deebi'u"@om . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Daldala Qonna Deebisaa"@om ;
+    skos:definition "Nursarii parmaakalchaa, oomisha kompostii, fi sanyii durii kuusuu biqilaa lafaa deebisuuf fi nageenya nyaataa mirkaneessuuf."@om . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ol-kaasuu fi Deebisuu Qabeenyaa"@om ;
+    skos:definition "Suphaa meeshaa manaa, uffata deebi'ee fayyadamu, fi kaafee suphaa elektirooniksii hafuura hir'isuuf."@om . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hojii Harkaa fi Gildii"@om ;
+    skos:definition "Muka bosona itti fufiinsa qabuun hojii mukaa, uffata halluu uumamaa, fi ijaarsa uumamaa."@om . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Turizimii Ekooloojii fi Barnoota"@om ;
+    skos:definition "Warshaa walitti qabuu, boqonnaa jireenya elektirikii malee, fi koorsii loolaa bosonaa."@om . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Caasaa fi Qoodinsa Qabeenyaa"@om . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mana Kitaabaa Meeshaa fi Walitti Qabaa Meeshaa"@om ;
+    skos:definition "Qabeenya hawaasaa meeshaa qulqulluu walitti qabee, moodeela qoodinsaa fi suphaatiin bulchu."@om . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Humna Elektirikii Haaromsamu Hawaasaa"@om ;
+    skos:definition "Gandoota microgrid ofii isaanii bulchan (ayyaana, bubbee, micro-hydro)."@om . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eegumsa Daataa Decentralized"@om ;
+    skos:definition "Caasaa qaamaa beekumsa uummataa fi sooftiweerii banaa eeguuf, adsii irratti hundaa'ee maallaqa argachuu irraa hiikuuf."@om . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oomisha fi Loogistikii Dhiibbaa Gadi Aanaa"@om . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekooloojii Banaa fi Oomisha Meeshaa Hardweerii"@om ;
+    skos:definition "Meeshaa ekooloojii mijaawaa karaa biluupiriintii banaa qofa irratti hundaa'uun oomishuu."@om . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mirga Suphaa fi Oomisha Qaama Bakka Bu'aa"@om ;
+    skos:definition "Meeshaa jiru lafa guutuutti darbuu irraa eeguuf, qaama bakka bu'aa 3D printarii fi maashinii CNC'n oomishuun."@om . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Loogistiksii Kaarboonii Gad-aanaa fi Fe'umsa Bubbee"@om ;
+    skos:definition "Meeshaa karaa dhiibbaa zero qabuun sochoosuu, fkn. biskileetii fe'umsaa yookaan bubbee humna qilleensaa."@om . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qonna Deebisaa fi Ikooloojii"@om . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walitti Qabuu Naamusa Qulqulluu fi Oomisha Bosonaa Muka Hin Taane (NTFPs)"@om ;
+    skos:definition "Qabeenya (hadaa qorqoroo, shororoo bosonaa, mi'eessituu) muka hin murreessine walitti qabuu."@om . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Daldala Sanyii Durii fi Jeneetikii Naannoo"@om ;
+    skos:definition "Sanyii naannoo irratti madaqee, qilleensaan walhormaataa ta'e horachuu, kuusuu fi gurguruu mootummaa nyaataa eeguuf."@om . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tajaajila Faayinaansii Filannoo"@om . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Liqii Waliinii fi Micro-Finance P2P"@om ;
+    skos:definition "Kuusaa hawaasaa amantii hawaasaa irratti hundaa'ee, qabxii liqii irratti hin hundaa'ee, dhibbeentaa zero yookaan gad-aanaadhaan liqii kennu."@om . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gorsa Herrega Gatii Dhugaa"@om ;
+    skos:definition "Dhiibbaa ekooloojii fi hawaasaa guutuu (kaarboonii, hafuura, naamusa) safaruu, daldaltoota idilee jijjiiramuuf gargaaruu."@om . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Moodeelota Makro-Dinagdee fi Yaadota Gatii"@om . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Ekooloojii fi Biyoofizikaalii"@om ;
+    skos:definition "Dinagdee akka sirna gadi-aanaa biosphereii lafaa daangaa qabuutti qorachuu."@om . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tiyoorii Post-Growth fi Degrowth"@om ;
+    skos:definition "Oomisha balaa qabu sababa malee hir'isuu, fayyadama GDP guddina irraa adda baasuu."@om . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Dhaabbataa"@om ;
+    skos:definition "Baay'ina uummataa dhaabbataa fi qabeenya qaamaa dhaabbataa hanga dandeettii fudhachuu keessatti eeguu."@om . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oomisha Hojjettoota Commons Irratti Hundaa'e"@om ;
+    skos:definition "Networkii bulchiinsa sadarkaa malee qabeenya waliinii (fkn. sooftiweerii banaa) oomishuuf waliin hojjetan."@om . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Kennaa fi Walii-tumsa"@om ;
+    skos:definition "Foyya'ina yeroo boodaatti fi gargaarsa walii irratti hundaa'uun hariiroo hawaasaatiin qabeenya ijaaruu."@om . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Kunuunsaa / Dinagdee Dubartootaa"@om ;
+    skos:definition "Hojii \"hin mul'anne\" hawaasa deebisu, akka ijoollee guddisuu fi kunuunsa jaarsolii, caasaa irratti gatii kennuu."@om . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Sirnaa, Qoodinsa Qabeenyaa fi Caasaa"@om . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seera Ostrom Commons"@om ;
+    skos:definition "Sirna qabeenya waliinii bulchiinsa mootummaa yookaan dhuunfaa daldalaa malee milkaa'inaan bulchuuf."@om . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tiyoorii Maallaqa Deebisaa (ReFi)"@om ;
+    skos:definition "Sirna maallaqaa fi galmee deebisuu ekooloojii ofumaan badhaasu qopheessuu."@om . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Parmaakalchaa"@om ;
+    skos:definition "Sirna dinagdee ekosistimii uumamaa cimaa irratti fakkeessuu (humna marsaa cufaa, hafuura zero)."@om . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Decentralized fi Kiriptoo-dinagdee"@om ;
+    skos:definition "Tiyoorii taphaa fi kiriptoogiraafii fayyadamuun hojjettoota bilisummaa qaban gara qabeenya uummataa waliinii qajeelchuu."@om . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Qabeenya Hawaasaa (CWB) fi Distributism"@om ;
+    skos:definition "Dhangala'uu qabeenyaa dhaabuu fi abbummaa bal'aa meeshaa oomishaa mirkaneessuu."@om . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Joorjiizimii"@om ;
+    skos:definition "Gatii hojii guutuu abbummaa qabaachuu, kaffaltii dinagdee lafaa fi qabeenya uumamaa irraa argamu wal-qixxee qoodachuu."@om . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Doughnut"@om ;
+    skos:definition "Bakka nagaa namootaaf kan bu'uura hawaasaa fi daangaa ekooloojii gidduu jiru ibsuu."@om . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Qulqulluu fi Budaastaa"@om ;
+    skos:definition "Jijjiirama caasaa akka demurrage kuusuu dhorkuuf, fi dinagdee fayyadama namaa fi of-eeggannoodhaan madaaluu."@om . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Qabeenya Irratti Hundaa'e fi Subsidiarity"@om ;
+    skos:definition "Qabeenya qaamaa qorannoo saayinsii irratti hundaa'ee qooduu; dhimma dinagdee abbaa aangoo xiqqaa dandeessuuf dabarsuu."@om . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Caasaa Dhaloota Hedduu fi Yeroo Gadi Fagoo"@om . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Yeroo Gadi Fagoo (Seera Dhaloota Torbaa)"@om ;
+    skos:definition "Murtiin addunyaa dhaloota torbaa booda jiruuf itti fufiinsa qabu fiduu qaba."@om . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Galmee"@om ;
+    skos:definition "Qabeenya uummataa bilisummaa qabu jaarraa hedduuf faanaa fi eeguu."@om . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dabarsa Gatii Decentralized Seenaa (Hawala/Hundi)"@om ;
+    skos:definition "Networkii durii kan kabajaa fi amantii walii qofa irratti hojjetu."@om . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eenyummaa Mootummaa fi Networkii Gatii Banaa"@om ;
+    skos:definition "Daataa fayyadamaa kaappitaalizimii hordoffii irraa adda baasuu fi bu'aa madaallii hojjettoota irratti hundaa'ee sagalee karaa sagalee qooduu."@om . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Bioregional fi Biomimeetikii"@om ;
+    skos:definition "Dinagdee daangaa geograafii irratti hundaa'ee qindeessuu fi tarsiimoo uumamaa jijjiirama networkii daldalaa irratti hojiirra oolchuu."@om . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tiyoorii Balaa Walii-tumsaa fi Deebisaa"@om ;
+    skos:definition "Inshuraansii gara balaa hawaasaan walitti qabame kan hojii deebisaa waliin kallattiin walqabatu jijjiiruu."@om . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qunnamtii fi Gorsa"@om ;
+    skos:definition "Kunniin dirree kanaa gabaa gowwoomsaa fi gorsa sadarkaa irraa gara sadarkaa jijjiiramuu irraa fagaata. Furmaata walitti bu'iinsaa, qunnamtii dijitaalaa bilisummaa qabu, dabarsa beekumsaa walii-walii, fi ittisa xiin-sammuu to'annoo caasaa irratti xiyyeeffata."@om . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walitti Hidhamiinsa Namaa fi Hawaasaa"@om . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qunnamtii Balaa Hin Qabne (NVC) fi Gara-laafannaa"@om ;
+    skos:definition "Dirqama malee fedhii ibsuu fi wal-dhabbii hiikuu."@om . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Adabbii Deebisaa fi Giddu-galeessa Araaraa"@om ;
+    skos:definition "Sirna adabbii irraa fayyadamuun mannaa hariiroo suphuu fi madaallii hawaasaa deebisuu."@om . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Waliigaltee fi Giddu-galeessa Soosiyookraatii"@om ;
+    skos:definition "Gareewwan decentralized murtii waliinii wal-qixxee kennuuf qajeelchuu."@om . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qunnamtii Dijitaalaa Bilisummaa fi Naamusa Qabu"@om . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nettiiwwan Iccitii Dursanii fi Mootummaa Ofii Qaban"@om ;
+    skos:definition "Infraastirakchara iddoo daataa fayyadamaa monetization irraa ifatti eegamu irratti qunnamtii gochuu."@om . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Ifa fi Qunnamtii Galmee Banaa"@om ;
+    skos:definition "Murtiiwwan keessaa fi fayyadama baankii miseensotaaf PR malee ifatti qunnamsiisuu."@om . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gorsa, Dabarsa Beekumsaa fi Mul'ata"@om . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dabarsa Beekumsaa Dhaloota Gidduu"@om ;
+    skos:definition "Beekumsa lubbuu fi ekooloojii jaarsolii irraa dhaloota dargaggootaaf dabarsuu."@om . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qoodinsa Dandeettii Peer-to-Peer (P2P) fi Gildiiwwan"@om ;
+    skos:definition "Moodeela gorsa walgargaarsa irratti hundaa'e, barnoota dhaabbataa irraa adda."@om . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eko-Psikooloojii fi Gorsa Uumama Waliin Walitti Hidhame"@om ;
+    skos:definition "Hir'ina wal'aanuu ekosisteemii naannoo waliin deebisanii hariiroo waljijjiirraa uumuun fayyisuu."@om . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seenaa Dhalootaa fi Duudhaa Afaanii Deebisanii Uumuu"@om ;
+    skos:definition "Eenyummaa ijaaruu, seenaa eeguu, fi eegumsa uumamaa kakaasuuf seenaa fayyadamuu."@om . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mul'ata Waliigalaa fi Karoora Yeroo Dheeraa"@om ;
+    skos:definition "Karoora gara fuulduraatti dheeraa, karoora hawaasaa fi permakaltii walitti makuun waliin qopheessuu."@om . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ittisa Sammuu fi Hubannoo Propagandaa"@om . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dogoggora Dubbii fi Fayyadama Miira Sammuu"@om ;
+    skos:definition "Yaada dogoggoraa (strawman, filannoo sobaa) kan yaada qulqulluu darbuuf oolu adda baasuu."@om . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "PR Dukkanaa fi Waliigaltee Namootaaf Uumame"@om ;
+    skos:definition "Mala dhaabbilee waa fudhatan yaada uummataa jijjiiruuf fayyadaman (astroturfing, shakkii uumuu) xiinxaluu."@om . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hubannoo Miidiyaa Ummataa fi Manipulation Algooritmii"@om ;
+    skos:definition "Pilaatfoormonni metrikii aarii fi badhaasa jijjiiramaa fayyadamuun namoota akkamitti adda baasan hiikuu."@om . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gowwoomsa Namaa fi Dhaabbilee"@om . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Psikooloojii Dukkanaa fi To'annoo Dirqisiisaa"@om ;
+    skos:definition "Gaslighting, love-bombing, fi trauma-bonding qorachuu."@om . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekaaniksii Gareewwan To'annoo Ol'aanaa (Cult Deconstruction)"@om ;
+    skos:definition "Moodeela to'annoo amalaa (BITE Model) xiinxaluun hoogganaa abbaa taayitaa dursa adda baasuu."@om . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DARVO fi Adda Baasuu Deebii Itti Gaafatamummaa"@om ;
+    skos:definition "Adeemsa Deny, Attack, Reverse Victim and Offender adda baasuu."@om . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Boca Dukkanaa Dijitaalaa fi Ittisa Xiin-sammuu"@om . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bifa Dukkanaa User Interface (UI)"@om ;
+    skos:definition "Beeksisa dhokataa, baasii dhokataa, yookaan itti fufiinsa dirqisiisaan fayyadamtoota gowwoomsuu."@om . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fudhachuu Xiyyeeffannoo fi Teeori Gamification"@om ;
+    skos:definition "Akeekkachiisni fi streak dijitaalaa fedhii beekamaa akkamitti darbu hubachuu."@om . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teeori Inoculation (Mormii Psikooloojii)"@om ;
+    skos:definition "Namoota yaada harkisaa dadhabaa irratti saaxiluun mormii yaada harkisaa ijaaruu."@om . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hubannoo Qaamaa fi Gorsa Daangaa"@om ;
+    skos:definition "Mallattoo qaamaa harkisaa adda baasuun daangaa cimaa hundeessuu."@om . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gowwoomsa Afaanii fi To'annoo Daataa Olaanaa"@om . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Afaan Orwell fi Jallisa Hiikaa"@om ;
+    skos:definition "Jecha dhaabbilee qulqulleeffamee darbuun bu'aa meeshaa dhugaa ilaaluu."@om . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Greenwashing fi Ijaarsa Eco-Gaslighting"@om ;
+    skos:definition "Ibsa ifa hin taane fi suuraa mallattoo itti gaafatamummaa ekooloojii sobaa agarsiisu adda baasuu."@om . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seenaa Harkisaa fi Adda Baasuu Gareewwan Alaa"@om ;
+    skos:definition "Waliin hojjechuu hawaasota gidduu dhorkuuf sodaa akkamitti kakaasan adda baasuu."@om . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qunnamtii Double-Bind fi To'annoo Sagalee"@om ;
+    skos:definition "Gaaffii wal faallessu fi yaada miira irratti hundaa'anii diduu adda baasuu."@om . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Altruism Harkisaa fi Fayyadama Yakkaa"@om ;
+    skos:definition "Tajaajila hawaasaa dhugaa fi fayyadama miiraa adda baasuu."@om . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deepfakes, Miidiyaa Synthetic fi Manipulation Istaatistiksii"@om ;
+    skos:definition "Madda odeeffannoo mirkaneessuu fi daataa/chaartii jallate adda baasuu."@om . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Astroturfing fi Ol-aantummaa Grassroots Synthetic"@om ;
+    skos:definition "Nettiiwwan otomaatikii fi botoota iyyata uummataa dhugaa fakkeessan adda baasuu."@om . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teeori De-programming fi Salphina Ba'uu"@om ;
+    skos:definition "Namoota gareewwan to'annoo ol'aanaa yookaan echo chambers radikaalaa irraa ba'an deeggaruu."@om . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa fi Murtii Kennuu"@om ;
+    skos:definition "Kunniin dirree kanaa namoonni of-danda'an, networkoota bilisummaa qaban, fi hawaasni sadarkaa gubbaa dhaabbata daldalaa malee waliigaltee akkamitti akka ga'an, qabeenya akkamitti akka qoodan, fi rakkoo akkamitti akka fuulan ibsa. Akkasumas kan of keessatti qabata: 30. Bulchiinsa fi Meta-Sirna: Sirna sirna dizaayinuuf itti fayyadaman irratti xiyyeeffata. | 17. Jijjiirama Bulchiinsa fi Dhaabbilee: To'annoo giddu-galeessa, sadarkaa gubbaa irraa gara caasaa bulchiinsa bakka-bakkaan, jijjiiramaa, fi hawaasaan murtaa'eetti ce'uu irratti xiyyeeffata."@om . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dhaabbilee Ofiin Bulchaman Decentralized (DAOs)"@om ;
+    skos:definition "Kuusaa qabeenyaa kontiraataa smart dhaan ifatti bulchuu."@om . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Demokraasii Liquid (Delegative Democracy)"@om ;
+    skos:definition "Moodeela wal makaa sagalee kallattii yookaan aangoo nama amanamaaf dabarsuu."@om . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sagalee Zero-Knowledge fi Sagalee Mootummaa Ofii"@om ;
+    skos:definition "Eenyummaa hin saaxillee sagalee mirkanaa'u dandeessisu sisitimaawwan kiriptoogiraafii."@om . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii Mekaanizimii fi Teeori Taphaa Cryptoeconomic"@om ;
+    skos:definition "Seera qopheessuu, tarkaanfiin fedhii dhuunfaa bu'aa hawaasaa gaarii fidu."@om . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sociocracy (Bulchiinsa Dynamic)"@om ;
+    skos:definition "Murtii kennuu (mormii ol'aanaa hin qabne) fayyadamuun, sagalee baay'inaa malee, sochii eeguu fi dhiibbaa xiqqeessuu dhorkuuf."@om . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Moodeela Consensus fi Consent"@om ;
+    skos:definition "Consensus filannoo caalaa barbaada, consent immoo filannoo yaaluuf nagaa ta'e barbaada jedhu hubachuu."@om . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Polycentric"@om ;
+    skos:definition "Qaawwan bulchiinsaa sadarkaa adda addaa irratti wal irra darban, hawaasni naannoo qabeenya naannoo isaa bulchuu danda'u."@om . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Matriksii Dizaayinii Permaculture (SADIMET)"@om ;
+    skos:definition "Yaada dizaayinii ekooloojii (Survey, Assess, Design, Implement, Maintain, Evaluate, Tweak) murtii irratti hojiirra oolchuu."@om . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seera Laafaa fi Mirga Uumamaa"@om ;
+    skos:definition "Ekosisteemotaaf mirga seeraa namummaa kennuu, bakka bu'oota namoota seeraan hidhamanii bulchan."@om . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Leverage Points Meadows"@om ;
+    skos:definition "Sisitimaawwan walxaxaa keessatti jijjiirama xiqqaan jijjiirama caasaa guddaa fidu iddoo barbaaduu."@om . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Beekumsaa Federeelii"@om ;
+    skos:definition "Kuusaa walitti hidhame, adda ba'e kan abbaa taayitaa giddu-galeessaa malee qabeenya qoodu."@om . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pirotookoola Waliigaltee Noodii-Noodii"@om ;
+    skos:definition "Networkiiwwan ofii isaaniin bulchan odeeffannoo waliin irratti walii galu, daataan akka dhaabbatu fi saaxilamuu akka diddu mirkaneessuuf."@om . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Abbummaa Beekumsaa fi Hubannoo Hundeeffame"@om ;
+    skos:definition "Dhugaa beekumsa mirkanaa'uu fi naannoo irratti hundaa'e irratti hundaa'uun waliin madaaluu, filannoo algooriidhimii irraa."@om . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seera Of-eeggannoo"@om ;
+    skos:definition "Tarkaanfii tokko miidhaa hin qabne jedhu mirkaneessuun dirqama kan fudhatu warra isa fudhachuu gaafatan."@om . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Filannoo Arkiivarii fi Kunuunsa Dhaloota Hedduu"@om ;
+    skos:definition "Beekumsa fi qabeenya barbaachisaa eeguuf dursa kennuuf naamusa bu'uuraa."@om . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Xiinxala Murtii Multi-Criteria (MCDA)"@om ;
+    skos:definition "Furmaata wal faallessu jijjiirama hedduu wal faallessu waliin ifatti madaaluu."@om . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Red Teaming fi Diiduu Ijaarsa Qabu"@om ;
+    skos:definition "Yaada mormitoota dhaabbataa taasisuun yaada madaaluu fi groupthink dhorkuu."@om . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaartaa Mana Maree Bioregional"@om ;
+    skos:definition "Murtii daangaa ekooloojii (laga bishaanii, biomes) irratti hundaa'ee, daangaa siyaasaa malee ramaduu."@om . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ragaa Namaa fi Mirkaneessa Barreessaa"@om ;
+    skos:definition "Beekumsa nama barreesse qabiyyee uumamaa irraa adda baasuun mirkaneessuu."@om . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Daataa Maallaqa Hin Fudhanne"@om ;
+    skos:definition "Pilaatfoormii dhuunfaa-durtii bulchuun, daataan fayyadamaa meeshaa gurgurtaa hin ta'u."@om . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ramaddii Kuusaa Hin Jijjiiramne"@om ;
+    skos:definition "Galmee dhaabbataa irratti eegumsa seenaa fi baay'ina networkii madaalchisuu."@om . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Forkii fi Addaan Ba'uu Networkii"@om ;
+    skos:definition "Hawaasota daataa open-source nagaan garagalchuu fi wal dhabdee hiikamuu hin dandeenye irratti addaan ba'uu hayyamuu."@om . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eegumsa UI/UX Open-Source"@om ;
+    skos:definition "Iddoo dijitaalaa deebii kennan fi dhaqqabamuu danda'an dhaloota dhufuuf waliin eeguu."@om . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gadi Bu'uu Nagaa fi Deebii Anaaloogii"@om ;
+    skos:definition "Sirna yeroo rakkoo nagaan gara hojii teeknooloojii gadi aanaatti deebi'u qopheessuu."@om . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ramaddii Baankii Commons Irratti Hundaa'e"@om ;
+    skos:definition "Qabeenya decentralized bulchuun fooyya'iinsa infraastirakcharaa fi meeshaalee uummataaf baasii gochuu."@om . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Ikoo"@om ;
+    skos:definition "Kunniin dirree kanaa mana of-danda'e, karoora madda banaa, fi caasaa lubbuu qabu kan meeshaa bakka sanaa irraa argame, summii hin qabne, fi lafatti nagaan deebi'uu danda'u irratti hundaa'e uumuu irratti xiyyeeffata. Akkasumas kan of keessatti qabata: 27. Arkiteektara fi Dizaayinii Idilee (Olaanaa): Walitti dhufeenya boca ijaarsaa fi sammuu namaa gidduu jiru, dizaayinii miiraa fi jijjiirama irratti dursa kennuun xiyyeeffata."@om . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meeshaalee Uumamaa fi Lafaa"@om . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Lafaa fi Geosourced"@om ;
+    skos:definition "Cob, Rammed Earth, fi Adobe fayyadamuun lafa jalaan kallattiin ijaaruu, mormii ho'a guddaaf."@om . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kompoositii Bio-Based"@om ;
+    skos:definition "Hempcrete fi Straw Bale fayyadamuun kaarboonii soorachuu."@om . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biotecture Upcycled fi Salvaged"@om ;
+    skos:definition "Moodeela \"Earthship\" taayirii gatame, xaali'oo glass, fi muka deebi'ee fayyadame fayyadamu."@om . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii Haala Qilleensaa fi Sirna Bilisummaa"@om . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii Solar Passive"@om ;
+    skos:definition "Karaa aduu fi thermal mass fayyadamuun HVAC mekaanikaa malee ho'isuu/qabbisuu."@om . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Bioclimatic"@om ;
+    skos:definition "Dizaayinii micro-climate waliin walsimu (wind catchers, stilt foundations, deep eaves)."@om . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walitti Makamuu Bishaanii Closed-Loop"@om ;
+    skos:definition "Bishaan roobaa qabachuu, filtarii greywater biotanical, fi sisitimaawwan humanure kompostii."@om . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Open-Source (WikiHouse)"@om ;
+    skos:definition "Karoora modular buufamu, hawaasni CNC'n muranii ofii isaanii walitti qaban."@om . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karoora Iddoo Eco-Village"@om ;
+    skos:definition "Mana dhuunfaa fi infraastirakchara hawaasaa (mana nyaataa, micro-grids, qonnaa) wal madaaluu."@om . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baayoloojii Ijaarsaa (Baubiologie) fi DfD"@om ;
+    skos:definition "Keessaa qilleensa baasu, summaa hin qabne dizaayinuu fi ijaarsa meeshaa mekaanikaa (Design for Deconstruction) waliin walitti qabuun gara fuulduraatti deebisanii fayyadamuu."@om . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ogummaa Caasaa Olaanaa"@om . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Roundwood Timber Framing fi Roofs Reciprocal"@om ;
+    skos:definition "Muka grain itti fufuun ijaaruu, utubaa gidduu malee bantii ofii isaa deeggaru uumuu."@om . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Earthbag (Superadobe)"@om ;
+    skos:definition "Coil lafa jiidhaa tampii godhameen domes fi arches cimaa uumuu."@om . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walitti Makamuu Ikooloojii fi Xumura"@om . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baalliiwwan Lubbuu Qaban & Darbiiwwan Bio-Filtration"@om ;
+    skos:definition "Ekosisteemota biyyee sochii qaban kan baallii irratti argaman kan ho'isaa kennan fi bakka jireenyaa badde bakka bu'an."@om . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Plasterii Uumamaa & Lafaa Biyyee"@om ;
+    skos:definition "Tadelakt kan bishaan hin darbine, dhangala'aa suphee, fi lafa qulqulleeffame kan zayitii gogaa (linseed) ittiin walitti hidhame."@om . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mana Biyyee Jalaa & Mana Gadi Fagoo"@om ;
+    skos:definition "Ho'a fi qorraa biyyee jalaa kan yeroo hunda wal fakkaatu fayyadamuun ho'isuu/qorraisuu sochii malee raawwachuu."@om . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Humna fi Ho'isuu Of-danda'e"@om . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ho'istuu Massii Rocket"@om ;
+    skos:definition "Sirna muka gubuu baay'ee bu'a qabu kan massii ho'aa guddaa keessa darbuun guyyootaaf ho'a raadiyee kennu."@om . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Darbiiwwan Trombe & Daandiiwwan Ho'aa"@om ;
+    skos:definition "Darbiiwwan dukkanaa'oo fi ulfaataa kan fuulduraa glassii gara kibbaa jiru duubatti ta'an kan raadiyee aduu qabamee halkan suuta gadhiisan."@om . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baambuu, Marga fi Mala Baayoloojii"@om . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bamboo Caasaa & Walitti Hidhuu (Arkiiteektara Guadua)"@om ;
+    skos:definition "Bamboo muka saffisaan biqilu fayyadamuun walitti hidhuu ittiin harkaa fi funyoo ittiin walitti qabuu."@om . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Wattle fi Daub"@om ;
+    skos:definition "Muka lallaafaa walitti foonfame kan matriksii suphee/udaan/caffee qilleensa darbu ittiin dibame."@om . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bio-Fabrication Mycelium"@om ;
+    skos:definition "Kubbaalee salphaa fi ho'isaa cimaa yookaan paanelii sagalee kan spoorii fangasii fi xurii qonnaa fayyadamuun biqilchuu."@om . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Caffee Salphaa Suphee (Slipstraw)"@om ;
+    skos:definition "Caffee lallaafaa dhangala'aa suphee ittiin dibame kan foormii keessa dhiibamee gatii ho'isaa guddaa kennu."@om . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eegumsa, Baallii fi Adeemsa Hawaasaa"@om . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baallii Caffee & Reed Bishaanii"@om ;
+    skos:definition "Baalliiwwan bishaan hin darbine kan reed lafa caffee naannoo irraa kan bara 50-70 booda kompostii ta'uu danda'an."@om . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Masonry Dhagaa Goggogaa"@om ;
+    skos:definition "Darbiiwwan caasaa kan mortar malee guutummaatti ijaaraman kan ulfina fi walitti qabuu irratti hirkatan."@om . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deebisuu Arkiiteektara Vernacular"@om ;
+    skos:definition "Mala ijaarsa aadaa naannoo kan bioregionii adda addaaf mijatu deebisanii jiraachisuu."@om . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Barn & Ekonomii Ijaarsa Hawaasaa"@om ;
+    skos:definition "Mana jireenyaa tajaajila waliigaltee malee ta'ee kan hawaasa waliin ta'uun ijaaruu."@om . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mana Barumsaa Ikoo fi Dizaayinii Dhaabbilee"@om . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Manni Barumsaa Akka Barsiisaa\""@om ;
+    skos:definition "Arkiiteektara barnootaa kan infrastruktuurii (filtration bishaanii, solar) ifatti mul'atee fi walitti dhuunfate."@om . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kutaa Barnootaa Alaa & Infrastruktuurii Mana Barumsaa Bosonaa"@om ;
+    skos:definition "Godaannisa darbii malee (geengoo ibiddaa, pavilion muka ulfaataa) kan biome naannoo keessatti barnoota dandeessisu."@om . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Funaansa Annisaa Sochii & Taphaa"@om ;
+    skos:definition "Pompii bishaanii yookaan jeneraatorii voltii gadi aanaa kan seesaw fi merry-go-round irratti maxxansuu."@om . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Bu'uuraa, Qulqullina fi Ujummoo"@om . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bu'uura Konkiriitii Malee"@om ;
+    skos:definition "Bu'uura boorii dhagaa (dhagaa fi grade beam) fi earth anchor/screw pile kan ba'uu danda'an."@om . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Sanitaarii Regenerative"@om ;
+    skos:definition "Mana fincaanii kompostii goggogaa/humanure, phytoremediation bishaanii grey (reed beds), fi micro-biogas digester kan bobbaa nyaataa ittiin bilcheessu."@om . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Plumbing Mootummaa & Fluid Dynamics"@om ;
+    skos:definition "Ujummoo HDPE lallaafaa fi summii hin qabne, fi pompii gravity-fed yookaan hydraulic ram kan elektirikii hin barbaadne."@om . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Elektirikii Gargar-ba'e, Daayinaamiksii Ho'aa fi Retiroofitii Gadi Fagoo"@om . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Elektirikii Decentralized"@om ;
+    skos:definition "Arkiiteektara solar Direct Current (DC), jeneraatorii pico-hydro kinetic, fi micro-grid hawaasaa waliin qoodamu."@om . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dynamics Ho'aa & Hurkaa"@om ;
+    skos:definition "Building envelope \"breathable\" kan hurka darbu, earth tubes (geothermal air exchange), fi bio-insulation naannoo (dabbasaa hoolaa, wood-fiber)."@om . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Keemistrii Finishii Uumamaa"@om ;
+    skos:definition "Plasterii biyyee, zayitii uumamaa (tung, linseed, citrus solvent), fi limewash/mineral-silicate paint kan fangasii ittisa."@om . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teeknoolojii Mijataa & Deebisuu Bakka"@om ;
+    skos:definition "Bosona muka regenerative (coppicing), faayidaa mekaanikaa low-tech (block-and-tackle), deep ecological retrofit, fi phytoremediation bakka ijaarsaa faulame."@om . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cimina Haala Qilleensaa Cimaa fi Ogummaa Idilee"@om . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dandamannaa Seismic Caasaa Uumamaa"@om ;
+    skos:definition "\"Seismic bands\" lallaafaa fi horizontal kan darbii biyyee marsee sochii lafaa xuquu."@om . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biotecture Wildfire & Flood Dandamatu"@om ;
+    skos:definition "Darbii biyyee ulfaataa ibidda ittisu fi dry-stack stone piers kan bishaan olka'uuf."@om . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ji'ometrii Aduu & Mappii Micro-Climate"@om ;
+    skos:definition "Daandii aduu shallaguun dheerina roof overhang kan passive thermal regulation fooyyessu."@om . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Solar Chimneys & Loops Qilleensa Qabbaneessuu"@om ;
+    skos:definition "Seera thermodynamics fayyadamuun qilleensa qorraa bakka jireenyaa keessa darbuu."@om . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Cruck Frame"@om ;
+    skos:definition "Muka naannoo kan golga'aa A-frame ta'ee caccabee, muka dheeraa old-growth barbaachisummaa darbuu."@om . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Darbiiwwan Dry-Stack & Terracing Bio-Engineered"@om ;
+    skos:definition "Dhiibbaa hydrostatic uumamaan salphisuun fi lafa gaaraa biqiltuu dhiitaa dheeraa qabuun cimsuu."@om . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Acoustic Ecology & Baffles Biyyee-Caffee"@om ;
+    skos:definition "Plasterii fi muka mul'atu fayyadamuun mana barumsaa keessatti acoustic diffuser uumamaa uumuu."@om . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Glazing Uumamaa & Joinery Bu'a Qabu"@om ;
+    skos:definition "Framii foddaa muka kan putty glazing uumamaa ittiin cufame kan PVC fi silicone kan badaa ta'e bakka bu'u."@om . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Living Machines\" Bakka Ijaarsaa"@om ;
+    skos:definition "Filtration bishaanii bayoolojii olaanaa kan tankii ifa darbu keessatti baakteeriyaa fi biqiltuu ittiin guutame."@om . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Codes Vernacular & Qorannoo Dirree Hawaasaa"@om ;
+    skos:definition "Biyyee naannoo saayinsii qorachuu (Jar Test) kan safety baseline kan eeyyama laaboraatorii dhuunfaa irraa bilisa ta'e hundeessuu."@om . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Humnaa fi Humna Bilisummaa"@om ;
+    skos:definition "Kunniin dirree kanaa oomisha fi kuusaa humnaa naannoo, cimaa, fi yeroo dheeraa irratti xiyyeeffata. Teeknooloojiiwwan waggaa 250f hojjechuu fi suphamuu danda'an, gridii giddu-galeessa fi obsolescence karoorfame irraa gara caasaa humnaa hawaasaan qabame, yeroo gadi fagoo irratti xiyyeeffata."@om . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Yeroo Gadi Fagoo fi Kan Hin Balleessine"@om . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baattiriiwwan Nickel-Iron (Edison)"@om ;
+    skos:definition "Keemistrii baattirii cimaa fi ulfaataa kan waggaa hedduuf degradation guddaa malee turu, kan electrolyte alkaline salphaatti jijjiiramu fayyadamu."@om . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Gravity & Pumped Hydro"@om ;
+    skos:definition "Enjii kinetic dabalataa bishaan yookaan massii ulfaataa ol fageenyaan sochoosuun kuusuu, yeroo humni barbaachisetti turbine keessa darbuu."@om . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Enjii Thermal Mass"@om ;
+    skos:definition "Ho'a aduu yookaan elektirikii dabalataa biyyee, cirracha, yookaan bishaan ho'isaa cimaa keessatti qabachuun raadiyee suuta gadhiisuu."@om . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Enjii Qilleensa Dhiibame (CAES)"@om ;
+    skos:definition "Humni dabalataa qilleensa holqa biyyee jalaa yookaan tankii keessa dhiibuuf oolchuun, pneumatic motor yookaan turbine oofuuf gadhiisuu."@om . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Humna Caasaa Dijitaalaa Bilisummaa"@om . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Micro-Grids Direct Current (DC)"@om ;
+    skos:definition "Loss efficiency jijjiirama DC-to-AC hambisuu, node kuusaa dijitaalaa, meeshaa networking, fi ibsa voltii gadi aanaa kallattiin solar array irraa humna kennuu."@om . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arkiiteektara Node Off-Grid"@om ;
+    skos:definition "Server cluster naannoo kan humna gadi aanaa fayyadamu kan madda renewable bilisaan oofamu dizaayinii gochuun uptime dhaabbataa kan kuusaa beekumsaa decentralized mirkaneessuu."@om . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Emp-Resilient & Shielding Analog"@om ;
+    skos:definition "Infrastruktuurii fi Faraday shielding kan controller enjii fi meeshaa kuusaa daataa solar flare yookaan electromagnetic disruption irraa eeguuf dizaayinii ta'e."@om . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dhaloota Decentralized fi Micro-Gridoota"@om . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Solar Arrays Hawaasaa Qabate"@om ;
+    skos:definition "Funaansa solar sadarkaa naannoo kan ownership cooperative ittiin bulu, humna naannoo qooduun grid utility daldalaa irratti hirkachuu malee."@om . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Funaansa Qilleensaa Sadarkaa Xiqqaa"@om ;
+    skos:definition "Turbine qilleensaa open-source salphaatti suphamu (fkn axial flux generator kan blade muka irraa tolchame) fayyadamuun humna naannoo uumuu."@om . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Daldala Enjii Peer-to-Peer (P2P)"@om ;
+    skos:definition "Ledger decentralized kan ijaarsa ollaa enjii dabalataa ofumaan qoodachuu fi wal madaalchisuu dandeessisu."@om . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teknooloojii Mekaanikaa fi Mijataa"@om . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pompii Hydraulic Ram"@om ;
+    skos:definition "Enjii kinetic bishaan yaa'u fayyadamuun bishaan kana keessaa qaama tokko elektirikii alaa malee ol fageenyaan dhiibuu."@om . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meeshaalee Biskileetii & Kinetic"@om ;
+    skos:definition "Enjii kinetic namaa fayyadamuun meeshaalee mekaanikaa (blender, grain mill, washing machine) direct drive belt ittiin oofuu."@om . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pompii Mekaanikaa Qilleensaan Oofamu"@om ;
+    skos:definition "Windmill multi-bladed aadaa kan bishaan boolla irraa ol fudhachuuf yookaan haroo qilleensaan guutuuf kallattiin oolu, jijjiirama elektirikii guutummaatti darbuu."@om . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meeshaalee Manaa fi Ol'aantummaa Fe'umsaa"@om . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meeshaalee Drive Mekaanikaa"@om ;
+    skos:definition "Meeshaalee \"smart\" kallattiin mekaanikaa (fkn washing machine miila ittiin oofamu, grain mill harkaan oofamu) akka hojjetan dizaayinii gochuun grid irratti hirkachuu hambisuu."@om . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Nyaataa Thermal Mass"@om ;
+    skos:definition "Refrigeration compressor enjii baay'ee fayyadamu irraa gara \"Zeer\" pots passive (qabbaneessuu) fi root cellar biyyee gadi fagoo kan nyaata badaa kuusuuf."@om . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hubs Bilcheessuu Solar-Thermal"@om ;
+    skos:definition "Evacuated tube collector yookaan parabolic concentrator fayyadamuun enjii ho'aa guddaa daakuu fi danfuuf kennuu, ho'isuu elektirikii resistive darbuu."@om . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ho'isuu Bishaanii Muka Ibiddaan"@om ;
+    skos:definition "Stove muka keessatti loop bishaanii lammaffaa dabaluun bishaan ho'aa mana keessaa fi ho'isuu lafa raadiyee akka byproduct ho'isuu qorraa ji'aa barbaachisaa ta'e kennuu."@om . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meeshaalee Deebisuu Ho'a Xurii"@om ;
+    skos:definition "Drain dishwasher fi shower irratti heat exchanger kaa'uun enjii ho'aa kan yeroo baay'ee sewer keessa badu qabachuu fi irra deebi'anii fayyadamuu."@om . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jijjiira Meeshaalee DC Voltii Gadi Aanaa"@om ;
+    skos:definition "Infrastruktuurii mana keessaa 12V/24V DC akka ta'u standard gochuun ibsa LED, refrigeration, fi laptop kallattiin baattirii solar irraa humna kennuu, jijjiirama AC/DC inverter badaa malee."@om . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Thermal Phase-Change Material (PCM)"@om ;
+    skos:definition "Salt hydrate yookaan paraffin wax addaa meeshaa bilcheessuu fi ho'isuu keessatti dabaluun enjii ho'aa kuusuu kan halkan dhaabbataan gadhiisu."@om . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ho'isuu Bishaanii Gravity-Fed"@om ;
+    skos:definition "Tankii baallii irraa aduun ho'ifame kan gravity-fed ittiin dhiifamu fayyadamuun, pompii bishaanii elektirikii fi sirna pressure barbaachisummaa hambisuu."@om . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Blower-Door fi Ijaarsa Keessoo Qilleensa Cufuu"@om ;
+    skos:definition "\"Meesshaa\" qaama ijaarsaa; qilleensa seenuu hambisuu fi humna ho'isuu/qabbisuu ijoo xiqqeessuun effisiinsii annisaa dabaluu, annisni amma hin oomishamne."@om . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sentrifugii Saayikiloonii fi Mashiinaa"@om ;
+    skos:definition "Sentrifugii effisiinsii olaanaa, humna namaatiin ykn mootora RPM gadi-aanaatiin hojjetamu uffata dhiqamu irraa bishaan baasuuf fayyadamuun, annisa goggogsa mashiinaa itti aanuuf barbaachisu hir'isuu."@om . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biomass fi Annisaa Ho'aa Regenerative"@om . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biogaasii Xiqqaa (Digester)"@om ;
+    skos:definition "Hafteen nyaataa fi huuman namaa anaerobikiin bosonaa methane qabachuun, bobaa nyaataa of-danda'e, grid ala ta'e dhiyeessuu."@om . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agroforestirii Coppice Qoraan Bobaa"@om ;
+    skos:definition "Muka saffisaan guddatu (akka Willow ykn Hazel) sirna naanna'uun oomishamu, hundee hin ajjeesuun bobaa argachuuf bulchuu."@om . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jeneraattorii Gaasii Muka (Syngas)"@om ;
+    skos:definition "Biomaasii hafuuraa pyrolysiin gaasii gubatuutti jijjiiruun, mootora gubaa keessaa ykn jeneraattorii yeroo dheebuu humnaa cimaa keessatti hojjechuu danda'u."@om . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walitti Makamuu Biyoolojikaa fi Ho'aa"@om . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biofuelii Algaa fi Photobioreactor"@om ;
+    skos:definition "Sanyii algaa lipid olaanaa qabu sirna bishaanii cufaa keessatti biqilchuun, gubaa lafaa hin balleessuun biodiesel itti fufiinsaan oomishuu."@om . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seelii Kuruu Mikiroobii (Humna Biqiltuu)"@om ;
+    skos:definition "Mikiroobii biyyee fi hundee biqiltuu lubbuu qabaa irraa elektiroonii dabarsuun annisa bio-elektirikii voltii gadi-aanaa itti fufiinsaan argachuu."@om . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Termoodinaamiksii Dachee"@om ;
+    skos:definition "Topograafii qaamaa (massii ho'aa, bishaan, fi daannoo qilleensaa fayyadamuun) annisa ho'aa qajeelchuuf qopheessuun, kuusaa qorraa passivii fi kiyyoo aduu uumuu."@om . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Waliigaltee Ho'aa Beeyladaa"@om ;
+    skos:definition "Mana beeyladaa fi mana namaa caasaa tokkoon walitti hidhuun, ho'a metabolikii beeyladaa naannoo irraa argamu nagaan qabachuu fi fayyadamuu."@om . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Insuleeshinii Orgaanikii Olaanaa"@om ;
+    skos:definition "Qilleensa bio-materiaalii (rifeensa hoolaa, hemp, caffee) keessa jiru fayyadamuun, annisa ho'aa bakka ho'isuu ykn qabbisuuf barbaachisu baay'ee hir'isuu."@om . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sassaabuu Mekaanikaa fi Kinetic Olaanaa"@om . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Annisaa Piezoelectric Qabachuu"@om ;
+    skos:definition "Materiaalii dhiibbaa miira qabu karaa miilaa, daandii ykn bakka namni baay'een keessa darbu keessa galchuun, miila namaa fi sochii gara impulsiin elektirikii fayyadamuutti jijjiiruu."@om . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jeneraattorii Termoelectric (TEG)"@om ;
+    skos:definition "Moduulii Seebeck fayyadamuun, garaagarummaa ho'aa (fkn gubaa ho'aa fi ujummoo bishaanii qorraa gidduu) kallattiin elektirikii DCtti jijjiiruu."@om . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Annisaa Atmosfirii Qabachuu"@om ;
+    skos:definition "Chaajii elektirikii statikii atmosfirii irraa ykn garaagarummaa lafa fi caasaa ol-ka'e geessituu gidduu qabachuuf mala qorachuu."@om . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cimina Dhiibbaa Haayidrolikii Guddisuu"@om ;
+    skos:definition "Silindarii dhangala'aa passivii xiqqaa fayyadamuun, elektirikii malee hojii cimaa akka muka baquu ykn cabsee dhiibuu humna mekaanikaalii guddisuu."@om . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Annisaa Qilleensaa Ji'oomitirii Jijjiiramu"@om ;
+    skos:definition "Balaa turbayinii qilleensaa elektirooniksii malee mekaanikiin jijjiiramuun, saffisa qilleensaa baay'ee garaagaraa keessatti RPM gaarii eeguuf qopheessuu."@om . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fooyya'iinsa Sirnaa fi Qoodinsa"@om . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaskadee Ho'aa (Bulchiinsa Exergy)"@om ;
+    skos:definition "Infraastirakchara karoorfachuun, ho'a sadarkaa olaanaa dursa hojii industirii irratti fayyadamu, sana booda ho'a sadarkaa giddu-galeessaa ho'isuuf, ho'a sadarkaa gadi-aanaa immoo qilleensa mana biqiltuu bulchuuf kaskadee gochuu."@om . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Insuleeshinii Uumamaa Annisaa Dense (Vacuum fi Aerogel)"@om ;
+    skos:definition "Insuleeshinii aadaa caffee/fiber waliin materiaalii aerogel-fakkaataa effisiinsii olaanaa (fkn clay silica-baay'ee) walitti makuun, sadarkaa \"super-insulation\" argachuu."@om . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qabbisuu Raadiyantii Passivii (Radiatorii Samii)"@om ;
+    skos:definition "Paanaalii dhiibbaa filannoo qaban gara kuusaa qorraa deep-space qajeelchan fayyadamuun, guyyaa ho'aa fi aduu baay'ee keessatti dhangala'aa passiviin qabbisuu."@om . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bireekii Rejeneratiivii Sirna Mashiinaa"@om ;
+    skos:definition "Sirna pulley fi gear dhaabbachuu ykn gadi bu'uu keessatti annisa badu qabatanii, meeshaa fe'umsaa keessatti fayyadamuuf qopheessuu."@om . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Haayidiroojiinii Elektrolitikii"@om ;
+    skos:definition "Sirna naannoo, grid ala ta'e annisa aduu/qilleensaa dabalataa fayyadamuun bishaan gara haayidiroojiiniitti addaan baasuun, kuusaa bobaa yeroo dheeraaf, fuel cell ykn gubaa keessatti fayyadamuuf."@om . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meeshaalee Irra Deebi'anii Itti Fayyadamuu fi Xurii gara Annisaatti Jijjiiruu"@om . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alternatorii Foyya'aa fi Stator Rewinding"@om ;
+    skos:definition "Alternatorii konkolaataa gatame gara jeneraattorii maagneetii dhaabbataa (PMG)tti jijjiiruun, annisa qilleensaa ykn bishaanii grid ala ta'e oomishuuf."@om . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pyrolysis Hafuuraa gara Annisaatti"@om ;
+    skos:definition "Hafuura qonnaa, biolojii fi hin foyya'amne naannoo oksijiinii gadi-aanaa fi ho'a olaanaa keessatti hojjechuun, syngas gubatu fi bio-oil baasuu."@om . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jijjiirraa Qilleensa Geothermal (Ujummoo Lafaa)"@om ;
+    skos:definition "Ujummoo qilleensaa daandii qorraa gadi fagoo awwaaluun, ho'a lafaa dhaabbataa fayyadamuun bulchiinsa qilleensaa passivii, annisa zeeroo."@om . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biomaasii Fotosinteetikii Guddisuu"@om ;
+    skos:definition "Biqiltuu C4 saffisaan guddatu, battalaa biolojikii dense, rejeneratiivii ho'aaf qopheessuun kaayyeffachuun biqilchuu."@om . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baattirii Kinetic Flywheel"@om ;
+    skos:definition "Wheelii sibiilaa ykn simintoo guddaa, friction gadi-aanaa qabu fayyadamuun, annisa kinetic mekaanikaalii yeroo gabaabaaf hojii mekaanikaalii olaanaaf kuusuu."@om . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bilisummaa Bishaanii fi Haayidiroolojii"@om ;
+    skos:definition "Kunniin dirree kanaa walitti qabuu, qulqulleessuu, fi eeguu qabeenya bishaanii gargar-ba'e irratti xiyyeeffata. Sirna passiivii fi walitti makamuu ikooloojii, nageenya bishaanii dhaabbataa kan ujummoo mootummaa irraa bilisa ta'e mirkaneessuuf dursa kennuun xiyyeeffata."@om . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sassaabuu Passiivii fi Hojii Laafaa"@om . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii Keyline fi Swale"@om ;
+    skos:definition "Mala dachee bocuu bishaan roobaa lafa irra suuta'isu, keessa galchu fi facaasuun, biyyee passiviin jiisuu fi aquiferii guutuu."@om . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arkiiteekchara Bishaan Roobaa Qabachuu"@om ;
+    skos:definition "Irraa mana, diverterii first-flush fi cisternii naannoo qopheessuun, rooba qabachuu fi kuusuu fayyadama manaa."@om . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Haroo Fixee fi Qilleensa Qabachuu"@om ;
+    skos:definition "Infraastirakchara teeknoolojii gadi-aanaa condensation fi topograafii naannoo fayyadamuun, naannoo goggogaa keessatti jiisaa atmosfirii qabachuu."@om . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qulqulleessuu fi Calaluu Uumamaa"@om . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Filtarii Cirracha fi Cilaqaa Biolojikii"@om ;
+    skos:definition "Sirna filtarii sadarkaa hedduu, elektirikii malee, cirracha, cirracha qulqulluu fi biochar activated fayyadamuun, saamuda fi sibiilaa ulfaataa balleessuu."@om . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phytoremediation fi Siree Reed"@om ;
+    skos:definition "Biqiltuu bishaanii addaa fi ikoolojii lafa jiisaa fayyadamuun, bishaan greywater nagaan filtaruun qonnaaf deebisanii fayyadamuu."@om . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desalination fi Distillation Aduu"@om ;
+    skos:definition "Annisaa ho'aa aduu passivii fayyadamuun, bishaan qulqulluu madda soogidda ykn faalama qabu irraa hurkuu fi condensation gochuu."@om . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Nyaataa fi Agiroo-ikoolojii"@om ;
+    skos:definition "Oomisha nyaataa cimaa, galii xiqqaa qabu kan lafa gubbaa deebisu fi sassaqa suuqaa naannoo godhu irratti xiyyeeffata. Dirreen kun qonna petrookaalikaalii diddee, nageenya nyaataa dhaloota hedduu, marsaa cufaa irratti hundaa'e filata. Akkasumas kan of keessatti qabata: 16. Qonnaa fi Agiroo-ikoolojii: Qonna Jijjiiramaa: Dirreen kun jijjiirama suuta, sadarkaa-sadarkaan sirna nyaataa—qonna industrialii laafaa irraa gara polyculture perennial cimaa—irratti xiyyeeffata. Baayoloojii lafaa, adda-ba'insa jeneetikaa, fi qonna karaa jijjiirama uumamaa naannoo wajjin walitti makamuu irratti dursa kenna."@om . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qonna Waggoota Hedduu fi Bosona Nyaataa"@om . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qonnaa Syntropic fi Biqilchuu Itti Aanuu"@om ;
+    skos:definition "Arkiiteekchara bosona uumamaa fakkeessuun, sirna nyaataa oomisha olaanaa, walitti makuu, xaa'oo alaa hin barbaadne biqilchuu."@om . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Oomisha Muka Fuduraa fi Silvopasture"@om ;
+    skos:definition "Muka oomishaa beeylada dheedu waliin makuun, effisiinsii lafaa guddisuu fi orgaanikii biyyee itti fufiinsaan ijaaruu."@om . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permaculture Magaalaa fi Xiqqaa"@om ;
+    skos:definition "Oomisha nyaataa dense, closed-loop bakka dhiphoof, biqilchuu ol-ka'aa fi naanna'uu nyaataa naannoo dabalatee."@om . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusuu fi Kuusaa Gadi Fagoo"@om . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Hundee fi Kuusaa Lafaan Qabbifame"@om ;
+    skos:definition "Caasaa lafa jalaa ho'a naannoo lafaa fayyadamuun, kuduraa hundee fi midhaan cimaa yeroo qorraa keessa kuusuu."@om . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lacto-Fermentation fi Curing"@om ;
+    skos:definition "Mala kuusaa aadaa, annisa gadi-aanaa, baakteeriyaa fayyadamaa fayyadamuun, oomisha nagaan kuusuu fi qulqullina nyaataa dabaluu."@om . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Goggogsa Aduu fi Aara"@om ;
+    skos:definition "Mala passivii jiisaa hir'isuun, fuduraa, foon fi biqiltuu waraabessaa waggaa hedduuf nagaan kuusuu."@om . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teeknooloojii Odeeffannoo fi Bilisummaa Daataa"@om ;
+    skos:definition "Kunniin dirree kanaa caasaa dijitaalaa raabsa beekumsaa dhaabbataa, hin jijjiiramneef barbaachisu hundeessa. Kapitaalizimii hordoffii diddee, iccitii, dhaabbatummaa kiriptograafikii, fi dhugaa namaa barreesse irratti dursa kenna."@om . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Dhaabbataa fi Kuusaa Decentralized"@om . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Galmee Daataa Dhaabbataa"@om ;
+    skos:definition "Teeknooloojii blockweave deentralaayizii (akka Arweave) fayyadamuun, beekumsa ijoo waggaa 250+ serverii giddu-galeessaa malee eeguu mirkaneessuu."@om . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ijaarsa Maallaqa Hin Fudhanne"@om ;
+    skos:definition "Pilaatfoormii dhuunfaa-durtii irratti hundaa'an, daataa fayyadamaa oomisha hin ta'u jedhanii hojjetan."@om . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mana Kitaabaa Dijitaalaa Mootummaa (D-Libraries)"@om ;
+    skos:definition "Kuusaa adda hin baafamne, addunyaa irratti dhaqqabamuu danda'u, kitaabotaan, barreessitootaan, fi galmeessitoota daataatiif qophaa'e, barreeffamoota uummataa fi seenaa eeguuf."@om . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qulqullina Beekumsaa fi Caasaa Networkii"@om . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maddaa Barreeffama Namaa (D-SAFE)"@om ;
+    skos:definition "Sirna mirkaneessaa pilaatfoormiiwwan qofa qabiyyee nama barreesse raabsan mirkaneessu, iddoo qulqulluu faalama AI fi uumamaa irraa bilisa ta'e uumuu."@om . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sooftiweerii Naannoo-Durtii fi Off-laayinii"@om ;
+    skos:definition "Aplikeeshiniiwwan guutumaan guutuutti off-laayinii hojjetan, yeroo quunnamtii argame qofa networkii peer-to-peer deentralaayizii waliin walsimu."@om . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Noodoota Ofii Keessatti Qabatan fi Networkii Mesh"@om ;
+    skos:definition "Hawaasota ijaarsa daataa naannoo isaanii ofii isaaniitiin qabachuu fi raadiyoo naannoo fi raawtaroota mesh fayyadamuun quunnamuu dandeessisuu."@om . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fayyaa fi Yaala Waliigalaa"@om ;
+    skos:definition "Sirna yaalaa giddu-galeessa, sassaqa suuqaa irratti hirkate irraa gara kunuunsa ittisa naannoo, yaala biqiltuu, fi hojii fayyaa hawaasaan buluutti ce'uu."@om . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qoricha Biqiltootaa fi Apothecary"@om . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Guddifachaa Qorichaa Biqiloota"@om ;
+    skos:definition "Farmakoopii naannoo (tinkicha, salve, pooltiis) guddifachuu, bosona keessaa sassaabuu fi qopheessuu, tajaajila fayyaa jalqabaaf."@om . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maayiko-Mediisiinii"@om ;
+    skos:definition "Gosa fangasii addaa deeggarsa ittisa qaamaa, fayyaa sammuu, fi ittisa baakteeriyaaf fayyadamuu."@om . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Beekumsa Fayyaa Dhaloota Gidduu"@om ;
+    skos:definition "Beekumsa fayyaa aadaa naannoo fi qoricha uummataa eeguu fi hojjechuu."@om . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eegumsa Dhukkuba Ittisuu fi Fayyaa Qaamaa"@om . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nyaata Akka Qorichaatti (Of-danda'uu Nyaataa)"@om ;
+    skos:definition "Nyaata nyaataa baay'ee qabu, naannoo irratti ittiin buddeeffame, fi hin qulqulleeffamne fayyadamuun fayyaa meetaabolikii ijoo eeguu."@om . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Muuxannoo Qaamaa fi Hiikuu Miidhaa"@om ;
+    skos:definition "Hojii hawaasaa sirna narvii walballeessuu sirreessuu fi miidhaa waliigalaa yookaan dhuunfaa keessaa baasuu."@om . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ulmaa fi Kunuunsa Dhuma Jireenyaa Deentralaayizii"@om ;
+    skos:definition "Hawaasa keessatti da'umsa fi du'a deeggaruu, dhaabbilee guddaa irraa hojjettoota naannoo irratti hundaa'uun."@om . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Barnoota fi Barnoota Gargar-ba'e"@om ;
+    skos:definition "Beekumsi fi dandeettii akkamitti dhaloota gidduu dabarfamu irra deebi'ee ibsuu, mana barumsaa sadarkaa irraa kan jijjiirame irraa gara barachuu muuxannoo, of-qajeelchuu, fi hawaasa wajjin walitti makameetti ce'uu. Akkasumas kan of keessatti qabata: 34. Barnoota fi Dabarsa Dandeettii: Beekumsa gara fuulduraatti akkamitti bu'aadhaan dabarsuu irratti xiyyeeffata."@om . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Barnoota Muuxannoo fi Ol'aantummaa"@om . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Barnoota Hin Barreessine fi Barnoota Ofii Bulchuu"@om ;
+    skos:definition "Barattoonni fedhii uumamaa isaanii hordofuu hayyamuu, barnoota jireenya hawaasaa fi daldala guyyaa guyyaa waliin makuu."@om . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mana Barumsaa Bosonaa fi Barnoota Iddoo Irratti Hundaa'e"@om ;
+    skos:definition "Barnoota guutumaan guutuutti biyooressa naannoo keessatti hundeeffachuu, ikooloojii, biqiloota, fi lubbuu dandeessisuu akka beekumsa bu'uuraa barsiisuu."@om . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Leenjii Garee Hojii"@om ;
+    skos:definition "Gorsa kallattii harkaan hojjetamu deebisuu, ogummaan (ijaarsa, qonna, koodii) hojii dhugaa addunyaa irratti fayyadamuun barsiifamuu."@om . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Syllabus Open-Source"@om . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qoodinsa Ogummaa Deentralaayizii"@om ;
+    skos:definition "Pilaatfoormii fi wiirtuu hawaasaa beekumsa hojii daldalaa, eegumsa dhaabbilee fi dhiibbaa maallaqaa malee qooduuf."@om . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dabarsa Beekumsaa Dhaloota Gidduu"@om ;
+    skos:definition "Jaarsoliin beekumsa seenaa, aadaa, fi hojii gadi fagoo dhaloota haaraa dabarsoodhaaf carraa qindaa'e uumuu."@om . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Saayinsii Meeshaalee fi Oomisha Teeknooloojii Gadi Aanaa"@om ;
+    skos:definition "Mala oomishaa naannoo meeshaalee fi meeshaalee barbaachisoo, elementoota uumamaa, deebi'ee fayyadama qullaawaa, fi adeemsa sassaqa suuqaa addunyaa malee suphamuu danda'uuf dursa kennuun hundeessuu. Akkasumas kan of keessatti qabata: 35. Saayinsii Meeshaalee fi Oomisha Teeknooloojii Gadi Aanaa (Olaanaa): Qindeeffama fi qulqulleessuu meeshaalee sadarkaa naannootti irratti xiyyeeffata."@om . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Metallurgy Naannoo fi Forging"@om . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deebisuu Caccaa fi Xixiqqaan Ulee Baasuu"@om ;
+    skos:definition "Sibiila gatame (aluminiyeemii, sibiila) deebisanii baasuun, bobba'aa aduu yookaan biyoomaasii naannoo ho'aa fayyadamuun kuusaa fayyadamu uumuu."@om . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tumtuu Sibiilaa fi Oomisha Meeshaa"@om ;
+    skos:definition "Meeshaalee harkaa ijoo, meeshaalee qonnaa, fi meeshaalee ijaarsaa humna xiqqaadhaan harkaan tumuu."@om . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hojii Sibiilaa Qorraa"@om ;
+    skos:definition "Sibiila humna qaamaa, rivetii, fi dachaa fayyadamuun bifa kennuu fi hojjechuu, weldii humna guddaa barbaadu malee."@om . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Polymers Uumamaa fi Ogummaa Biyyee"@om . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bio-Pilaastikii fi Mycelium Hojii"@om ;
+    skos:definition "Pilaastikii petroleum irraa oomishamu bakka bu'uuf, starchii, xurii qonnaa fi networkii fangasii fayyadamuun pilaastikii biyyee keessatti bosona'u qopheessuu."@om . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ulee Dhagaa fi Dhagaa Caccabaa"@om ;
+    skos:definition "Oomisha ulee naannoo keessatti, foddaa aduu pasiivii, kuusaa dhangala'aa fi ulfaatina ho'aa qopheessuuf."@om . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seeraamiksii fi Meeshaa Biyyee"@om ;
+    skos:definition "Kuusaa nyaataa, calaluu bishaanii fi daagaa ibidda ho'aa qopheessuuf, suphee naannoo keessaa fayyadamuu."@om . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Uffata fi Oomisha Uffata Naamusa Qabu"@om ;
+    skos:definition "Faashinii saffisaa fi mikiroo-plaastikii irraa fagaatee, oomisha uffata naannoo, baayoloojii irratti hundaa'e, kan yeroo dheeraa, suphaa, fi adeemsa uumamaa irratti xiyyeeffatu."@om . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fibers Regenerative"@om . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fibraa Bast (Hemp, Flax, Nettle)"@om ;
+    skos:definition "Fibraa biqiltootaa baay'ina olaanaa fi cimaa kennan, xaa'oo petroolii malee fi bishaan muraasa qabu oomishuu fi qopheessuu."@om . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fibraa Bineensotaa Naamusa Qabu"@om ;
+    skos:definition "Wool, alpaca fi silkii, sirna dheedichaa walitti qabaa fi agroforestry keessatti nagaan fayyadamuu."@om . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hojii Goga fi Goga Uumamaa"@om ;
+    skos:definition "Goga sammuu ykn qola mukaa naannoo keessaa (tannins) fayyadamuun, keemikaala chromium summaa'aa malee goga qopheessuu."@om . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oomishuu fi Marsariitii Maraa"@om . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Loomii fi Harkaan Hiriiruu"@om ;
+    skos:definition "Loomii mukaa harkaan ijaarame fayyadamuun, uumama uffataa meeshaadhaan, bakka adda addaatti."@om . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Halluu Biqiltootaa Uumamaa"@om ;
+    skos:definition "Hidda, baala fi albuudaa (fkn madder, indigo, sibiila) fayyadamuun, dhangala'aa summaa'aa malee uffata halluu uffisuu."@om . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Suphuu Mul'ataa fi Irra Deebi'uu"@om ;
+    skos:definition "Suphuu uffataa (akka Sashiko) akka aartii ilaaluun, jireenya uffataa hanga dhumaa dheereessuu."@om . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geejjiba fi Sochii Suuta"@om ;
+    skos:definition "Loogistikii fi sochii namaa boba'aa fossilii yookaan caasaa EV walxaxaa, suphamuu hin dandeenye irratti hirkachuu malee irra deebi'ee yaaduu."@om . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Galaanaa fi Karaa Bishaanii Miidhaa Xiqqaa"@om . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fe'umsa Waaqaa fi Logistikii Qilleensaan"@om ;
+    skos:definition "Meeshaa baay'inaan galaanaa fi lagaa keessa darbuuf, teeknoolojii waaqaa fi riggingii zeeroo-emishinii fayyadamuu."@om . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Networkii Bo'oo fi Meeshaa Humna Namootaan"@om ;
+    skos:definition "Karaa bishaanii naannoo keessaa, doonii fi barge fayyadamuun, fe'umsa ulfaataa humna gadi aanaan."@om . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Harkisuu Mekaanikaa fi Beeyladaa"@om . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biskileetii Fe'umsaa fi Velomobiles"@om ;
+    skos:definition "Geejjiba humna namaatiin, ulfaatina, meeshaa fi daldala naannoo keessaaaf jijjiirame."@om . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Humna Bineensotaa Harkaa"@om ;
+    skos:definition "Loon, farda ykn harree, fe'umsa ulfaataa fageenya gabaabaa fi qotee bulaa keessatti, bakka traaktarri meeshaa hin danda'amne."@om . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geejjiba Harkisaa fi Funicular"@om ;
+    skos:definition "Topograafii uumamaa fayyadamuun meeshaa gadi buusuu ykn counterweight fayyadamuun meeshaa gaara irra ol baasuu."@om . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gatii Kennuu Kosii fi Marsaa Gadi Fagoo"@om ;
+    skos:definition "Kosii hundaa akka galtee sirna haaraatiin ilaaluu. Dirreen kun faalama jiru sirreessuu fi qubannaa namaa bu'aa summii hin qabne oomishuu mirkaneessuu irratti xiyyeeffata. Akkasumas kan of keessatti qabata: 36. Gatii Kennuu Kosii fi Marsaa Gadi Fagoo (Olaanaa): Sirna sadarkaa olaanaa, walitti makame kan bu'aa hunda marsaa cufu irratti xiyyeeffata. | 25. Gatii Kennuu Kosii fi Marsaa Gadi Fagoo (Olaanaa): Sirna sadarkaa olaanaa, walitti makame kan bu'aa hunda marsaa cufu irratti xiyyeeffata."@om . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Suphaa Biyoolojikaa"@om . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oomisha Biochar"@om ;
+    skos:definition "Xurii orgaanikii pyrolyze gochuun, kaarboonii waggaa kumaatamaaf kuusu, akkasumas bakka jireenyaa microbe biyyee baay'ee qabu ta'u."@om . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Digesters Black Soldier Fly (BSF)"@om ;
+    skos:definition "Larvae ilbiisota addaa fayyadamuun, xurii nyaataa baay'ee, proteiinii qulqulluu (lukkuuf) fi frass gabbataa ta'e saffisaan qopheessuu."@om . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Marsariitii Caasaa"@om . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii Diigamuu (DfD)"@om ;
+    skos:definition "Meeshaa fi ijaarsa, yeroo jireenya isaanii dhumuutti salphaatti diigamanii, meeshaa isaanii qulqullinaan deebi'an akka argatanitti dizaayinii gochuu."@om . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protokoolii \"Zero-Landfill\""@om ;
+    skos:definition "Waliigaltee hawaasaa fi bu'uura meeshaa, xurii bulchiinsaa 100% dhorkuu, adda baasuu fi qopheessuuf qophaa'e."@om . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Nageenya Hawaasaa fi Cimina Balaa"@om ;
+    skos:definition "Hawaasa, beekumsa, fi caasaa balaa sirnaa, balaa uumamaa, fi weerara alaa irraa eeguuf caasaa humna waraanaa mootummaa irratti hirkachuu malee. Akkasumas kan of keessatti qabata: 26. Cimina fi Itti Fufiinsa Rakkoo: Haala cimaa, itti fufiinsa qabu keessatti hojiiwwan murteessoo eeguu irratti xiyyeeffata. | 19. Cimina Balaa fi Qophii Ariifachiisaa: Yeroo rakkoo, qophii gargar-ba'e, teeknooloojii gadi aanaa qabuun hojii hawaasaa eeguu irratti xiyyeeffata."@om . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deebii Of Danda'aa"@om . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tiraajii Balaa Decentralized (CERT)"@om ;
+    skos:definition "Leenjii deebii duraa hawaasaan geggeessamu, balaa yaalaa, ibiddaa fi kufaatii ijaarsaaf."@om . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ittisa Waliinii fi Balaa Hir'isuu"@om ;
+    skos:definition "Caasaa ittisa hawaasaa rakkina malee qopheessuu, xiyyeeffannoo guddaa balaa hir'isuu, beekumsa haalaa fi daangaa eeguu irratti."@om . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Nyaataa fi Humnaa"@om ;
+    skos:definition "Sanyii aadaa, meeshaa yaalaa fi kuusaa humnaa yeroo dheeraaf, balaa sirnaa cimaa ta'eef, bakka adda addaatti eegumsa cimaa qabu qopheessuu."@om . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qunnamtii Cimaa"@om . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Raadiyoo Ham fi Relayii Gridii Alaa"@om ;
+    skos:definition "Networkii dijitaalaa yeroo kufu, addunyaa waliin qunnamuuf meeshaa fi beekumsa hojii eeguu."@om . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dead-Drop fi Ergaa Analoogii"@om ;
+    skos:definition "Yeroo hordoffii cimaa ykn kufaatii teeknoolojii, odeeffannoo murteessaa naannoo keessatti qooduuf mala nagaa, dijitaala hin taane."@om . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii fi Naamusa Permaculture"@om . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Naamusa Ijoo (Eegumsa Lafaa, Eegumsa Namaa, Qooda Haqaa)"@om ;
+    skos:definition "Dizaayinii qonnaa fi hawaasaa hunda bulchuun, fayyaa ikoolojii, kabajaa namaa fi dabalataa sirna keessatti deebisanii qooduu mirkaneessuu."@om . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Karoora Zone fi Sector"@om ;
+    skos:definition "Elementoota qonnaa iddoo irratti yeroo fayyadamaa (Zone 0 hanga 5) irratti hundaa'uun qindeessuu fi annisa uumamaa seenu (sector aduu, qilleensa, ibiddaa fi bishaaniif) tarsiimoon bulchuu."@om . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ilaalcha fi Dubbisa Bakkaa (SADIMET)"@om ;
+    skos:definition "Hojii bu'uuraa ilaalcha dheeraa fi yaadannoo (Survey, Assess, Design, Implement, Maintain, Evaluate, Tweak) gidduu seenuu qaamaa kamiifuu dura."@om . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hojii Walitti Tuuluu (Elementoota Hojii Hedduu)"@om ;
+    skos:definition "Dachee akkasitti qopheessuu, elementiin tokko tokko yoo xiqqaate hojii sadii tajaajilu (fkn haroon bishaan jiisuu, massii ho'aa fi jireenya bishaanii kennuu)."@om . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Faayidaa Edge Guddisuu"@om ;
+    skos:definition "Ikoolojii garaagaraa (akka bosona fi marga) gidduu daangaa walxaxaa, wavii qopheessuun, walitti dhufeenya irratti biodiversity fi oomisha biolojikii baay'ee dabaluu."@om . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bakka Relatiivii fi Walitti Hidhamiinsa Komponentii"@om ;
+    skos:definition "Elementoota qonnaa akkasitti kaa'uu, hafuura tokko kallattiin galtee barbaachisaa kan biraa ta'u (fkn mana lukkuu kaabaa kompostii irraa ol-ka'ee kaa'uu)."@om . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qajeelchuu Itti Aanuu Biolojikii"@om ;
+    skos:definition "Biyyee qullaa irraa biqiltuu pioneer, sadarkaa saaxoo fi dhumarratti bosona climaxitti guddachuu dachee kaayyeffachuun qopheessuu."@om . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Qilleensa Xiqqaa"@om ;
+    skos:definition "Earthwork, biqiltuu dense fi bishaan fayyadamuun, qilleensa ho'aa, qorraa ykn jiisaa naannoo uumuun, biqiltuu garaagaraa akka jiraatu gargaaruu."@om . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Annisaa Qabachuu fi Kuusuu"@om ;
+    skos:definition "Bishaan, aduu fi biomaasii yeroo baay'ee jiran qabachuun, yeroo goggogaa ykn qorraaf dachee keessatti passiviin kuusuu."@om . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Garaagarummaa Fayyadamuu fi Gatii Kennuu"@om ;
+    skos:definition "Sanyii biqiltuu fi beeyladaa baay'ee irratti hirkachuun, dhukkuba tokko ykn haala qilleensaa tokko oomisha nyaataa guutuu akka hin balleessine sirna qonnaa cimaa ijaaruu."@om . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Itti Fayyadama Permaculture Qabatamaa"@om . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaartaa Zone fi Sector"@om ;
+    skos:definition "Qajeelfama fi qorannoo elementoota qonnaa yeroo fayyadamaa fi annisa uumamaa seenu irratti hundaa'uun qindeessuu."@om . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permaculture Magaalaa fi Xiqqaa"@om ;
+    skos:definition "Buukii oomisha nyaataa dense, closed-loop bakka dhiphoo fi qonna xiqqaaf qophaa'e."@om . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Horsiisuu Beeyladaa fi Walitti Makamuu"@om . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Marga Holistic"@om ;
+    skos:definition "Barreeffama mob grazing, silvopasture fi ruminant fayyadamuun, gadi fageenya biyyee ijaaruu fi kaarboonii qabachuu ilaallatu."@om . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tractorii Lukkuu fi Bulchiinsa Ilbiisaa"@om ;
+    skos:definition "Sirna lukkuu socho'u fayyadamuun, jireenya ilbiisaa bulchuu fi gabbina orgaanikiin facaasuu ilaallatu barreeffama."@om . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Apiary fi Biqilchuu Pollinator"@om ;
+    skos:definition "Hojii kaanniisa, bulchiinsa gaaguraa fi dachee pollinator uumamaa deeggartu qopheessuu."@om . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mala Qonnaa Olaanaa"@om . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oomisha Muka Fuduraa fi Jijjiirraa Scion"@om ;
+    skos:definition "Mala bal'aa grafting muka fuduraa/nuuxii, pruning fi eeguu sanyii aadaa, qilleensaaf madaqee."@om . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mycoculture fi Walitti Makamuu Fangaasii"@om ;
+    skos:definition "Saayinsii fi hojii substrate fi lafa bosonaa sanyii fangaasii nyaatamu fi qorichaatiin rimpuu."@om . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Market Gardening fi Annuals Biointensive"@om ;
+    skos:definition "Mala oomisha kuduraa tillage gadi-aanaa, oomisha olaanaa, barcuma ol-ka'e dhaabbataa fi biqilchuu itti aanu dense fayyadamu."@om . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hojii Laafaa fi Gabbina"@om . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Earthwork Haayidrolojikii"@om ;
+    skos:definition "Buukii injinariingii swale, keyline plowing fi terracing ijaaruu, bishaan dachee keessatti passiviin qabachuu fi kuusuuf."@om . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kompostii fi Fooyya'iinsa Biolojikii"@om ;
+    skos:definition "Keemistirii fi biolojii hot composting, vermiculture (raammoo), biochar inoculation fi compost tea qilleensa qabu."@om . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bu'uura Biyyee fi Biyoolojikaa"@om . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Network Mycorrhizal"@om ;
+    skos:definition "Walitti dhufeenya fangaasii biyyee keessatti kaayyeffachuun, bioavailability nyaataa fi cimina hundee muka guddisuu."@om . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fooyya'iinsa Biolojikii Dhangala'aa (Compost Tea)"@om ;
+    skos:definition "Inoculant mikiroobii baay'ee qabu, qilleensa qabu brew gochuun, xaa'oo walitti qabame irratti hirkachuu malee biolojii biyyee balleessame saffisaan deebisuu."@om . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Naanna'uu Gabbina Bakka Irratti"@om ;
+    skos:definition "Biomaasii qonnaa irraa (coppicing, green manures) fayyadamuun, gabbina barbaachisu hunda daangaa qonnaa keessatti oomishuu, galtee alaa irraa suuta ba'uu."@om . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Waggoota Hedduu fi Itti Aanuu"@om . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Guddina Bosona Nyaataa"@om ;
+    skos:definition "Mooraa nyaatamu qopheessuu karaa biqiltuu itti aansee facaasuu, kan akka midhaan waggaa waggaan dhaabbatu yeroo nuti, fuduraa, fi qoricha dhedheeroo guddatan."@om . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agrofoorestrii Sintiroopikii"@om ;
+    skos:definition "Karoora biqiltuu marsaa guddina bosonaa waliin walsimu, sirna nyaataa baay'ee dhiyoo fi oomisha guddaa qabu kan yeroo dheeraa biyyee fooyyessu uumuu."@om . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Abbummaa fi Madaqinsa Sanyii Dhalootaa"@om ;
+    skos:definition "Sanyii haala qilleensa naannoo irratti hundaa'ee filachuu fi irra deebi'anii facaasuu, sanyii cimaa fi jijjiirama naannoo biyooressa tokkoof mijatu suuta guddifachuu."@om . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Laafaa Walitti Makame"@om . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dabaree Walitti Fufiinsa Qabu Bulchuu (Dabaree Tuuta)"@om ;
+    skos:definition "Amala bineensa bosonaa horii waliin fakkeessuu, marga akka deebi'u, kaarboonii akka kuufamu, fi gubbaa biyyee akka guddatu marsaa dabaree dhiyoo fi cimaa bulchuun."@om . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Silvoopaastarii"@om ;
+    skos:definition "Lafa tokkicha irratti horii fi muka waliin guddifachuu, oomisha lafaa, fayyadama bineensaa, fi tasgabbii qilleensa xiqqaa fooyyessuuf."@om . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Marsaa Cufaa Akuwaapooyikii"@om ;
+    skos:definition "Oomisha pirootiinii bishaanii (qurxummii, qurxummii qola qabu) fi biqiltuu haayidiroopooyikii walitti makuun, wiirtuu nyaataa walgargaaraa fi nyaata deebisan uumuu."@om . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meeshaalee Jijjiiramaa fi Bu'uuraalee"@om . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mashinii Xixiqqaa Mijataa"@om ;
+    skos:definition "Meeshaalee xixiqqaa, boba'aa hin baay'isne, yookaan humna namaatiin hojjetan fayyadamuu, biyyee jeequu malee fi maallaqa guddaa malee qonna sirrii ta'e hojjechuu."@om . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sensaroota Biyooressa Ijoo"@om ;
+    skos:definition "Hordoffii naannoo humna gadi aanaa fi naannoo irratti hundaa'e fayyadamuun, yaada qilleensa xiqqaa yeroo dhugaa irratti hundaa'ee bishaan fi dhiyoo biqiltuu suuta sirreessuu."@om . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Ilbiisaa fi Dhukkubaa Walitti Makame (IPDM)"@om . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Wabii Adaa Biqiloota Keessaa"@om ;
+    skos:definition "Iddoo ilbiisota faayidaa qaban (akka hovaraflii, leeswiingii, fi adaa qorqoodaa) qopheessuu, baay'ina adaa karaa uumamaa bulchuuf."@om . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deeggarsa Ittisa Biqiloota"@om ;
+    skos:definition "Cuunfaa biqiloota ittiin buddeeffame (fkn siilikaa horseteelii, asidii saalisiilikii wiiloo) fayyadamuun, ittisa midhaanii dhukkuba fi dhiphina naannoo irratti cimsuu."@om . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Iddoo Dhoksuu fi Midhaan Harkisaa"@om ;
+    skos:definition "Midhaan gatii gadi aanaa qabu karooraan facaasuun adaa midhaan nyaataa ijoo irraa harkisuu, too'annoo keemikaalaa malee madaallii naannoo eeguu."@om . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ol'aantummaa Jeneetikaa fi Sanyii"@om . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Guddifachaa Biqiloota Hirmaannaa"@om ;
+    skos:definition "Cimdaa hawaasaa keessatti waliin hojjechuun, gosa midhaanii qilleensa xiqqaa naannoo addaa irratti baay'ee gaarii ta'ee hojjetu filachuu fi fooyyessuu."@om . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baay'isuu Koonaa fi Jijjiirraa Laaqii"@om ;
+    skos:definition "Muka fuduraa ittiin qasamee milkaa'e fi qoodinsa biqiloota galmeessuu fi qooduu, sanyii aadaa naannoo irratti madaqee eeguuf."@om . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Marsariitii Qabeenyaa fi Annisaa"@om . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii Bishaan Harkaa Humni"@om ;
+    skos:definition "Lafa dhiyoo fi networkii bo'oo fayyadamuun, bishaan midhaanitti humna harkaa darbuu, sirna pampii elektirikii barbaachisummaa irraa haquu."@om . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hordoffii Biyyee Ofumaan Aduun Hojjetu"@om ;
+    skos:definition "Sensaroota humna gadi aanaa fayyadamuun jiidha fi sadarkaa nyaataa yeroo dhugaa hordofuu, karoora bishaan xiqqaa fi sirrii ta'e fayyadamuu."@om . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Oomishaa Addaa"@om . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maayiko-Agrofoorestrii"@om ;
+    skos:definition "Lafa bosonaa fi hundee mukaatti gosa fangasii nyaatamuun biqilchuu, qaama muka irraa gatame gara oomisha pirootiinii gatii guddaa qabu jijjiiruu."@om . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Waliitti Makuu Kanniisaa fi Raagaa"@om ;
+    skos:definition "Lafa qonnaa karaa kanniisa fayyaa fi ofii isaa bulchu fi raagaa bosonaa deeggaru qopheessuu, oomisha fuduraa fi kuduraa yeroo hunda mirkaneessuuf."@om . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qonna Qilleensa Xiqqaa Lafa Jalaa"@om ;
+    skos:definition "Ijaarsa lafa jalaa (akka waaliipiinii) fayyadamuun, tasgabbii ge'otermaalii passiivii fayyadamuun, yeroo biqilchaa waggaa guutuu dheereessuu."@om . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agroforestry Olaanaa fi Qonna Muka"@om . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Muka Muruu fi Citaa"@om ;
+    skos:definition "Gosa muka addaa (fkn wiiloo, heezilii, caastanii) gubbaa lafaa irraa marsaan muruu, muka hojii harkaa, qabduu meeshaa, fi bobba'aa oomishuuf, muka haadhaa hin ajjeesne."@om . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Midhaan Daandii Bal'aa"@om ;
+    skos:definition "Sarara muka hundee dheeraa yookaan muka nyaataa bal'inaan addaan ba'e midhaan aadaa yookaan marga waliin makuun, fayyadama lafaa guddisuu, hurkaa hir'isuu, fi eegumsa qilleensa kennuu."@om . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Muka Nyaata Horii (Marga Silvoopaastorii)"@om ;
+    skos:definition "Muka pirootiinii olaanaa qabu (akka mukaa, taagaasaastee, yookaan honyi lookaastii) horii nyaachisuuf yookaan \"murii gadi darbuu\" yeroo oolaa yookaan yeroo margi rafu horiif guddifachuu."@om . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Polyculture Walxaxaa fi Qilleensa Naannoo Xiqqaa"@om . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Injiniiraa Garee Biqiloota"@om ;
+    skos:definition "Garee biqiloota sadarkaa hedduu qaban adda ta'an qopheessuu, biqiltuu tokkoon tokkoon isaa tajaajila naannoo adda (fkn naayitroojinii qabachuu, kuusaa jijjiiramaa, adaa burqisiisuu) gosa fuduraa giddu-galeessaa ta'eef kennuu."@om . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Waliitti Makuu Teraa Preetaa fi Baayookaar"@om ;
+    skos:definition "Baayookaar ittiin biqilfame, daakuu lafee, fi kompoostii fayyadamuun \"biyyee gurraacha\" gadi fagoo fi cimaa uumuu, biyyee baay'ee gabbataa fi kaarboonii hir'isu kan Galaana Amaazoonii durii fakkeessu."@om . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oomisha Kuusaa Jijjiiramaa"@om ;
+    skos:definition "Biqiloota hundee dheeraa (akka komfrii, booraajii, yookaan shikoorii) karooraan guddifachuu, elementoota xiqqaa lafa jalaa baasuuf, yeroo yeroon muranii midhaan hundee gabaabaa qabuuf xaa'oo ta'u."@om . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dheereessuu Yeroo Biqilchaa Aduun Passiivii"@om ;
+    skos:definition "Mana biqiltuu hin ho'ifamne yookaan tuunneelii ol'aanaa insuleeshinii olaanaa qabu, kofa aduu yeroo oolaa waliin sirreessuun, haala qorraa keessattis nyaata cimaa oomishuu."@om . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walitti Makamuu Bishaanii fi Laafaa"@om . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qonna Chinampa fi Lafa Jiidhaa Olka'aa"@om ;
+    skos:definition "Mala Meesoo-Ameerikaa durii, odoola qonnaa gabbataa fi ofii isaa bishaaniin dhiqatu haroo bishaanii gabaabaa yookaan bo'oo keessatti ijaaruu, qarqara bishaanii fi lafaa oomisha olaanaa qabu uumuu."@om . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Traaktaroota Simbirroo Socho'an"@om ;
+    skos:definition "Mana lukkuu lafa hin qabne socho'u dirree yookaan oyruu keessa fayyadamuun, marsaa jireenya adaa hordofuu, sanyii aramaa balleessuu, fi xaa'oo naayitroojinii olaanaa iddoo barbaachisetti raabsuu."@om . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Haroo Akuwaakaltarii Deebisaa"@om ;
+    skos:definition "Haroo qonnaa maayikiroo-tiroofikii fayyadamuun, faayitoopilaankitoonii, gosa qurxummii adda addaa, bivaalvii, fi biqiloota bishaanii madaalchisuu, nyaata oomishuu fi akka kuusaa ho'aa fi baatirii bishaanii naannoo marsaa ta'ee tajaajiluu."@om . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Frameworks Imbaallataa Jijjiiramaa"@om ;
+    skos:definition "Seera bulchiinsaa deebii ekooloojii addunyaa irratti hundaa'ee ilaalamuuf fi guddachuuf qophaa'e qopheessuu."@om . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hiikuu Walitti Bu'insaa Decentralized"@om ;
+    skos:definition "Walitti bu'insa namoota gidduu fi hawaasaa hiikuuf karaa wal-faallessuu hin taane, restorative qopheessuu."@om . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aartii, Aadaa fi Ibsa Deebi'u"@om ;
+    skos:definition "Aartii, muuziqaa, fi sirna aadaa hawaasa naannoo biyooloojii fi duudhaalee isaa wajjin walitti hidhuu keessatti gahee isaanii irratti xiyyeeffata."@om . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aartii Bioregionii"@om . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aartii Halluu fi Meeshaa Uumamaa"@om ;
+    skos:definition "Aartii aadaa deebisuu, albuudaa, suphee fi halluu biqiltootaa naannoo keessaa fayyadamuun eenyummaa naannoo ibsuu."@om . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ibsa Eco-Acoustic"@om ;
+    skos:definition "Muuziqaa fi bakka taphaa, acoustics uumamaa lafaa fayyadaman, bal'ina elektiroonikii hir'isan qopheessuu."@om . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Itti Fufiinsa Aadaa"@om . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Dabarsa Jireenyaa"@om ;
+    skos:definition "Sirna hawaasaan geggeeffamu, jijjiirama jireenyaa mallattoo godhu, nama tokko gahee hawaasaa fi ekoolojii isaa keessatti dhaabu."@om . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seenaa fi Mythos Regenerative"@om ;
+    skos:definition "Eegumsa, waliin hojjachuu fi walansoo ekoolojii yeroo dheeraa kabaju seenaa haaraa uumuu."@om . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tiraajii Hawaasaa"@om . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Networkii Gargaarsa Waliinii Decentralized"@om ;
+    skos:definition "Yeroo balaa sirnaa, nyaata, meeshaa yaalaa fi bakka jireenyaa raabsuuf networkii duraan qophaa'e."@om . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qunnamtii Balaa Teeknoolojii Gadi Aanaa"@om ;
+    skos:definition "Yeroo internet/grid kufu, qunnamtiif mallattoo dijitaala hin taane, semaphore fi ergaa qaamaan geessuu leenjisuu."@om . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bu'uuraalee Ciminaa"@om . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Lubbuu Redundant"@om ;
+    skos:definition "Kuusaa meeshaa hin barbadaanne (sanyii aadaa, kiitii yaalaa) bakka adda addaatti, lola, ibiddaa fi hanna irraa eegame."@om . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Leenjii Deebii Duraa Hawaasaan Geggeessamu"@om ;
+    skos:definition "Miseensota hawaasaa hundaaf, yaala dirree, suphuu ijaarsaa fi balaa hir'isuu irratti leenjii bal'aa."@om . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Loogistikii fi Jijjiirama Sassaqa Suuqaa"@om ;
+    skos:definition "Sochii meeshaalee naannoo, naamusa qabu, fi bu'a-qabeessa uumuu irratti xiyyeeffata. Akkasumas kan of keessatti qabata: 33. Loogistikii fi Cimina Caasaa: Yeroo dheeraa dhiphina keessatti yaa'uu fi kuusaa amansiisaa ta'e mirkaneessuu irratti xiyyeeffata."@om . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logistics Naannoo"@om . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fe'umsa Humna Namootaan"@om ;
+    skos:definition "Biskileetii fe'umsaa, velomobiles fi walking-trailers fayyadamuun, meeshaa baay'ina qabu fageenya gabaabaadhaan geessuu."@om . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hubs Logistikii Kooperatiivi"@om ;
+    skos:definition "Kuusaa waliinii hawaasaan bulu, ajaja walitti qabu, humna geessuu dhuunfaa hir'isu."@om . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Supply Chain Naamusa Qabu"@om . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qunnamtii Kallattii Oomishaa fi Fayyadamaa"@om ;
+    skos:definition "Giddu-galeessaa hir'isuun, gabaa galmee banaa fayyadamuun, kaffaltii haqa qabeessa oomishaa mirkaneessuu."@om . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mallattoo Iftoomina Cost Dhugaa"@om ;
+    skos:definition "Mallattoo, cost ekoolojii, hawaasaa fi humnaa meeshaa tokkoo guutumaan ibsu qopheessuu."@om . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Iddoo Uumamaa fi Deebisuu Ikooloojii"@om ;
+    skos:definition "Uumama deebi'ee bosona godhuu, faalama sirreessuu, fi iddoo uumamaa gosa nama hin taaneef babal'isuu irratti xiyyeeffata."@om . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Babal'ina Bakka Jireenyaa"@om . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walqunnamtii Corridor"@om ;
+    skos:definition "\"Wildlife corridors\" biqachuu fi bulchuun, bineensota nama hin taane bakka eegumsa gidduu akka socho'an hayyamuu."@om . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bu'uura Pollinator Native"@om ;
+    skos:definition "Bakka jireenyaa addaa (hedgerows, insect hotels) uumuun, hir'ina pollinator naannoo deebisuu deeggaruu."@om . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deebisuu Sochii"@om . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Phytoremediation Bakka Xuraa'e"@om ;
+    skos:definition "Biqiltoota hyper-accumulator fayyadamuun, summa bakka industirii ykn brownfield dagatame keessaa baasuu."@om . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Re-wilding Vernacular"@om ;
+    skos:definition "Sanyii naannoo keessatti argamu biqachuu fi kunuunsuun, fayyaa ekosistimii seenaa deebisuu."@om . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walitti Dhufeenya Namaa fi Bineensaa"@om ;
+    skos:definition "Walitti dhufeenya naamusa qabu, hin fudhatne, fi lamaan isaaniif bu'a-qabeessa beeyladaa fi bineensa bosonaa wajjin irratti xiyyeeffata."@om . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walitti Makamuu Naamusa"@om . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gabbina Bineensaan Deeggarame"@om ;
+    skos:definition "Lukkuu, re'ee ykn sa'a, marsaa rotational to'atame keessatti fayyadamuun, sochii uumamaa isaanii keessatti fayyaa biyyee ijaaruu."@om . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gargaarsa Bineensotaa Harkaa"@om ;
+    skos:definition "Farda ykn loon, hojii humna yeroo dheeraa, elektirikii hin barbaadne, lafa addaatti barbaachisuuf fayyadamuu."@om . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Waliin Jiraachuu Bineensota Bosonaa"@om . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dhorkaa Balaa Hin Qabne"@om ;
+    skos:definition "Sirna qonnaa, daangaa uumamaa fi dhorkaa beekaa fayyadamuun, ajjeesuu mannaa midhaan eeguu dizaayinii gochuu."@om . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qopheessuu Bakka Jireenyaa"@om ;
+    skos:definition "Lafa, fedhii bineensota manaa fi adda addummaa bineensota bosonaa lamaanuu deeggaru, karaa itti yaadameen dizaayinii gochuu."@om . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qorannoo Saayinsii fi Qorannoo Banaa"@om ;
+    skos:definition "Saayinsii lammii, hojii laaboraatorii of-danda'e, fi qorannoo muuxannoo naannoo irratti xiyyeeffata."@om . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qorannoo Ofii fi Qorannoo Banaa"@om . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qorannoo Muuxannoo Naannoo Biyooloojii"@om ;
+    skos:definition "Mala \"Saayinsii\" sadarkaa gandaatti fayyadamuun fayyaa biyyee, qulqullina bishaanii fi raawwii midhaanii naannoo sana keessatti qorachuu."@om . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meeshaalee Laaboraatorii Madda Banaa"@om ;
+    skos:definition "Meeshaalee gatii gadi aanaa fi sirna olaanaa qaban (maaykirooskooppii, inkubeeteroota) qopheessuu fi dizaayinii isaanii qooduun fayyaa hawaasaa fi qorannoo qonnaaf."@om . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Saayinsii Lammii"@om . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qorannoowwan Yeroo Dheeraa Hawaasaan Geggeeffaman"@om ;
+    skos:definition "Daatii haala qilleensaa naannoo, lakkoofsa gosa lubbuu qabanii fi jijjiirama ekosistimii waa'ee dhaloota hedduu walitti qabuu."@om . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gamaggama Hiriyaa Raabsame"@om ;
+    skos:definition "Bu'aa saayinsii hawaasa adda addaa keessatti hiriyaan gamaggamuun cimina eeguuf, mana maxxansaa kan soorata fudhatu malee."@om . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Haqa Waaqaa fi Falaasama Bakkaa"@om ;
+    skos:definition "Bulchiinsa dhaloota hedduuf barbaachisu kan bu'uura falaasamaa fi haqa waaqaa qabu guddisuu irratti xiyyeeffata."@om . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Falaasama Bakkaa"@om . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Naamusa Biyooloojii"@om ;
+    skos:definition "Mirga, fayyaa fi kabaja jiraattota namoota hin taane bakka tokkoo ifatti kabajaniin naamusaa qopheessuu."@om . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yaadannoo Yeroo Gadi Fagoo"@om ;
+    skos:definition "Murtii yeroo nama tokkoo bal'isuuf kan qophaa'e, waggoota kumaatamaa dhufaniif eegumsa uumuuf."@om . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eegumsa Hafuuraa"@om . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kabajaa Qabeenya Waliinii"@om ;
+    skos:definition "Aadaa fi amantii qabeenya waliinii qulqulluu jedhanii ilaalan, dhuunfaa irraa eeguuf."@om . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hojii Qulqulluu"@om ;
+    skos:definition "Suphaa fi of-kennuu gara kunuunsaa, suphaa fi eegumsaatti akka amantii qulqulluutti guddifachuu."@om . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cimina Baay'ee Barbaachisaa"@om . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protokoolii Degradation Graceful"@om ;
+    skos:definition "Sirni humna gadi aanaa fi harkaan hojjetuutti, yeroo galtee sadarkaa olaa kufu, akka deebi'uuf sagantaa ykn dizaayinii qabu."@om . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deebii Analoogii"@om ;
+    skos:definition "Beekumsa murteessaa, sirna hojii fi galmee murteessaa, bifa dijitaala hin taane, hin barbadaanne (fkn dhagaa, microfilm, maxxansa) irratti eeguu."@om . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Itti Fufiinsa Sirnaa"@om . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kuusaa Maallaqaa Decentralized"@om ;
+    skos:definition "Qabeenya waliinii fi galmee qabeenya murteessaa, bakka geograafii adda addaatti garagalchaa kuusuu."@om . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Modularization Bu'uura Balaa"@om ;
+    skos:definition "Sirna murteessaa (bishaan, humna) moduulii of danda'an, adda ba'anii suphaman ykn jijjiiramanitti dizaayinii gochuu."@om . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Iddoo Biyooloojii Jaallatu fi Jijjiirama"@om . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii Acoustic Ecology"@om ;
+    skos:definition "Bakka keessaa soundscape sochii ittiin too'achuuf dizaayinii gochuu, tasgabbii, xiyyeeffannaa, yookaan walitti dhufeenya hawaasaa guddisuu."@om . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lightscapes Circadian-Aligned"@om ;
+    skos:definition "Banaa arkiiteektaraa fi ibsa keessaa kan cycle ifa uumamaa fakkeessu dizaayinii gochuun fayyaa metabolic namaa deeggaruu."@om . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jijjiiramummaa Idilee"@om . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Landscapes Keessaa Adaptive"@om ;
+    skos:definition "Bakka keessaa darbii fi meeshaa modular salphaatti reconfigurable ta'een kan fedhii hawaasaa jijjiiramaa gidduu ijaarsa caasaa malee tajaajilu uumuu."@om . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Spatial Logic Vernacular"@om ;
+    skos:definition "Seenaa duraanii irraa kan fudhatame kan jireenya walitti dhufeenya hawaasaa fi bu'a qabeessummaa ho'aa uumamaan guddisu."@om . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Aadaa Suphaa fi Eeguu"@om ;
+    skos:definition "Caasaa yeroo dheeraaf eeguu falaasamaa fi hojii irratti xiyyeeffata."@om . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinagdee Suphaa"@om . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Mirga Kunuunsuu\""@om ;
+    skos:definition "Suphaa bakka buusuun caalaa salphisuuf, dambii hawaasaan qabame fi qabeenya waliinii (mana meeshaa liizii, qaama bakka bu'aa) dhaabuu."@om . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Daatii Kunuunsa Tilmaamaa"@om ;
+    skos:definition "Joornaalii fi galmee hawaasaan qoodame fayyadamuun balaa meeshaalee tilmaamuu fi duraanuu."@om . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Suphaa Akka Hojii Hawaasaa"@om . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaafee Suphaa fi Gareewwan Ogummaa"@om ;
+    skos:definition "Dandeettii suphaa meeshaa, elektirikaa fi ijaarsaa dabarsuuf bakka hawaasaa uumuu."@om . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kunuunsa Akka Aadaatti"@om ;
+    skos:definition "Kunuunsa yeroo hunda kan bu'uuraalee waliinii akka itti gaafatamummaa aadaa fi hawaasaa bu'uuraatti ilaaluu."@om . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Beekumsaa fi Kuusaa Ragaa"@om ;
+    skos:definition "Eegumsa yeroo dheeraa, hiikaa, fi dhaqqabama beekumsa barbaachisaa irratti xiyyeeffata."@om . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mootummaa Galmee"@om . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Kuusaa Analoogii"@om ;
+    skos:definition "Balaa dijitaalaa irraa eeguuf, beekumsa barbaachisaa meedia qaamaa kan hin badne (fakkeenyaaf waraqaa qulqulluu, maxxansa asiidii hin qabne) irratti argamu mirkaneessuu."@om . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eegumsa Beekumsaa Afaan Hedduun"@om ;
+    skos:definition "Beekumsa teeknikaa fi ekooloojii barbaachisaa afaanoota namoota adda addaatiin hiikuun fi eeguun, dhaqqabamaa addunyaa mirkaneessuuf."@om . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hojii Eegumsaa"@om . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Waliigaltee Arkiivarii"@om ;
+    skos:definition "Miseensota hawaasaa amanamaa kan qabeenya dijitaalaa barbaachisaa qorachuu, haaromsuu fi meedia kuusaa gara garaatti ceesisuu itti gaafataman."@om . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Eegumsa Dhaabbata Ummataa"@om ;
+    skos:definition "Dizaayinii fi daatii ekooloojii barbaachisaa dhaabbata ummataa keessatti cimsee galmeessuu fi seeraan eeguu."@om . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaartaa Feedback Loop"@om ;
+    skos:definition "Sisitimaawwan hawaasaa hunda kaartaa mul'ataa uumuun, galtee (humna, qabeenya) fooyyessuu dandeessisu adda baasuu."@om . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Walxaxummaa"@om ;
+    skos:definition "Sisitimaawwan dhaabbataa hunda irratti \"graceful degradation\" hojiirra oolchuun, kufaatii tokkoon bittaa guutuu dhorkuu."@om . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Afaan Fakkeenya Jireenyaaf"@om ;
+    skos:definition "Fakkeenya dizaayinii ijaarsaa fi hawaasaa modular waliin qoodame, bioregion adda addaatti jijjiiramu qopheessuu."@om . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Odituu Hawaasaan Hogganamu"@om ;
+    skos:definition "Hawaasni caasaa bulchiinsa isaa mataa isaa ilaaluuf fi fooyyessuuf adeemsa ifa qopheessuu."@om . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teeknooloojii Biomimetikii fi Kalaqa"@om ;
+    skos:definition "Rakkoo namaa mala jijjiirama uumamaa kan uumamaan duraan qulqulleesse fayyadamuun furuu irratti xiyyeeffata."@om . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Injineriingii Biomimeetikii"@om . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bu'a-qabeessummaa Caasaa"@om ;
+    skos:definition "Joomitirii lafee fi mukaa fayyadamuun baay'ina meeshaa xiqqaadhaan humna ba'achuu dandeessisu guddisuu."@om . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sochii Dhangala'aa fi Dabarsa Ho'aa"@om ;
+    skos:definition "Qilleensa tuullaa adurree fayyadamuun HVAC pasiivii fi of-bulchu kan ijaarsaaf uumuu."@om . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kalaqa Jijjiirama Uumamaa"@om . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Qorannoo fi Misooma Uumama Irraa"@om ;
+    skos:definition "Ademsaalee lubbuu qaban (akka guddachuu, tortoruu fi haaromuu) akka fakkeenya ijoo misooma meeshaa ykn keemikaalaa haaraa hundaaf fayyadamu."@om . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Itti Fufiinsa Qabeenyaa"@om ;
+    skos:definition "Meeshaa hunda meeshaalee naannoo sana keessatti baay'ee argamanii fi humna uumamaa irraa fayyadamuun dizaayinii gochuu, naannoo qabeenya uumamaa fakkeessuun."@om . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fayyaa Hawaasaa fi Walitti Hidhamiinsa Hawaasaa"@om ;
+    skos:definition "Fayyaa xiin-sammuu fi hawaasummaa kan itti fufiinsa hawaasaa yeroo dheeraaf barbaachisu irratti xiyyeeffata."@om . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tarsiimoo Walitti Dhufeenyaa"@om . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geggeessuu Marsaa Deebisaa"@om ;
+    skos:definition "Bakka yeroo hunda kan adabbii hin qabne, marii banaa fi miira hawaasa guutuu walitti qabuuf dhaabuu."@om . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Leenjii Deebisuu Walitti Bu'insaa"@om ;
+    skos:definition "Walitti bu'iinsa humna guddaa qabu adda baasuu fi duraan qabbaneessuu hawaasa guutuu keessatti baruu."@om . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Itisa Dhukkuba Sammuu"@om . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Beekumsa Miidiyaa fi Dhugaa Barbaaduu"@om ;
+    skos:definition "Miseensota hawaasa leenjisuun odeeffannoo uumamaa, algooriidhimii ykn gowwoomsaa adda baasanii filtaruu."@om . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Beekumsa Daangaa Qaamaa"@om ;
+    skos:definition "Daangaa qaamaa fi sammuu kaa'uu barsiisuun akka dursa nageenya waliin hojjechuuf."@om . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cimina Logistics"@om . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bulchiinsa Inventory Distributed"@om ;
+    skos:definition "Meeshaa murteessaa, kuusaa guddaa tokkoo mannaa, nodes xixiqqaa, dhokataa fi of danda'an baay'ee keessatti bulchuu."@om . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jijjiirama Geejjiba Teeknoolojii Gadi Aanaa"@om ;
+    skos:definition "Geejjiba meeshaadhaan hin taane (bineensa harkaa, sirna baatii) akka bu'uura logistikii ta'u fayyadamuu."@om . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Irra Deebi'insa Bu'uuraalee"@om . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bu'uura Modular"@om ;
+    skos:definition "Gridii bishaanii, humnaa fi qunnamtii, kutaa adda ba'an, yeroo kutaan gridii kufu of danda'anitti dizaayinii gochuu."@om . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meeshaa Of Fayyisu"@om ;
+    skos:definition "Bio-materials haaraa (fkn concrete of fayyisu ykn mycelium) fayyadamuun, balaa caasaa xixiqqaa ofumaan suphuu."@om . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Moodeela Apprenticeship"@om . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dabarsa Ogummaa Irra Deebi'aa"@om ;
+    skos:definition "Mala \"tokko ilaali, tokko hojjedhu, tokko barsiisi\" fayyadamuun, beekumsi hojii guyyaa guyyaa hawaasaa keessatti akka jiraatu mirkaneessuu."@om . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Wiirtuu Beekumsaa Garee Irratti Hundaa'e"@om ;
+    skos:definition "Dabarsa ogummaa gareewwan addaa hojii fi galmee lamaanuu bulchan irratti hundaa'uun qindeessuu."@om . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Galmeessuu Muuxannoo"@om . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hojii Galmeeffame"@om ;
+    skos:definition "Ijaarsi yookaan pirojektii hawaasaa tokkoon tokkoon isaa bifa banaa fi barbaadamuun ijaartoota dhufuuf akka galmeeffamu gaafachuu."@om . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Barnoota Seenaa Irratti Hundaa'e"@om ;
+    skos:definition "Aadaa afaanii fi agarsiisa fayyadamuun galmee teeknikaa deeggaruu, beekumsi miiraan akka hidhame mirkaneessuu."@om . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walitti Fufuu Meeshaalee"@om . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ba'uu Albudaa Naannoo Keessaa"@om ;
+    skos:definition "Albuudaa fi soogidda barbaachisoo ta'an, daldalaa fi yaalaaf, kuusaa geolojii naannoo keessaa nagaan fudhachuu fi qulqulleessuu."@om . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kataliisisii Uumamaa"@om ;
+    skos:definition "Adeemsa keemikaalaa fi oomisha industirii keessatti, mala enzaayimii irratti hundaa'e, humna gadi aanaa qabu qopheessuu."@om . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ogummaa Sirrii"@om . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Oomisha Meeshaa Aadaa"@om ;
+    skos:definition "Meeshaa harkaa qulqulleessuu, jabeessuu fi qara gochuu, akka dandeettii ijoo ijaartoota hawaasaa hundaaf."@om . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Walsimsiisa Waliin Hojjachuu"@om ;
+    skos:definition "Meeshaa fi qabsiistuu hunda akka bakka hunda keessatti hojjetuuf, hawaasni waliin waliigaltee irratti hundaa'e uumuu."@om . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirna Walitti Makame"@om . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ba'uu Nyaataa Marsaa Cufaa"@om ;
+    skos:definition "Bishaan xuraa'aa keessaa albuudaa fi nyaata baasuun qonna gabbisuu, bakka biraatti ba'uu qabeenyaa hir'isuu."@om . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Humna Xurii Irraa Deebisuu"@om ;
+    skos:definition "Adeemsa ho'aa ykn orgaanikii olaanaa fayyadamuun, xurii bulchiinsaa hin dande'amne irraa humna qulqulluu baasuu."@om . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Injinooringii Marsariitii"@om . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii Diigamuu"@om ;
+    skos:definition "Meeshaa fi ijaarsa hunda, yeroo jireenya isaanii dhumuutti salphaatti gara meeshaa dhalootaatti deebi'u akka danda'anitti dizaayinii gochuu."@om . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Herrega Yaa'ii Meeshaa"@om ;
+    skos:definition "Fayyadama meeshaa hunda yeroo qabatamaan galmeessuun, qabeenyi tokko illee akka hin badne mirkaneessuu."@om . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Caasaa Bulchiinsa fi Dhaabbilee"@om ;
+    skos:definition "Eenyu aangoo qaba, sadarkaa kamitti, fi dhaabbileen, seerota fi qabeenyi waliinii akkamitti akka hundeeffamanii fi jijjiiraman."@om . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mala Murtii Kennuu"@om ;
+    skos:definition "Gareen murtii akkamitti akka ga'u: filannoo, waliigaltee fi walii-murtii, boca marii, fi murtiin sirrii ta'uu isaa mirkaneessu."@om . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baajata Hirmaannaa"@om ;
+    skos:definition "Miseensonni hawaasaa baajata waliigalaa akkamitti ramadamu kallattiin murteessu."@om . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dizaayinii Meechaa fi Sirnaa"@om ;
+    skos:definition "Seera fi deebii sirnaa bu'aa gaarii akka argatuuf of-qajeelchuun dizaayinuu."@om . # wire:9223360844356626396

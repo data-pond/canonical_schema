@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.0",
+  "id": "lcc",
+  "name": "Library of Congress Classification",
+  "description": "LCC notation identifying this subject classification.",
+  "schemeUri": "https://w3id.org/worldbibliotech/schemes/lcc/",
+  "uriScheme": "LCC:{{originalId}}",
+  "linkedDataUri": "https://id.loc.gov/authorities/classification/{{originalId}}",
+  "governingBody": "Library of Congress",
+  "rightsHolder": null,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "language": "en",
+  "origin": "official",
+  "status": "active",
+  "source": null,
+  "versions": [
+    {
+      "path": "files/lcc/lcc-2026-12-17-22faa656.ttl",
+      "mediaType": "text/turtle",
+      "sha256": "22faa656ebe7c4c513869ad7554135aa9a81ed79bc461ff8177688fd72741c08",
+      "bytes": 3265282,
+      "conceptCount": 8899,
+      "origin": "official",
+      "versionLabel": "2026-12-17",
+      "originalName": "lcc-2026-12-17-22faa656.ttl",
+      "addedAt": "2026-12-17T05:27:47.500Z",
+      "arweaveTxId": null,
+      "publishedAt": null
+    }
+  ]
+}

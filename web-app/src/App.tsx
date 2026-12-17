@@ -99,9 +99,20 @@ export const App: Component = () => {
     savePreference('lang', lang);
   };
 
+  const [readLangs, setReadLangs] = createSignal(readPreference('languages').split(',').filter(Boolean));
+  const chooseReadLangs = (langs: string[]) => {
+    setReadLangs(langs);
+    savePreference('languages', langs.join(','));
+    setRequestedComparison(undefined);
+  };
+  // Undefined until the visitor uses the comparison list: their second language then applies.
+  const [requestedComparison, setRequestedComparison] = createSignal<string>();
+
   const [favourite, setFavourite] = createSignal(readPreference('system'));
   const isDeepLink = Boolean(initial.system || initial.concept || initial.schemeId || initial.view === 'bridges');
-  const [welcomeOpen, setWelcomeOpen] = createSignal(!isDeepLink && !favourite());
+  const [welcomeOpen, setWelcomeOpen] = createSignal(
+    !isDeepLink && (!favourite() || readLangs().length === 0),
+  );
 
   const [viewMode, setViewMode] = createSignal<'explorer' | 'bridges'>(initial.view);
   const [bridgeTargetFilter, setBridgeTargetFilter] = createSignal<string | undefined>(undefined);
@@ -265,11 +276,15 @@ export const App: Component = () => {
     return scheme.languages[0] ?? 'en';
   });
 
-  const [requestedComparison, setRequestedComparison] = createSignal('');
   const comparisonOptions = createMemo(() =>
     (activeLoaded()?.scheme.languages ?? []).filter((lang) => lang && lang !== activeLang())
   );
-  const comparisonLang = () => comparisonOptions().includes(requestedComparison()) ? requestedComparison() : '';
+  const comparisonLang = () => {
+    const options = comparisonOptions();
+    const requested = requestedComparison();
+    if (requested !== undefined) return options.includes(requested) ? requested : '';
+    return readLangs().find((lang) => options.includes(lang)) ?? '';
+  };
 
   createEffect(() => {
     const sys = activeSystemId();
@@ -674,7 +689,9 @@ export const App: Component = () => {
           lang={siteLang()}
           detected={detected}
           favourite={favourite()}
+          languages={readLangs()}
           onLang={chooseLang}
+          onLanguages={chooseReadLangs}
           onChoose={chooseFavourite}
         />
         <ProjectFooter />

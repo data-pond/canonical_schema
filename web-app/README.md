@@ -4,7 +4,8 @@ SolidJS SKOS classification explorer for `@the_library/canonical-schemas`, model
 
 ## Features
 
-- **Welcome screen** (`Welcome.tsx`): shown on the first visit to `/`. The visitor picks a favourite classification system and can read the news. The favourite opens directly on later visits; "Welcome & news" in the toolbar reopens the screen. Links that name a system or concept skip it.
+- **Welcome screen** (`Welcome.tsx`, `WelcomeLanguages.tsx`): three steps on the first visit to `/`. The visitor picks a favourite language, says whether they read one language or more (and which), then picks a classification system beside the news. Links that name a system or concept skip it; "Welcome & news" in the toolbar reopens it on the last step.
+- **Saved preferences** (`preferences.ts`): language, languages read and favourite system, in this browser's `localStorage` only. The second language read is compared side by side in the explorer by default.
 - **Starting language** (`locale.ts`, `countries.ts`): `?lang=` wins, then the visitor's saved choice, then the home language of the detected country, then the browser language, then English. The country comes from the browser's time zone, with the locale region as fallback; no request is made. If the browser already uses another official language of that country, that language is kept. The toolbar of the explorer itself is still in English.
 - **Welcome text** (`welcomeStrings.ts`): 26 languages. All except English are machine drafts waiting for a native speaker's review. Ge'ez falls back to English.
 - **Pond Enterprise editorial UI** (`tokens.css` & `explorer.css`): two-pane tree + detail panel, instant ranked search (`/` shortcut), breadcrumbs, child/sibling navigation, and Turtle entry preview.

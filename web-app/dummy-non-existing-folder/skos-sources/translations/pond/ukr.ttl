@@ -1,0 +1,2432 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (ukr / uk)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 506
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Бізнес, економіка та фінанси"@uk ;
+    skos:definition "Ця галузь зосереджена на економічних моделях, що переживають цикли буму та спаду й парадигми нескінченного зростання. Вона наголошує на децентралізації, взаємодопомозі, сталому виробництві та довгостроковому системному проєктуванні."@uk . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Альтернативна та децентралізована економіка"@uk . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Банки часу та обмін навичками"@uk ;
+    skos:definition "Системи, де час є валютою, що зміцнює взаємозалежність у громаді (наприклад, обмін теслярськими роботами на веброзробку)."@uk . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Місцеві та додаткові валюти"@uk ;
+    skos:definition "Громадські торговельні бони або цифрові токени, що витрачаються локально для збереження багатства в межах певної території."@uk . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мережі взаємного кредиту"@uk ;
+    skos:definition "Мережі малого бізнесу, що торгують товарами й послугами за спільним кредитним реєстром, зменшуючи потребу в традиційному стартовому капіталі."@uk . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кооперативне та етичне підприємництво"@uk . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Робітничі та споживчі кооперативи"@uk ;
+    skos:definition "Підприємства, що належать працівникам або споживачам і демократично ними керуються."@uk . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Громадські земельні трасти (CLTs)"@uk ;
+    skos:definition "Некомерційні структури, що утримують землю від імені громади, вилучаючи її зі спекулятивних ринків для доступного житла та екопоселень."@uk . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Циркулярна економіка"@uk ;
+    skos:definition "Бізнес-моделі, побудовані на принципі нульових відходів (ремонт, відновлення та рекуперація ресурсів)."@uk . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ремесла та регенеративне виробництво"@uk . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Бізнес регенеративного землеробства"@uk ;
+    skos:definition "Пермакультурні розсадники, виробництво компосту та збереження спадкового насіння для відновлення ґрунтової біології та забезпечення продовольчої безпеки."@uk . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Апсайклінг та рекуперація ресурсів"@uk ;
+    skos:definition "Реставрація меблів, перероблені текстильні матеріали та кафе електронного ремонту для запобігання утворенню відходів."@uk . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ремісничі та цехові промисли"@uk ;
+    skos:definition "Стійке лісове теслярство, одяг із натуральних барвників і природне будівництво."@uk . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Екотуризм та екологічна освіта"@uk ;
+    skos:definition "Майстерні зі збору дикоросів, ретрити автономного життя та курси виживання в дикій природі."@uk . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інфраструктура та спільне використання ресурсів"@uk . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Бібліотеки інструментів та колективи обладнання"@uk ;
+    skos:definition "Спільні громадські ресурси високоякісних інструментів, керовані за моделлю спільного користування та ремонту."@uk . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Громадська відновлювана енергетика"@uk ;
+    skos:definition "Мікрорайони, що керують власними мікромережами (сонячна, вітрова, мікрогідроенергетика)."@uk . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізоване зберігання даних"@uk ;
+    skos:definition "Фізична інфраструктура для збереження знань у суспільному надбанні та програмного забезпечення з відкритим кодом, що усуває залежність від монетизації через рекламу."@uk . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Маловитратне виробництво та логістика"@uk . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Відкрита екологія та виготовлення апаратного забезпечення"@uk ;
+    skos:definition "Виробництво екологічно чистих машин виключно за відкритими кресленнями."@uk . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Право на ремонт та виготовлення запасних частин"@uk ;
+    skos:definition "Збереження наявних товарів від потрапляння на звалища шляхом виготовлення запасних частин на 3D-принтерах і верстатах з ЧПК."@uk . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Низьковуглецева логістика та вітрильні вантажоперевезення"@uk ;
+    skos:definition "Переміщення товарів без викидів, наприклад вантажними велосипедами або вітрильними суднами."@uk . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Відновлювальне землеробство та екологія"@uk . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Етичний збір дикоросів та недеревні лісові продукти (NTFPs)"@uk ;
+    skos:definition "Заготівля ресурсів (соснова смола, дикі гриби, сиропи) без вирубування дерев."@uk . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Торгівля спадковим насінням та регіональна генетика"@uk ;
+    skos:definition "Виведення, збереження та продаж регіонально адаптованого вільно запилюваного насіння для захисту продовольчого суверенітету."@uk . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Альтернативні фінансові послуги"@uk . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Солідарне кредитування та P2P мікрофінансування"@uk ;
+    skos:definition "Громадські кредитні пули, що позичають під нульовий або низький відсоток на основі соціальної довіри, а не кредитного рейтингу."@uk . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Консалтинг із повного обліку витрат"@uk ;
+    skos:definition "Вимірювання повного екологічного та соціального впливу (вуглець, відходи, етика) для допомоги традиційному бізнесу в переході."@uk . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Макроекономічні парадигми та теорії цінності"@uk . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Екологічна та біофізична економіка"@uk ;
+    skos:definition "Вивчення економіки як підсистеми обмеженої біосфери Землі."@uk . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Теорія постзростання та дезростання"@uk ;
+    skos:definition "Свідоме скорочення руйнівного виробництва та відокремлення добробуту від зростання ВВП."@uk . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Економіка сталого стану"@uk ;
+    skos:definition "Підтримання стабільної чисельності населення та постійного запасу фізичного багатства в межах несучої здатності."@uk . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Спільне однорангове виробництво"@uk ;
+    skos:definition "Мережі, що співпрацюють для створення спільних ресурсів (наприклад, програмного забезпечення з відкритим кодом) без ієрархічного управління."@uk . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Економіка дарування та мутуалізм"@uk ;
+    skos:definition "Покладання на відкладений взаємообмін і взаємодопомогу для накопичення багатства через соціальні зв’язки."@uk . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Економіка турботи / феміністична економіка"@uk ;
+    skos:definition "Структурне оцінювання «невидимої» праці, що підтримує громади, як-от виховання дітей і догляд за літніми людьми."@uk . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Системне урядування, розподіл багатства та рамки"@uk . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Принципи спільного Остром"@uk ;
+    skos:definition "Основа для успішного управління спільними ресурсами без державного контролю чи корпоративної приватизації."@uk . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Теорія регенеративних фінансів (ReFi)"@uk ;
+    skos:definition "Проєктування грошових систем і реєстрів, що автоматично винагороджують екологічне відновлення."@uk . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Пермакультурна економіка"@uk ;
+    skos:definition "Моделювання економічних систем за зразком стійких природних екосистем (замкнений енергообіг, нульові відходи)."@uk . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізоване управління та криптоекономіка"@uk ;
+    skos:definition "Використання теорії ігор і криптографії для узгодження автономних суб’єктів навколо спільних суспільних благ."@uk . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Розбудова громадського багатства (CWB) та дистрибутизм"@uk ;
+    skos:definition "Запобігання витоку багатства та забезпечення широкої власності на засоби виробництва."@uk . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Джорджизм"@uk ;
+    skos:definition "Повне привласнення вартості праці за одночасного рівного розподілу економічної ренти від землі та природних ресурсів."@uk . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Економіка пончика"@uk ;
+    skos:definition "Визначення безпечного простору для людства між соціальним фундаментом і екологічною стелею."@uk . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сакральна та буддійська економіка"@uk ;
+    skos:definition "Структурні зміни, як-от демередж, для запобігання накопиченню, та оцінювання економіки за людським добробутом і усвідомленістю."@uk . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ресурсоорієнтована економіка та субсидіарність"@uk ;
+    skos:definition "Ефективний розподіл фізичних ресурсів на основі наукової оцінки; делегування економічних питань найменшій компетентній інстанції."@uk . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Багатопоколінні рамки та рамки глибокого часу"@uk . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Економіка глибокого часу (принцип сьомого покоління)"@uk ;
+    skos:definition "Рішення мають забезпечувати сталий світ через сім поколінь у майбутньому."@uk . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Архівна економіка"@uk ;
+    skos:definition "Фінансування та підтримання суверенних суспільних благ протягом століть."@uk . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Історична децентралізована передача вартості (хавала/хунді)"@uk ;
+    skos:definition "Стародавні мережі, що діють виключно на честі та взаємній довірі."@uk . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Суверенна ідентичність та відкриті мережі вартості"@uk ;
+    skos:definition "Відокремлення даних користувачів від капіталізму стеження та програмний розподіл прибутків на основі оцінювання рівними."@uk . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біорегіональна та біоміметична економіка"@uk ;
+    skos:definition "Організація економік за географічними межами та застосування еволюційних природних стратегій до бізнес-мереж."@uk . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Теорія взаємного та регенеративного ризику"@uk ;
+    skos:definition "Переорієнтація страхування на громадські пули ризику, безпосередньо пов’язані з регенеративними практиками."@uk . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Комунікація та коучинг"@uk ;
+    skos:definition "Ця галузь відходить від маніпулятивного маркетингу та ієрархічного коучингу. Вона зосереджена на розв'язанні конфліктів, суверенній цифровій комунікації, передачі знань між рівними та психологічній стійкості проти структурних маніпуляцій."@uk . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Міжособистісна та громадська згуртованість"@uk . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ненасильницьке спілкування (NVC) та емпатія"@uk ;
+    skos:definition "Висловлення потреб і розв’язання конфліктів без примусу."@uk . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Відновне правосуддя та фасилітація медіації"@uk ;
+    skos:definition "Відновлення стосунків і громадської рівноваги замість каральних систем правосуддя."@uk . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Досягнення консенсусу та соціократична фасилітація"@uk ;
+    skos:definition "Супровід децентралізованих груп у справедливому ухваленні колективних рішень."@uk . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Суверенна та етична цифрова комунікація"@uk . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Приватні та суверенні мережі обміну повідомленнями"@uk ;
+    skos:definition "Спілкування на інфраструктурі, де дані користувачів явно захищені від монетизації."@uk . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Прозоре врядування та комунікація через відкритий реєстр"@uk ;
+    skos:definition "Прозоре інформування членів про внутрішні рішення та використання скарбниці без піар-обробки."@uk . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Наставництво, передача знань і бачення майбутнього"@uk . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Міжпоколінна передача знань"@uk ;
+    skos:definition "Передача життєво важливої мудрості виживання та екологічних знань від старших до молоді."@uk . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Рівноправний (P2P) обмін навичками та гільдії"@uk ;
+    skos:definition "Горизонтальні моделі наставництва на основі взаємодопомоги, а не інституційної освіти."@uk . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Екопсихологія та коучинг у зв'язку з природою"@uk ;
+    skos:definition "Зцілення травми через відновлення взаємного зв'язку з місцевою екосистемою."@uk . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Регенеративна оповідь та усні традиції"@uk ;
+    skos:definition "Використання наративу для формування ідентичності, збереження історії та натхнення до дбайливого ставлення."@uk . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Колективне бачення та планування на глибокий час"@uk ;
+    skos:definition "Спільне проєктування довгострокового майбутнього, що поєднує соціальне планування з пермакультурою."@uk . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Когнітивний захист і обізнаність щодо пропаганди"@uk . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Риторичні хиби та експлуатація когнітивних упереджень"@uk ;
+    skos:definition "Розпізнавання хибної логіки (опудало, хибні дилеми), що використовується для обходу критичного мислення."@uk . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Темний PR та сконструйована згода"@uk ;
+    skos:definition "Аналіз методів, якими екстрактивні інституції формують громадську думку (астротурфінг, створення сумнівів)."@uk . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Медіаграмотність та алгоритмічна маніпуляція"@uk ;
+    skos:definition "Декодування того, як платформи використовують метрики обурення та змінні винагороди для ізоляції людей."@uk . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Міжособистісні та інституційні маніпуляції"@uk . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Темна психологія та примусовий контроль"@uk ;
+    skos:definition "Вивчення газлайтингу, лавбомбінгу та травматичної прив'язаності."@uk . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Механіка груп високого контролю (деконструкція культів)"@uk ;
+    skos:definition "Аналіз моделей поведінкового контролю (модель BITE) для раннього виявлення авторитарного лідерства."@uk . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DARVO та розпізнавання перевертання відповідальності"@uk ;
+    skos:definition "Виявлення патерну «заперечуй, атакуй, перевертай жертву й кривдника»."@uk . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Цифрові темні патерни та психологічна стійкість"@uk . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Темні патерни інтерфейсу користувача (UI)"@uk ;
+    skos:definition "Обман користувачів через замасковану рекламу, приховані витрати або примусове продовження."@uk . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Екстракція уваги та теорія гейміфікації"@uk ;
+    skos:definition "Розуміння того, як сповіщення та цифрові серії обходять свідому силу волі."@uk . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Теорія інокуляції (психологічна стійкість)"@uk ;
+    skos:definition "Формування опору переконанню через ознайомлення людей із ослабленими маніпулятивними аргументами."@uk . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Соматична усвідомленість та коучинг меж"@uk ;
+    skos:definition "Розпізнавання фізичних сигналів маніпуляції та встановлення чітких меж."@uk . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мовний обман і поглиблена маніпуляція даними"@uk . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Орвеллівська лінгвістика та семантичне викривлення"@uk ;
+    skos:definition "Погляд крізь відбілену корпоративну жаргонну мову на реальні матеріальні наслідки."@uk . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Архітектура грінвошингу та екогазлайтингу"@uk ;
+    skos:definition "Виявлення розпливчастих заяв і символічних візуальних засобів, що імітують екологічну відповідальність."@uk . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Зброєний наратив та поляризація проти зовнішніх груп"@uk ;
+    skos:definition "Розпізнавання того, як розпалюють страх, щоб перешкодити міжспільнотній співпраці."@uk . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Подвійна зв'язка та поліція тону"@uk ;
+    skos:definition "Розпізнавання парадоксальних вимог і відкидання аргументів на підставі емоційного тону."@uk . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Зброєний альтруїзм та експлуатація почуття провини"@uk ;
+    skos:definition "Відокремлення справжньої служби громаді від емоційної експлуатації."@uk . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Діпфейки, синтетичні медіа та статистична маніпуляція"@uk ;
+    skos:definition "Перевірка походження інформації та виявлення викривлених даних і графіків."@uk . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Астротурфінг та штучні низові кампанії"@uk ;
+    skos:definition "Виявлення автоматизованих мереж і ботів, що імітують справжнє громадське обурення."@uk . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Теорія депрограмування та сприяння виходу"@uk ;
+    skos:definition "Підтримка людей, які виходять із груп високого контролю або радикалізованих ехо-камер."@uk . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Урядування та ухвалення рішень"@uk ;
+    skos:definition "Ця галузь окреслює, як автономні особи, суверенні мережі та громади досягають домовленостей, розподіляють ресурси й розв'язують проблеми без корпоративних ієрархій згори вниз. Також охоплює: 30. Урядування та метасистеми: зосереджується на системах, що використовуються для проєктування систем. | 17. Урядування та інституційна еволюція: зосереджується на переході від централізованого контролю згори вниз до поліцентричних, адаптивних і визначених громадою структур урядування."@uk . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізовані автономні організації (DAO)"@uk ;
+    skos:definition "Прозоре управління пулами ресурсів через смарт-контракти."@uk . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Рідка демократія (делегативна демократія)"@uk ;
+    skos:definition "Гібридна модель прямого голосування або делегування повноважень довіреній особі."@uk . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Опитування з нульовим розголошенням та суверенне голосування"@uk ;
+    skos:definition "Криптографічні системи, що уможливлюють перевірюване голосування без розкриття особи."@uk . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Дизайн механізмів та криптоекономічна теорія ігор"@uk ;
+    skos:definition "Розроблення правил, за яких егоїстичні дії дають позитивні результати для громади."@uk . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Соціократія (динамічне врядування)"@uk ;
+    skos:definition "Використання згоди (відсутність принципових заперечень), а не голосування більшістю, для збереження гнучкості та запобігання замовчуванню меншин."@uk . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Консенсус проти моделей згоди"@uk ;
+    skos:definition "Розуміння, що консенсус шукає найкращий варіант, а згода — варіанти, достатньо безпечні для випробування."@uk . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Поліцентричне врядування"@uk ;
+    skos:definition "Перекривні органи управління на різних рівнях, що дають місцевим громадам змогу розпоряджатися місцевими ресурсами."@uk . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Матриці пермакультурного дизайну (SADIMET)"@uk ;
+    skos:definition "Застосування логіки екологічного дизайну (обстеження, оцінювання, проєктування, впровадження, підтримання, оцінка, коригування) до рішень."@uk . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Земельна юриспруденція та права природи"@uk ;
+    skos:definition "Надання екосистемам юридичних прав особи, якими керують юридично зобов'язані представники людей."@uk . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Точки впливу Мідоуз"@uk ;
+    skos:definition "Пошук місць у складних системах, де невеликі зміни спричиняють масштабні структурні перетворення."@uk . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Федеративне управління знаннями"@uk ;
+    skos:definition "Взаємопов'язані децентралізовані сховища, що обмінюються ресурсами без центральної влади."@uk . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Протоколи консенсусу між вузлами"@uk ;
+    skos:definition "Автономні мережі, що погоджують спільну інформацію для забезпечення збереженості даних і протидії цензурі."@uk . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Епістемічна суверенність і обґрунтоване осмислення"@uk ;
+    skos:definition "Колективне оцінювання істини на основі перевірюваних, локалізованих знань, а не алгоритмічної курації."@uk . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Принцип обережності"@uk ;
+    skos:definition "Тягар доведення безпечності дії покладається на тих, хто її пропонує."@uk . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Архівне сортування та багатопоколінне кураторство"@uk ;
+    skos:definition "Етичні засади для визначення пріоритетів збереження життєво важливих знань і ресурсів."@uk . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187054> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Технологія відкритого простору"@uk ;
+    skos:definition "Самоорганізовані симпозіуми, де учасники динамічно формують порядок денний."@uk . # wire:9223370815298978551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Багатокритеріальний аналіз рішень (MCDA)"@uk ;
+    skos:definition "Прозоре зважування конкуруючих рішень за кількома суперечливими змінними."@uk . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Червоні команди та конструктивний інакодумство"@uk ;
+    skos:definition "Інституціоналізація опонентів для стрес-тестування пропозицій і запобігання груповому мисленню."@uk . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Картування біорегіональних рад"@uk ;
+    skos:definition "Делегування рішень на основі екологічних меж (водозборів, біомів), а не політичних кордонів."@uk . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Доказ людяності та верифікація авторства"@uk ;
+    skos:definition "Автентифікація знань, створених людиною, на противагу синтетичному контенту."@uk . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Управління даними без монетизації"@uk ;
+    skos:definition "Управління платформами з приватністю за замовчуванням, де дані користувачів не можуть бути перетворені на товар."@uk . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Розподіл незмінного сховища"@uk ;
+    skos:definition "Балансування історичного збереження та розростання мережі на постійних реєстрах."@uk . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Форкування та мережеві розколи"@uk ;
+    skos:definition "Надання громадам можливості мирно дублювати відкриті дані та розходитися в разі непримиренних розбіжностей."@uk . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кураторство відкритого UI/UX"@uk ;
+    skos:definition "Спільне підтримання адаптивних, доступних цифрових просторів для майбутніх поколінь."@uk . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Плавна деградація та аналогові резервні варіанти"@uk ;
+    skos:definition "Проєктування систем, що безпечно переходять до низькотехнологічних режимів роботи під час криз."@uk . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Розподіл скарбниці на засадах спільних ресурсів"@uk ;
+    skos:definition "Управління децентралізованими активами для фінансування оновлення інфраструктури та суспільних благ."@uk . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Екобудівництво"@uk ;
+    skos:definition "Ця галузь зосереджена на автономному житлі, відкритих кресленнях і створенні живих споруд, що спираються на місцеві нетоксичні матеріали, здатні безпечно повертатися в землю. Також охоплює: 27. Архітектура та просторове проєктування (поглиблено): зосереджується на взаємодії між забудованою формою та людською свідомістю, надаючи пріоритет сенсорному й еволюційному проєктуванню."@uk . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Природні та геологічні матеріали"@uk . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Земляна та геоматеріальна архітектура"@uk ;
+    skos:definition "Будівництво безпосередньо з підґрунтя з використанням кобу, трамбованої землі та саману для значної теплоінерції."@uk . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біокомпозити"@uk ;
+    skos:definition "Використання коноплебетону та солом'яних тюків для активного секвестрації вуглецю."@uk . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Апсайклінгова та відновлена біоархітектура"@uk ;
+    skos:definition "Моделі «Earthship» з використанням викинутих шин, скляних пляшок і відновленого дерева."@uk . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кліматоадаптивне проєктування та суверенні системи"@uk . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Пасивний сонячний дизайн"@uk ;
+    skos:definition "Використання траєкторій сонця та теплової маси для опалення й охолодження без механічних систем HVAC."@uk . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біокліматична архітектура"@uk ;
+    skos:definition "Проєкти, адаптовані до мікроклімату (вітровловлювачі, пальові фундаменти, глибокі звиси)."@uk . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Замкнена інтеграція водних потоків"@uk ;
+    skos:definition "Збір дощової води, ботанічні фільтри сірої води та системи компостування людських відходів."@uk . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Архітектура з відкритим кодом (WikiHouse)"@uk ;
+    skos:definition "Завантажувані модульні креслення, які громади можуть вирізати (CNC) і збирати самостійно."@uk . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Просторове планування екопоселень"@uk ;
+    skos:definition "Балансування приватних жител із громадською інфраструктурою (кухні, мікромережі, сільське господарство)."@uk . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Будівельна біологія (Baubiologie) та DfD"@uk ;
+    skos:definition "Проєктування дихаючих нетоксичних інтер'єрів і збирання будівель на механічних кріпленнях (дизайн для демонтажу) для подальшого повторного використання."@uk . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Поглиблені конструктивні ремесла"@uk . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Круглякове каркасне будівництво та взаємні дахи"@uk ;
+    skos:definition "Будівництво з дерев суцільнозернистої структури, що створює самонесучі дахи без центральних опор."@uk . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Традиційне теслярство (шип і гніздо)"@uk ;
+    skos:definition "З'єднання дерев'яних елементів вирізаними дерев'яними кілками замість іржавіючого сталевого кріплення."@uk . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Архітектура з земляних мішків (суперадоб)"@uk ;
+    skos:definition "Утрамбовані кільця зволоженої землі, що утворюють надзвичайно стійкі куполи та арки."@uk . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Екологічна інтеграція та оздоблення"@uk . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Живі покрівлі та біофільтраційні стіни"@uk ;
+    skos:definition "Активні ґрунтові екосистеми на дахах, що забезпечують теплоізоляцію та відновлюють втрачені середовища існування."@uk . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Натуральні штукатурки та земляні підлоги"@uk ;
+    skos:definition "Водостійкий таделакт, глиняна суспензія та поліровані підлоги, зв'язані висихаючими оліями (лляною)."@uk . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Заглиблене в землю та підземне житло"@uk ;
+    skos:definition "Використання постійної підземної температури Землі для опалення й охолодження без активних систем."@uk . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Автономна енергетика та опалення"@uk . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ракетні масові печі"@uk ;
+    skos:definition "Надто ефективні системи опалення на дровах, що виводять дим через велику теплову масу, забезпечуючи променисте тепло протягом кількох днів."@uk . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Стіни Тромба та теплові коридори"@uk ;
+    skos:definition "Темні масивні стіни за склом, орієнтованим на південь, що повільно віддають уловлене сонячне випромінювання вночі."@uk . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Бамбук, трави та біотехніки"@uk . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Конструкційний бамбук і зв'язування (архітектура гуадуа)"@uk ;
+    skos:definition "Використання швидкоростучого бамбука з фрикційними з'єднаннями та мотузковим зв'язуванням."@uk . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Плетіння з глиняним обмазуванням (ватл і даб)"@uk ;
+    skos:definition "Плетені гнучкі жердини, обмазані дихаючою сумішшю глини, гною та соломи."@uk . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біовиробництво з міцелію"@uk ;
+    skos:definition "Вирощування легких, високоізоляційних цеглин або акустичних панелей із грибних спор і сільськогосподарських відходів."@uk . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Легка солом'яно-глиняна суміш (слипстроу)"@uk ;
+    skos:definition "Пухка солома, змішана з глиняною суспензією й утрамбована у форми, для високих теплоізоляційних властивостей."@uk . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Збереження, покрівля та громадський процес"@uk . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187096> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сьо суґі бан (якісуґі)"@uk ;
+    skos:definition "Обвуглювання зовнішньої деревини для надання стійкості до гниття, комах і УФ-випромінювання без токсичних герметиків."@uk . # wire:9223357665985452442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Покрівлі з очерету та водного рогозу"@uk ;
+    skos:definition "Надто товсті водонепроникні покрівлі з місцевого болотного очерету, які можна компостувати через 50–70 років."@uk . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Суха кам'яна кладка"@uk ;
+    skos:definition "Конструкційні стіни, зведені повністю без розчину, що тримаються завдяки гравітації та тертю."@uk . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Відродження вернакулярної архітектури"@uk ;
+    skos:definition "Відновлення традиційних локальних методів будівництва, пристосованих до окремих біорегіонів."@uk . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Колективне будівництво та економіка громадських будівель"@uk ;
+    skos:definition "Зведення житла як безборгової колективної події, а не як підрядної послуги."@uk . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Екошколи та інституційне проєктування"@uk . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "«Школа як учитель»"@uk ;
+    skos:definition "Педагогічна архітектура, у якій інфраструктура (фільтрація води, сонячна енергія) є відкритою та інтерактивною."@uk . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Простори для занять просто неба та інфраструктура лісових шкіл"@uk ;
+    skos:definition "Навіси без стін (вогнища, павільйони з масивного бруса), що дозволяють навчання в місцевому біомі."@uk . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кінетичне збирання енергії на дитячих майданчиках"@uk ;
+    skos:definition "Приєднання водяних насосів або низьковольтних генераторів до гойдалок і каруселей."@uk . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Фундаментні, санітарні та водопровідні системи"@uk . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Фундаменти без бетону"@uk ;
+    skos:definition "Щебеневі траншейні фундаменти (камінь і ростверк) та знімні ґрунтові анкери й гвинтові палі."@uk . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Регенеративні санітарні системи"@uk ;
+    skos:definition "Компостувальні туалети для людських відходів, фіторемедіація сірої води (очеретяні поля) та мікробіогазові метантенки для палива."@uk . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Автономна сантехніка та гідродинаміка"@uk ;
+    skos:definition "Гнучкі нетоксичні труби з HDPE та самопливні або гідравлічні таранні насоси, що не потребують електроенергії."@uk . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізоване електропостачання, теплова динаміка та глибока модернізація"@uk . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізоване електропостачання"@uk ;
+    skos:definition "Сонячна архітектура постійного струму (DC), пікогідро кінетичні генератори та спільні громадські мікромережі."@uk . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Теплова та парова динаміка"@uk ;
+    skos:definition "Паропроникні «дихаючі» огороджувальні конструкції, ґрунтові труби (геотермальний повітрообмін) та локальна біоізоляція (овеча вовна, деревне волокно)."@uk . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Хімія натуральних оздоблювальних матеріалів"@uk ;
+    skos:definition "Земляні штукатурки, натуральні олії (тунгове, лляне, цитрусовий розчинник) та протигрибкові вапняні й мінерально-силікатні фарби."@uk . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Доцільні технології та відновлення ділянок"@uk ;
+    skos:definition "Регенеративне лісове господарство (порослеве відновлення), низькотехнологічні механічні переваги (поліспаст), глибока екологічна реконструкція та фіторемедіація забруднених будівельних ділянок."@uk . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Стійкість до екстремального клімату та просторова мудрість"@uk . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сейсмостійкість природних конструкцій"@uk ;
+    skos:definition "Гнучкі безперервні горизонтальні «сейсмічні пояси», що охоплюють земляні стіни й поглинають поштовхи."@uk . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біоархітектура, стійка до пожеж і повеней"@uk ;
+    skos:definition "Товсті земляні вогнестійкі стіни та сухі кам'яні опори для підйому води."@uk . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сонячна геометрія та картування мікроклімату"@uk ;
+    skos:definition "Розрахунок траєкторій сонця для оптимізації глибини звисів даху з метою пасивного теплового регулювання."@uk . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сонячні димарі та конвективні контури охолодження"@uk ;
+    skos:definition "Використання термодинамічних принципів для затягування прохолодного повітря в житлові приміщення."@uk . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Каркасне будівництво з вигнутих брусів (крук-фрейм)"@uk ;
+    skos:definition "Розколювання вигнутих місцевих колод на А-подібні рами, щоб уникнути потреби в прямій деревині старих лісів."@uk . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сухі підпірні стіни та біоінженерне терасування"@uk ;
+    skos:definition "Природне зняття гідростатичного тиску та закріплення схилів глибококореневими місцевими чагарниками."@uk . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Акустична екологія та земляно-солом'яні екрани"@uk ;
+    skos:definition "Використання штукатурок і відкритої деревини для створення природних акустичних дифузорів у школах."@uk . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Натуральне скління та високоефективні столярні вироби"@uk ;
+    skos:definition "Індивідуальні дерев'яні віконні рами, загерметизовані натуральною склільною замазкою замість деградуючого ПВХ і силікону."@uk . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "«Живі машини» на місці"@uk ;
+    skos:definition "Передова біологічна фільтрація води через напівпрозорі резервуари, наповнені бактеріями та рослинами."@uk . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Вернакулярні норми та польові випробування громадою"@uk ;
+    skos:definition "Наукове тестування місцевих ґрунтів (банковий тест) для встановлення базових показників безпеки незалежно від патентованих лабораторних сертифікацій."@uk . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Енергетичні системи та суверенна енергія"@uk ;
+    skos:definition "Ця галузь досліджує локалізоване, стійке й довгострокове виробництво та зберігання енергії. Вона наголошує на технологіях, здатних функціонувати й обслуговуватися протягом 250-річного горизонту, відходячи від централізованих мереж і запланованого застарівання до громадської енергетичної інфраструктури глибокого часу."@uk . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Зберігання глибокого часу без деградації"@uk . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Нікель-залізні (Едісона) акумулятори"@uk ;
+    skos:definition "Надзвичайно довговічна, високонавантажена хімія акумуляторів, здатна працювати десятиліттями без значної деградації, з легкозамінними лужними електролітами."@uk . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Гравітаційне та гідроакумулювальне зберігання"@uk ;
+    skos:definition "Зберігання надлишкової кінетичної енергії шляхом підйому води або важких мас угору та їх вивільнення через турбіни за потреби."@uk . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Теплове акумулювання енергії"@uk ;
+    skos:definition "Уловлювання сонячного або надлишкового електричного тепла у високоізольованих земляних, піщаних чи водяних акумуляторах для відкладеного променистого вивільнення."@uk . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Акумулювання енергії стисненого повітря (CAES)"@uk ;
+    skos:definition "Використання надлишкової потужності для стиснення повітря в підземних кавернах або резервуарах із подальшим вивільненням для пневматичних двигунів чи турбін."@uk . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Енергозабезпечення суверенної цифрової інфраструктури"@uk . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мікромережі постійного струму (DC)"@uk ;
+    skos:definition "Усунення втрат ефективності від перетворення DC в AC шляхом прямого живлення цифрових вузлів зберігання, мережевого обладнання та низьковольтного освітлення від сонячних масивів."@uk . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Архітектура автономних вузлів"@uk ;
+    skos:definition "Проєктування локальних серверних кластерів із низьким споживанням, що живляться від незалежних відновлюваних джерел, для забезпечення постійної роботи децентралізованих баз знань."@uk . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Стійкість до ЕМІ та аналогове екранування"@uk ;
+    skos:definition "Фізична інфраструктура та екранування Фарадея, призначені для захисту критичних енергоконтролерів і обладнання для зберігання даних від сонячних спалахів або електромагнітних збурень."@uk . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізована генерація та мікромережі"@uk . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Громадські сонячні масиви"@uk ;
+    skos:definition "Сонячна генерація на рівні сусідства, керована кооперативною власністю, що розподіляє локальну енергію без опори на корпоративні комунальні мережі."@uk . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Пікогідро- та мікрогідрокінетика"@uk ;
+    skos:definition "Отримання безперервної базової потужності з малих локальних водотоків без екологічно руйнівного греблебудування."@uk . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мала вітроенергетика"@uk ;
+    skos:definition "Використання відкритих, легко ремонтованих вітрових турбін (наприклад, аксіально-потокових генераторів із вирізаними дерев'яними лопатями) для локальної генерації."@uk . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Однорангова (P2P) торгівля енергією"@uk ;
+    skos:definition "Децентралізовані реєстри, що дозволяють сусіднім спорудам автоматично розподіляти й балансувати надлишкові електричні навантаження між собою."@uk . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Механічні та доцільні технології"@uk . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Гідравлічні таранні насоси"@uk ;
+    skos:definition "Використання кінетичної енергії потоку води для підйому частини цієї води вгору без будь-якого зовнішнього електричного живлення."@uk . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Велосипедні та кінетичні машини"@uk ;
+    skos:definition "Використання людської кінетичної енергії для живлення механічних приладів (блендерів, млинів для зерна, пральних машин) через прямі приводні ремені."@uk . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Вітрове механічне перекачування"@uk ;
+    skos:definition "Традиційні багатолопатеві вітряки, що використовуються безпосередньо для підйому колодязної води або аерації ставків, повністю оминаючи перетворення в електроенергію."@uk . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Побутові прилади та енергетичний суверенітет споживача"@uk . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Прилади з механічним приводом"@uk ;
+    skos:definition "Перепроєктування «розумних» приладів для роботи від прямого механічного приводу (наприклад, пральні машини з ножним приводом, ручні млини для зерна) для усунення залежності від мережі."@uk . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Збереження харчових продуктів за допомогою теплової маси"@uk ;
+    skos:definition "Відмова від енергоємного компресорного охолодження на користь пасивних «зеєр»-горщиків (випарне охолодження) та глибоких земляних льохів для зберігання швидкопсувних продуктів."@uk . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сонячно-теплові кулінарні центри"@uk ;
+    skos:definition "Використання вакуумних трубчастих колекторів або параболічних концентраторів для забезпечення високотемпературної енергії для випікання та кип'ятіння, оминаючи електричний резистивний нагрів."@uk . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Гідронне опалення на дровах"@uk ;
+    skos:definition "Інтеграція вторинних водяних контурів у дров'яні печі для забезпечення побутової гарячої води та променистого підлогового опалення як побічного продукту основного зимового обігріву."@uk . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Прилади рекуперації відпрацьованого тепла"@uk ;
+    skos:definition "Встановлення теплообмінників на зливах посудомийних машин і душових для уловлювання й повторного використання теплової енергії, що зазвичай втрачається в каналізації."@uk . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Переобладнання приладів на низьковольтний DC"@uk ;
+    skos:definition "Стандартизація домашньої інфраструктури на 12 В/24 В DC для прямого живлення LED-освітлення, холодильників і ноутбуків від сонячних акумуляторних батарей без марнотратного перетворення AC/DC інверторами."@uk . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Акумулювання з матеріалами фазового переходу (PCM)"@uk ;
+    skos:definition "Інтеграція гідратів солей або певних парафінових восків у кулінарне та опалювальне обладнання для зберігання теплової енергії з рівномірним нічним вивільненням."@uk . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Самопливне нагрівання води"@uk ;
+    skos:definition "Використання сонячно нагрітих дахових баків із самопливною подачею, що усуває потребу в електричних водяних насосах і системах тиску."@uk . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Blower-Door-тестування та герметизація теплової оболонки"@uk ;
+    skos:definition "«Прилад» будівельної оболонки; максимізація енергоефективності шляхом усунення інфільтрації повітря та зменшення основного опалювального/охолоджувального навантаження ще до виробництва будь-якої енергії."@uk . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Циклонне та механічне центрифугування"@uk ;
+    skos:definition "Впровадження високоефективних, ручних або низькообертових моторних центрифуг для віджимання води з білизни, що зменшує енергію, потрібну для подальшого механічного сушіння."@uk . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біомаса та регенеративна теплова енергія"@uk . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мікробіогазові дигестери"@uk ;
+    skos:definition "Уловлювання метану з анаеробного розкладання харчових відходів і людських екскрементів для забезпечення автономного позамережевого палива для приготування їжі."@uk . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Порослева агролісівництво для паливної деревини"@uk ;
+    skos:definition "Управління швидкоростучими деревними породами (наприклад, вербою чи ліщиною), які можна збирати ротаційно на паливо без загибелі кореневої системи."@uk . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Генератори деревного газу (синтез-газу)"@uk ;
+    skos:definition "Перетворення відходів біомаси на горючий газ шляхом піролізу, придатний для роботи модифікованих двигунів внутрішнього згоряння або генераторів під час серйозних перебоїв з електроенергією."@uk . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біологічна та теплова інтеграція"@uk . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Водоростеві біопалива та фотобіореактори"@uk ;
+    skos:definition "Культивування високоліпідних штамів водоростей у замкнених водних системах для сталого виробництва горючого біодизеля без виснаження верхнього шару ґрунту."@uk . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мікробні паливні елементи (енергія рослин)"@uk ;
+    skos:definition "Збирання безперервної низьковольтної біоелектрики безпосередньо з перенесення електронів ґрунтовими мікробами та живими кореневими системами рослин."@uk . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Термодинаміка ландшафту"@uk ;
+    skos:definition "Проєктування фізичного рельєфу (з використанням теплової маси, водойм і вітрозахисних смуг) для керування тепловою енергією, створення пасивних холодових стоків і сонячних пасток."@uk . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Теплові синергії з тваринами"@uk ;
+    skos:definition "Конструктивна інтеграція тваринницьких приміщень із житлом людей для безпечного уловлювання та використання метаболічного тепла тварин."@uk . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Удосконалена органічна ізоляція"@uk ;
+    skos:definition "Використання замкненого повітря в біоматеріалах (вовна, коноплі, солома) для різкого зменшення теплової енергії, потрібної для опалення чи охолодження приміщення."@uk . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Передові механічні та кінетичні системи збору енергії"@uk . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "П'єзоелектричне збирання енергії"@uk ;
+    skos:definition "Інтеграція чутливих до тиску матеріалів у доріжки, дороги або зони інтенсивного руху для перетворення фізичних кроків і руху на придатні електричні імпульси."@uk . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Термоелектричні генератори (TEG)"@uk ;
+    skos:definition "Використання модулів на ефекті Зеєбека для прямого перетворення перепадів температури (наприклад, між гарячою поверхнею печі та холодною водяною трубою) на постійний струм."@uk . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Збирання атмосферної енергії"@uk ;
+    skos:definition "Дослідження методів уловлювання статичних електричних зарядів з атмосфери або різниці потенціалів між землею та провідними піднятими конструкціями."@uk . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Гідравлічне підсилення тиску"@uk ;
+    skos:definition "Використання маломасштабних пасивних гідроциліндрів для підсилення механічної сили в спеціалізованих завданнях, як-от розколювання колод або дроблення без електроенергії."@uk . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Вітрозбирання зі змінною геометрією"@uk ;
+    skos:definition "Проєктування кроку лопатей вітрових турбін, що регулюється механічно, а не електронно, для підтримання оптимальних обертів за дуже різних швидкостей вітру."@uk . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Оптимізація систем та розподіл"@uk . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Тепловий каскад (управління ексергією)"@uk ;
+    skos:definition "Планування інфраструктури так, щоб високотемпературне тепло спершу використовувалося в промислових процесах, потім каскадувалося до середньотемпературного для опалення, а низькотемпературного — для клімат-контролю теплиць."@uk . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Енергощільна природна ізоляція (вакуум і аерогель)"@uk ;
+    skos:definition "Інновації на основі традиційної ізоляції шляхом поєднання соломи/волокна з високоефективними аерогелеподібними матеріалами (наприклад, багатою на кремнезем глиною) для досягнення «суперізоляційних» показників."@uk . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Пасивне радіаційне охолодження (небесні радіатори)"@uk ;
+    skos:definition "Використання селективних поверхневих панелей, спрямованих до глибокого космосу як холодного стоку, для пасивного охолодження рідин навіть у спекотні сонячні дні."@uk . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Рекуперативне гальмування механічних систем"@uk ;
+    skos:definition "Проєктування шківних і зубчастих систем, що вловлюють енергію, зазвичай втрачену під час зупинки або спуску вантажопідіймальних механізмів."@uk . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Електролітичне зберігання водню"@uk ;
+    skos:definition "Створення локальних позамережевих систем, що використовують надлишкову сонячну/вітрову енергію для розщеплення води на водень для довгострокового зберігання палива, яке використовується в паливних елементах або пальниках."@uk . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Повторно використане обладнання та енергія з відходів"@uk . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Відновлені генератори та перемотування статора"@uk ;
+    skos:definition "Перетворення списаних автомобільних генераторів на генератори з постійними магнітами (PMG) для позамережевої вітрової чи гідроенергетики."@uk . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Піроліз відходів в енергію"@uk ;
+    skos:definition "Переробка сільськогосподарських, біологічних і непереробних відходів у середовищі з низьким вмістом кисню та високою температурою для видобутку горючого синтез-газу та біоолії."@uk . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Геотермальний повітрообмін (ґрунтові труби)"@uk ;
+    skos:definition "Заглиблення вентиляційних труб нижче лінії промерзання для використання постійної підземної температури землі в пасивному клімат-контролі з нульовим споживанням енергії."@uk . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Максимізація фотосинтетичної біомаси"@uk ;
+    skos:definition "Цілеспрямоване культивування швидкоростучих C4-рослин як щільної регенеративної біологічної батареї для теплового опалення."@uk . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кінетичні маховикові акумулятори"@uk ;
+    skos:definition "Використання масивних сталевих або бетонних коліс із низьким тертям для зберігання механічної кінетичної енергії для короткочасних високопотужних механічних завдань."@uk . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Водний суверенітет і гідрологія"@uk ;
+    skos:definition "Ця галузь охоплює децентралізований збір, очищення та збереження водних ресурсів. Вона наголошує на пасивних системах та екологічній інтеграції для забезпечення постійної водної безпеки незалежно від муніципальних трубопроводів."@uk . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Пасивний збір води та земляні роботи"@uk . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кейлайн-дизайн і вали"@uk ;
+    skos:definition "Техніки формування рельєфу, що уповільнюють, вбирають і розподіляють дощову воду по ландшафту для пасивного зволоження ґрунтів і поповнення водоносних горизонтів."@uk . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Архітектура збору дощової води"@uk ;
+    skos:definition "Проєктування поверхонь дахів, пристроїв скидання першого стоку та локальних цистерн для збору й зберігання опадів для побутового використання."@uk . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Росні ставки та збір туману"@uk ;
+    skos:definition "Низькотехнологічна інфраструктура, що використовує конденсацію та локальний рельєф для уловлювання атмосферної вологи в посушливих кліматах."@uk . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Природне очищення та фільтрація"@uk . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біологічні піщані та вугільні фільтри"@uk ;
+    skos:definition "Багатошарові неелектричні системи фільтрації з використанням гравію, піску та активованого біовугілля для видалення патогенів і важких металів."@uk . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Фіторемедіація та очеретяні поля"@uk ;
+    skos:definition "Використання специфічних водних рослин і водно-болотних екосистем для безпечної фільтрації та переробки сірої води для сільськогосподарського повторного використання."@uk . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сонячне опріснення та дистиляція"@uk ;
+    skos:definition "Використання пасивної теплової сонячної енергії для випаровування та конденсації чистої води з солоних або забруднених джерел."@uk . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Продовольчі системи та агроекологія"@uk ;
+    skos:definition "Зосереджується на стійкому, низькозатратному виробництві їжі, що відновлює верхній шар ґрунту та локалізує ланцюги постачання. Ця галузь відкидає нафтохімічне землеробство на користь замкнених циклів і багатопоколінної продовольчої безпеки. Також охоплює: 16. Фермерство та агроекологія: еволюційне культивування: ця галузь зосереджується на тихій, поступовій еволюції продовольчих систем — переході від крихкого індустріалізованого землеробства до міцних багаторічних полікультур. Вона надає пріоритет біології ґрунту, генетичній різноманітності та інтеграції землеробства в природну еволюційну траєкторію ландшафту."@uk . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Багаторічне землеробство та харчові ліси"@uk . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Синтропне землеробство та послідовні посадки"@uk ;
+    skos:definition "Наслідування архітектури природного лісу для вирощування високоврожайних сумісних харчових систем, що не потребують зовнішніх добрив."@uk . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Управління садами та лісопасовище"@uk ;
+    skos:definition "Інтеграція деревних культур із пасовищними тваринами для максимізації ефективності землі та постійного нарощування органічної речовини ґрунту."@uk . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Міська та мікромасштабна пермакультура"@uk ;
+    skos:definition "Високощільне замкнене виробництво їжі для обмежених просторів, включно з вертикальним вирощуванням і локальним кругообігом поживних речовин."@uk . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Консервування та глибоке зберігання"@uk . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кореневі погреби та ґрунтове охолоджене зберігання"@uk ;
+    skos:definition "Підземні споруди, що використовують природну температуру землі для збереження коренеплодів і витривалих культур упродовж зими."@uk . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Лактоферментація та засолювання"@uk ;
+    skos:definition "Традиційні низькоенергетичні методи консервування з використанням корисних бактерій для безпечного зберігання врожаю та підвищення поживної цінності."@uk . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сонячне зневоднення та копчення"@uk ;
+    skos:definition "Пасивні техніки зниження вологості для збереження фруктів, м'яса та трав із багаторічною стабільністю."@uk . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інформаційні технології та суверенітет даних"@uk ;
+    skos:definition "Ця галузь встановлює цифрову інфраструктуру, необхідну для постійного, незмінного поширення знань. Вона відкидає капіталізм спостереження, надаючи пріоритет приватності, криптографічній незмінності та створеним людьми істинам."@uk . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Постійне архівування та децентралізоване зберігання"@uk . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Постійні реєстри даних"@uk ;
+    skos:definition "Використання децентралізованих технологій блоквейву (наприклад, Arweave) для забезпечення збереження критичних знань понад 250 років без деградації централізованих серверів."@uk . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інфраструктура без монетизації"@uk ;
+    skos:definition "Платформи, побудовані виключно на архітектурі приватності за замовчуванням, що діють за філософією, згідно з якою дані користувачів не є товаром."@uk . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Суверенні цифрові бібліотеки (D-Libraries)"@uk ;
+    skos:definition "Непідцензурні, глобально доступні сховища, призначені для бібліотекарів, авторів і архівістів даних для захисту суспільного надбання та історичних текстів."@uk . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Епістемічна цілісність та мережева архітектура"@uk . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Походження, створене людиною (D-SAFE)"@uk ;
+    skos:definition "Рамки верифікації для забезпечення того, щоб платформи поширювали виключно контент, створений людиною, створюючи притулки, вільні від синтетичного або згенерованого ШІ забруднення."@uk . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Локально-першочергове та офлайн-здатне програмне забезпечення"@uk ;
+    skos:definition "Застосунки, розроблені для повноцінної роботи офлайн, що синхронізуються з децентралізованими одноранговими мережами лише за наявності з'єднання."@uk . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Власні вузли та меш-мережі"@uk ;
+    skos:definition "Розширення можливостей громад розміщувати власну локальну інфраструктуру даних і спілкуватися через локальні радіо- та меш-маршрутизатори."@uk . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Здоров'я та холістична медицина"@uk ;
+    skos:definition "Перехід від високоцентралізованих медичних систем, залежних від ланцюгів постачання, до локалізованої профілактичної допомоги, травництва та громадсько керованих практик зцілення."@uk . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Рослинна медицина та аптекарська справа"@uk . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Вирощування лікарських трав"@uk ;
+    skos:definition "Вирощування, збирання та переробка локальних фармакопей (настоянки, мазі, припарки) для первинного медичного втручання."@uk . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мікомедицина"@uk ;
+    skos:definition "Використання окремих видів грибів для підтримки імунітету, когнітивного здоров'я та антибактеріального застосування."@uk . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Міжпоколінні знання про зцілення"@uk ;
+    skos:definition "Збереження й практикування традиційних біорегіональних медичних знань і народних засобів."@uk . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Профілактична допомога та соматичне здоров'я"@uk . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Їжа як ліки (нутрішня автономія)"@uk ;
+    skos:definition "Використання багатих на поживні речовини, локально ферментованих і нерафінованих продуктів для підтримання базового метаболічного здоров'я."@uk . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Соматичне переживання та вивільнення травми"@uk ;
+    skos:definition "Громадські практики для подолання дисрегуляції нервової системи та опрацювання колективної чи індивідуальної травми."@uk . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізоване акушерство та паліативна допомога"@uk ;
+    skos:definition "Підтримка народження та завершення життя в межах громади з опорою на локальних практиків, а не на інституційні заклади."@uk . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Освіта та децентралізована педагогіка"@uk ;
+    skos:definition "Переосмислення того, як знання й навички передаються між поколіннями: перехід від стандартизованого індустріалізованого шкільництва до досвідного, самоспрямованого та інтегрованого в громаду навчання. Також охоплює: 34. Освіта та передача навичок: зосереджується на тому, як ефективно передавати знання далі."@uk . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Досвідне та суверенне навчання"@uk . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Дешколінг і самостійна освіта"@uk ;
+    skos:definition "Надання учням можливості йти за вродженою цікавістю, інтегруючи освіту безпосередньо в щоденне громадське виживання та підприємництво."@uk . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Лісові школи та навчання на основі місця"@uk ;
+    skos:definition "Закладання освіти цілком у межах локального біому, викладання екології, ботаніки та виживання як базових знань."@uk . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Гільдійське учнівство"@uk ;
+    skos:definition "Відродження прямого практичного наставництва, де ремесла (будівництво, землеробство, програмування) викладаються через практичне застосування в реальному світі."@uk . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Відкриті навчальні програми"@uk . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізований обмін навичками"@uk ;
+    skos:definition "Платформи та громадські осередки, присвячені обміну практичними знаннями без інституційних бар'єрів чи фінансових перешкод."@uk . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Міжпоколінна передача знань"@uk ;
+    skos:definition "Створення структурованих можливостей для передачі старшими глибоких історичних, культурних і практичних знань молоді."@uk . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Матеріалознавство та низькотехнологічне виробництво"@uk ;
+    skos:definition "Створення локалізованих методів виробництва необхідних інструментів і матеріалів із пріоритетом природних елементів, переробки відходів і процесів, які можна підтримувати без глобальних ланцюгів постачання. Також охоплює: 35. Матеріалознавство та низькотехнологічне виробництво (поглиблено): зосереджується на синтезі й удосконаленні матеріалів у локальному масштабі."@uk . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Локальна металургія та ковальство"@uk . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Переробка брухту та мікровиплавлення"@uk ;
+    skos:definition "Повернення й переплавлення покинутих металів (алюмінію, сталі) в придатний матеріал за допомогою локальних високотемпературних сонячних або біомасових горен."@uk . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ковальство та виготовлення інструментів"@uk ;
+    skos:definition "Ручне кування основних ручних інструментів, сільськогосподарського реманенту та конструкційного кріплення з мінімальними енерговитратами."@uk . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Холодна обробка металу"@uk ;
+    skos:definition "Формування й використання металів за допомогою фізичного важеля, клепання та згинання, а не енергоємного зварювання."@uk . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Природні полімери та гончарні ремесла"@uk . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біопластики та виробництво з міцелію"@uk ;
+    skos:definition "Розробка біорозкладних альтернатив нафтовим пластикам із використанням крохмалів, сільськогосподарських відходів і грибних мереж."@uk . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Склодувство та лиття скла у піщані форми"@uk ;
+    skos:definition "Локальне виробництво скла для пасивних сонячних вікон, зберігання рідин і теплових мас."@uk . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кераміка та глиняний посуд"@uk ;
+    skos:definition "Використання місцевих покладів глини для зберігання їжі, фільтрації води та високотемпературної вогнетривкої цегли."@uk . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Текстиль та етичне виробництво одягу"@uk ;
+    skos:definition "Відхід від швидкої моди та мікропластику до локалізованого виробництва біорозкладних тканин із наголосом на довговічності, ремонті та природній обробці."@uk . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Регенеративні волокна"@uk . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Луб'яні волокна (коноплі, льон, кропива)"@uk ;
+    skos:definition "Вирощування та переробка високоврожайних, міцних рослинних волокон, які не потребують нафтохімічних добрив і мінімальної кількості води."@uk . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Етичні тваринні волокна"@uk ;
+    skos:definition "Використання вовни, альпаки та шовку, безпечно інтегрованих у цілісні системи випасання й агролісівництва."@uk . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Шкіряне ремесло та природне дублення"@uk ;
+    skos:definition "Обробка шкур методом дублення мозком або місцевою деревною корою (танінами) без високотоксичних сполук хрому."@uk . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Виготовлення та циклічність"@uk . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ткацтво на верстатах і ручне ткацтво"@uk ;
+    skos:definition "Децентралізоване механічне виготовлення тканин на саморобних дерев'яних ткацьких верстатах."@uk . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Природне рослинне фарбування"@uk ;
+    skos:definition "Використання коренів, листя та мінералів (наприклад, марени, індиго, заліза) для фарбування текстилю без токсичних стоків."@uk . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Видиме лагодження та апсайклінг"@uk ;
+    skos:definition "Ставлення до ремонту одягу (як-от стібка сашико) як до мистецтва, що безмежно продовжує термін служби текстилю."@uk . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Транспорт і повільна мобільність"@uk ;
+    skos:definition "Переосмислення логістики та переміщення людей без залежності від викопного пального чи надскладної, неремонтопридатної інфраструктури електромобілів."@uk . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Маловпливове морське та водне транспортування"@uk . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Вітрильні вантажоперевезення та вітрова логістика"@uk ;
+    skos:definition "Переміщення масових вантажів океанами й річками з використанням передових безвикидних вітрильних і такелажних технологій."@uk . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Канальні мережі та судна на людській тязі"@uk ;
+    skos:definition "Використання локальних водних шляхів, каное та барж для енергоефективного важкого транспортування."@uk . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Механічна та гужева тяга"@uk . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Вантажні велосипеди та веломобілі"@uk ;
+    skos:definition "Транспорт на людській тязі, пристосований для важких вантажів, інструментів і місцевої торгівлі."@uk . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Тягова сила робочих тварин"@uk ;
+    skos:definition "Залучення волів, коней або мулів для важких перевезень на короткі відстані та оранки там, де механічні трактори є нестійкими."@uk . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Гравітаційний та фунікулерний транспорт"@uk ;
+    skos:definition "Використання природного рельєфу для спуску вантажів або противаг для підйому матеріалів крутими схилами."@uk . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Валоризація відходів і глибока циркулярність"@uk ;
+    skos:definition "Ставлення до всіх відходів як до ресурсу для нової системи. Ця галузь зосереджена на усуненні наявного забруднення та забезпеченні нульового токсичного викиду людських поселень. Також охоплює: 36. Валоризація відходів і глибока циркулярність (поглиблено): зосереджується на високорівневих інтегрованих системах, що замикають цикл усіх вихідних потоків. | 25. Валоризація відходів і глибока циркулярність (поглиблено): зосереджується на високорівневих інтегрованих системах, що замикають цикл усіх вихідних потоків."@uk . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біологічна ремедіація"@uk . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мікоремедіація"@uk ;
+    skos:definition "Застосування певних грибів (наприклад, гливи) для розкладання нафтохімічних розливів, пластиків і забруднення ґрунту важкими металами."@uk . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Виробництво біовугілля"@uk ;
+    skos:definition "Піроліз органічних відходів у стабільну вуглецеву ґратку, що секвеструє вуглець на тисячоліття й слугує щільним середовищем для ґрунтових мікробів."@uk . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біореактори з чорною левинкою (BSF)"@uk ;
+    skos:definition "Використання личинок певних комах для швидкої переробки великих обсягів харчових відходів у високоякісний білок (для птиці) та родючий фрас."@uk . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Структурна циклічність"@uk . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Проєктування для демонтажу (DfD)"@uk ;
+    skos:definition "Проєктування фізичних виробів і будівель спеціально для легкого розбирання та повного відновлення сировини наприкінці строку служби."@uk . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Протокол «Нульового полігону»"@uk ;
+    skos:definition "Громадські угоди та фізична інфраструктура, призначені для повного перехоплення, сортування й переробки 100% муніципальних відходів."@uk . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Безпека громад і стійкість до лих"@uk ;
+    skos:definition "Рамки захисту громад, знань та інфраструктури від системних потрясінь, стихійних лих і зовнішньої агресії без опори на мілітаризовані державні сили. Також охоплює: 26. Стійкість і безперервність у кризах: зосереджується на підтриманні критичних операцій у суворих, тривалих умовах. | 19. Стійкість до лих і готовність до надзвичайних ситуацій: зосереджується на підтриманні функцій громади під час криз через децентралізовану низькотехнологічну підготовку."@uk . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Автономне реагування"@uk . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізована екстрена сортувальна допомога (CERT)"@uk ;
+    skos:definition "Навчання громадських рятувальників першої допомоги для медичних надзвичайних ситуацій, пожеж і обвалів конструкцій."@uk . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Взаємна оборона та деескалація"@uk ;
+    skos:definition "Організація ненасильницьких структур громадської оборони з акцентом на деескалацію загроз, ситуаційну обізнаність і захист кордонів."@uk . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Запаси їжі та енергії"@uk ;
+    skos:definition "Створення добре захищених децентралізованих резервів спадкового насіння, медичних запасів і довгострокового зберігання енергії на випадок гострих системних збоїв."@uk . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Стійкі комунікації"@uk . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Аматорське радіо та автономні ретранслятори"@uk ;
+    skos:definition "Підтримання фізичного обладнання та знань для глобального зв'язку, коли цифрові мережі зазнають краху."@uk . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Тайники та аналоговий обмін повідомленнями"@uk ;
+    skos:definition "Безпечні нецифрові методи передачі критичної інформації в межах локальної території під час інтенсивного стеження або технологічного збою."@uk . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Пермакультурне проєктування та етика"@uk . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Основна етика (турбота про Землю, турбота про людей, справедливий розподіл)"@uk ;
+    skos:definition "Керівні засади всіх сільськогосподарських і соціальних проєктів, що забезпечують екологічне здоров'я, людську гідність і перерозподіл надлишків назад у систему."@uk . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Зонування та секторне планування"@uk ;
+    skos:definition "Просторова організація елементів ферми за частотою використання (зони 0–5) і стратегічне управління зовнішніми природними енергіями (сектори сонця, вітру, вогню та води)."@uk . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Спостереження та читання ділянки (SADIMET)"@uk ;
+    skos:definition "Фундаментальна практика тривалого й уважного спостереження (обстеження, оцінка, проєктування, впровадження, підтримка, оцінювання, коригування) перед будь-яким фізичним втручанням."@uk . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Накладання функцій (багатофункціональні елементи)"@uk ;
+    skos:definition "Проєктування ландшафту так, щоб кожен елемент виконував щонайменше три функції (наприклад, ставок забезпечує зрошення, теплову масу та водне середовище існування)."@uk . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Максимізація крайового ефекту"@uk ;
+    skos:definition "Проєктування складних хвилястих меж між різними екосистемами (наприклад, лісом і пасовищем) для експоненційного зростання біорізноманіття та біологічної продуктивності на перетині."@uk . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Відносне розташування та зв'язність компонентів"@uk ;
+    skos:definition "Розміщення елементів ферми так, щоб відходи одного одразу ставали потрібними ресурсами для іншого (наприклад, курник безпосередньо вище компостної ями за схилом)."@uk . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Керування біологічною сукцесією"@uk ;
+    skos:definition "Свідоме проєктування еволюції ландшафту від голого ґрунту через піонерні бур'яни, чагарникові яруси і зрештою до клімаксового лісового намету."@uk . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Маніпулювання мікрокліматом"@uk ;
+    skos:definition "Використання земляних робіт, щільних насаджень і водойм для створення локальних осередків теплішого, холоднішого або вологішого повітря для підтримки виживання різноманітних культур."@uk . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Уловлювання та зберігання енергії"@uk ;
+    skos:definition "Перехоплення води, сонячного світла та біомаси, коли їх удосталь, і пасивне зберігання їх у ландшафті на час посухи чи зими."@uk . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Використання та цінування різноманіття"@uk ;
+    skos:definition "Побудова високостійких фермерських систем на основі широкого різноманіття рослинної та тваринної генетики, що гарантує, що одна хвороба чи кліматична подія не зруйнує весь запас їжі."@uk . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Практичне застосування пермакультури"@uk . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Картування зон і секторів"@uk ;
+    skos:definition "Посібники та тематичні дослідження щодо організації елементів ферми за частотою використання та зовнішніми природними енергіями."@uk . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Міська та мікромасштабна пермакультура"@uk ;
+    skos:definition "Посібники з високощільного замкненого виробництва їжі, адаптовані для обмежених просторів і невеликих садиб."@uk . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Тваринництво та інтеграція тварин"@uk . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Цілісне управління пасовищами"@uk ;
+    skos:definition "Тексти про мобільний випас, лісопасовище та використання жуйних тварин для нарощування глибини верхнього шару ґрунту й секвестрації вуглецю."@uk . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Пташині трактори та управління шкідниками"@uk ;
+    skos:definition "Література про використання пересувних систем птахівництва для управління життєвими циклами шкідників і органічного розподілу родючості."@uk . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Пасіка та культивування запилювачів"@uk ;
+    skos:definition "Практика бджільництва, управління вуликами та проєктування ландшафтів, що підтримують популяції диких запилювачів."@uk . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Передові технології вирощування"@uk . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Садівництво та обмін живцями"@uk ;
+    skos:definition "Детальні методики щеплення плодових і горіхових дерев, обрізки та збереження спадкової, адаптованої до клімату генетики."@uk . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мікокультура та інтеграція грибів"@uk ;
+    skos:definition "Наука й практика інокуляції субстратів і лісової підстилки їстівними та лікарськими видами грибів."@uk . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ринкове городництво та біоінтенсивні однорічні культури"@uk ;
+    skos:definition "Низькообробні високоврожайні техніки вирощування овочів із використанням постійних підвищених грядок і щільних послідовних посадок."@uk . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Земляні роботи та родючість"@uk . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Гідрологічні земляні роботи"@uk ;
+    skos:definition "Інженерні посібники зі спорудження валів, кейлайн-оранки та терас для пасивного уловлювання й зберігання води в ландшафті."@uk . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Компостування та біологічні добавки"@uk ;
+    skos:definition "Хімія та біологія гарячого компостування, вермикультури (черв'яки), інокуляції біовугілля та аерованих компостних чаїв."@uk . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ґрунтова та біологічна основа"@uk . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Управління мікоризною мережею"@uk ;
+    skos:definition "Цілеспрямоване плекання симбіотичних грибкових зв'язків у ґрунті для максимізації біодоступності поживних речовин і стійкості коренів дерев."@uk . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Рідкі біологічні добавки (компостний чай)"@uk ;
+    skos:definition "Приготування аерованих, багатих на мікроби інокулянтів для швидкого відновлення деградованої ґрунтової біології без залежності від синтетичних добрив."@uk . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Цикли родючості in situ"@uk ;
+    skos:definition "Використання біомаси на фермі (порослеве відростання, сидерати) для створення всієї необхідної родючості в межах ділянки та поступової відмови від зовнішніх ресурсів."@uk . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Багаторічні та сукцесійні системи"@uk . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Еволюція харчового лісу"@uk ;
+    skos:definition "Управління їстівними ландшафтами через сукцесійні посадки, де однорічні культури поступово витісняються в міру дозрівання багаторічних ярусів горіхів, плодів і лікарських рослин."@uk . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Синтропічне агролісівництво"@uk ;
+    skos:definition "Узгодження схем посадки з природними циклами дозрівання лісу, що створює високощільні, високопродуктивні харчові системи, які з часом покращують ґрунт."@uk . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Спадкова насіннєва суверенність та адаптація"@uk ;
+    skos:definition "Збереження й повторний висів насіння, що сприяє локальній кліматичній адаптації та поступовому виведенню стійких генетичних ліній для конкретного біорегіону."@uk . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інтегроване управління ландшафтом"@uk . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Цілісний керований випас (мобільний випас)"@uk ;
+    skos:definition "Імітація поведінки диких стад худобою для стимулювання відновлення пасовищ, секвестрації вуглецю та нарощування родючого шару ґрунту через контрольовані високощільні цикли випасу."@uk . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сильвопасторальні системи"@uk ;
+    skos:definition "Одночасне розвиток тваринництва та деревинного виробництва на одній землі для підвищення продуктивності землі, добробуту тварин і стабільності мікроклімату."@uk . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Замкнені цикли аквапоніки"@uk ;
+    skos:definition "Інтеграція водного виробництва білка (риба, ракоподібні) з гідропонним вирощуванням рослин для створення симбіотичного харчового осередку з рециркуляцією поживних речовин."@uk . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Еволюційні інструменти та інфраструктура"@uk . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мікромасштабна доцільна механізація"@uk ;
+    skos:definition "Використання маломасштабних, паливоощадних або ручних знарядь, що дають змогу точного землеробства без ущільнення ґрунту чи значних капіталовкладень."@uk . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Сенсори розумного біому"@uk ;
+    skos:definition "Використання малопотужного локального екологічного моніторингу для поступового налаштування зрошення та щільності посадки на основі зворотного зв'язку мікроклімату в реальному часі."@uk . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інтегрований захист рослин від шкідників і хвороб (IPDM)"@uk . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Залучення біологічних хижаків"@uk ;
+    skos:definition "Активне створення середовищ існування для корисних комах (наприклад, журчалок, златоглазок і хижих жуків) для природного регулювання популяцій шкідників."@uk . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ботанічна імунна підтримка"@uk ;
+    skos:definition "Використання ферментованих рослинних екстрактів (наприклад, кремнію хвоща, саліцилової кислоти верби) для підвищення стійкості культур до патогенів та екологічного стресу."@uk . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Рефугії та приманкові культури"@uk ;
+    skos:definition "Стратегічна посадка малопінних культур для відволікання шкідників від основних харчових культур і підтримання екологічної рівноваги без хімічного втручання."@uk . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Генетичний суверенітет і суверенітет насіння"@uk . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Партисипативна селекція рослин"@uk ;
+    skos:definition "Співпраця в межах громадських мереж для відбору й удосконалення сортів культур, що особливо добре ростуть у конкретних локальних мікрокліматах."@uk . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Клональне розмноження та обмін живцями"@uk ;
+    skos:definition "Систематичне документування й поширення успішних щеплень плодових дерев і поділів рослин для збереження адаптованої до місцевості спадкової генетики."@uk . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кругообіг ресурсів та енергії"@uk . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Проєктування самопливного зрошення"@uk ;
+    skos:definition "Використання природного рельєфу та мереж валів-терас для подачі води до культур самопливом, що усуває потребу в електричних насосних системах."@uk . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Автоматизований моніторинг ґрунту на сонячній енергії"@uk ;
+    skos:definition "Розгортання малоспоживних сенсорів для відстеження вологості та рівня поживних речовин у реальному часі, що дає змогу застосовувати точні стратегії мінімального зрошення."@uk . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Спеціалізовані системи виробництва"@uk . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мікоагролісівництво"@uk ;
+    skos:definition "Інокуляція лісової підстилки та кореневих зон дерев їстівними видами грибів для перетворення деревних відходів на високоцінні білкові культури."@uk . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інтеграція пасіки та запилювачів"@uk ;
+    skos:definition "Проєктування фермерських ландшафтів для підтримки здорових, самодостатніх популяцій бджіл і диких запилювачів, що забезпечує стабільні врожаї фруктів і овочів."@uk . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Підземне мікрокліматичне землеробство"@uk ;
+    skos:definition "Використання заглиблених у землю споруд (наприклад, валіпіні) для подовження вегетаційного сезону протягом року завдяки пасивній геотермальній стабільності."@uk . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Передова агролісівництво та вирощування деревини"@uk . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Управління порослевим і обрізним лісовим господарством"@uk ;
+    skos:definition "Ротаційна заготівля окремих видів дерев (наприклад, верби, ліщини, каштана) вище рівня землі для безперервного отримання ремісничої деревини, ручок для інструментів і палива без загибелі материнського дерева."@uk . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Широкомасштабне смугове землеробство"@uk ;
+    skos:definition "Інтеграція широко розставлених рядів глибококореневих деревних або горіхових дерев із традиційними зерновими чи пасовищними системами для максимізації ефективності землекористування, зменшення випаровування та вітрозахисту."@uk . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Системи кормових дерев (сильвопасторальні корми)"@uk ;
+    skos:definition "Вирощування високобілкових деревних культур (наприклад, шовковиці, тагасасте або гледичії) спеціально для випасу або «скошування й залишення» для худоби під час посухи чи зими, коли пасовище перебуває в стані спокою."@uk . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Складні полікультури та мікроклімати"@uk . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Проєктування рослинних гільдій"@uk ;
+    skos:definition "Проєктування вузькоспеціалізованих багатоярусних рослинних угруповань, де кожна рослина надає окрему екологічну послугу (наприклад, фіксацію азоту, динамічну акумуляцію, заплутування шкідників) центральному плодоносному виду."@uk . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інтеграція терра прета та біовугілля"@uk ;
+    skos:definition "Активне створення глибокого, стійкого «чорнозему» з використанням інокульованого біовугілля, кісткового борошна та компосту для відтворення надродючих, вуглецево-негативних ґрунтів давнього басейну Амазонки."@uk . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Заготівля динамічних акумуляторів"@uk ;
+    skos:definition "Систематичне вирощування глибококореневих рослин (наприклад, живокосту, огіркової трави або цикорію) спеціально для видобування мікроелементів із підґрунтя, які потім регулярно скошують для удобрення неглибококореневих культур."@uk . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Пасивне сонячне подовження сезону"@uk ;
+    skos:definition "Проєктування добре ізольованих неопалюваних теплиць або високих тунелів, орієнтованих на зимові кути сонця, для безперервного вирощування витривалих культур у морозних умовах."@uk . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Водна та топографічна інтеграція"@uk . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Чінампа та вирощування на піднятих заболочених ділянках"@uk ;
+    skos:definition "Відродження давніх мезоамериканських методів створення надродючих, самозрошуваних піднятих сільськогосподарських островів у мілких прісноводних озерах або канальних системах для формування високопродуктивних водно-наземних узбіч."@uk . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мобільні пташині трактори"@uk ;
+    skos:definition "Використання пересувних пташників без підлоги на полях або в садах для послідовного впливу на життєві цикли шкідників, знищення насіння бур'янів і точного розподілу багатого на азот гною саме там, де він потрібен."@uk . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Відновлювальні ставки аквакультури"@uk ;
+    skos:definition "Проєктування багатотрофічних фермерських ставків, що природно збалансовують фітопланктон, різні види риб, двостулкових молюсків і водні рослини, даючи харчову продукцію та водночас слугуючи великою тепловою масою й водним акумулятором для навколишнього ландшафту."@uk . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Адаптивні рамки політики"@uk ;
+    skos:definition "Розроблення правил врядування, які за своєю суттю передбачають перегляд і розвиток на основі реального екологічного зворотного зв'язку."@uk . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізоване вирішення конфліктів"@uk ;
+    skos:definition "Створення неконфронтаційних відновлювальних шляхів для розв'язання міжособистісних і громадських спорів."@uk . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мистецтво, культура та регенеративне самовираження"@uk ;
+    skos:definition "Зосереджується на ролі мистецтва, музики та культурного ритуалу в укоріненні громади в її біорегіоні та цінностях."@uk . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біорегіональні мистецтва"@uk . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Природні пігменти та матеріальне мистецтво"@uk ;
+    skos:definition "Відродження традиційних мистецтв із використанням місцевих мінералів, глин і рослинних барвників для вираження локальної ідентичності."@uk . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Екоакустичне вираження"@uk ;
+    skos:definition "Розробка музичних і виконавських просторів, що використовують природну акустику ландшафту, мінімізуючи потребу в електронному підсиленні."@uk . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Культурна безперервність"@uk . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Обряди переходу"@uk ;
+    skos:definition "Запровадження громадських церемоній, що відзначають життєві переходи й закріплюють осіб у їхніх соціальних та екологічних ролях."@uk . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Регенеративна оповідь і міфологія"@uk ;
+    skos:definition "Створення нових наративів, що вшановують дбайливе ставлення, співпрацю та довгострокову екологічну рівновагу."@uk . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Громадська сортувальна медична допомога"@uk . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізовані мережі взаємодопомоги"@uk ;
+    skos:definition "Заздалегідь організовані мережі для розподілу їжі, медичних запасів і житла під час системних потрясінь."@uk . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Низькотехнологічний аварійний зв'язок"@uk ;
+    skos:definition "Навчання нецифровому сигналізуванню, семафору та фізичній доставці повідомлень для зв'язку під час відмови інтернету чи електромережі."@uk . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інфраструктура стійкості"@uk . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Резервні запаси для виживання"@uk ;
+    skos:definition "Децентралізоване зберігання критичних непсувних продуктів (спадкового насіння, медичних наборів), захищене від повені, пожежі та крадіжки."@uk . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Навчання громадських рятувальників першої допомоги"@uk ;
+    skos:definition "Широке навчання польовій медицині, ремонту конструкцій і кризовій деескалації для всіх членів громади."@uk . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Логістика та еволюція ланцюгів постачання"@uk ;
+    skos:definition "Зосереджується на створенні локального, етичного й ефективного переміщення товарів. Також охоплює: 33. Логістика та стійкість інфраструктури: зосереджується на забезпеченні надійного потоку та зберігання під час тривалого стресу."@uk . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Локальна логістика"@uk . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Вантажоперевезення на людській тязі"@uk ;
+    skos:definition "Використання вантажних велосипедів, веломобілів і піших причепів для високощільної доставки товарів на короткі відстані."@uk . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Кооперативні логістичні хаби"@uk ;
+    skos:definition "Спільні склади під управлінням громади, що консолідують замовлення й знижують енерговитрати індивідуальних доставок."@uk . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Етичні ланцюги постачання"@uk . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Прямий зв'язок виробник–споживач"@uk ;
+    skos:definition "Мінімізація посередників через ринки з відкритим реєстром, що гарантують справедливу винагороду виробникам."@uk . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Прозоре маркування справжньої вартості"@uk ;
+    skos:definition "Розробка стандартів маркування, що розкривають повну екологічну, соціальну та енергетичну вартість продукту."@uk . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Природні середовища та екологічна реставрація"@uk ;
+    skos:definition "Зосереджується на активному відновленні дикої природи, усуненні забруднення та розширенні середовищ існування для нелюдських видів."@uk . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Розширення середовищ існування"@uk . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Зв'язність коридорів"@uk ;
+    skos:definition "Висаджування та догляд за «дикими коридорами», що дають змогу нелюдським видам переміщатися між охоронюваними ділянками середовища існування."@uk . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інфраструктура місцевих запилювачів"@uk ;
+    skos:definition "Створення спеціальних середовищ існування (живоплотів, комахових готелів), що сприяють відновленню регіональних популяцій запилювачів."@uk . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Активне відновлення"@uk . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Фіторемедіація забруднених ділянок"@uk ;
+    skos:definition "Використання рослин-гіперакумуляторів для вилучення токсинів із промислових або занедбаних браунфілд-ділянок."@uk . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Вернакулярне ревайлдинг"@uk ;
+    skos:definition "Висаджування та плекання місцевих ендемічних видів для відновлення історичного здоров'я екосистем."@uk . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Синергія людини й тварин"@uk ;
+    skos:definition "Зосереджується на етичних, неекстрактивних і взаємовигідних стосунках із худобою та дикими тваринами."@uk . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Етична інтеграція"@uk . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Родючість за допомогою тварин"@uk ;
+    skos:definition "Використання курей, кіз або корів у контрольованих ротаційних циклах для покращення здоров'я ґрунту в межах їхнього природного руху."@uk . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Допомога робочих тварин"@uk ;
+    skos:definition "Залучення коней або волів для завдань, що потребують довготривалої неелектричної енергії на особливих рельєфах."@uk . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Співіснування з дикою природою"@uk . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Нелетальне відлякування"@uk ;
+    skos:definition "Проєктування сільськогосподарських систем, що захищають врожай природними бар'єрами та розумним відлякуванням замість летального контролю."@uk . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Забезпечення середовищ існування"@uk ;
+    skos:definition "Активне проєктування ландшафтів, що підтримують як потреби свійських тварин, так і різноманіття диких видів."@uk . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Наукове дослідження та відкрита наука"@uk ;
+    skos:definition "Зосереджується на громадянській науці, лабораторній роботі своїми руками та локалізованих емпіричних дослідженнях."@uk . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "DIY та відкриті дослідження"@uk . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біорегіональне емпіричне тестування"@uk ;
+    skos:definition "Застосування «наукового методу» на рівні села для локального тестування здоров'я ґрунту, якості води та продуктивності культур."@uk . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Відкрите лабораторне обладнання"@uk ;
+    skos:definition "Створення та поширення конструкцій недорогих високоточних інструментів (мікроскопів, інкубаторів) для громадського тестування здоров'я та сільського господарства."@uk . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Громадянська наука"@uk . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Довготривалі дослідження під проводом громад"@uk ;
+    skos:definition "Формування багатопоколінних наборів даних про місцевий клімат, чисельність видів та зміни екосистем."@uk . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Розподілене рецензування"@uk ;
+    skos:definition "Рецензування наукових результатів у децентралізованих спільнотах для підтримання суворості без експлуататорських видавництв."@uk . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Духовність і філософія місця"@uk ;
+    skos:definition "Зосереджується на розвитку філософських і духовних засад, необхідних для багатопоколінного піклування."@uk . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Філософія місця"@uk . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біорегіональна етика"@uk ;
+    skos:definition "Розроблення етичних засад, що прямо визнають права, здоров'я та гідність нелюдських мешканців певної місцевості."@uk . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Медитація глибокого часу"@uk ;
+    skos:definition "Практики, покликані розширити відчуття часу в особи, виховуючи опікування для поколінь, що житимуть за тисячі років."@uk . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Духовне опікування"@uk . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Шанування спільних ресурсів"@uk ;
+    skos:definition "Культурні та духовні практики, що вважають спільні ресурси священними й захищають їх від приватизації."@uk . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Священна праця"@uk ;
+    skos:definition "Виховання усвідомленого й відданого ставлення до обслуговування, ремонту та опікування як духовної практики."@uk . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Критична стійкість"@uk . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Протоколи плавної деградації"@uk ;
+    skos:definition "Системи, запрограмовані або спроєктовані так, щоб переходити до менш енергоємного ручного функціонування, коли вищі вхідні дані відмовляють."@uk . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Аналогові резервні варіанти"@uk ;
+    skos:definition "Збереження важливих знань, операційних систем і критичних записів у нецифрових, незнищуваних форматах (наприклад, камінь, мікрофільм, друк)."@uk . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Системна безперервність"@uk . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Децентралізовані резервні копії казначейства"@uk ;
+    skos:definition "Географічно розподілені резервні копії спільних активів і основних реєстрів ресурсів."@uk . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Модуляризація аварійної інфраструктури"@uk ;
+    skos:definition "Проєктування критичних систем (вода, енергія) в незалежних змінних модулях, які можна ремонтувати або замінювати ізольовано."@uk . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біофільні та еволюційні простори"@uk . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Проєктування акустичної екології"@uk ;
+    skos:definition "Проєктування інтер'єрів для активного модулювання звукового середовища, що сприяє спокою, зосередженості або громадській взаємодії."@uk . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Циркадіанно узгоджені світлові ландшафти"@uk ;
+    skos:definition "Проєктування архітектурних прорізів і внутрішнього освітлення для відтворення природних світлових циклів, що підтримує метаболічне здоров'я людини."@uk . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Просторова гнучкість"@uk . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Адаптивні інтер'єрні ландшафти"@uk ;
+    skos:definition "Створення інтер'єрів із модульними, легко переконфігуровуваними стінами та меблями для задоволення мінливих потреб громади без конструктивної реконструкції."@uk . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Вернакулярна просторова логіка"@uk ;
+    skos:definition "Опора на історичні прецеденти планування житла, що природно сприяють соціальній згуртованості та тепловій ефективності."@uk . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Культура ремонту та обслуговування"@uk ;
+    skos:definition "Зосереджується на філософії та практиці довгострокового підтримання інфраструктури."@uk . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Економіка обслуговування"@uk . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "«Право на обслуговування»"@uk ;
+    skos:definition "Запровадження громадських протоколів і спільних ресурсів (бібліотек інструментів, запасних частин), щоб ремонт був простішим за заміну."@uk . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Дані прогнозного обслуговування"@uk ;
+    skos:definition "Використання спільних громадських журналів і реєстрів для прогнозування та запобігання відмовам обладнання."@uk . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ремонт як громадська практика"@uk . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ремонтні кафе та гільдії"@uk ;
+    skos:definition "Створення громадських просторів для передавання навичок механічного, електричного та конструкційного ремонту."@uk . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Обслуговування як ритуал"@uk ;
+    skos:definition "Осмислення послідовного обслуговування спільної інфраструктури як засадничої культурної та соціальної відповідальності."@uk . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Збереження знань та архіви"@uk ;
+    skos:definition "Зосереджується на довгостроковому захисті, перекладі та доступності життєво важливих знань."@uk . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Архівний суверенітет"@uk . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Протоколи аналогового резервного копіювання"@uk ;
+    skos:definition "Забезпечення існування важливих знань на незворотних фізичних носіях (наприклад, якісний папір, безкислотний друк) як страховка від цифрових збоїв."@uk . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Багатомовне збереження знань"@uk ;
+    skos:definition "Проактивний переклад і збереження життєво важливих технічних та екологічних знань різними мовами світу для забезпечення глобальної доступності."@uk . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Практики опікування"@uk . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Консенсус архівістів"@uk ;
+    skos:definition "Розподілена мережа довірених членів громади, відповідальних за перевірку, оновлення та міграцію важливих цифрових активів між носіями зберігання."@uk . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Захист суспільного надбання"@uk ;
+    skos:definition "Активне каталогізування та правовий захист важливих креслень і екологічних даних у суспільному надбанні."@uk . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Картування петель зворотного зв'язку"@uk ;
+    skos:definition "Створення візуальних карт усіх громадських систем для виявлення місць оптимізації входів (енергії, ресурсів)."@uk . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Управління складністю"@uk ;
+    skos:definition "Застосування принципів «плавної деградації» до всіх інституційних систем для запобігання повному колапсу під час одиничних збоїв."@uk . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Мови патернів для життя"@uk ;
+    skos:definition "Розроблення спільних модульних архітектурних і соціальних дизайн-патернів, адаптованих до різних біорегіонів."@uk . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Аудит під проводом громади"@uk ;
+    skos:definition "Створення прозорих процесів, за яких громади переглядають і вдосконалюють власні структури врядування."@uk . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біоміметичні технології та інновації"@uk ;
+    skos:definition "Зосереджується на розв'язанні людських проблем за допомогою еволюційних стратегій, уже досконало відпрацьованих природою."@uk . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Біоміметична інженерія"@uk . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Структурна ефективність"@uk ;
+    skos:definition "Застосування геометрії кісток і дерев для максимізації несучої здатності за мінімального використання матеріалів."@uk . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Гідродинаміка та теплопередача"@uk ;
+    skos:definition "Запозичення вентиляції термітників для створення пасивних саморегульованих систем опалення, вентиляції та кондиціонування будівель."@uk . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Еволюційні інновації"@uk . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Природоінспіровані дослідження й розробки"@uk ;
+    skos:definition "Використання біологічних процесів (зростання, розкладання, регенерація) як основної моделі для всіх нових механічних чи хімічних розробок."@uk . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Економіка ресурсів"@uk ;
+    skos:definition "Проєктування кожного продукту з використанням лише локально поширених матеріалів та енергетичних ресурсів за аналогією до природних циклів."@uk . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Здоров'я громади та соціальна згуртованість"@uk ;
+    skos:definition "Зосереджується на психологічному та соціальному здоров'ї, необхідному для довгострокового виживання громади."@uk . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Стратегії згуртованості"@uk . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Фасилітація відновлювальних кіл"@uk ;
+    skos:definition "Запровадження регулярних, некаральних просторів для відкритого спілкування та загальногромадських емоційних перевірок."@uk . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Навчання деескалації конфліктів"@uk ;
+    skos:definition "Широке громадське опанування навичок виявлення та охолодження напружених взаємодій до їх загострення."@uk . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Психологічний імунітет"@uk . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Медіаграмотність і пошук істини"@uk ;
+    skos:definition "Навчання членів громади розпізнавати й фільтрувати синтетичну, алгоритмічну чи маніпулятивну інформацію."@uk . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Соматична грамотність щодо меж"@uk ;
+    skos:definition "Навчання встановленню фізичних і психологічних меж як передумови безпеки співпраці."@uk . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Стійкість логістики"@uk . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Розподілене управління запасами"@uk ;
+    skos:definition "Управління основними запасами через багато малих, прихованих і незалежних вузлів, а не через один центральний склад."@uk . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Адаптація низькотехнологічного транспорту"@uk ;
+    skos:definition "Використання немеханізованого транспорту (робочі тварини, в'ючні системи) як основного логістичного резерву."@uk . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Резервування інфраструктури"@uk . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Модульна інфраструктура"@uk ;
+    skos:definition "Проєктування мереж води, енергії та зв'язку в ізольованих сегментах, здатних функціонувати незалежно у разі відмови частини мережі."@uk . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Самовідновлювані матеріали"@uk ;
+    skos:definition "Використання новітніх біоматеріалів (як-от самовідновлюваний бетон або міцелій), що автоматично усувають невеликі структурні пошкодження."@uk . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Моделі учнівства"@uk . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ітеративна передача навичок"@uk ;
+    skos:definition "Використання моделі «побач, зроби, навчи» для забезпечення того, щоб знання залишалися вбудованими в щоденну практику громади."@uk . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Гільдійські осередки знань"@uk ;
+    skos:definition "Організація передачі навичок навколо спеціалізованих гільдій, які керують як практикою, так і документуванням."@uk . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Документування досвіду"@uk . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Документована практика"@uk ;
+    skos:definition "Вимога фіксувати кожну громадську споруду чи проєкт у відкритому, доступному для пошуку форматі для майбутніх будівничих."@uk . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Освіта на основі оповідей"@uk ;
+    skos:definition "Використання усної традиції та перформансу для доповнення технічної документації, що забезпечує емоційне закріплення знань."@uk . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Синтез матеріалів"@uk . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Локальний видобуток мінералів"@uk ;
+    skos:definition "Безпечне видобування та очищення необхідних мінералів і солей із місцевих геологічних покладів для промислового й медичного використання."@uk . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Природний каталіз"@uk ;
+    skos:definition "Розробка низькоенергетичних ферментних методів хімічної переробки та промислового синтезу."@uk . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Точне ремесло"@uk . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Виготовлення традиційного інструменту"@uk ;
+    skos:definition "Доведення, гартування та заточування ручного інструменту як базовий навик для всіх громадських будівничих."@uk . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Стандартизація для сумісності"@uk ;
+    skos:definition "Створення спільних, узгоджених громадою стандартів для деталей і кріплень, щоб усі інструменти працювали на всіх майданчиках."@uk . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Інтегровані системи"@uk . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Замкнений видобуток поживних речовин"@uk ;
+    skos:definition "Видобування мінералів і поживних речовин із стічних вод для живлення сільського господарства, що мінімізує видобуток ресурсів в інших місцях."@uk . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Енергетична утилізація відходів"@uk ;
+    skos:definition "Впровадження передових термічних або біологічних процесів для отримання високоякісної енергії з неминучих муніципальних відходів."@uk . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Циклічна інженерія"@uk . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Проєктування для розбирання"@uk ;
+    skos:definition "Проєктування всіх виробів і будівель так, щоб наприкінці строку служби їх можна було легко повернути до стану сировини."@uk . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Облік потоків матеріалів"@uk ;
+    skos:definition "Ведення реєстрів використання всіх матеріалів у реальному часі, щоб жоден ресурс не був справді втрачений."@uk . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Структури урядування та інституції"@uk ;
+    skos:definition "Хто наділений владою, на якому масштабі та як створюються й змінюються інституції, правила й спільні ресурси."@uk . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Методи ухвалення рішень"@uk ;
+    skos:definition "Як група доходить рішення: голосування, згода та консенсус, формати обговорення й перевірки, що забезпечують обґрунтованість рішень."@uk . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Партисипативне бюджетування"@uk ;
+    skos:definition "Члени громади безпосередньо визначають розподіл спільних публічних бюджетів."@uk . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Проєктування механізмів і систем"@uk ;
+    skos:definition "Проєктування правил і зворотного зв'язку системи так, щоб вона сама спрямовувала себе до добрих результатів."@uk . # wire:9223360844356626396

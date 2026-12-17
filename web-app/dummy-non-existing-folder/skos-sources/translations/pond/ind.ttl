@@ -1,0 +1,2427 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Programmatic SKOS Translations: pond (ind / id)
+# Scheme: https://w3id.org/worldbibliotech/taxonomy/
+# Concepts: 505
+# Source Model: deepseek-chat
+# Model Version: 73542ed2c8053d571c85d712aa4ac397
+# Effort: standard
+# Generated At: 2026-12-17T04:14:12.053Z
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186945> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bisnis, Ekonomi & Keuangan"@id ;
+    skos:definition "Domain ini berfokus pada model ekonomi yang bertahan melampaui siklus pasang-surut dan paradigma pertumbuhan tak terbatas. Domain ini menekankan desentralisasi, gotong royong, produksi berkelanjutan, dan perancangan sistem jangka panjang."@id . # wire:9223361278109238178
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186946> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Alternatif & Terdesentralisasi"@id . # wire:9223369441197505191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186947> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bank Waktu & Pertukaran Keterampilan"@id ;
+    skos:definition "Sistem dengan waktu sebagai mata uang, membangun ketergantungan komunitas yang erat (misalnya, menukar jasa pertukangan dengan pengembangan web)."@id . # wire:9223362667487737194
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186948> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mata Uang Lokal & Komplementer"@id ;
+    skos:definition "Uang kertas perdagangan atau token digital yang diterbitkan komunitas dan dibelanjakan secara lokal untuk menjaga kekayaan tetap berakar secara geografis."@id . # wire:9223369541449401964
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186949> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jaringan Kredit Timbal Balik"@id ;
+    skos:definition "Jaringan usaha kecil yang memperdagangkan barang/jasa menggunakan buku besar kredit bersama, mengurangi kebutuhan modal awal tradisional."@id . # wire:9223362109351449737
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186950> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Usaha Koperasi & Etis"@id . # wire:9223364435543839114
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186951> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Koperasi Pekerja & Konsumen"@id ;
+    skos:definition "Usaha yang dimiliki dan dikelola secara demokratis oleh pekerja atau konsumen."@id . # wire:9223366166347394630
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186952> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Community Land Trusts (CLT)"@id ;
+    skos:definition "Struktur nirlaba yang memegang lahan atas nama komunitas, mengeluarkannya dari pasar spekulatif untuk perumahan terjangkau dan desa ekologis."@id . # wire:9223362984841971311
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186953> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Sirkular"@id ;
+    skos:definition "Model bisnis yang dirancang berdasarkan nol limbah (perbaikan, renovasi, dan pemulihan sumber daya)."@id . # wire:9223369804899806063
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186954> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Keahlian & Produksi Regeneratif"@id . # wire:9223371419085704124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186955> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bisnis Pertanian Regeneratif"@id ;
+    skos:definition "Pembibitan permakultur, produksi kompos, dan penyimpanan benih warisan untuk memulihkan biologi tanah dan menyediakan ketahanan pangan."@id . # wire:9223371815858078337
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186956> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Upcycling & Pemulihan Sumber Daya"@id ;
+    skos:definition "Restorasi furnitur, tekstil daur ulang, dan kafe perbaikan elektronik untuk mengalihkan limbah."@id . # wire:9223361760600270188
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186957> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kerajinan Artisanal & Serikat"@id ;
+    skos:definition "Pertukangan kehutanan berkelanjutan, pakaian pewarna alami, dan bangunan alami."@id . # wire:9223366648314836125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186958> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekowisata & Pendidikan"@id ;
+    skos:definition "Lokakarya meramu, retret hidup off-grid, dan kursus bertahan hidup di alam liar."@id . # wire:9223361632228443516
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186959> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infrastruktur & Berbagi Sumber Daya"@id . # wire:9223371232698026847
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186960> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perpustakaan Perkakas & Kolektif Peralatan"@id ;
+    skos:definition "Sumber daya komunitas bersama untuk perkakas berkualitas tinggi, dikelola melalui model berbagi dan perbaikan."@id . # wire:9223368039702524891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186961> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energi Terbarukan Milik Komunitas"@id ;
+    skos:definition "Lingkungan yang mengelola mikrogridnya sendiri (surya, angin, mikrohidro)."@id . # wire:9223364324103302540
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186962> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengelolaan Data Terdesentralisasi"@id ;
+    skos:definition "Infrastruktur fisik untuk melestarikan pengetahuan domain publik dan perangkat lunak sumber terbuka, memutus ketergantungan pada monetisasi berbasis iklan."@id . # wire:9223358500552421908
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186963> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manufaktur & Logistik Berdampak Rendah"@id . # wire:9223357519246820126
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186964> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekologi Sumber Terbuka & Fabrikasi Perangkat Keras"@id ;
+    skos:definition "Manufaktur mesin ramah lingkungan yang sepenuhnya berdasarkan cetak biru sumber terbuka."@id . # wire:9223354987617927407
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186965> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hak untuk Memperbaiki & Fabrikasi Suku Cadang"@id ;
+    skos:definition "Menjaga barang yang ada tetap di luar tempat pembuangan akhir dengan memproduksi suku cadang menggunakan printer 3D dan mesin CNC."@id . # wire:9223359238823625451
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186966> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logistik Rendah Karbon & Pengangkutan Layar"@id ;
+    skos:definition "Memindahkan barang menggunakan metode nol emisi seperti sepeda kargo atau pengangkutan layar bertenaga angin."@id . # wire:9223370553443371510
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186967> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pertanian & Ekologi Restoratif"@id . # wire:9223359698596209604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186968> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Wildcrafting Etis & Produk Hutan Non-Kayu (NTFP)"@id ;
+    skos:definition "Memanen sumber daya (resin pinus, jamur liar, sirup) tanpa menebang pohon."@id . # wire:9223361734093832683
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186969> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perdagangan Benih Warisan & Genetika Regional"@id ;
+    skos:definition "Membiakkan, menyimpan, dan menjual benih berpenyerbukan terbuka yang beradaptasi regional untuk melindungi kedaulatan pangan."@id . # wire:9223370899648459295
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186970> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jasa Keuangan Alternatif"@id . # wire:9223359676221786591
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186971> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pinjaman Solidaritas & Mikrofinansial P2P"@id ;
+    skos:definition "Kumpulan komunitas yang meminjamkan dengan bunga nol atau rendah berdasarkan kepercayaan sosial, bukan skor kredit."@id . # wire:9223364144080620855
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186972> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Konsultasi Akuntansi Biaya Sebenarnya"@id ;
+    skos:definition "Mengukur dampak ekologis dan sosial secara penuh (karbon, limbah, etika) untuk membantu bisnis konvensional bertransisi."@id . # wire:9223371432714794106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186973> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Paradigma Makroekonomi & Teori Nilai"@id . # wire:9223360600634794455
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186974> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Ekologis & Biofisik"@id ;
+    skos:definition "Mempelajari ekonomi sebagai subsistem dari biosfer Bumi yang terbatas."@id . # wire:9223367186206199631
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186975> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teori Pascapetumbuhan & Degrowth"@id ;
+    skos:definition "Pengurangan skala produksi yang merusak secara sengaja, memisahkan kesejahteraan dari pertumbuhan PDB."@id . # wire:9223357963388417853
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186976> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Keadaan Tunak"@id ;
+    skos:definition "Mempertahankan populasi yang stabil dan stok kekayaan fisik yang konstan dalam daya dukung."@id . # wire:9223354493556275227
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186977> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Produksi Sejawat Berbasis Komun"@id ;
+    skos:definition "Jaringan yang berkolaborasi menghasilkan sumber daya bersama (misalnya, perangkat lunak sumber terbuka) tanpa manajemen hierarkis."@id . # wire:9223358461892835412
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186978> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Hadiah & Mutualisme"@id ;
+    skos:definition "Mengandalkan timbal balik tertunda dan gotong royong untuk membangun kekayaan melalui hubungan sosial."@id . # wire:9223354457532761395
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186979> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Perawatan / Ekonomi Feminis"@id ;
+    skos:definition "Menilai secara struktural kerja \"tak terlihat\" yang menopang komunitas, seperti mengasuh anak dan merawat lansia."@id . # wire:9223361104519429537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186980> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tata Kelola Sistem, Distribusi Kekayaan & Kerangka Kerja"@id . # wire:9223362316635216047
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186981> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Prinsip Komun Ostrom"@id ;
+    skos:definition "Kerangka untuk mengelola sumber daya bersama secara berhasil tanpa kendali negara atau privatisasi korporat."@id . # wire:9223359604052634110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186982> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teori Keuangan Regeneratif (ReFi)"@id ;
+    skos:definition "Merancang sistem moneter dan buku besar yang secara otomatis memberi imbalan atas restorasi ekologis."@id . # wire:9223370856793227572
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186983> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Permakultur"@id ;
+    skos:definition "Memodelkan sistem ekonomi berdasarkan ekosistem alami yang tangguh (energi siklus tertutup, nol limbah)."@id . # wire:9223363688860600583
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186984> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tata Kelola Terdesentralisasi & Kriptoekonomi"@id ;
+    skos:definition "Menggunakan teori permainan dan kriptografi untuk menyelaraskan aktor otonom menuju barang publik bersama."@id . # wire:9223366564236610749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186985> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembangunan Kekayaan Komunitas (CWB) & Distributisme"@id ;
+    skos:definition "Menghentikan kebocoran kekayaan dan memastikan kepemilikan yang luas atas alat produksi."@id . # wire:9223355622376772021
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186986> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Georgisme"@id ;
+    skos:definition "Memiliki sepenuhnya nilai kerja sekaligus berbagi secara setara sewa ekonomi yang berasal dari tanah dan sumber daya alam."@id . # wire:9223359122734841216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186987> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Donat"@id ;
+    skos:definition "Mendefinisikan ruang aman bagi manusia antara fondasi sosial dan batas atas ekologis."@id . # wire:9223355731825719576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186988> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Sakral & Buddhis"@id ;
+    skos:definition "Perubahan struktural seperti demurrage untuk mencegah penimbunan, dan menilai ekonomi berdasarkan kesejahteraan manusia dan kesadaran penuh."@id . # wire:9223372004692371965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186989> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Berbasis Sumber Daya & Subsidiaritas"@id ;
+    skos:definition "Alokasi sumber daya fisik yang efisien berdasarkan penilaian ilmiah; mendelegasikan urusan ekonomi kepada otoritas terkecil yang kompeten."@id . # wire:9223367697173624125
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186990> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kerangka Kerja Lintas Generasi & Waktu Mendalam"@id . # wire:9223359911459576466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186991> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Waktu Dalam (Prinsip Generasi Ketujuh)"@id ;
+    skos:definition "Keputusan harus menghasilkan dunia yang berkelanjutan tujuh generasi ke depan."@id . # wire:9223365038345712995
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186992> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Kearsipan"@id ;
+    skos:definition "Mendanai dan memelihara barang publik berdaulat lintas abad."@id . # wire:9223360195336454005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186993> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transfer Nilai Terdesentralisasi Historis (Hawala/Hundi)"@id ;
+    skos:definition "Jaringan kuno yang beroperasi murni berdasarkan kehormatan dan kepercayaan timbal balik."@id . # wire:9223369386549557236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186994> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Identitas Berdaulat & Jaringan Nilai Terbuka"@id ;
+    skos:definition "Memisahkan data pengguna dari kapitalisme pengawasan dan mendistribusikan imbal hasil secara terprogram berdasarkan evaluasi sejawat."@id . # wire:9223359080534194179
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186995> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Bioregional & Biomimetik"@id ;
+    skos:definition "Mengorganisasi ekonomi berdasarkan batas geografis dan menerapkan strategi alami evolusioner pada jaringan bisnis."@id . # wire:9223356909824482778
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186996> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teori Risiko Termutualisasi & Regeneratif"@id ;
+    skos:definition "Menggeser asuransi menuju risiko bersama komunitas yang terkait langsung dengan praktik regeneratif."@id . # wire:9223370751870030872
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186997> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Komunikasi & Pembinaan"@id ;
+    skos:definition "Domain ini bergeser dari pemasaran manipulatif dan pembinaan hierarkis. Domain ini berfokus pada resolusi konflik, komunikasi digital berdaulat, transfer pengetahuan antarsejawat, dan imunitas psikologis terhadap manipulasi struktural."@id . # wire:9223368838744141797
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186998> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kohesi Interpersonal & Komunitas"@id . # wire:9223362491544148517
+
+<https://w3id.org/worldbibliotech/taxonomy/3231186999> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Komunikasi Non-Kekerasan (NVC) & Empati"@id ;
+    skos:definition "Mengungkapkan kebutuhan dan menyelesaikan konflik tanpa paksaan."@id . # wire:9223363042618209918
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187000> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Keadilan Restoratif & Fasilitasi Mediasi"@id ;
+    skos:definition "Memperbaiki hubungan dan memulihkan keseimbangan komunitas alih-alih menggunakan sistem peradilan punitif."@id . # wire:9223362465598644699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187001> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembangunan Konsensus & Fasilitasi SosioKrasi"@id ;
+    skos:definition "Memandu kelompok terdesentralisasi untuk mengambil keputusan kolektif secara adil."@id . # wire:9223371484656155254
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187002> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Komunikasi Digital Berdaulat & Etis"@id . # wire:9223358535406966073
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187003> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jaringan Perpesanan Berdaulat & Mengutamakan Privasi"@id ;
+    skos:definition "Berkomunikasi melalui infrastruktur yang datanya secara eksplisit dilindungi dari monetisasi."@id . # wire:9223363101984879077
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187004> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Komunikasi Tata Kelola Transparan & Buku Besar Terbuka"@id ;
+    skos:definition "Mengomunikasikan keputusan internal dan penggunaan kas secara transparan kepada anggota tanpa pencitraan humas."@id . # wire:9223371782014759733
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187005> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembimbingan, Transfer Pengetahuan & Pemvisian"@id . # wire:9223354972105156823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187006> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transmisi Pengetahuan Antargenerasi"@id ;
+    skos:definition "Mewariskan kearifan ekologis dan bertahan hidup yang kritis dari generasi tua kepada generasi muda."@id . # wire:9223364552977820199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187007> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Berbagi Keterampilan & Serikat Sejawat (P2P)"@id ;
+    skos:definition "Model pendampingan horizontal berbasis gotong royong, bukan pendidikan institusional."@id . # wire:9223360876912370106
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187008> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Psikologi Ekologis & Pendampingan Berbasis Alam"@id ;
+    skos:definition "Menyembuhkan trauma dengan membangun kembali hubungan timbal balik dengan ekosistem lokal."@id . # wire:9223363964080240955
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187009> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penceritaan Regeneratif & Tradisi Lisan"@id ;
+    skos:definition "Menggunakan narasi untuk membangun identitas, melestarikan sejarah, dan menginspirasi pengelolaan yang bertanggung jawab."@id . # wire:9223359726001015328
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187010> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemimpinan Kolektif & Perencanaan Jangka Panjang"@id ;
+    skos:definition "Merancang masa depan jangka panjang secara kolaboratif dengan memadukan perencanaan sosial dan permakultur."@id . # wire:9223361291715410604
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187011> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pertahanan Kognitif & Kesadaran Propaganda"@id . # wire:9223356497128767076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187012> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kesesatan Retoris & Eksploitasi Bias Kognitif"@id ;
+    skos:definition "Mengenali logika yang cacat (strawman, dikotomi palsu) yang digunakan untuk melewati pemikiran kritis."@id . # wire:9223357562865412734
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187013> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "PR Gelap & Persetujuan yang Direkayasa"@id ;
+    skos:definition "Menganalisis metode yang digunakan lembaga ekstraktif untuk membentuk opini publik (astroturfing, menciptakan keraguan)."@id . # wire:9223359577874229714
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187014> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Literasi Media Massa & Manipulasi Algoritmik"@id ;
+    skos:definition "Mengurai cara platform menggunakan metrik kemarahan dan imbalan variabel untuk mengisolasi individu."@id . # wire:9223354537815332363
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187015> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manipulasi Interpersonal & Kelembagaan"@id . # wire:9223354538155111404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187016> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Psikologi Gelap & Kontrol Koersif"@id ;
+    skos:definition "Mempelajari gaslighting, love-bombing, dan ikatan trauma."@id . # wire:9223365705575852020
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187017> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekanika Kelompok Kontrol Tinggi (Dekonstruksi Kultus)"@id ;
+    skos:definition "Menganalisis model kontrol perilaku (Model BITE) untuk mendeteksi kepemimpinan otoriter sejak dini."@id . # wire:9223368893443605615
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187018> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengenalan DARVO & Pembalikan yang Dapat Dipertanggungjawabkan"@id ;
+    skos:definition "Mengenali pola Deny, Attack, Reverse Victim and Offender."@id . # wire:9223370633663218743
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187019> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pola Gelap Digital & Imunitas Psikologis"@id . # wire:9223363405287225127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187020> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pola Gelap Antarmuka Pengguna (UI)"@id ;
+    skos:definition "Menipu pengguna melalui iklan terselubung, biaya tersembunyi, atau kelanjutan paksa."@id . # wire:9223359062543648761
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187021> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekstraksi Perhatian & Teori Gamifikasi"@id ;
+    skos:definition "Memahami bagaimana notifikasi dan rentetan digital mengatasi kemauan sadar."@id . # wire:9223362409754217170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187022> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teori Inokulasi (Ketahanan Psikologis)"@id ;
+    skos:definition "Membangun ketahanan terhadap persuasi dengan memaparkan individu pada argumen manipulatif yang dilemahkan."@id . # wire:9223367967026425401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187023> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kesadaran Somatik & Pendampingan Batas Diri"@id ;
+    skos:definition "Mengenali sinyal fisik manipulasi dan menetapkan batas diri yang tegas."@id . # wire:9223368305352362006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187024> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penipuan Linguistik & Manipulasi Data Lanjutan"@id . # wire:9223358335305044669
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187025> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Linguistik Orwellian & Distorsi Semantik"@id ;
+    skos:definition "Melihat melampaui jargon korporat yang disanitasi untuk melihat konsekuensi material yang sebenarnya."@id . # wire:9223368556119532679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187026> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arsitektur Greenwashing & Eco-Gaslighting"@id ;
+    skos:definition "Mengidentifikasi klaim samar dan visual simbolis yang digunakan untuk berpura-pura bertanggung jawab secara ekologis."@id . # wire:9223361037475307169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187027> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Narasi Bersenjata & Polarisasi Antarkelompok"@id ;
+    skos:definition "Mengenali bagaimana rasa takut dipicu untuk mencegah kolaborasi lintas komunitas."@id . # wire:9223360120988395443
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187028> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Komunikasi Ikatan Ganda & Polisi Nada Bicara"@id ;
+    skos:definition "Mengenali tuntutan paradoks dan penolakan argumen berdasarkan nada emosional."@id . # wire:9223365957000263767
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187029> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Altruisme Bersenjata & Eksploitasi Rasa Bersalah"@id ;
+    skos:definition "Memisahkan pelayanan komunitas yang tulus dari eksploitasi emosional."@id . # wire:9223363491889697827
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187030> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Deepfake, Media Sintetis & Manipulasi Statistik"@id ;
+    skos:definition "Memverifikasi asal-usul informasi dan mengidentifikasi data/grafik yang miring."@id . # wire:9223367680624197212
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187031> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Astroturfing & Kampanye Akar Rumput Sintetis"@id ;
+    skos:definition "Mengenali jaringan otomatis dan bot yang meniru protes publik yang tulus."@id . # wire:9223371774339019477
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187032> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teori Deprogramming & Fasilitasi Keluar"@id ;
+    skos:definition "Mendukung individu yang melepaskan diri dari kelompok kontrol tinggi atau ruang gema yang teradikalisasi."@id . # wire:9223369559930554784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187033> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tata Kelola & Pengambilan Keputusan"@id ;
+    skos:definition "Domain ini menguraikan bagaimana individu otonom, jaringan berdaulat, dan komunitas mencapai kesepakatan, mengalokasikan sumber daya, dan memecahkan masalah tanpa hierarki korporat dari atas ke bawah. Juga mencakup: 30. Tata Kelola & Metasistem: Berfokus pada sistem yang digunakan untuk merancang sistem. | 17. Tata Kelola & Evolusi Kelembagaan: Berfokus pada transisi dari kendali terpusat dari atas ke bawah menuju struktur tata kelola polisentris, adaptif, dan yang ditetapkan komunitas."@id . # wire:9223368493137267824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187035> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Organisasi Otonom Terdesentralisasi (DAO)"@id ;
+    skos:definition "Mengelola kumpulan sumber daya secara transparan melalui kontrak pintar."@id . # wire:9223370378962699104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187036> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Demokrasi Cair (Demokrasi Delegatif)"@id ;
+    skos:definition "Model hibrida pemungutan suara langsung atau pendelegasian kekuasaan kepada rekan yang dipercaya."@id . # wire:9223365886390365404
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187037> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jajak Pendapat Zero-Knowledge & Pemungutan Suara Berdaulat"@id ;
+    skos:definition "Sistem kriptografis yang memungkinkan pemungutan suara terverifikasi tanpa mengungkap identitas."@id . # wire:9223371573796649505
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187038> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desain Mekanisme & Teori Permainan Kriptoekonomi"@id ;
+    skos:definition "Merancang aturan agar tindakan mementingkan diri sendiri menghasilkan hasil komunitas yang positif."@id . # wire:9223365137806816632
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187040> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sosiokrasi (Tata Kelola Dinamis)"@id ;
+    skos:definition "Menggunakan persetujuan (tanpa keberatan utama) alih-alih suara mayoritas untuk menjaga kelincahan dan mencegah pembungkaman minoritas."@id . # wire:9223356386588936225
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187041> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Model Konsensus vs. Persetujuan"@id ;
+    skos:definition "Memahami bahwa konsensus mencari opsi terbaik, sedangkan persetujuan mencari opsi yang cukup aman untuk dicoba."@id . # wire:9223357657390207244
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187042> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tata Kelola Polisentris"@id ;
+    skos:definition "Badan pemerintahan yang tumpang tindih pada berbagai skala yang memungkinkan komunitas lokal mengelola sumber daya lokal."@id . # wire:9223359352406018233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187044> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Matriks Desain Permakultur (SADIMET)"@id ;
+    skos:definition "Menerapkan logika desain ekologis (Survey, Assess, Design, Implement, Maintain, Evaluate, Tweak) pada keputusan."@id . # wire:9223365433219851233
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187045> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Yurisprudensi Bumi & Hak Alam"@id ;
+    skos:definition "Memberikan hak hukum kepribadian kepada ekosistem, dikelola oleh perwakilan manusia yang terikat secara hukum."@id . # wire:9223357406306920961
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187046> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Titik Ungkit Meadows"@id ;
+    skos:definition "Menemukan tempat dalam sistem kompleks di mana pergeseran kecil menghasilkan perubahan struktural yang besar."@id . # wire:9223369926603553573
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187048> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tata Kelola Pengetahuan Terfederasi"@id ;
+    skos:definition "Repositori terdesentralisasi yang saling terhubung dan berbagi sumber daya tanpa otoritas pusat."@id . # wire:9223359593683681102
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187049> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protokol Konsensus Node-ke-Node"@id ;
+    skos:definition "Jaringan otonom yang menyepakati informasi bersama untuk memastikan keabadian data dan melawan sensor."@id . # wire:9223371031122824494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187050> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kedaulatan Epistemik dan Pemaknaan Berbasis Realitas"@id ;
+    skos:definition "Menilai kebenaran secara kolektif berdasarkan pengetahuan lokal yang dapat diverifikasi, bukan kurasi algoritmik."@id . # wire:9223368314193652522
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187051> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Prinsip Kehati-hatian"@id ;
+    skos:definition "Beban pembuktian bahwa suatu tindakan tidak berbahaya jatuh pada pihak yang mengusulkannya."@id . # wire:9223365232906986388
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187052> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Triase Arsip & Kurasi Lintas Generasi"@id ;
+    skos:definition "Kerangka etis untuk memprioritaskan pelestarian pengetahuan dan sumber daya yang vital."@id . # wire:9223366255713463839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187054> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teknologi Ruang Terbuka"@id ;
+    skos:definition "Simposium swakelola tempat peserta menghasilkan agenda secara dinamis."@id . # wire:9223370815298978551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187055> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Analisis Keputusan Multikriteria (MCDA)"@id ;
+    skos:definition "Menimbang solusi yang bersaing dengan berbagai variabel yang saling bertentangan secara transparan."@id . # wire:9223359190669460226
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187056> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Red Teaming & Perbedaan Pendapat Konstruktif"@id ;
+    skos:definition "Melembagakan penantang untuk menguji usulan secara stres dan mencegah pemikiran kelompok."@id . # wire:9223360057650704916
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187057> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemetaan Dewan Bioregional"@id ;
+    skos:definition "Mendelegasikan keputusan berdasarkan batas ekologis (daerah aliran sungai, bioma) alih-alih batas politik."@id . # wire:9223365715203553230
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187059> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Proof-of-Humanity dan Verifikasi Kepengarangan"@id ;
+    skos:definition "Mengautentikasi pengetahuan karya manusia terhadap konten sintetis."@id . # wire:9223365271892691508
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187061> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tata Kelola Data Tanpa Monetisasi"@id ;
+    skos:definition "Mengelola platform privasi secara bawaan di mana data pengguna tidak dapat dikomodifikasi."@id . # wire:9223365087646450185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187062> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alokasi Penyimpanan Tak Terubah"@id ;
+    skos:definition "Menyeimbangkan pelestarian sejarah terhadap pembengkakan jaringan pada buku besar permanen."@id . # wire:9223364159268546029
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187063> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Forking dan Perpecahan Jaringan"@id ;
+    skos:definition "Memungkinkan komunitas menduplikasi data sumber terbuka secara damai dan berpisah ketika terjadi perbedaan pendapat yang tak dapat didamaikan."@id . # wire:9223358343794608420
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187064> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengelolaan UI/UX Sumber Terbuka"@id ;
+    skos:definition "Memelihara ruang digital yang responsif dan aksesibel secara kolaboratif untuk generasi mendatang."@id . # wire:9223368907133766946
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187065> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Degradasi Anggun dan Cadangan Analog"@id ;
+    skos:definition "Merancang sistem yang beralih dengan aman ke operasi teknologi rendah selama krisis."@id . # wire:9223354574430921696
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187066> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alokasi Kas Berbasis Kolektif"@id ;
+    skos:definition "Mengelola aset terdesentralisasi untuk mendanai peningkatan infrastruktur dan barang publik."@id . # wire:9223364163645282111
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187067> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bangunan Ekologis"@id ;
+    skos:definition "Domain ini berfokus pada hunian otonom, cetak biru sumber terbuka, dan penciptaan struktur hidup yang mengandalkan bahan lokal yang tidak beracun dan mampu kembali ke bumi dengan aman. Juga mencakup: 27. Arsitektur & Desain Spasial (Lanjutan): Berfokus pada interaksi antara bentuk terbangun dan kesadaran manusia, dengan mengutamakan desain sensorik dan evolusioner."@id . # wire:9223364745119291535
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187068> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Material Alami & Bersumber Geologis"@id . # wire:9223360208025777565
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187069> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arsitektur Bumi & Geosumber"@id ;
+    skos:definition "Membangun langsung dengan tanah bawah menggunakan Cob, Rammed Earth, dan Adobe untuk ketahanan termal yang besar."@id . # wire:9223360412282427624
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187070> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Komposit Berbasis Bio"@id ;
+    skos:definition "Menggunakan Hempcrete dan Straw Bale untuk menyerap karbon secara aktif."@id . # wire:9223363807131849147
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187071> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biotektur Daur Ulang & Barang Selamat"@id ;
+    skos:definition "Model \"Earthship\" yang memanfaatkan ban bekas, botol kaca, dan kayu reklamasi."@id . # wire:9223371570834719577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187072> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desain Responsif Iklim & Sistem Berdaulat"@id . # wire:9223361890432018563
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187073> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desain Surya Pasif"@id ;
+    skos:definition "Menggunakan lintasan matahari dan massa termal untuk memanaskan/mendinginkan tanpa HVAC mekanis."@id . # wire:9223363102368922037
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187074> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arsitektur Bioklimatik"@id ;
+    skos:definition "Desain yang disesuaikan dengan iklim mikro (penangkap angin, fondasi panggung, atap lebar)."@id . # wire:9223362031999193717
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187075> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integrasi Air Siklus Tertutup"@id ;
+    skos:definition "Penampungan air hujan, filter greywater botani, dan sistem humanure kompos."@id . # wire:9223361243277277104
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187076> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arsitektur Sumber Terbuka (WikiHouse)"@id ;
+    skos:definition "Cetak biru modular yang dapat diunduh yang dapat dipotong (CNC) dan dirakit sendiri oleh komunitas."@id . # wire:9223370495686095435
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187077> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perencanaan Spasial Eco-Village"@id ;
+    skos:definition "Menyeimbangkan hunian pribadi dengan infrastruktur komunal (dapur, mikro-grid, pertanian)."@id . # wire:9223355402327105275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187078> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biologi Bangunan (Baubiologie) & DfD"@id ;
+    skos:definition "Merancang interior yang bernapas dan tidak beracun serta merakit bangunan dengan pengikat mekanis (Design for Deconstruction) untuk penggunaan kembali di masa depan."@id . # wire:9223357726344940866
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187079> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kerajinan Struktural Lanjutan"@id . # wire:9223371469808749937
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187080> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rangka Kayu Bulat & Atap Timbal Balik"@id ;
+    skos:definition "Membangun dengan pohon berbutir kontinu, menciptakan atap yang menopang diri sendiri tanpa pilar tengah."@id . # wire:9223359417089315319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187081> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pertukangan Warisan (Mortise and Tenon)"@id ;
+    skos:definition "Menyambungkan kayu menggunakan pasak kayu ukir alih-alih perangkat keras baja yang berkarat."@id . # wire:9223367546977395333
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187082> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arsitektur Earthbag (Superadobe)"@id ;
+    skos:definition "Gulungan tanah lembap yang dipadatkan menciptakan kubah dan lengkungan yang sangat tangguh."@id . # wire:9223361412435696985
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187083> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integrasi Ekologis & Penyelesaian Akhir"@id . # wire:9223362773516495909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187084> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Atap Hidup & Dinding Biofiltrasi"@id ;
+    skos:definition "Ekosistem tanah aktif di atap yang menyediakan insulasi dan menggantikan habitat yang hilang."@id . # wire:9223356069410972008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187085> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Plester Alami & Lantai Tanah"@id ;
+    skos:definition "Tadelakt tahan air, lumpur tanah liat, dan lantai poles yang diikat dengan minyak pengering (biji rami)."@id . # wire:9223369991065741537
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187086> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perumahan Terlindung Tanah & Bawah Tanah"@id ;
+    skos:definition "Memanfaatkan suhu bawah tanah yang konstan untuk pemanasan/pendinginan tanpa energi aktif."@id . # wire:9223368738103556231
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187087> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Energi & Pemanasan Otonom"@id . # wire:9223358210680896216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187088> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanas Massa Roket"@id ;
+    skos:definition "Sistem pembakaran kayu yang sangat efisien dengan asap melewati massa termal besar untuk panas radiasi selama berhari-hari."@id . # wire:9223362837030093236
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187089> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinding Trombe & Koridor Termal"@id ;
+    skos:definition "Dinding gelap bermassa besar di belakang kaca menghadap selatan yang perlahan melepaskan radiasi matahari tertangkap pada malam hari."@id . # wire:9223366113697088253
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187090> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bambu, Rumput & Teknik Hayati"@id . # wire:9223362889904589824
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187091> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bambu Struktural & Ikatan Tali (Arsitektur Guadua)"@id ;
+    skos:definition "Memanfaatkan bambu kayu tumbuh cepat dengan sambungan gesek dan ikatan tali."@id . # wire:9223361498201909911
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187092> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Anyaman dan Plester Lumpur (Wattle and Daub)"@id ;
+    skos:definition "Ranting lentur yang dianyam lalu dilapisi campuran tanah liat/kotoran/jerami yang bernapas."@id . # wire:9223370365391534043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187093> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biofabrikasi Miselium"@id ;
+    skos:definition "Menumbuhkan bata atau panel akustik ringan dan berinsulasi tinggi menggunakan spora jamur dan limbah pertanian."@id . # wire:9223363133270595831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187094> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jerami Tanah Liat Ringan (Slipstraw)"@id ;
+    skos:definition "Jerami lepas berlapis lumpur tanah liat yang dipadatkan ke dalam cetakan untuk nilai insulasi besar."@id . # wire:9223355400480225109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187095> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pelestarian, Atap & Proses Komunitas"@id . # wire:9223359502569559539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187097> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Atap Jerami & Alang-Alang Air"@id ;
+    skos:definition "Atap kedap air sangat tebal dari alang-alang lahan basah lokal yang dapat dikompos setelah 50-70 tahun."@id . # wire:9223369265348739500
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187098> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pasangan Batu Kering"@id ;
+    skos:definition "Dinding struktural yang dibangun sepenuhnya tanpa mortar, mengandalkan gravitasi dan gesekan."@id . # wire:9223362357798647260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187099> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemulihan Arsitektur Vernakular"@id ;
+    skos:definition "Menghidupkan kembali metode bangunan tradisional yang terlokalisasi dan sesuai dengan bioregion tertentu."@id . # wire:9223356762713595375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187100> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembangunan Lumbung Bersama & Ekonomi Bangun Komunitas"@id ;
+    skos:definition "Membangun tempat berlindung sebagai peristiwa kolektif bebas utang, bukan layanan kontrak."@id . # wire:9223369814893709141
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187101> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sekolah Ekologis & Desain Kelembagaan"@id . # wire:9223359249153261119
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187102> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Sekolah sebagai Guru\""@id ;
+    skos:definition "Arsitektur pedagogis yang memaparkan dan menjadikan interaktif infrastruktur (filtrasi air, surya)."@id . # wire:9223364734969312886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187103> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ruang Kelas Luar & Infrastruktur Sekolah Hutan"@id ;
+    skos:definition "Tempat berlindung tanpa dinding (lingkaran api, paviliun kayu tebal) yang memungkinkan pendidikan di bioma lokal."@id . # wire:9223367347042648493
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187104> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanenan Energi Kinetik & Taman Bermain"@id ;
+    skos:definition "Memasang pompa air atau generator tegangan rendah pada jungkat-jungkit dan komidi putar."@id . # wire:9223362798244498785
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187105> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Fondasi, Sanitasi & Perpipaan"@id . # wire:9223360961142412348
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187106> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fondasi Tanpa Beton"@id ;
+    skos:definition "Fondasi parit batu puing (batu dan balok pengikat) serta jangkar tanah/screw pile yang dapat dilepas."@id . # wire:9223366171455998281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187107> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Sanitasi Regeneratif"@id ;
+    skos:definition "Toilet kompos kering/humanure, fitoremediasi air kelabu (bed alang-alang), dan digester biogas mikro untuk bahan bakar memasak."@id . # wire:9223361128324782461
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187108> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perpipaan Mandiri & Dinamika Fluida"@id ;
+    skos:definition "Pipa HDPE fleksibel dan tidak beracun, serta pompa gravitasi atau pompa ram hidrolik yang tidak memerlukan listrik."@id . # wire:9223365856741419802
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187109> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Listrik Terdesentralisasi, Dinamika Termal & Retrofit Mendalam"@id . # wire:9223362894244108652
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187110> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Listrik Terdesentralisasi"@id ;
+    skos:definition "Arsitektur surya Arus Searah (DC), generator kinetik piko-hidro, dan mikro-grid komunitas bersama."@id . # wire:9223355928025847341
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187111> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinamika Termal & Uap"@id ;
+    skos:definition "Selubung bangunan \"bernapas\" yang permeabel uap, tabung tanah (pertukaran udara geotermal), dan bioinsulasi lokal (wol domba, serat kayu)."@id . # wire:9223371390660560384
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187112> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kimia Finis Alami"@id ;
+    skos:definition "Plester tanah, minyak alami (tung, biji rami, pelarut jeruk), dan cat kapur/mineral-silikat antijamur."@id . # wire:9223364101603395973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187113> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teknologi Tepat Guna & Restorasi Lahan"@id ;
+    skos:definition "Kehutanan petak kayu regeneratif (coppicing), keuntungan mekanis sederhana (katrol), retrofit ekologis mendalam, dan fitoremediasi lahan bangunan tercemar."@id . # wire:9223371802910568994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187114> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ketangguhan Iklim Ekstrem & Kebijaksanaan Spasial"@id . # wire:9223362935878197590
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187115> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ketahanan Seismik pada Struktur Alami"@id ;
+    skos:definition "\"Pita seismik\" horizontal kontinu yang lentur membungkus dinding tanah untuk menyerap getaran."@id . # wire:9223355293887580667
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187116> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biotektur Tangguh Kebakaran Hutan & Banjir"@id ;
+    skos:definition "Dinding tanah tebal tahan api dan pilar batu susun kering untuk air yang naik."@id . # wire:9223365957455546641
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187117> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Geometri Surya & Pemetaan Mikroklimat"@id ;
+    skos:definition "Menghitung lintasan matahari untuk mengoptimalkan kedalaman overstek atap bagi pengaturan termal pasif."@id . # wire:9223354612280742239
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187118> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cerobong Surya & Lingkaran Pendinginan Konvektif"@id ;
+    skos:definition "Menggunakan prinsip termodinamika untuk menarik udara sejuk melalui ruang hidup."@id . # wire:9223359942808390628
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187119> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Konstruksi Rangka Cruck"@id ;
+    skos:definition "Membelah kayu lokal melengkung menjadi rangka A untuk menghindari kebutuhan kayu lurus dari hutan tua."@id . # wire:9223363348765738693
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187120> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinding Penahan Susun Kering & Terasering Rekayasa Hayati"@id ;
+    skos:definition "Meredakan tekanan hidrostatis secara alami dan mengunci lereng dengan semak asli berakar dalam."@id . # wire:9223359806776261057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187121> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekologi Akustik & Baffle Tanah-Jerami"@id ;
+    skos:definition "Memanfaatkan plester dan kayu terbuka untuk menciptakan difuser akustik alami di sekolah."@id . # wire:9223356783032528440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187122> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaca Alami & Pertukangan Berkinerja Tinggi"@id ;
+    skos:definition "Kusen jendela kayu khusus yang disegel dengan dempul kaca alami, bukan PVC dan silikon yang terdegradasi."@id . # wire:9223355846868450779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187123> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Mesin Hidup\" di Lokasi"@id ;
+    skos:definition "Filtrasi air biologis lanjutan melalui tangki tembus cahaya berisi bakteri dan tanaman."@id . # wire:9223363505233175357
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187124> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kode Vernakular & Uji Lapangan Komunitas"@id ;
+    skos:definition "Menguji tanah lokal secara ilmiah (Uji Jar) untuk menetapkan dasar keselamatan independen dari sertifikasi laboratorium berpemilik."@id . # wire:9223360175607946197
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187125> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Energi & Daya Berdaulat"@id ;
+    skos:definition "Domain ini mengeksplorasi pembangkitan dan penyimpanan energi yang terlokalisasi, tangguh, dan berjangka panjang. Domain ini menekankan teknologi yang mampu berfungsi dan dipelihara dalam horizon 250 tahun, bergerak menjauh dari jaringan terpusat dan keusangan terencana menuju infrastruktur daya milik komunitas yang berorientasi waktu mendalam."@id . # wire:9223356147826109324
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187126> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penyimpanan Waktu Mendalam & Tak Terdegradasi"@id . # wire:9223370000537877627
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187127> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baterai Nikel-Besi (Edison)"@id ;
+    skos:definition "Kimia baterai tugas berat yang sangat tahan lama, mampu bertahan puluhan tahun tanpa degradasi signifikan, menggunakan elektrolit alkali yang mudah diganti."@id . # wire:9223370188925600963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187128> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penyimpanan Gravitasi & Hidro Pompa"@id ;
+    skos:definition "Menyimpan energi kinetik berlebih dengan memindahkan air atau massa fisik berat ke atas bukit, lalu melepaskannya melalui turbin saat daya dibutuhkan."@id . # wire:9223356991926691471
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187129> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penyimpanan Energi Massa Termal"@id ;
+    skos:definition "Menangkap panas surya atau listrik berlebih dalam baterai tanah, pasir, atau air berinsulasi tinggi untuk pelepasan radiasi tertunda."@id . # wire:9223370096893131541
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187130> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penyimpanan Energi Udara Terkompresi (CAES)"@id ;
+    skos:definition "Menggunakan daya berlebih untuk memampatkan udara ke gua bawah tanah atau tangki, lalu melepaskannya untuk menggerakkan motor pneumatik atau turbin."@id . # wire:9223357745458771375
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187131> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Daya Infrastruktur Digital Berdaulat"@id . # wire:9223358903054253880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187132> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikro-Grid Arus Searah (DC)"@id ;
+    skos:definition "Menghilangkan kerugian efisiensi konversi DC-ke-AC dengan memberi daya langsung pada node penyimpanan digital, perangkat jaringan, dan pencahayaan tegangan rendah dari susunan surya."@id . # wire:9223368015308752475
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187133> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arsitektur Node Off-Grid"@id ;
+    skos:definition "Merancang klaster server lokal berdaya rendah yang ditenagai sumber terbarukan independen untuk memastikan waktu aktif permanen bagi basis pengetahuan terdesentralisasi."@id . # wire:9223363158974149160
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187134> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perisai Tahan EMP & Analog"@id ;
+    skos:definition "Infrastruktur fisik dan perisai Faraday yang dirancang untuk melindungi pengendali energi kritis dan perangkat hosting data dari badai matahari atau gangguan elektromagnetik."@id . # wire:9223356888332286079
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187135> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembangkitan Terdesentralisasi & Mikrogrid"@id . # wire:9223360621198370839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187136> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Susunan Surya Milik Komunitas"@id ;
+    skos:definition "Pembangkitan surya tingkat lingkungan yang dikelola kepemilikan koperasi, berbagi daya lokal tanpa bergantung pada jaringan utilitas korporasi."@id . # wire:9223361945627093716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187137> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kinetika Piko-Hidro & Mikro-Hidro"@id ;
+    skos:definition "Memanen daya dasar kontinu dari aliran air kecil lokal tanpa perlu bendungan yang merusak ekologi."@id . # wire:9223355053109882928
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187138> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembangkitan Angin Skala Kecil"@id ;
+    skos:definition "Memanfaatkan turbin angin sumber terbuka yang mudah diperbaiki (mis. generator fluks aksial dengan bilah kayu ukir) untuk pembangkitan daya lokal."@id . # wire:9223358510693691168
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187139> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perdagangan Energi Peer-to-Peer (P2P)"@id ;
+    skos:definition "Buku besar terdesentralisasi yang memungkinkan bangunan tetangga secara otomatis mendistribusikan dan menyeimbangkan beban listrik berlebih di antara mereka."@id . # wire:9223368750294121314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187140> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teknologi Mekanis & Teknologi Tepat Guna"@id . # wire:9223368010844022973
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187141> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pompa Ram Hidrolik"@id ;
+    skos:definition "Menggunakan energi kinetik air yang mengalir untuk memompa sebagian air itu ke atas tanpa masukan listrik eksternal."@id . # wire:9223369044894764965
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187142> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mesin Bertenaga Sepeda & Kinetik"@id ;
+    skos:definition "Memanfaatkan energi kinetik manusia untuk menggerakkan peralatan mekanis (blender, penggiling biji-bijian, mesin cuci) melalui sabuk penggerak langsung."@id . # wire:9223362712713832498
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187143> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemompaan Mekanis Bertenaga Angin"@id ;
+    skos:definition "Kincir angin multi-bilah tradisional yang digunakan langsung untuk mengangkat air sumur atau mengaerasi kolam, melewati konversi listrik sepenuhnya."@id . # wire:9223369181444989289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187144> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kedaulatan Peralatan Rumah Tangga & Beban Listrik"@id . # wire:9223371576259547309
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187145> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Peralatan Penggerak Mekanis"@id ;
+    skos:definition "Merancang ulang peralatan \"pintar\" agar berfungsi melalui masukan mekanis langsung (mis. mesin cuci pedal kaki, penggiling biji-bijian engkol tangan) untuk menghilangkan ketergantungan jaringan."@id . # wire:9223364765600897418
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187146> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengawetan Pangan Massa Termal"@id ;
+    skos:definition "Beralih dari pendinginan berbasis kompresor yang boros energi menuju pot \"Zeer\" pasif (pendinginan evaporatif) dan ruang akar tanah dalam untuk penyimpanan bahan mudah rusak."@id . # wire:9223355342553414611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187147> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pusat Memasak Surya-Termal"@id ;
+    skos:definition "Memanfaatkan kolektor tabung evakuasi atau konsentrator parabola untuk menyediakan energi panas tinggi bagi memanggang dan merebus, melewati pemanasan resistif listrik."@id . # wire:9223365578407152718
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187148> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanasan Hidronik Berbahan Bakar Kayu"@id ;
+    skos:definition "Mengintegrasikan lingkaran air sekunder ke tungku kayu untuk menyediakan air panas domestik dan pemanas lantai radiasi sebagai produk samping pemanasan ruang musim dingin."@id . # wire:9223359081428188852
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187149> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Peralatan Pemulihan Panas Buang"@id ;
+    skos:definition "Menerapkan penukar panas pada saluran mesin pencuci piring dan pancuran untuk menangkap dan menggunakan kembali energi termal yang biasanya terbuang ke saluran pembuangan."@id . # wire:9223368390965517581
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187150> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Konversi Peralatan DC Tegangan Rendah"@id ;
+    skos:definition "Menstandarkan infrastruktur rumah untuk DC 12V/24V guna memberi daya pada lampu LED, pendingin, dan laptop langsung dari bank baterai surya tanpa konversi inverter AC/DC yang boros."@id . # wire:9223354913674272629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187151> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penyimpanan Material Perubahan Fase (PCM) Termal"@id ;
+    skos:definition "Mengintegrasikan hidrat garam atau lilin parafin tertentu ke dalam peralatan memasak dan pemanas untuk menyimpan energi termal bagi pelepasan semalam yang konsisten."@id . # wire:9223358838354482129
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187152> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanasan Air Gravitasi"@id ;
+    skos:definition "Memanfaatkan tangki atap yang dipanaskan surya dengan pengiriman gravitasi, menghilangkan kebutuhan pompa air listrik dan sistem tekanan."@id . # wire:9223356896183610307
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187153> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Blower-Door & Penyegelan Selubung Termal"@id ;
+    skos:definition "\"Perangkat\" selubung bangunan; memaksimalkan efisiensi energi dengan menghilangkan infiltrasi udara, mengurangi beban pemanasan/pendinginan utama sebelum energi apa pun dihasilkan."@id . # wire:9223365932305915887
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187154> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sentrifugasi Siklonik & Mekanis"@id ;
+    skos:definition "Menerapkan sentrifugal efisiensi tinggi, bertenaga manusia, atau bermotor RPM rendah untuk ekstraksi air cucian, mengurangi energi yang dibutuhkan untuk pengeringan mekanis berikutnya."@id . # wire:9223358940797490836
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187155> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biomassa & Energi Termal Regeneratif"@id . # wire:9223362143934060846
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187156> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Digester Mikro-Biogas"@id ;
+    skos:definition "Menangkap metana dari dekomposisi anaerobik sisa makanan dan kotoran manusia untuk menyediakan bahan bakar memasak yang berdaulat dan luring jaringan."@id . # wire:9223355454310355234
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187157> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agroforestri Kopis untuk Kayu Bakar"@id ;
+    skos:definition "Mengelola spesies pohon cepat tumbuh (seperti Willow atau Hazel) yang dapat dipanen secara rotasi untuk bahan bakar tanpa mematikan sistem akar."@id . # wire:9223358231019624547
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187158> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Generator Gas Kayu (Syngas)"@id ;
+    skos:definition "Mengubah biomassa limbah menjadi gas mudah terbakar melalui pirolisis, mampu menjalankan mesin pembakaran dalam atau generator yang dimodifikasi selama krisis listrik parah."@id . # wire:9223356569124252322
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187159> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integrasi Biologis & Termal"@id . # wire:9223356090584518301
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187160> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Biofuel Alga & Fotobioreaktor"@id ;
+    skos:definition "Membudidayakan galur alga berlipid tinggi dalam sistem akuatik tertutup untuk menghasilkan biodiesel mudah terbakar secara berkelanjutan tanpa menguras lapisan atas tanah."@id . # wire:9223355625598526561
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187161> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sel Bahan Bakar Mikroba (Energi Tumbuhan)"@id ;
+    skos:definition "Memanen bio-listrik bertegangan rendah secara kontinu langsung dari transfer elektron mikroba tanah dan sistem akar tumbuhan hidup."@id . # wire:9223359173748120699
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187162> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Termodinamika Lanskap"@id ;
+    skos:definition "Merancang topografi fisik (menggunakan massa termal, badan air, dan pemecah angin) untuk mengarahkan energi termal, menciptakan penampung dingin pasif dan perangkap surya."@id . # wire:9223358620550218373
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187163> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sinergi Termal Hewan"@id ;
+    skos:definition "Mengintegrasikan kandang ternak secara struktural dengan hunian manusia untuk menangkap dan memanfaatkan panas metabolik ambien yang dihasilkan hewan secara aman."@id . # wire:9223359972805454312
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187164> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Isolasi Organik Lanjutan"@id ;
+    skos:definition "Memanfaatkan udara terperangkap dalam bahan hayati (wol domba, rami, jerami) untuk meminimalkan secara drastis energi termal yang dibutuhkan untuk memanaskan atau mendinginkan ruang."@id . # wire:9223354603563295703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187165> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanenan Mekanis & Kinetik Lanjutan"@id . # wire:9223364119565401614
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187166> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanenan Energi Piezoelektrik"@id ;
+    skos:definition "Mengintegrasikan bahan peka tekanan ke jalur pejalan kaki, jalan, atau area lalu lintas tinggi untuk mengubah langkah kaki dan gerakan fisik menjadi pulsa listrik yang dapat digunakan."@id . # wire:9223367396139734089
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187167> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Generator Termoelektrik (TEG)"@id ;
+    skos:definition "Memanfaatkan modul efek Seebeck untuk mengubah perbedaan panas (misalnya antara permukaan kompor yang panas dan pipa air dingin) langsung menjadi listrik DC."@id . # wire:9223360620570272401
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187168> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanenan Energi Atmosfer"@id ;
+    skos:definition "Meneliti metode untuk menangkap muatan listrik statis dari atmosfer atau perbedaan potensial antara tanah dan struktur tinggi yang konduktif."@id . # wire:9223368516017582814
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187169> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Amplifikasi Tekanan Hidraulik"@id ;
+    skos:definition "Menggunakan silinder fluida pasif skala kecil untuk memperkuat gaya mekanis bagi tugas khusus seperti membelah kayu atau menghancurkan beban berat tanpa listrik."@id . # wire:9223366421243635770
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187170> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanenan Angin Geometri Variabel"@id ;
+    skos:definition "Merancang sudut bilah turbin angin yang menyesuaikan secara mekanis—bukan elektronis—untuk mempertahankan RPM optimal pada kecepatan angin yang sangat bervariasi."@id . # wire:9223370060806539127
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187171> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Optimasi & Distribusi Sistem"@id . # wire:9223370132745587454
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187172> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kaskade Termal (Manajemen Eksergi)"@id ;
+    skos:definition "Merencanakan infrastruktur sehingga panas bermutu tinggi digunakan untuk proses industri terlebih dahulu, lalu dikaskade ke mutu sedang untuk pemanasan, dan mutu rendah untuk pengendalian iklim rumah kaca."@id . # wire:9223356326730671186
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187173> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Isolasi Alami Padat Energi (Vakum & Aerogel)"@id ;
+    skos:definition "Berinovasi pada isolasi tradisional dengan menggabungkan jerami/serat dengan bahan mirip aerogel berkinerja tinggi (misalnya lempung kaya silika) untuk mencapai peringkat \"super-isolasi\"."@id . # wire:9223362427634349076
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187174> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pendinginan Radiatif Pasif (Radiator Langit)"@id ;
+    skos:definition "Menggunakan panel permukaan selektif yang diarahkan ke penampung dingin ruang angkasa untuk mendinginkan fluida secara pasif bahkan pada hari panas dan cerah."@id . # wire:9223367847754671026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187175> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengereman Regeneratif untuk Sistem Mekanis"@id ;
+    skos:definition "Merancang sistem katrol dan roda gigi yang menangkap energi yang biasanya hilang saat berhenti atau menurun pada mekanisme pengangkutan barang."@id . # wire:9223358142973119445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187176> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penyimpanan Hidrogen Elektrolitik"@id ;
+    skos:definition "Menciptakan sistem lokal luring jaringan yang menggunakan kelebihan energi surya/angin untuk memecah air menjadi hidrogen bagi penyimpanan bahan bakar jangka panjang, untuk digunakan dalam sel bahan bakar atau pembakar."@id . # wire:9223370787268030302
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187177> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perangkat Keras Daur Ulang & Energi dari Limbah"@id . # wire:9223369942447937043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187178> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alternator Bekas & Penggulungan Ulang Stator"@id ;
+    skos:definition "Mengubah alternator otomotif yang dibuang menjadi generator magnet permanen (PMG) untuk pembangkit listrik angin atau hidro luring jaringan."@id . # wire:9223363295745024924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187179> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pirolisis Limbah menjadi Energi"@id ;
+    skos:definition "Memproses limbah pertanian, biologis, dan non-daur ulang dalam lingkungan rendah oksigen bersuhu tinggi untuk mengekstrak syngas mudah terbakar dan bio-oil."@id . # wire:9223358113613674938
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187180> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pertukaran Udara Geotermal (Pipa Bumi)"@id ;
+    skos:definition "Mengubur pipa ventilasi jauh di bawah garis beku untuk memanfaatkan suhu bawah tanah bumi yang konstan bagi pengendalian iklim pasif tanpa energi."@id . # wire:9223359341751107719
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187181> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maksimalisasi Biomassa Fotosintetik"@id ;
+    skos:definition "Membudidayakan tanaman C4 cepat tumbuh secara sengaja khusus sebagai baterai biologis regeneratif yang padat untuk pemanasan termal."@id . # wire:9223360815963844747
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187182> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Baterai Roda Gila Kinetik"@id ;
+    skos:definition "Memanfaatkan roda baja atau beton berputar bermassa besar dan gesekan rendah untuk menyimpan energi kinetik mekanis bagi tugas mekanis berdaya tinggi jangka pendek."@id . # wire:9223368456311469146
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187183> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kedaulatan Air & Hidrologi"@id ;
+    skos:definition "Domain ini mencakup pemanenan, pemurnian, dan pelestarian sumber daya air secara terdesentralisasi. Domain ini menekankan sistem pasif dan integrasi ekologis untuk memastikan keamanan air permanen yang independen dari jaringan pipa kota."@id . # wire:9223357504945643026
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187184> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanenan Pasif & Pekerjaan Tanah"@id . # wire:9223362632732907229
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187185> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desain Keyline & Swale"@id ;
+    skos:definition "Teknik pembentukan lahan yang memperlambat, meresapkan, dan menyebarkan air hujan di lanskap untuk menghidrasi tanah secara pasif dan mengisi ulang akuifer."@id . # wire:9223366145731622542
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187186> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Arsitektur Penampungan Air Hujan"@id ;
+    skos:definition "Merancang permukaan atap, pengalih aliran awal, dan tandon setempat untuk menangkap dan menyimpan curah hujan bagi penggunaan domestik."@id . # wire:9223356366268047671
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187187> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kolam Embun & Pemanenan Kabut"@id ;
+    skos:definition "Infrastruktur teknologi rendah yang memanfaatkan kondensasi dan topografi setempat untuk menangkap kelembapan atmosfer di iklim kering."@id . # wire:9223365495072911332
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187188> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemurnian & Filtrasi Alami"@id . # wire:9223371655502025821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187189> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Filter Pasir & Arang Biologis"@id ;
+    skos:definition "Sistem filtrasi berlapis banyak tanpa listrik yang memanfaatkan kerikil, pasir, dan biochar aktif untuk menghilangkan patogen dan logam berat."@id . # wire:9223371905840630981
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187190> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fitoremediasi & Bedeng Buluh"@id ;
+    skos:definition "Memanfaatkan tanaman akuatik tertentu dan ekologi lahan basah untuk menyaring dan mengolah air kelabu secara aman bagi penggunaan ulang pertanian."@id . # wire:9223363162288351165
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187191> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desalinasi & Distilasi Surya"@id ;
+    skos:definition "Menggunakan energi surya termal pasif untuk menguapkan dan mengembunkan air murni dari sumber air asin atau tercemar."@id . # wire:9223361229428771748
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187192> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Pangan & Agroekologi"@id ;
+    skos:definition "Berfokus pada produksi pangan yang tangguh dan berinput rendah yang memulihkan lapisan atas tanah dan melokalkan rantai pasok. Domain ini menolak pertanian petrokimia demi ketahanan pangan siklus tertutup lintas generasi. Juga mencakup: 16. Pertanian & Agroekologi: Budidaya Evolusioner: Domain ini berfokus pada evolusi sistem pangan yang tenang dan bertahap—bergeser dari pertanian industri yang rapuh menuju polikultur tahunan yang kokoh. Domain ini mengutamakan biologi tanah, keragaman genetik, dan integrasi pertanian ke dalam lintasan evolusi alami lanskap."@id . # wire:9223355353678554613
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187193> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pertanian Perenial & Hutan Pangan"@id . # wire:9223354978825276811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187194> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pertanian Sintropik & Penanaman Suksesi"@id ;
+    skos:definition "Meniru arsitektur hutan alami untuk menumbuhkan sistem pangan tumpangsari berdaya hasil tinggi yang tidak memerlukan pupuk eksternal."@id . # wire:9223366778394180779
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187195> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manajemen Kebun Buah & Silvopastura"@id ;
+    skos:definition "Mengintegrasikan tanaman pohon dengan hewan penggembala untuk memaksimalkan efisiensi lahan dan terus membangun bahan organik tanah."@id . # wire:9223355032751704398
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187196> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permakultur Perkotaan & Skala Mikro"@id ;
+    skos:definition "Produksi pangan siklus tertutup berdensitas tinggi untuk ruang terbatas, termasuk penanaman vertikal dan daur ulang nutrisi setempat."@id . # wire:9223359451309269456
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187197> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengawetan & Penyimpanan Jangka Panjang"@id . # wire:9223361179648202726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187198> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ruang Akar & Penyimpanan Dingin Bumi"@id ;
+    skos:definition "Struktur bawah tanah yang memanfaatkan suhu ambien bumi untuk mengawetkan sayuran akar dan tanaman tahan dingin sepanjang musim dingin."@id . # wire:9223366470059924891
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187199> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fermentasi Laktat & Pengawetan"@id ;
+    skos:definition "Metode pengawetan tradisional berenergi rendah yang memanfaatkan bakteri menguntungkan untuk menyimpan hasil panen secara aman dan meningkatkan nilai gizi."@id . # wire:9223369433470381909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187200> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dehidrasi & Pengasapan Surya"@id ;
+    skos:definition "Teknik pengurangan kelembapan pasif untuk mengawetkan buah, daging, dan rempah agar stabil selama bertahun-tahun."@id . # wire:9223370567777122786
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187201> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teknologi Informasi & Kedaulatan Data"@id ;
+    skos:definition "Domain ini membangun infrastruktur digital yang diperlukan untuk distribusi pengetahuan yang permanen dan tak dapat diubah. Domain ini menolak kapitalisme pengawasan, dengan mengutamakan privasi, keabadian kriptografis, dan kebenaran yang ditulis manusia."@id . # wire:9223365623463181482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187202> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengarsipan Permanen & Penyimpanan Terdesentralisasi"@id . # wire:9223366982626645966
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187203> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Buku Besar Data Permanen"@id ;
+    skos:definition "Memanfaatkan teknologi blockweave terdesentralisasi (seperti Arweave) untuk memastikan pelestarian pengetahuan penting selama 250+ tahun tanpa degradasi server terpusat."@id . # wire:9223354767399021757
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187204> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infrastruktur Tanpa Monetisasi"@id ;
+    skos:definition "Platform yang dibangun secara ketat dengan arsitektur privasi secara bawaan, beroperasi dengan filosofi bahwa data pengguna bukanlah produk."@id . # wire:9223363587151562871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187205> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perpustakaan Digital Berdaulat (D-Libraries)"@id ;
+    skos:definition "Repositori yang tak dapat disensor dan dapat diakses secara global yang dirancang bagi pustakawan, penulis, dan arsiparis data untuk melindungi teks domain publik dan teks sejarah."@id . # wire:9223363263690400727
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187206> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integritas Epistemik & Arsitektur Jaringan"@id . # wire:9223363298669399170
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187207> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Provenans Karya Manusia (D-SAFE)"@id ;
+    skos:definition "Kerangka verifikasi untuk memastikan platform hanya mendistribusikan konten karya manusia, menciptakan ruang suaka yang bebas dari polusi sintetis atau buatan AI."@id . # wire:9223354513207924200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187208> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perangkat Lunak Local-First dan Mampu Offline"@id ;
+    skos:definition "Aplikasi yang dirancang untuk berfungsi sepenuhnya secara offline, hanya menyinkronkan ke jaringan peer-to-peer terdesentralisasi ketika konektivitas memungkinkan."@id . # wire:9223357534416066482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187209> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Node Mandiri dan Jaringan Mesh"@id ;
+    skos:definition "Memberdayakan komunitas untuk menghosting infrastruktur data lokal mereka sendiri dan berkomunikasi melalui radio lokal dan router mesh."@id . # wire:9223368303214825656
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187210> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kesehatan & Pengobatan Holistik"@id ;
+    skos:definition "Bergerak menjauh dari sistem medis yang sangat terpusat dan bergantung pada rantai pasok menuju perawatan preventif lokal, herbalisme, dan praktik penyembuhan yang dikelola komunitas."@id . # wire:9223365818914579191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187211> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengobatan Botani & Apotek"@id . # wire:9223371733807628570
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187212> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Budidaya Herbal Obat"@id ;
+    skos:definition "Menanam, meramu, dan mengolah farmakope lokal (tinktur, salep, tapal) untuk intervensi medis lini pertama."@id . # wire:9223360358621045830
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187213> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Miko-Medis"@id ;
+    skos:definition "Memanfaatkan spesies jamur tertentu untuk dukungan imun, kesehatan kognitif, dan aplikasi antibakteri."@id . # wire:9223358119961402432
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187214> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengetahuan Penyembuhan Antargenerasi"@id ;
+    skos:definition "Melestarikan dan mempraktikkan pengetahuan medis tradisional bioregional serta ramuan rakyat."@id . # wire:9223359046431179528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187215> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perawatan Preventif & Kesehatan Somatik"@id . # wire:9223356460802000925
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187216> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pangan sebagai Obat (Otonomi Nutrisi)"@id ;
+    skos:definition "Memanfaatkan pangan padat hara, terfermentasi lokal, dan tidak dimurnikan untuk mempertahankan kesehatan metabolik dasar."@id . # wire:9223361354615755136
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187217> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Somatic Experiencing dan Pelepasan Trauma"@id ;
+    skos:definition "Praktik berbasis komunitas untuk mengatasi disregulasi sistem saraf dan memproses trauma kolektif atau individual."@id . # wire:9223357152431894446
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187218> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kebidanan dan Perawatan Paliatif Terdesentralisasi"@id ;
+    skos:definition "Mendukung transisi kelahiran dan akhir hidup di dalam komunitas, mengandalkan praktisi lokal alih-alih fasilitas institusional."@id . # wire:9223360243238843014
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187219> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pendidikan & Pedagogi Terdesentralisasi"@id ;
+    skos:definition "Mendefinisikan ulang cara pengetahuan dan keterampilan ditransmisikan antargenerasi, bergerak dari persekolahan terstandardisasi dan terindustrialisasi menuju pembelajaran pengalaman, mandiri, dan terintegrasi dengan komunitas. Juga mencakup: 34. Pendidikan & Transmisi Keterampilan: Berfokus pada cara meneruskan pengetahuan secara efektif."@id . # wire:9223359588380896494
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187220> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembelajaran Eksperiensial & Berdaulat"@id . # wire:9223357643580980488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187221> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Unschooling dan Pendidikan Mandiri"@id ;
+    skos:definition "Membiarkan pembelajar mengikuti rasa ingin tahu bawaan, mengintegrasikan pendidikan langsung ke dalam kelangsungan hidup dan usaha komunitas sehari-hari."@id . # wire:9223354813553940878
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187222> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sekolah Hutan dan Pembelajaran Berbasis Tempat"@id ;
+    skos:definition "Mendasarkan pendidikan sepenuhnya pada bioma lokal, mengajarkan ekologi, botani, dan bertahan hidup sebagai pengetahuan dasar."@id . # wire:9223357957485940164
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187223> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Magang Guild"@id ;
+    skos:definition "Menghidupkan kembali bimbingan langsung dan praktis di mana keahlian (bangunan, pertanian, kode) diajarkan melalui penerapan praktis di dunia nyata."@id . # wire:9223362779427854264
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187224> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kurikulum Sumber Terbuka"@id . # wire:9223354973867589745
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187225> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Berbagi Keterampilan Terdesentralisasi"@id ;
+    skos:definition "Platform dan pusat komunitas yang didedikasikan untuk bertukar pengetahuan praktis tanpa penjaga gerbang institusional atau hambatan finansial."@id . # wire:9223356991671413530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187226> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transfer Pengetahuan Antargenerasi"@id ;
+    skos:definition "Menciptakan kesempatan terstruktur bagi para tetua untuk mewariskan pengetahuan historis, budaya, dan praktis yang mendalam kepada generasi muda."@id . # wire:9223358822861638445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187227> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ilmu Material & Fabrikasi Teknologi Rendah"@id ;
+    skos:definition "Membangun metode produksi lokal untuk alat dan bahan yang diperlukan, dengan mengutamakan unsur alami, pemulihan barang bekas, dan proses yang dapat dipelihara tanpa rantai pasok global. Juga mencakup: 35. Ilmu Material & Fabrikasi Teknologi Rendah (Lanjutan): Berfokus pada sintesis dan pemurnian material pada skala lokal."@id . # wire:9223366421883949402
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187228> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Metalurgi & Tempa Lokal"@id . # wire:9223370641970011436
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187229> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemulihan Skrap dan Peleburan Mikro"@id ;
+    skos:definition "Mengambil kembali dan melebur logam terbengkalai (aluminium, baja) menjadi stok yang dapat digunakan menggunakan tungku surya atau biomassa bersuhu tinggi lokal."@id . # wire:9223364306611437438
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187230> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pandai Besi dan Fabrikasi Perkakas"@id ;
+    skos:definition "Menempa tangan perkakas penting, peralatan pertanian, dan perangkat keras struktural dengan masukan energi minimal."@id . # wire:9223356152866262514
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187231> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengerjaan Logam Dingin"@id ;
+    skos:definition "Membentuk dan memanfaatkan logam melalui daya ungkit fisik, pengelingan, dan pelipatan alih-alih pengelasan yang intensif energi."@id . # wire:9223365903777907345
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187232> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Polimer Alami & Kerajinan Tanah"@id . # wire:9223363486919665442
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187233> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bioplastik & Fabrikasi Miselium"@id ;
+    skos:definition "Rekayasa alternatif plastik petroleum yang dapat terurai menggunakan pati, limbah pertanian, dan jaringan fungi."@id . # wire:9223357237612038143
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187234> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Peniuapan Kaca & Pengecoran Pasir"@id ;
+    skos:definition "Produksi kaca terlokalisasi untuk jendela surya pasif, penyimpanan cairan, dan massa termal."@id . # wire:9223359064158530203
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187235> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Keramik & Gerabah"@id ;
+    skos:definition "Pemanfaatan endapan lempung lokal untuk penyimpanan pangan, filtrasi air, dan bata refraktori tahan panas tinggi."@id . # wire:9223355881162839191
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187236> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tekstil & Produksi Garmen Etis"@id ;
+    skos:definition "Bergerak menjauh dari mode cepat dan mikroplastik menuju produksi kain lokal yang dapat terurai secara hayati, dengan menekankan keawetan, perbaikan, dan pengolahan alami."@id . # wire:9223368764866945497
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187237> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Serat Regeneratif"@id . # wire:9223363224161112646
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187238> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Serat Bast (Rami, Flaks, Jelatang)"@id ;
+    skos:definition "Budidaya dan pengolahan serat tanaman berdaya hasil tinggi dan tahan lama yang tidak memerlukan pupuk petrokimia dan hanya sedikit air."@id . # wire:9223355098683629665
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187239> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Serat Hewani Etis"@id ;
+    skos:definition "Pemanfaatan wol, alpaka, dan sutra yang terintegrasi secara aman ke dalam sistem penggembalaan holistik dan agroforestri."@id . # wire:9223359219392372927
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187240> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kerajinan Kulit & Penyamakan Alami"@id ;
+    skos:definition "Pengolahan kulit menggunakan penyamakan otak atau kulit kayu lokal (tanin) tanpa bahan kimia kromium yang sangat beracun."@id . # wire:9223364349644171784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187241> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembuatan & Sirkularitas"@id . # wire:9223355802277795367
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187242> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penenunan & Tenun Tangan"@id ;
+    skos:definition "Pembuatan kain mekanis terdesentralisasi menggunakan alat tenun kayu buatan tangan."@id . # wire:9223356150824075894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187243> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pewarnaan Botani Alami"@id ;
+    skos:definition "Pemanfaatan akar, daun, dan mineral (misalnya madder, indigo, besi) untuk mewarnai tekstil tanpa limpasan beracun."@id . # wire:9223362967718079149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187244> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penambalan Terlihat & Daur Ulang Kreatif"@id ;
+    skos:definition "Memperlakukan perbaikan pakaian (seperti jahitan Sashiko) sebagai bentuk seni, memperpanjang usia tekstil tanpa batas."@id . # wire:9223370141946482445
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187245> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transportasi & Mobilitas Lambat"@id ;
+    skos:definition "Membayangkan ulang logistik dan pergerakan manusia tanpa ketergantungan pada bahan bakar fosil atau infrastruktur kendaraan listrik yang sangat kompleks dan tak dapat diperbaiki."@id . # wire:9223368277348210429
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187246> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maritim & Perairan Berdampak Rendah"@id . # wire:9223365206843224528
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187247> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Angkutan Layar & Logistik Bertenaga Angin"@id ;
+    skos:definition "Pengangkutan barang curah melintasi samudra dan sungai menggunakan teknologi layar dan rigging canggih tanpa emisi."@id . # wire:9223364593529717762
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187248> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jaringan Kanal & Perahu Bertenaga Manusia"@id ;
+    skos:definition "Pemanfaatan perairan lokal, kano, dan tongkang untuk angkutan berat yang hemat energi."@id . # wire:9223356894148993506
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187249> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Traksi Mekanis & Hewan"@id . # wire:9223359114678640005
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187250> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sepeda Kargo & Velomobil"@id ;
+    skos:definition "Transportasi bertenaga manusia yang dimodifikasi untuk beban berat, perkakas, dan perdagangan lokal."@id . # wire:9223359290055088894
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187251> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tenaga Hewan Tarik"@id ;
+    skos:definition "Integrasi sapi, kuda, atau bagal untuk pengangkutan berat jarak pendek dan pembajakan pertanian di tempat traktor mekanis tidak berkelanjutan."@id . # wire:9223363829382344662
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187252> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transportasi Gravitasi & Funicular"@id ;
+    skos:definition "Pemanfaatan topografi alami untuk memindahkan barang menurun atau menggunakan penyeimbang untuk mengangkut material ke lereng curam."@id . # wire:9223366044262487595
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187253> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Valorisasi Limbah & Sirkularitas Mendalam"@id ;
+    skos:definition "Memperlakukan semua limbah sebagai masukan bagi sistem baru. Domain ini berfokus pada remediasi pencemaran yang ada dan memastikan permukiman manusia tidak menghasilkan keluaran beracun. Juga mencakup: 36. Valorisasi Limbah & Sirkularitas Mendalam (Lanjutan): Berfokus pada sistem terintegrasi tingkat tinggi yang menutup siklus semua keluaran. | 25. Valorisasi Limbah & Sirkularitas Mendalam (Lanjutan): Berfokus pada sistem terintegrasi tingkat tinggi yang menutup siklus semua keluaran."@id . # wire:9223369479570488963
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187254> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Remediasi Biologis"@id . # wire:9223369831266590316
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187255> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikoremediasi"@id ;
+    skos:definition "Pengerahan fungi tertentu (misalnya jamur tiram) untuk menguraikan tumpahan petrokimia, plastik, dan kontaminasi logam berat di tanah."@id . # wire:9223358139741214347
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187256> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Produksi Biochar"@id ;
+    skos:definition "Pirolisis limbah organik menjadi kisi karbon stabil yang menyerap karbon selama ribuan tahun sekaligus menjadi habitat padat mikroba tanah."@id . # wire:9223358270693680849
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187257> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Digester Lalat Tentara Hitam (BSF)"@id ;
+    skos:definition "Pemanfaatan larva serangga tertentu untuk memproses limbah pangan dalam jumlah besar secara cepat menjadi protein berkualitas tinggi (untuk unggas) dan frass yang subur."@id . # wire:9223359327913631097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187258> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sirkularitas Struktural"@id . # wire:9223367130876195374
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187259> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desain untuk Pembongkaran (DfD)"@id ;
+    skos:definition "Rekayasa produk fisik dan bangunan secara khusus agar mudah dibongkar dan bahan mentahnya dapat dipulihkan sepenuhnya pada akhir masa pakainya."@id . # wire:9223355800407714913
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187260> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protokol \"Nol TPA\""@id ;
+    skos:definition "Kesepakatan komunitas dan infrastruktur fisik yang dirancang untuk mencegat, memilah, dan memproses 100% limbah kota."@id . # wire:9223369213621236416
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187261> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Keamanan Komunitas & Ketangguhan Bencana"@id ;
+    skos:definition "Kerangka kerja untuk melindungi komunitas, pengetahuan, dan infrastruktur dari guncangan sistemik, bencana alam, dan agresi eksternal tanpa bergantung pada kekuatan negara yang termiliterisasi. Juga mencakup: 26. Ketangguhan & Kelangsungan Krisis: Berfokus pada pemeliharaan operasi kritis dalam kondisi berat dan berkepanjangan. | 19. Ketangguhan Bencana & Kesiapsiagaan Darurat: Berfokus pada pemeliharaan fungsi komunitas selama krisis melalui kesiapsiagaan terdesentralisasi berbasis teknologi rendah."@id . # wire:9223362477929155553
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187262> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tanggap Mandiri"@id . # wire:9223363857564899315
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187263> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Triage Darurat Terdesentralisasi (CERT)"@id ;
+    skos:definition "Pelatihan penanggap pertama berbasis komunitas untuk keadaan darurat medis, kebakaran, dan keruntuhan struktur."@id . # wire:9223355144996762920
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187264> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pertahanan Timbal Balik & Deeskalasi"@id ;
+    skos:definition "Pengorganisasian struktur pertahanan komunitas non-kekerasan, dengan penekanan kuat pada deeskalasi ancaman, kesadaran situasional, dan penegakan batas."@id . # wire:9223355664059829199
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187265> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Simpanan Pangan & Energi"@id ;
+    skos:definition "Pembentukan cadangan benih warisan, perlengkapan medis, dan penyimpanan energi jangka panjang yang sangat terlindungi dan terdesentralisasi untuk kegagalan sistemik akut."@id . # wire:9223366722541011781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187266> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Komunikasi Tangguh"@id . # wire:9223357642555540909
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187267> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Radio Amatir & Relai Off-Grid"@id ;
+    skos:definition "Pemeliharaan perangkat keras fisik dan pengetahuan operasional untuk berkomunikasi secara global saat jaringan digital runtuh."@id . # wire:9223370372607798914
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187268> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pesan Dead-Drop & Analog"@id ;
+    skos:definition "Metode aman non-digital untuk berbagi informasi penting di wilayah lokal selama pengawasan ketat atau kegagalan teknologi."@id . # wire:9223357287482432055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187270> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desain & Etika Permakultur"@id . # wire:9223367466919694618
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187271> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Etika Inti (Peduli Bumi, Peduli Manusia, Berbagi Adil)"@id ;
+    skos:definition "Mengatur semua rancangan pertanian dan sosial dengan memastikan kesehatan ekologis, martabat manusia, dan redistribusi kelebihan kembali ke dalam sistem."@id . # wire:9223368331599330250
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187272> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perencanaan Zona & Sektor"@id ;
+    skos:definition "Menata elemen pertanian secara spasial berdasarkan frekuensi penggunaan (Zona 0 hingga 5) dan mengelola energi liar yang masuk secara strategis (sektor untuk matahari, angin, api, dan air)."@id . # wire:9223366107341665124
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187273> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Observasi & Pembacaan Tapak (SADIMET)"@id ;
+    skos:definition "Praktik dasar observasi yang panjang dan cermat (Survei, Penilaian, Desain, Implementasi, Pemeliharaan, Evaluasi, Penyesuaian) sebelum intervensi fisik apa pun."@id . # wire:9223361295023175434
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187274> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penumpukan Fungsi (Elemen Multifungsi)"@id ;
+    skos:definition "Merancang lanskap sehingga setiap elemen melayani setidaknya tiga fungsi (misalnya kolam menyediakan irigasi, massa termal, dan habitat akuatik)."@id . # wire:9223361699509627086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187275> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Maksimalisasi Efek Tepi"@id ;
+    skos:definition "Merancang batas berkelok yang kompleks antara ekosistem berbeda (seperti hutan dan padang rumput) untuk meningkatkan keanekaragaman hayati dan hasil biologis secara eksponensial di titik pertemuan."@id . # wire:9223355229052767109
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187276> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lokasi Relatif & Konektivitas Komponen"@id ;
+    skos:definition "Menempatkan elemen pertanian sehingga keluaran limbah satu elemen langsung menjadi masukan yang diperlukan elemen lain (misalnya menempatkan kandang ayam tepat di atas bak kompos)."@id . # wire:9223371561346545088
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187277> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengarahan Suksesi Biologis"@id ;
+    skos:definition "Merancang secara sengaja evolusi lanskap dari tanah gundul melalui gulma perintis, lapisan semak, hingga akhirnya kanopi hutan klimaks."@id . # wire:9223367642043928856
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187278> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manipulasi Iklim Mikro"@id ;
+    skos:definition "Memanfaatkan pekerjaan tanah, penanaman rapat, dan badan air untuk menciptakan kantong udara setempat yang lebih hangat, lebih dingin, atau lebih lembap guna mendukung kelangsungan hidup beragam tanaman."@id . # wire:9223367113942634843
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187279> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Menangkap & Menyimpan Energi"@id ;
+    skos:definition "Mencegat air, sinar matahari, dan biomassa saat melimpah dan menyimpannya secara pasif di lanskap untuk masa kekeringan atau musim dingin."@id . # wire:9223362559108238672
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187280> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Gunakan dan Hargai Keanekaragaman"@id ;
+    skos:definition "Membangun sistem pertanian yang sangat tangguh dengan mengandalkan beragam genetika tumbuhan dan hewan, memastikan satu penyakit atau peristiwa iklim tidak dapat meruntuhkan seluruh pasokan pangan."@id . # wire:9223362394520634000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187281> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penerapan Permakultur Praktis"@id . # wire:9223356845490027752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187282> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemetaan Zona & Sektor"@id ;
+    skos:definition "Panduan dan studi kasus tentang penataan elemen pertanian berdasarkan frekuensi penggunaan dan energi liar yang masuk."@id . # wire:9223361166291208043
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187283> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Permakultur Perkotaan & Skala Mikro"@id ;
+    skos:definition "Panduan produksi pangan siklus tertutup berdensitas tinggi yang disesuaikan untuk ruang terbatas dan lahan pekarangan berukuran kecil."@id . # wire:9223363244091721880
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187284> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Peternakan & Integrasi Hewan"@id . # wire:9223362638328807586
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187285> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manajemen Padang Rumput Holistik"@id ;
+    skos:definition "Teks yang membahas penggembalaan mob, silvopastura, dan pemanfaatan ruminansia untuk membangun kedalaman lapisan atas tanah dan menyerap karbon."@id . # wire:9223355940859343472
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187286> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Traktor Unggas & Pengendalian Hama"@id ;
+    skos:definition "Literatur tentang pemanfaatan sistem unggas bergerak untuk mengelola siklus hidup hama dan mendistribusikan kesuburan secara organik."@id . # wire:9223368213755142664
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187287> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perlebahan & Budidaya Penyerbuk"@id ;
+    skos:definition "Praktik beternak lebah, manajemen sarang, dan merancang lanskap yang mendukung populasi penyerbuk liar."@id . # wire:9223356288162756825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187288> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teknik Budidaya Lanjutan"@id . # wire:9223361394585650655
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187289> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembudidayaan Kebun Buah & Pertukaran Scion"@id ;
+    skos:definition "Metodologi terperinci tentang okulasi pohon buah/kacang, pemangkasan, dan pelestarian genetika warisan yang teradaptasi iklim."@id . # wire:9223354463744850353
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187290> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mikokultur & Integrasi Fungi"@id ;
+    skos:definition "Ilmu dan praktik inokulasi substrat dan lantai hutan dengan spesies jamur yang dapat dimakan dan berkhasiat obat."@id . # wire:9223360606932439057
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187291> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Market Gardening & Tanaman Semusim Biointensif"@id ;
+    skos:definition "Teknik produksi sayuran berdaya hasil tinggi dengan pengolahan tanah minimal yang memanfaatkan bedeng permanen dan penanaman suksesi rapat."@id . # wire:9223363151177085346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187292> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pekerjaan Tanah & Kesuburan"@id . # wire:9223359210096770850
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187293> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pekerjaan Tanah Hidrologis"@id ;
+    skos:definition "Manual rekayasa untuk membangun swale, pembajakan keyline, dan terasering guna menangkap dan menyimpan air secara pasif di lanskap."@id . # wire:9223360736933152756
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187294> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengomposan & Pembenah Biologis"@id ;
+    skos:definition "Kimia dan biologi pengomposan panas, vermikultur (cacing), inokulasi biochar, dan teh kompos berudara."@id . # wire:9223355491950231577
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187295> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fondasi Tanah & Biologis"@id . # wire:9223366667343593292
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187296> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manajemen Jaringan Mikoriza"@id ;
+    skos:definition "Memupuk secara sengaja hubungan simbiotik fungi di dalam tanah untuk memaksimalkan ketersediaan hayati nutrisi dan ketahanan akar pohon."@id . # wire:9223365361588568419
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187297> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pembenah Biologis Cair (Teh Kompos)"@id ;
+    skos:definition "Menyeduh inokulan berudara kaya mikroba untuk memulihkan biologi tanah yang terdegradasi secara cepat tanpa bergantung pada pupuk sintetis."@id . # wire:9223367344894300936
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187298> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Siklus Kesuburan In-Situ"@id ;
+    skos:definition "Memanfaatkan biomassa di dalam lahan (kopis, pupuk hijau) untuk menghasilkan semua kesuburan yang diperlukan di dalam batas properti, bergerak menjauh dari masukan luar lahan."@id . # wire:9223355381292738823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187299> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Perenial & Suksesional"@id . # wire:9223355913334946874
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187300> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Evolusi Hutan Pangan"@id ;
+    skos:definition "Mengelola lanskap pangan melalui penanaman suksesional, di mana tanaman semusim dihentikan secara bertahap seiring matangnya lapisan pohon kacang-kacangan, buah, dan tanaman obat tahunan."@id . # wire:9223371477452822608
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187301> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agroforestri Sintropik"@id ;
+    skos:definition "Menyelaraskan pola tanam dengan siklus pematangan alami hutan, menciptakan sistem pangan berkerapatan tinggi dan berproduksi tinggi yang memperbaiki tanah dari waktu ke waktu."@id . # wire:9223360837491064488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187302> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kedaulatan dan Adaptasi Benih Warisan"@id ;
+    skos:definition "Menyimpan dan menanam kembali benih yang mendukung adaptasi iklim lokal, secara bertahap mengembangkan stok genetik yang tangguh untuk bioregion tertentu."@id . # wire:9223370958756595346
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187303> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengelolaan Lanskap Terpadu"@id . # wire:9223361758478633071
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187304> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penggembalaan Terkelola Holistik (Mob Grazing)"@id ;
+    skos:definition "Meniru perilaku kawanan liar dengan ternak untuk merangsang pemulihan padang rumput, menyerap karbon, dan membangun kedalaman lapisan tanah atas melalui siklus penggembalaan terkendali berkerapatan tinggi."@id . # wire:9223371954423206979
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187305> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Silvopastura"@id ;
+    skos:definition "Mengembangkan produksi ternak dan kayu secara simultan di lahan yang sama untuk meningkatkan produktivitas lahan, kesejahteraan hewan, dan kestabilan iklim mikro."@id . # wire:9223369541147858366
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187306> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Siklus Tertutup Akuaponik"@id ;
+    skos:definition "Mengintegrasikan produksi protein akuatik (ikan, krustasea) dengan pertumbuhan vegetatif hidroponik untuk menciptakan pusat pangan simbiotik yang mendaur ulang hara."@id . # wire:9223361027955313654
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187307> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Peralatan & Infrastruktur Evolusioner"@id . # wire:9223358799108474262
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187308> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Mekanisasi Tepat Guna Skala Mikro"@id ;
+    skos:definition "Menggunakan peralatan skala kecil, hemat bahan bakar, atau bertenaga manusia yang memungkinkan pertanian presisi tanpa memadatkan tanah atau memerlukan investasi modal besar."@id . # wire:9223354546881489013
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187309> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sensor Bioma Cerdas"@id ;
+    skos:definition "Memanfaatkan pemantauan lingkungan lokal berdaya rendah untuk menyetel irigasi dan kerapatan tanam secara bertahap berdasarkan umpan balik iklim mikro waktu nyata."@id . # wire:9223355140481594025
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187310> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengelolaan Hama & Penyakit Terpadu (IPDM)"@id . # wire:9223357261180240365
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187311> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rekrutmen Predator Biologis"@id ;
+    skos:definition "Secara aktif membudidayakan habitat bagi serangga bermanfaat (seperti lalat bunga, lacewing, dan kumbang predator) untuk mengendalikan populasi hama secara alami."@id . # wire:9223355221733228482
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187312> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dukungan Imun Botani"@id ;
+    skos:definition "Menggunakan ekstrak tanaman terfermentasi (misalnya silika ekor kuda, asam salisilat dedalu) untuk meningkatkan ketahanan tanaman terhadap patogen dan stres lingkungan."@id . # wire:9223360578906319184
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187313> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Refugia dan Tanaman Perangkap"@id ;
+    skos:definition "Menanam tanaman bernilai rendah secara strategis untuk mengalihkan hama dari tanaman pangan utama, menjaga keseimbangan ekologis tanpa intervensi kimia."@id . # wire:9223361378115393273
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187314> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kedaulatan Genetik & Benih"@id . # wire:9223357896843454839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187315> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemuliaan Tanaman Partisipatif"@id ;
+    skos:definition "Berkolaborasi dalam jaringan komunitas untuk menyeleksi dan menyempurnakan varietas tanaman yang berkinerja sangat baik pada iklim mikro lokal tertentu."@id . # wire:9223367749389083831
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187316> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perbanyakan Klonal dan Pertukaran Entres"@id ;
+    skos:definition "Mendokumentasikan dan membagikan secara sistematis hasil okulasi pohon buah dan pembelahan tanaman yang berhasil untuk melestarikan genetika warisan yang teradaptasi lokasi."@id . # wire:9223371794525544994
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187317> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Daur Ulang Sumber Daya & Energi"@id . # wire:9223360413271637716
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187318> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desain Irigasi Berumpan Gravitasi"@id ;
+    skos:definition "Memanfaatkan topografi alami dan jaringan swale untuk menyalurkan air ke tanaman melalui gravitasi, menghilangkan kebutuhan sistem pemompaan listrik."@id . # wire:9223357995254637816
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187319> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemantauan Tanah Otomatis Bertenaga Surya"@id ;
+    skos:definition "Menerapkan sensor berenergi rendah untuk melacak kadar kelembapan dan hara secara waktu nyata, memungkinkan strategi irigasi presisi dengan air minimal."@id . # wire:9223362075261407488
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187320> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Produksi Khusus"@id . # wire:9223355593920021260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187321> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agroforestri Mikoriza"@id ;
+    skos:definition "Menginokulasi lantai hutan dan zona akar pohon dengan spesies jamur pangan untuk mengubah limbah kayu menjadi tanaman protein bernilai tinggi."@id . # wire:9223357760764980055
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187322> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integrasi Apiari dan Penyerbuk"@id ;
+    skos:definition "Merancang lanskap pertanian untuk mendukung populasi lebah dan penyerbuk liar yang sehat dan mandiri, memastikan hasil buah dan sayuran yang konsisten."@id . # wire:9223368581403727774
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187323> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pertanian Iklim Mikro Bawah Tanah"@id ;
+    skos:definition "Memanfaatkan struktur terlindung tanah (seperti walipini) untuk memperpanjang musim tanam sepanjang tahun dengan memanfaatkan kestabilan geotermal pasif."@id . # wire:9223369741537952171
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187324> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Agroforestri Lanjutan & Budidaya Kayu"@id . # wire:9223359916388400689
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187325> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengelolaan Coppice dan Pollard"@id ;
+    skos:definition "Pemanenan rotasional spesies pohon tertentu (misalnya dedalu, hazel, kastanye) di atas permukaan tanah untuk menghasilkan kayu kerajinan, gagang alat, dan bahan bakar secara berkelanjutan tanpa mematikan pohon induk."@id . # wire:9223355597456707149
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187326> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Alley Cropping Lahan Luas"@id ;
+    skos:definition "Mengintegrasikan barisan pohon kayu atau pohon kacang-kacangan berakar dalam yang berjarak lebar dengan sistem biji-bijian atau padang rumput tradisional untuk memaksimalkan efisiensi penggunaan lahan, mengurangi penguapan, dan memberikan perlindungan pemecah angin."@id . # wire:9223356528168631319
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187327> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Pohon Pakan (Hijauan Silvopastoral)"@id ;
+    skos:definition "Membudidayakan tanaman pohon berprotein tinggi (seperti murbei, tagasaste, atau honey locust) khusus untuk digembalakan atau \"dipotong dan dijatuhkan\" bagi ternak selama musim kemarau atau musim dingin ketika padang rumput dorman."@id . # wire:9223363145804690466
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187328> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Polikultur Kompleks & Mikroklimat"@id . # wire:9223355164333380293
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187329> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rekayasa Guild Tanaman"@id ;
+    skos:definition "Merancang kelompok tanaman berlapis banyak yang sangat terspesialisasi, di mana setiap tanaman memberikan layanan ekologis yang berbeda (misalnya fiksasi nitrogen, akumulasi dinamis, pengaburan hama) bagi spesies buah utama."@id . # wire:9223370038195796825
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187330> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integrasi Terra Preta dan Biochar"@id ;
+    skos:definition "Secara aktif menciptakan \"tanah hitam\" yang dalam dan tangguh menggunakan biochar terinokulasi, tepung tulang, dan kompos untuk mereplikasi tanah hiper-subur dan negatif karbon dari cekungan Amazon kuno."@id . # wire:9223356888511415659
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187331> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemanenan Akumulator Dinamis"@id ;
+    skos:definition "Menanam tanaman berakar dalam (seperti comfrey, borage, atau chicory) secara sistematis khusus untuk menambang mineral jejak dari lapisan tanah bawah, yang kemudian dipangkas secara berkala untuk memupuk tanaman berakar dangkal."@id . # wire:9223364768258610000
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187332> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perpanjangan Musim Surya Pasif"@id ;
+    skos:definition "Merancang rumah kaca atau high tunnel berinsulasi tinggi tanpa pemanas yang disejajarkan khusus dengan sudut matahari musim dingin untuk menghasilkan pangan tahan banting secara terus-menerus melalui kondisi beku."@id . # wire:9223354503895359752
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187333> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integrasi Akuatik & Topografis"@id . # wire:9223360980188238468
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187334> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pertanian Chinampa dan Lahan Basah Berpetak Tinggi"@id ;
+    skos:definition "Menghidupkan kembali metode Mesoamerika kuno dalam membangun pulau pertanian berpetak tinggi yang sangat subur dan mengairi diri di dalam danau air tawar dangkal atau sistem kanal untuk menciptakan tepi akuatik-terestrial yang sangat produktif."@id . # wire:9223368265632261359
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187335> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Traktor Unggas Bergerak"@id ;
+    skos:definition "Memanfaatkan kandang unggas bergerak tanpa lantai di seluruh lahan atau kebun buah untuk secara berurutan menyasar siklus hidup hama, menghilangkan biji gulma, dan menyebarkan pupuk berkadar nitrogen tinggi tepat di tempat yang dibutuhkan."@id . # wire:9223360809346862736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187336> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kolam Akuakultur Restoratif"@id ;
+    skos:definition "Merancang kolam pertanian multitrofik yang secara alami menyeimbangkan fitoplankton, berbagai spesies ikan, bivalvia, dan tanaman air untuk menghasilkan pangan sekaligus berfungsi sebagai massa termal dan baterai air yang besar bagi lanskap sekitarnya."@id . # wire:9223360932020992219
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187342> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kerangka Kebijakan Adaptif"@id ;
+    skos:definition "Merancang aturan tata kelola yang secara inheren dirancang untuk ditinjau dan dikembangkan berdasarkan umpan balik ekologis dunia nyata."@id . # wire:9223366280553576215
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187343> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penyelesaian Konflik Terdesentralisasi"@id ;
+    skos:definition "Membangun jalur restoratif non-adversarial untuk menyelesaikan sengketa antarpribadi dan komunitas."@id . # wire:9223362149773685360
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187344> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seni, Budaya & Ekspresi Regeneratif"@id ;
+    skos:definition "Berfokus pada peran seni, musik, dan ritual budaya dalam mengikat komunitas pada bioregion dan nilainya."@id . # wire:9223369943010787283
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187345> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seni Bioregional"@id . # wire:9223365721921561113
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187346> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Seni Pigmen & Material Alami"@id ;
+    skos:definition "Menghidupkan kembali seni tradisional menggunakan mineral, lempung, dan pewarna botani lokal untuk mengekspresikan identitas lokal."@id . # wire:9223367692119950983
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187347> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekspresi Eko-Akustik"@id ;
+    skos:definition "Pengembangan ruang musik dan pertunjukan yang memanfaatkan akustik alami lanskap, meminimalkan kebutuhan penguatan elektronik."@id . # wire:9223368943635410015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187348> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kesinambungan Budaya"@id . # wire:9223357193222031882
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187349> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ritus Peralihan"@id ;
+    skos:definition "Pembentukan upacara berbasis komunitas yang menandai transisi kehidupan, mengakar individu dalam peran sosial dan ekologisnya."@id . # wire:9223361079666924086
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187350> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penceritaan & Mitos Regeneratif"@id ;
+    skos:definition "Penciptaan narasi baru yang menghormati kepengurusan, kerja sama, dan keseimbangan ekologis jangka panjang."@id . # wire:9223369805112118896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187352> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Triage Komunitas"@id . # wire:9223364661812641108
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187353> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Jaringan Bantuan Timbal Balik Terdesentralisasi"@id ;
+    skos:definition "Jaringan yang telah diorganisasi sebelumnya untuk mendistribusikan pangan, perlengkapan medis, dan tempat berlindung selama guncangan sistemik."@id . # wire:9223356511421977811
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187354> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Komunikasi Darurat Teknologi Rendah"@id ;
+    skos:definition "Pelatihan isyarat non-digital, semafor, dan pengiriman pesan fisik untuk komunikasi selama kegagalan internet/jaringan listrik."@id . # wire:9223361048886871003
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187355> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infrastruktur Ketangguhan"@id . # wire:9223356841846448200
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187356> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Simpanan Bertahan Hidup Redundan"@id ;
+    skos:definition "Penyimpanan terdesentralisasi barang tak mudah rusak yang kritis (benih warisan, kit medis) yang diamankan dari banjir, kebakaran, dan pencurian."@id . # wire:9223364577644928674
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187357> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pelatihan Penanggap Pertama Berbasis Komunitas"@id ;
+    skos:definition "Pelatihan luas dalam kedokteran lapangan, perbaikan struktur, dan deeskalasi krisis bagi semua anggota komunitas."@id . # wire:9223355010848465396
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187358> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logistik & Evolusi Rantai Pasok"@id ;
+    skos:definition "Berfokus pada penciptaan pergerakan barang yang lokal, etis, dan efisien. Juga mencakup: 33. Logistik & Ketangguhan Infrastruktur: Berfokus pada pemastian arus dan penyimpanan yang andal selama tekanan berkepanjangan."@id . # wire:9223368752074932465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187359> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logistik Lokal"@id . # wire:9223365180616684331
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187360> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Angkutan Barang Bertenaga Manusia"@id ;
+    skos:definition "Penggunaan sepeda kargo, velomobil, dan kereta dorong jalan kaki untuk pengiriman barang berdensitas tinggi jarak dekat."@id . # wire:9223367691972986525
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187361> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Hub Logistik Koperatif"@id ;
+    skos:definition "Gudang bersama yang dikelola komunitas untuk mengonsolidasikan pesanan, mengurangi biaya energi pengiriman individual."@id . # wire:9223369225916108629
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187362> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rantai Pasok Etis"@id . # wire:9223364432868939110
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187363> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kedekatan Langsung Produsen ke Konsumen"@id ;
+    skos:definition "Meminimalkan perantara melalui pasar buku besar terbuka yang menjamin kompensasi adil bagi produsen."@id . # wire:9223370092725051385
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187364> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pelabelan Transparan Biaya Sebenarnya"@id ;
+    skos:definition "Pengembangan standar pelabelan yang mengungkapkan total biaya ekologis, sosial, dan energi suatu produk."@id . # wire:9223363323877899276
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187365> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Habitat Alami & Restorasi Ekologis"@id ;
+    skos:definition "Berfokus pada penghidupan liar kembali, remediasi, dan perluasan habitat bagi spesies nonmanusia secara aktif."@id . # wire:9223371252679050736
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187366> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perluasan Habitat"@id . # wire:9223370872205008551
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187367> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Konektivitas Koridor"@id ;
+    skos:definition "Penanaman dan pengelolaan \"koridor satwa liar\" yang memungkinkan spesies non-manusia bergerak di antara petak habitat yang dilindungi."@id . # wire:9223356886798651185
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187368> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infrastruktur Penyerbuk Asli"@id ;
+    skos:definition "Penciptaan habitat khusus (pagar hidup, hotel serangga) yang mendukung pemulihan penurunan penyerbuk regional."@id . # wire:9223366852728826354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187369> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Restorasi Aktif"@id . # wire:9223357281427297924
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187370> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fitoremediasi Situs Tercemar"@id ;
+    skos:definition "Penggunaan tanaman hiperakumulator untuk menarik racun dari situs industri atau lahan terbengkalai."@id . # wire:9223371370613468698
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187371> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penghijauan Kembali Vernakular"@id ;
+    skos:definition "Penanaman dan pemeliharaan spesies endemik lokal untuk memulihkan kesehatan ekosistem historis."@id . # wire:9223370747208871329
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187372> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sinergi Manusia-Hewan"@id ;
+    skos:definition "Berfokus pada hubungan yang etis, non-ekstraktif, dan saling menguntungkan dengan ternak dan satwa liar."@id . # wire:9223362455459629621
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187373> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Integrasi Etis"@id . # wire:9223355118963074235
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187374> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kesuburan Berbantuan Hewan"@id ;
+    skos:definition "Penggunaan ayam, kambing, atau sapi dalam siklus rotasi terkendali untuk membangun kesehatan tanah sebagai bagian dari pergerakan alaminya."@id . # wire:9223361157077061686
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187375> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bantuan Hewan Tarik"@id ;
+    skos:definition "Integrasi kuda atau sapi untuk tugas yang memerlukan tenaga non-listrik jangka panjang di medan khusus."@id . # wire:9223369783357898945
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187376> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Koeksistensi Satwa Liar"@id . # wire:9223359749366162440
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187377> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penangkalan Non-Lethal"@id ;
+    skos:definition "Perancangan sistem pertanian yang melindungi tanaman menggunakan penghalang alami dan penangkalan cerdas alih-alih pengendalian mematikan."@id . # wire:9223358038733678409
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187378> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penyediaan Habitat"@id ;
+    skos:definition "Perancangan lanskap secara aktif yang mendukung kebutuhan hewan domestik sekaligus keanekaragaman spesies liar."@id . # wire:9223360126694737288
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187379> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penelitian Ilmiah & Riset Terbuka"@id ;
+    skos:definition "Berfokus pada sains warga, kerja laboratorium DIY, dan penyelidikan empiris yang terlokalisasi."@id . # wire:9223358401957169130
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187380> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Riset Mandiri & Terbuka"@id . # wire:9223364915843515097
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187381> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengujian Empiris Bioregional"@id ;
+    skos:definition "Menggunakan \"Metode Ilmiah\" pada skala desa untuk menguji kesehatan tanah, kualitas air, dan kinerja tanaman secara lokal."@id . # wire:9223359961000021252
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187382> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Peralatan Laboratorium Sumber Terbuka"@id ;
+    skos:definition "Membangun dan berbagi rancangan alat berbiaya rendah dan berpresisi tinggi (mikroskop, inkubator) untuk pengujian kesehatan masyarakat dan pertanian."@id . # wire:9223360604588976886
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187383> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sains Warga"@id . # wire:9223370532381120465
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187384> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Studi Jangka Panjang Berbasis Komunitas"@id ;
+    skos:definition "Membangun kumpulan data lintas generasi tentang iklim lokal, jumlah spesies, dan perubahan ekosistem."@id . # wire:9223363955924542715
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187385> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Tinjauan Sejawat Terdistribusi"@id ;
+    skos:definition "Meninjau sejawat keluaran ilmiah dalam komunitas terdesentralisasi untuk menjaga ketelitian tanpa penerbit yang eksploitatif."@id . # wire:9223369373238124640
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187386> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Spiritualitas & Filsafat Tempat"@id ;
+    skos:definition "Berfokus pada pengembangan landasan filosofis dan spiritual yang diperlukan untuk pengelolaan lintas generasi."@id . # wire:9223365292176999723
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187387> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Filsafat Tempat"@id . # wire:9223367970628541296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187388> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Etika Bioregional"@id ;
+    skos:definition "Mengembangkan kerangka etis yang secara eksplisit menghargai hak, kesehatan, dan martabat penghuni non-manusia suatu tempat."@id . # wire:9223364222843299289
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187389> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Meditasi Waktu Dalam"@id ;
+    skos:definition "Praktik yang dirancang untuk memperluas rasa waktu individu, menumbuhkan kepengurusan bagi generasi ribuan tahun mendatang."@id . # wire:9223358971030636539
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187390> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengelolaan Spiritual"@id . # wire:9223364284564816216
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187391> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemujaan atas Sumber Daya Bersama"@id ;
+    skos:definition "Praktik budaya dan spiritual yang memandang sumber daya bersama sebagai sakral, melindunginya dari privatisasi."@id . # wire:9223359188483090006
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187392> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kerja Sakral"@id ;
+    skos:definition "Menumbuhkan sikap kesadaran penuh dan dedikasi terhadap pemeliharaan, perbaikan, dan kepengurusan sebagai praktik spiritual."@id . # wire:9223360803994076008
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187401> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ketangguhan Kritis"@id . # wire:9223361631232225906
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187402> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protokol Degradasi Anggun"@id ;
+    skos:definition "Sistem yang diprogram atau dirancang untuk kembali ke fungsi manual berdaya rendah ketika masukan tingkat tinggi gagal."@id . # wire:9223357114271115074
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187403> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cadangan Analog"@id ;
+    skos:definition "Pemeliharaan pengetahuan esensial, sistem operasi, dan catatan penting dalam format non-digital yang tidak mudah terurai (misalnya batu, mikrofilm, cetak)."@id . # wire:9223363446455472193
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187404> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kesinambungan Sistemik"@id . # wire:9223367107481479725
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187405> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Cadangan Perbendaharaan Terdesentralisasi"@id ;
+    skos:definition "Salinan redundan aset bersama dan buku besar sumber daya esensial yang tersebar secara geografis."@id . # wire:9223359566882772296
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187406> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Modularisasi Infrastruktur Darurat"@id ;
+    skos:definition "Perancangan sistem kritis (air, listrik) dalam modul independen yang dapat ditukar dan diperbaiki atau diganti secara terpisah."@id . # wire:9223366354035472039
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187408> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ruang Biofilik & Evolusioner"@id . # wire:9223367801579355821
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187409> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desain Ekologi Akustik"@id ;
+    skos:definition "Merancang ruang interior untuk secara aktif memodulasi lanskap suara, mendorong ketenangan, fokus, atau interaksi komunitas."@id . # wire:9223355944981263896
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187410> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lanskap Cahaya Selaras Sirkadian"@id ;
+    skos:definition "Merancang bukaan arsitektur dan pencahayaan interior untuk mencerminkan siklus cahaya alami, mendukung kesehatan metabolik manusia."@id . # wire:9223365075872089679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187411> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fleksibilitas Spasial"@id . # wire:9223361042147851593
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187412> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Lanskap Interior Adaptif"@id ;
+    skos:definition "Menciptakan ruang interior dengan dinding dan furnitur modular yang mudah dikonfigurasi ulang untuk melayani kebutuhan komunitas yang berkembang tanpa renovasi struktural."@id . # wire:9223358052644362036
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187413> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Logika Spasial Vernakular"@id ;
+    skos:definition "Mengacu pada preseden historis untuk tata hidup yang secara alami mendorong kohesi sosial dan efisiensi termal."@id . # wire:9223366956730912877
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187414> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Budaya Perbaikan & Pemeliharaan"@id ;
+    skos:definition "Berfokus pada filsafat dan praktik pemeliharaan infrastruktur jangka panjang."@id . # wire:9223359499373175162
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187415> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Pemeliharaan"@id . # wire:9223355484362823015
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187416> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "\"Hak untuk Memelihara\""@id ;
+    skos:definition "Menetapkan protokol dan sumber daya bersama yang dikelola komunitas (perpustakaan alat, suku cadang) agar perbaikan lebih mudah daripada penggantian."@id . # wire:9223371504925195784
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187417> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Data Pemeliharaan Prediktif"@id ;
+    skos:definition "Memanfaatkan jurnal dan catatan bersama komunitas untuk memprediksi dan mencegah kegagalan peralatan."@id . # wire:9223356323149859681
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187418> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perbaikan sebagai Praktik Komunitas"@id . # wire:9223366838374612940
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187419> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kafe Perbaikan & Serikat"@id ;
+    skos:definition "Menciptakan ruang komunitas untuk transmisi keterampilan perbaikan mekanis, elektris, dan struktural."@id . # wire:9223363275062756275
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187420> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemeliharaan sebagai Ritual"@id ;
+    skos:definition "Membingkai pemeliharaan konsisten atas infrastruktur bersama sebagai tanggung jawab budaya dan sosial yang mendasar."@id . # wire:9223356307471865354
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187421> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pengelolaan Pengetahuan & Arsip"@id ;
+    skos:definition "Berfokus pada perlindungan, penerjemahan, dan aksesibilitas pengetahuan vital jangka panjang."@id . # wire:9223367159657287117
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187422> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kedaulatan Arsip"@id . # wire:9223361522920631314
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187423> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Protokol Cadangan Analog"@id ;
+    skos:definition "Memastikan pengetahuan esensial tersedia pada media fisik yang tidak mudah terurai (misalnya kertas berkualitas tinggi, cetakan bebas asam) sebagai pengaman terhadap kegagalan digital."@id . # wire:9223360406934414031
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187424> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pelestarian Pengetahuan Multibahasa"@id ;
+    skos:definition "Secara proaktif menerjemahkan dan melestarikan pengetahuan teknis dan ekologis yang vital dalam beragam bahasa manusia untuk memastikan aksesibilitas global."@id . # wire:9223363970465999222
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187425> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Praktik Pengelolaan"@id . # wire:9223356375663134462
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187426> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Konsensus Arsiparis"@id ;
+    skos:definition "Jaringan terdistribusi anggota komunitas tepercaya yang bertanggung jawab memverifikasi, memperbarui, dan memigrasikan aset digital vital lintas media penyimpanan."@id . # wire:9223362767340436705
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187427> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perlindungan Domain Publik"@id ;
+    skos:definition "Mengkatalogkan secara agresif dan melindungi secara hukum cetak biru esensial dan data ekologis dalam domain publik."@id . # wire:9223356216773916096
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187430> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemetaan Lingkaran Umpan Balik"@id ;
+    skos:definition "Membuat peta visual semua sistem komunitas untuk mengidentifikasi tempat masukan (energi, sumber daya) dapat dioptimalkan."@id . # wire:9223354505294919670
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187431> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manajemen Kompleksitas"@id ;
+    skos:definition "Menerapkan prinsip \"degradasi anggun\" pada semua sistem institusional untuk mencegah keruntuhan total saat terjadi kegagalan tunggal."@id . # wire:9223368121575456501
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187433> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Bahasa Pola untuk Kehidupan"@id ;
+    skos:definition "Mengembangkan pola desain arsitektur dan sosial modular bersama yang dapat diadaptasi di berbagai bioregion."@id . # wire:9223371517530582749
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187434> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Audit Berbasis Komunitas"@id ;
+    skos:definition "Membangun proses transparan bagi komunitas untuk meninjau dan mengiterasi struktur tata kelola mereka sendiri."@id . # wire:9223356067825418371
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187435> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Teknologi Biomimetik & Inovasi"@id ;
+    skos:definition "Berfokus pada pemecahan tantangan manusia menggunakan strategi evolusioner yang telah disempurnakan oleh alam."@id . # wire:9223355513582439083
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187436> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rekayasa Biomimetik"@id . # wire:9223366516947715611
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187437> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Efisiensi Struktural"@id ;
+    skos:definition "Menerapkan geometri tulang dan pohon untuk memaksimalkan kapasitas dukung beban dengan penggunaan material minimal."@id . # wire:9223366311459309469
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187438> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dinamika Fluida & Perpindahan Panas"@id ;
+    skos:definition "Mengadopsi ventilasi gundukan rayap untuk menciptakan HVAC pasif yang mengatur diri sendiri bagi bangunan."@id . # wire:9223355317132271722
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187439> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Inovasi Evolusioner"@id . # wire:9223370082001200241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187440> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "R&D Terinspirasi Alam"@id ;
+    skos:definition "Menggunakan proses biologis (seperti pertumbuhan, pembusukan, dan regenerasi) sebagai model utama bagi semua pengembangan mekanis atau kimia baru."@id . # wire:9223368518159787260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187441> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekonomi Sumber Daya"@id ;
+    skos:definition "Merancang setiap produk agar hanya menggunakan material dan masukan energi yang berlimpah secara lokal, meniru siklus sumber daya alam."@id . # wire:9223361467452188530
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187442> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kesehatan Komunitas & Kohesi Sosial"@id ;
+    skos:definition "Berfokus pada kesehatan psikologis dan sosial yang diperlukan untuk kelangsungan hidup komunitas jangka panjang."@id . # wire:9223356354190316942
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187443> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Strategi Kohesi"@id . # wire:9223354815839086726
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187444> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fasilitasi Lingkaran Restoratif"@id ;
+    skos:definition "Menciptakan ruang rutin yang non-punitif untuk komunikasi terbuka dan pemeriksaan emosional seluruh komunitas."@id . # wire:9223356943418850575
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187445> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pelatihan Deeskalasi Konflik"@id ;
+    skos:definition "Literasi komunitas yang luas dalam mengidentifikasi dan meredakan interaksi berketegangan tinggi sebelum meningkat."@id . # wire:9223360418455451241
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187446> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Imunitas Psikologis"@id . # wire:9223362447931682875
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187447> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Literasi Media & Pencarian Kebenaran"@id ;
+    skos:definition "Melatih anggota komunitas untuk mengenali dan menyaring informasi sintetis, algoritmik, atau manipulatif."@id . # wire:9223369982000287919
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187448> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Literasi Batas Somatik"@id ;
+    skos:definition "Mengajarkan penetapan batas fisik dan psikologis sebagai prasyarat keselamatan kolaboratif."@id . # wire:9223369897169499260
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187450> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ketangguhan Logistik"@id . # wire:9223364062952133884
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187451> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Manajemen Persediaan Terdistribusi"@id ;
+    skos:definition "Pengelolaan persediaan esensial di banyak simpul kecil, tersembunyi, dan independen alih-alih satu gudang pusat."@id . # wire:9223360799614234304
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187452> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Adaptasi Transportasi Teknologi Rendah"@id ;
+    skos:definition "Pemanfaatan transportasi non-mekanis (hewan tarik, sistem pikul) sebagai cadangan logistik utama."@id . # wire:9223357915386774118
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187453> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Redundansi Infrastruktur"@id . # wire:9223364225537957340
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187454> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Infrastruktur Modular"@id ;
+    skos:definition "Perancangan jaringan air, energi, dan komunikasi dalam segmen terisolasi yang dapat berfungsi mandiri jika sebagian jaringan gagal."@id . # wire:9223357071899959960
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187455> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Material Penyembuh Diri"@id ;
+    skos:definition "Pemanfaatan biomaterial yang sedang berkembang (seperti beton penyembuh diri atau miselium) yang dapat menambal kerusakan struktural kecil secara otomatis."@id . # wire:9223363941452449238
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187457> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Model Magang"@id . # wire:9223356845138030576
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187458> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Transmisi Keterampilan Iteratif"@id ;
+    skos:definition "Menggunakan model \"lihat satu, lakukan satu, ajarkan satu\" untuk memastikan pengetahuan tetap tertanam dalam praktik harian komunitas."@id . # wire:9223356510781364823
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187459> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pusat Pengetahuan Berbasis Guild"@id ;
+    skos:definition "Mengorganisasi transmisi keterampilan di sekitar guild terspesialisasi yang mengelola praktik sekaligus dokumentasi."@id . # wire:9223358070691009597
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187460> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Dokumentasi Eksperiensial"@id . # wire:9223356982900237789
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187461> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Praktik Terdokumentasi"@id ;
+    skos:definition "Mewajibkan setiap pembangunan atau proyek komunitas dicatat dalam format terbuka yang dapat dicari untuk pembangun masa depan."@id . # wire:9223363613581568703
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187462> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pendidikan Berbasis Cerita"@id ;
+    skos:definition "Menggunakan tradisi lisan dan pertunjukan untuk melengkapi dokumentasi teknis, memastikan pengetahuan tertambat secara emosional."@id . # wire:9223368999138000839
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187464> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sintesis Material"@id . # wire:9223360456554877709
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187465> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Ekstraksi Mineral Terlokalisasi"@id ;
+    skos:definition "Pemanenan dan pemurnian mineral serta garam esensial secara aman dari endapan geologis lokal untuk keperluan industri dan medis."@id . # wire:9223357989280722649
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187466> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Katalisis Alami"@id ;
+    skos:definition "Pengembangan metode berbasis enzim berenergi rendah untuk pengolahan kimia dan sintesis industri."@id . # wire:9223366380455305781
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187467> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Kerajinan Presisi"@id . # wire:9223358625582394232
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187468> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Fabrikasi Perkakas Warisan"@id ;
+    skos:definition "Penyempurnaan, pengerasan, dan pengasahan perkakas tangan sebagai keterampilan utama bagi semua pembangun komunitas."@id . # wire:9223359836165566413
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187469> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Standardisasi untuk Interoperabilitas"@id ;
+    skos:definition "Pembuatan standar bersama yang disepakati komunitas untuk suku cadang dan pengencang agar semua perkakas berfungsi di semua lokasi."@id . # wire:9223364184138858176
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187471> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Sistem Terpadu"@id . # wire:9223365453581274730
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187472> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penambangan Nutrien Siklus Tertutup"@id ;
+    skos:definition "Ekstraksi mineral dan nutrien dari air limbah untuk pakan pertanian, meminimalkan ekstraksi sumber daya di tempat lain."@id . # wire:9223360447728801062
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187473> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Pemulihan Energi dari Limbah"@id ;
+    skos:definition "Penerapan proses termal atau biologis canggih untuk mengekstraksi daya berkualitas tinggi dari limbah kota yang tak terhindarkan."@id . # wire:9223365590619894323
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187474> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Rekayasa Sirkular"@id . # wire:9223370589201152218
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187475> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Desain untuk Pembongkaran"@id ;
+    skos:definition "Rekayasa semua produk dan bangunan agar mudah dikembalikan ke keadaan bahan mentah pada akhir masa pakainya."@id . # wire:9223367316846419564
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187476> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Akuntansi Aliran Material"@id ;
+    skos:definition "Pemeliharaan buku besar penggunaan material secara waktu nyata untuk memastikan tidak ada sumber daya yang benar-benar terbuang."@id . # wire:9223371912965733679
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187477> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Struktur Tata Kelola & Kelembagaan"@id ;
+    skos:definition "Siapa yang memegang wewenang, pada skala apa, dan bagaimana kelembagaan, aturan, serta sumber daya bersama dibentuk dan diubah."@id . # wire:9223371995882225169
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187478> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Metode Pengambilan Keputusan"@id ;
+    skos:definition "Bagaimana suatu kelompok mencapai keputusan: pemungutan suara, persetujuan dan konsensus, format musyawarah, serta pemeriksaan yang menjaga keputusan tetap sehat."@id . # wire:9223364508189900281
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187479> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Penganggaran Partisipatif"@id ;
+    skos:definition "Anggota komunitas secara langsung menentukan cara mengalokasikan anggaran publik bersama."@id . # wire:9223363523130711871
+
+<https://w3id.org/worldbibliotech/taxonomy/3231187480> a skos:Concept ;
+    skos:inScheme <https://w3id.org/worldbibliotech/taxonomy/> ;
+    skos:prefLabel "Perancangan Mekanisme & Sistem"@id ;
+    skos:definition "Merancang aturan dan umpan balik suatu sistem agar sistem itu mengarahkan dirinya sendiri menuju hasil yang baik."@id . # wire:9223360844356626396
