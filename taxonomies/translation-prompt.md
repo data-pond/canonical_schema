@@ -3,7 +3,7 @@
 Self-contained prompt for translating a newly imported SKOS classification system into all corpus languages (`LANG_ID_ENCODE` in `@the_library/db_schemas`: 23 core languages — `eng` plus 22 primary languages — along with `cat` and the 4 Ethiopian tradition languages `amh`, `gez`, `tir`, `orm`, 27 languages total).
 
 Replace the six template variables before sending to an AI:
-- `{{SYSTEM_ID}}` — e.g. `"pond"`, `"cc"`, `"tlc"`
+- `{{SYSTEM_ID}}` — e.g. `"pond"`, `"cc"`, `"udc"`
 - `{{SYSTEM_NAME}}` — e.g. `"Regenerative Knowledge Taxonomy"`
 - `{{SOURCE_LANG}}` — e.g. `"English (en)"`
 - `{{TARGET_LANG_CODE}}` — ISO 639-3 corpus code (e.g. `"fra"`, `"spa"`, `"tha"`)

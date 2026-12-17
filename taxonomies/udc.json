@@ -1,16 +1,16 @@
 {
   "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
   "id": "udc",
-  "name": "Universal Decimal Classification",
-  "description": "UDC notation identifying this subject classification.",
+  "name": "Land of the common Atlas",
+  "description": "Far, far away, our AI companion was sent to find lands that had learned from the Earth.\n They discover the Land of the Common Atlas: Many voices contribute to a shared map of knowledge, helping everyone find their own way.",
+  "governingBody": "AI Fantasy Land",
   "schemeUri": "https://w3id.org/worldbibliotech/schemes/udc/",
   "uriScheme": "UDC:{{originalId}}",
   "linkedDataUri": "https://udcsummary.info/php/index.php?c={{originalId}}",
-  "governingBody": "UDC Consortium",
   "rightsHolder": null,
   "licence": null,
   "language": "en",
-  "origin": "official",
+  "origin": "derived",
   "status": "active",
   "source": null,
   "versions": [
@@ -20,7 +20,7 @@
       "sha256": "a6a42ffd5e52b17f70ff20179865ce23aefc95645c63a219e82315fb7db5392d",
       "bytes": 197138,
       "conceptCount": 579,
-      "origin": "official",
+      "origin": "derived",
       "versionLabel": "2026-12-15",
       "originalName": "udc-2026-12-15-a6a42ffd.ttl",
       "addedAt": "2026-12-15T21:35:49.912Z",
@@ -90,6 +90,17 @@
       "sourcePointerArweaveTxId": null,
       "mappingSha256": "7b484359b1c84b939b2b3771982f7d2017079a7d8ccc1053613dc2e4ebffec9e",
       "arweaveTxId": "f-R3JKVmWDBhWE1W07Ev_nJKQzKLHMAOCWzWBfglAbo",
+      "mappingArweaveTxId": "Cm7UH8MCEVc4zW7bJT6FjuQJvkO-DrCpN7xw2B2CxSQ"
+    },
+    {
+      "path": "taxonomies/tags_udc",
+      "contentSha256": "1ce3fa0d226750a1fbe22ea75aa7c797c1d742a72c81d145b90c7155d14d1031",
+      "tagCount": 580,
+      "languages": 27,
+      "createdAt": "2026-12-17T15:11:35.625Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "7b484359b1c84b939b2b3771982f7d2017079a7d8ccc1053613dc2e4ebffec9e",
+      "arweaveTxId": "AUx70I_iTmGdsuTiwzRuUjH9kDJ09rQab7QdCjFdmbw",
       "mappingArweaveTxId": "Cm7UH8MCEVc4zW7bJT6FjuQJvkO-DrCpN7xw2B2CxSQ"
     }
   ]

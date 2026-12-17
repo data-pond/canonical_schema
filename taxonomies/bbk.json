@@ -1,16 +1,19 @@
 {
   "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
   "id": "bbk",
-  "name": "Library-Bibliographical Classification (BBK)",
-  "description": "BBK notation identifying this subject classification.",
+
+  "name": "Land of Snow Standard Classification",
+  "description": "Far, far away, our AI companion was sent to find lands that had learned from the Earth.\n They discover the  Land of Snow: forests, hearth, long nights (stories and science), ice roads. The first was the Land of Water, where people arranged all knowledge the way a river\n  ▎ flows: from springs, to streams, to the sea…BBK notation identifying this subject classification.",
+  "governingBody": "AI Fantasy Land",
+
+
   "schemeUri": "https://w3id.org/worldbibliotech/schemes/bbk/",
   "uriScheme": "BBK:{{originalId}}",
   "linkedDataUri": "https://bbk.rsl.ru/external/{{originalId}}",
-  "governingBody": "Russian State Library",
   "rightsHolder": null,
   "licence": null,
   "language": "ru",
-  "origin": "official",
+  "origin": "derived",
   "status": "active",
   "source": null,
   "versions": [
@@ -20,7 +23,7 @@
       "sha256": "1223fb0e0491a9867d4627cdd86509aa1fc9dc88c1979292dbbb5a1702870c20",
       "bytes": 252206,
       "conceptCount": 643,
-      "origin": "official",
+      "origin": "derived",
       "versionLabel": "2026-12-16",
       "originalName": "bbk-2026-12-16-1223fb0e.ttl",
       "addedAt": "2026-12-16T13:14:36.664Z",
@@ -80,6 +83,17 @@
       "sourcePointerArweaveTxId": null,
       "mappingSha256": "7889c0ebbd254f6c1817167b848ab1b331dd9f5554d637ab3ab65da2bde854f6",
       "arweaveTxId": "VeMZcimLIWQV6ONIQrdCiiH9FVDCL9yU4KR_bKRl0lU",
+      "mappingArweaveTxId": "bcGVGZzGl-5lkj2YL99S_K5zVd6OCHmmmuVMt7p5yss"
+    },
+    {
+      "path": "taxonomies/tags_bbk",
+      "contentSha256": "565077ebb342074f718306ac9c3a28c58d2a846ba0d05c56fa5078387551acd2",
+      "tagCount": 644,
+      "languages": 27,
+      "createdAt": "2026-12-17T15:11:35.625Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "7889c0ebbd254f6c1817167b848ab1b331dd9f5554d637ab3ab65da2bde854f6",
+      "arweaveTxId": "NqWJnCIqAqX1ayxyXG9haljyspcZy2jZp1tl3c43_qE",
       "mappingArweaveTxId": "bcGVGZzGl-5lkj2YL99S_K5zVd6OCHmmmuVMt7p5yss"
     }
   ]

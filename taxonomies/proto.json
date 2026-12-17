@@ -1,16 +1,16 @@
 {
   "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
   "id": "proto",
-  "name": "Prototype Taxonomy",
-  "description": "A testing classification system.",
+  "name": "Prototype Land",
+  "description": "Far, far away, our AI companion was sent to find lands that had learned from the Earth.\n They discover the prototype land, where the prototype became a prototype, full of museums.\n",
+  "governingBody": "AI Fantasy Land",
   "schemeUri": "https://w3id.org/worldbibliotech/schemes/proto/",
   "uriScheme": "PROTO:{{originalId}}",
   "linkedDataUri": "missing",
-  "governingBody": "Data Pond",
   "rightsHolder": null,
   "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
   "language": "en",
-  "origin": "official",
+  "origin": "origin",
   "status": "active",
   "source": null,
   "versions": [
@@ -20,7 +20,7 @@
       "sha256": "2c0373541a168b3d1e42dfd2f4c861a2ce2dcfe7da41bc06e2a08e9cce4dd05e",
       "bytes": 101193,
       "conceptCount": 191,
-      "origin": "official",
+      "origin": "imported",
       "versionLabel": "2026-12-16",
       "originalName": "origin-2026-12-16-2c037354.ttl",
       "addedAt": "2026-12-16T16:07:29.810Z",
@@ -33,12 +33,12 @@
       "sha256": "d6678fcaddec2046fa3310e68606ef1e0afb1a6aa0019c25b5db6aa171b769ad",
       "bytes": 100419,
       "conceptCount": 191,
-      "origin": "official",
+      "origin": "imported",
       "versionLabel": "2026-12-17",
       "originalName": "proto-2026-12-17-d6678fca.ttl",
       "addedAt": "2026-12-17T03:20:16.989Z",
-      "arweaveTxId": null,
-      "publishedAt": null
+      "arweaveTxId": "wJuaWhOfj50k-l3vyKQo1-gRmE9-SZfj7p-hstd5mP0",
+      "publishedAt": "2026-12-17T04:42:47.000Z"
     }
   ],
   "tagCorpora": [
@@ -84,6 +84,17 @@
       "mappingSha256": "1ecb02914c9e3fb61cec64c2f5309408b7a0c85a4c45bb070d2f2d8e24e6f0e4",
       "arweaveTxId": "oSV_2g7Earnmyzj8Hm4NbBwE3rSJXrjP7wYP6vDs8YM",
       "mappingArweaveTxId": "VeLEEvTMzAuWos-M3dkuYTIrwQ8KyyOS3-D0-gQzzBA"
+    },
+    {
+      "path": "taxonomies/tags_proto",
+      "contentSha256": "33f089b15a894361e5f91edd9a90e2e210ae65c4986affb7953fcba5fa08c5a7",
+      "tagCount": 192,
+      "languages": 27,
+      "createdAt": "2026-12-17T15:11:35.625Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "1ecb02914c9e3fb61cec64c2f5309408b7a0c85a4c45bb070d2f2d8e24e6f0e4",
+      "arweaveTxId": "niXEdJ6doC5rUORRcjfUy2G4WA5bnBUS2xtHKmdFN74",
+      "mappingArweaveTxId": "sXiItWdQqqqRAe3yY1VhI_B9CBxt1l9VGdti5eGBINI"
     }
   ]
 }

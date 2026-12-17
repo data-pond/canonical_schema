@@ -158,7 +158,7 @@ ddc:510                     — a Tag carrying DDC class 510 (Mathematics)
 
 - For a **Book**, the ISBN identifies a specific edition, not the Work itself. The Work is always Mode N.
 - For a **Person**, ISNI is tried first, then ORCID.
-- For a **Tag**, the classification standards are tried in this order: `lcc`, `ddc`, `udc`, `clc`, `bbk`, `tlc`, `cc`. The first notation that is set is used; a Tag with none falls back to Mode N.
+- For a **Tag**, the classification standards are tried in this order: `lcc`, `ddc`, `udc`, `clc`, `bbk`, `cc`. The first notation that is set is used; a Tag with none falls back to Mode N.
 
 **Important:** `isbn:` (lowercase) is the identifier form. The uppercase `ISBN:` prefix (as in each standard's `uriScheme`, `ISBN:{{isbn}}`) is the export form. These are two different contexts — do not mix them.
 

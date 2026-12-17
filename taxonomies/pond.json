@@ -1,16 +1,16 @@
 {
   "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
   "id": "pond",
-  "name": "Regenerative Knowledge Taxonomy",
-  "description": "POND notation identifying this subject classification: permanent, eco-regenerative and community-oriented knowledge.",
+  "name": "The world Library",
+  "description": "Far, far away, our AI companion was sent to find lands that had learned from the Earth.\n They discover the World library, a Regenerative Knowledge Taxonomy about permanent, eco-regenerative and community-oriented knowledge.",
+  "governingBody": "AI fantasy land",
   "schemeUri": "https://w3id.org/worldbibliotech/taxonomy/",
   "uriScheme": "POND:{{originalId}}",
   "linkedDataUri": "https://schemas.dsafe.ai/schemes/pond/{{originalId}}",
-  "governingBody": "Antoine Lucas",
-  "rightsHolder": "Antoine Lucas",
+  "rightsHolder": "null",
   "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
   "language": "en",
-  "origin": "official",
+  "origin": "origin",
   "status": "active",
   "source": null,
   "versions": [
@@ -20,7 +20,7 @@
       "sha256": "cbf47d29dea5b0fd7fd0d101994f5256f40317a70970997cfa67b96605a8b17d",
       "bytes": 592435,
       "conceptCount": 506,
-      "origin": "official",
+      "origin": "imported",
       "versionLabel": "1",
       "originalName": "pond-2026-12-17-cbf47d29.ttl",
       "addedAt": "2026-12-17T01:59:23.582Z",
@@ -38,6 +38,17 @@
       "sourcePointerArweaveTxId": null,
       "mappingSha256": "9881571c6e3404093dee15df877f79249ad856207cd8c0b2e9d4981646a01bc9",
       "arweaveTxId": "Y0u2WBcLOubN05kZB0t0H5cG9P3iPLSPt_5EkTHedDs",
+      "mappingArweaveTxId": "38wfngZFuYb9D5vzb0EuLBtQWcvbLeaM73lKeAHWUdI"
+    },
+    {
+      "path": "taxonomies/tags_pond",
+      "contentSha256": "c8fca4e5065a73dde8e9ccd2f84e8c43c4ff4653c6e44245c1ad61f2fcb226cc",
+      "tagCount": 507,
+      "languages": 27,
+      "createdAt": "2026-12-17T15:11:35.625Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "9881571c6e3404093dee15df877f79249ad856207cd8c0b2e9d4981646a01bc9",
+      "arweaveTxId": "Yldpt9WiD7m_qAt6JFId-jVVNpR9DSEbjImtOmgN26A",
       "mappingArweaveTxId": "38wfngZFuYb9D5vzb0EuLBtQWcvbLeaM73lKeAHWUdI"
     }
   ]

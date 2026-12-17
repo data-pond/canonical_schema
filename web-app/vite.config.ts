@@ -118,7 +118,7 @@ function buildSkosManifest(basePath = '/'): SkosManifest {
       rightsHolder: 'World Library',
       licence: 'https://creativecommons.org/publicdomain/zero/1.0/',
       language: 'en',
-      origin: 'official',
+      origin: 'origin',
       status: 'active',
       skosPath: 'pond/taxonomy.ttl',
       localUrl: assetPath('/skos-sources/pond/taxonomy.ttl'),
@@ -230,6 +230,8 @@ function skosAssetsPlugin(): Plugin {
       });
     },
     closeBundle() {
+      // Vitest also calls this hook, with a placeholder output folder inside the project.
+      if (process.env.VITEST) return;
       const manifest = buildSkosManifest(basePath);
       fs.mkdirSync(outDir, { recursive: true });
       fs.writeFileSync(path.join(outDir, 'skos-manifest.json'), JSON.stringify(manifest, null, 2) + '\n');

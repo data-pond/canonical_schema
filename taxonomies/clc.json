@@ -1,16 +1,16 @@
 {
   "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
   "id": "clc",
-  "name": "Chinese Library Classification",
-  "description": "CLC notation identifying this subject classification.",
+  "name": "Land of renewal",
+  "description": "Far, far away, our AI companion was sent to find lands that had learned from the Earth.\n They discover the land of Renewal, where knowledge put into practice: restoring landscapes, rethinking industry, and recording what changes.\n",
+  "governingBody": "AI Fantasy Land",
   "schemeUri": "https://w3id.org/worldbibliotech/schemes/clc/",
   "uriScheme": "CLC:{{originalId}}",
   "linkedDataUri": "https://clc.nlc.cn/{{originalId}}",
-  "governingBody": "National Library of China",
   "rightsHolder": null,
   "licence": null,
   "language": "zh",
-  "origin": "official",
+  "origin": "derived",
   "status": "active",
   "source": null,
   "versions": [
@@ -20,7 +20,7 @@
       "sha256": "5db0887788666759a7baa24bcb4148eecc6bd2d9da54abe8ba73f319fcf26ae0",
       "bytes": 364293,
       "conceptCount": 1045,
-      "origin": "official",
+      "origin": "derived",
       "versionLabel": "2026-12-16",
       "originalName": "clc-2026-12-16-5db08877.ttl",
       "addedAt": "2026-12-16T15:12:18.338Z",
@@ -60,6 +60,17 @@
       "sourcePointerArweaveTxId": null,
       "mappingSha256": "b58b7150ea64f6fac750bae629802b57bb1a25a9646e90d9236d07c0168944e5",
       "arweaveTxId": "EQ5xgBSXccdr_-fA-eBD2m3ZzWxSupDokyd0tLW29EI",
+      "mappingArweaveTxId": "aPiFzKnBY1yyS4mSG3nB7WbFsuGbq9fFe-GHV_Y4hQM"
+    },
+    {
+      "path": "taxonomies/tags_clc",
+      "contentSha256": "7b01ce4e54235248804c09e467b9394ca03b367c624a714701a3ea66c883945e",
+      "tagCount": 1046,
+      "languages": 27,
+      "createdAt": "2026-12-17T15:11:35.625Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "b58b7150ea64f6fac750bae629802b57bb1a25a9646e90d9236d07c0168944e5",
+      "arweaveTxId": "PChoqBsHvgSwzfBcX8V5Qei4zW4xduPeuZ0H4YQ1A5M",
       "mappingArweaveTxId": "aPiFzKnBY1yyS4mSG3nB7WbFsuGbq9fFe-GHV_Y4hQM"
     }
   ]

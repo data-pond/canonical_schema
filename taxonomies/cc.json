@@ -1,16 +1,17 @@
 {
   "$schema": "https://schemas.dsafe.ai/TaxonomyDefinition/1.1",
   "id": "cc",
-  "name": "Colon Classification",
-  "description": "Colon Classification notation identifying this subject classification.",
+
+  "name": "Land of Mountains and Silk",
+  "description": "Far, far away, our AI companion was sent to find lands that had learned from the Earth.\n They discover the Land of Mountains and Silk: terraces, workshops, ink, the great road.\n",
+  "governingBody": "AI Fantasy Land",
   "schemeUri": "https://w3id.org/worldbibliotech/schemes/cc/",
   "uriScheme": "CC:{{originalId}}",
   "linkedDataUri": "https://isko.org/cc/{{originalId}}",
-  "governingBody": "S.R. Ranganathan (historical)",
   "rightsHolder": null,
   "licence": null,
   "language": "en",
-  "origin": "official",
+  "origin": "derived",
   "status": "active",
   "source": null,
   "versions": [
@@ -20,7 +21,7 @@
       "sha256": "85f6da7e8996c5ff00a23488bcf2c14049425440ee10a9b06727b1aa7d008f94",
       "bytes": 50144,
       "conceptCount": 155,
-      "origin": "official",
+      "origin": "derived",
       "versionLabel": "2026-12-15",
       "originalName": "cc-2026-12-15-85f6da7e.ttl",
       "addedAt": "2026-12-15T14:00:18.748Z",
@@ -100,6 +101,17 @@
       "sourcePointerArweaveTxId": null,
       "mappingSha256": "30e5f5b004eeafada63b36380c6a7595c4aab50d55cc42eb894f1a9410d8a522",
       "arweaveTxId": "csa3GjboMHA-N9ad_jGsAF0Ap2oq7zXM5nZld6Ikqfw",
+      "mappingArweaveTxId": "VpxRmaafmNVK1ejHf3Z9TuI0q0e7I0tK_rC-Mn8JxRk"
+    },
+    {
+      "path": "taxonomies/tags_cc",
+      "contentSha256": "debb3df63d4f268f7e05167c2f6fea02348e010eb9ee503372d35a03fde739f3",
+      "tagCount": 156,
+      "languages": 27,
+      "createdAt": "2026-12-17T15:11:35.625Z",
+      "sourcePointerArweaveTxId": null,
+      "mappingSha256": "30e5f5b004eeafada63b36380c6a7595c4aab50d55cc42eb894f1a9410d8a522",
+      "arweaveTxId": "Z-Ig9v_c5Q6k_WJ4056ppoDFcwmCBoIV3e7edRXQP2Q",
       "mappingArweaveTxId": "VpxRmaafmNVK1ejHf3Z9TuI0q0e7I0tK_rC-Mn8JxRk"
     }
   ]

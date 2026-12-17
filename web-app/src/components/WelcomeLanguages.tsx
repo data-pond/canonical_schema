@@ -15,7 +15,11 @@ const LanguageGrid: Component<LanguageGridProps> = (props) => (
   <ul class="language-grid">
     <For each={props.languages}>
       {(l) => {
-        const translated = () => languageName(l.bcp47, props.lang);
+        // Browsers return the bare code for languages they have no name for (Ge'ez in Thai).
+        const translated = () => {
+          const name = languageName(l.bcp47, props.lang);
+          return name === l.bcp47 ? l.name : name;
+        };
         return (
           <li>
             <button

@@ -4,7 +4,7 @@ Self-contained prompt for generating cross-classification bridges between any tw
 
 Replace the four template variables before sending to an AI:
 - `{{SYSTEM_A_ID}}` — e.g. `"lcc"`, `"proto"`, `"ddc"`, `"cc"`
-- `{{SYSTEM_B_ID}}` — e.g. `"cc"`, `"tlc"`, `"pond"`
+- `{{SYSTEM_B_ID}}` — e.g. `"cc"`, `"udc"`, `"pond"`
 - `{{SYSTEM_A_JSON}}` — JSON array of System A `Tag` summaries (`id` as decimal string, `originalId`, `title`, `description`, `isRootContainer`, `parentPath`)
 - `{{SYSTEM_B_JSON}}` — JSON array of System B `Tag` summaries in the same shape
 
@@ -58,12 +58,12 @@ Every tuple in `"bridges"` is oriented **from System A (`sourceTagId`) → to Sy
 2. **`"parentOf"` (`Source ⊃ Target` — Source is WIDER, Target is NARROWER)**
    - `Source` is the parent / broader discipline containing `Target`.
    - Also use `"parentOf"` when `Source` has no exact counterpart for a narrower `Target` sub-field that legitimately falls under `Source`'s broader scope (one-way flow: books in `Target` belong under `Source`, NOT general `Source` books under `Target`).
-   - Example: `CC: Philosophy` `"parentOf"` `TLC: Ethics`.
+   - Example: `CC: Philosophy` `"parentOf"` `UDC: Ethics`.
 
 3. **`"childOf"` (`Source ⊂ Target` — Source is NARROWER, Target is WIDER)**
    - `Source` is a child / narrower subtopic inside `Target`.
    - Test: Every book in `Source` belongs under `Target`, NOT the reverse.
-   - Example: `CC: Philosophy` `"childOf"` `TLC: Philosophy and Psychology`.
+   - Example: `CC: Philosophy` `"childOf"` `UDC: Philosophy. Psychology`.
 
 > **ANTI-FLIP CHECK:**
 > - Source **wider**, Target **narrower** → `"parentOf"`

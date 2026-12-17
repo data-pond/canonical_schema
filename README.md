@@ -47,7 +47,7 @@ Most apps never install it directly. `@the_library/public` already ships the mod
 | Path | What it holds |
 |---|---|
 | `standards/*.json` | 4 identifier standard definitions (`isbn`, `issn`, `isni`, `orcid`) and legacy reference metadata (see [Standards](#standards)) |
-| `taxonomies/*.json` | Declarative taxonomy definitions (`TaxonomyDefinition.1.0`), one per classification scheme (`proto`, `lcc`, `ddc`, `udc`, `clc`, `bbk`, `tlc`, `cc`, `sudocs`, …) |
+| `taxonomies/*.json` | Declarative taxonomy definitions (`TaxonomyDefinition.1.0`), one per classification scheme (`proto`, `lcc`, `ddc`, `udc`, `clc`, `bbk`, `cc`, `sudocs`, …) |
 | `definitions/canonical/*.json` | 5 active model definitions: `Book`, `Person`, `Tag`, `Post`, `Settings` |
 | `definitions/canonical/enums/*.json` | 4 enums: `BookMethod`, `CopyrightStatus`, `QualityScore`, `RecordingStatus` |
 | `definitions/canonical/relationship-actions.json` | Numeric IDs of the relationship actions (`reply`, `postInTag`) |
@@ -241,7 +241,6 @@ Classification schemes are declared in `taxonomies/<id>.json` (`TaxonomyDefiniti
 | `udc` | Universal Decimal Classification | UDC Consortium | `classificationSystem: "udc"`, `originalId` |
 | `clc` | Chinese Library Classification | National Library of China | `classificationSystem: "clc"`, `originalId` |
 | `bbk` | Library-Bibliographical Classification (ББК) | Russian State Library | `classificationSystem: "bbk"`, `originalId` |
-| `tlc` | Thai Library Classification | National Library of Thailand | `classificationSystem: "tlc"`, `originalId` |
 | `cc` | Colon Classification | S.R. Ranganathan (historical) | `classificationSystem: "cc"`, `originalId` |
 | `sudocs` | Superintendent of Documents Classification | US Government Publishing Office | `classificationSystem: "sudocs"`, `originalId` |
 

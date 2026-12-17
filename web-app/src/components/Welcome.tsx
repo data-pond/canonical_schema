@@ -52,6 +52,8 @@ export const Welcome: Component<WelcomeProps> = (props) => {
 
   // A returning visitor has answered already: open on the systems and the news.
   const [step, setStep] = createSignal<1 | 2 | 3>(props.languages.length > 0 ? 3 : 1);
+  // The favourite can change later in the explorer's toolbar, so it always leads here.
+  const languagesRead = () => [props.lang, ...props.languages.filter((l) => l !== props.lang)];
   const heading = () => [t().langTitle, t().countTitle, t().title][step() - 1];
   let headingRef: HTMLHeadingElement | undefined;
   const goTo = (next: 1 | 2 | 3) => {
@@ -69,7 +71,7 @@ export const Welcome: Component<WelcomeProps> = (props) => {
           </Show>
           <Show when={step() === 3}>
             <span>
-              {t().language}: <strong>{props.languages.map(formatShortLangName).join(' · ')}</strong>
+              {t().language}: <strong>{languagesRead().map(formatShortLangName).join(' · ')}</strong>
             </span>
             <button type="button" class="ghost-btn" onClick={() => goTo(1)}>{t().change}</button>
           </Show>

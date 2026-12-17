@@ -41,6 +41,7 @@ it('asks for the favourite language, then the others, then the system', () => {
     const names = [...host.querySelectorAll('.choice-name')].map((n) => n.textContent);
     expect(names.slice(0, 2)).toEqual(['ไทย', 'English']);
     expect(host.querySelector('.system-card')).toBeNull();
+    expect(choice('ግዕዝ').querySelector('.choice-note')?.textContent).not.toBe('gez');
     choice('ไทย').click();
 
     // Step 2: "two or more" needs at least one more language.
@@ -52,6 +53,9 @@ it('asks for the favourite language, then the others, then the system', () => {
     choice('English').click();
     next.click();
     expect(languages()).toEqual(['th', 'fr', 'en']);
+    setLang('en');
+    expect(host.querySelector('.welcome-bar strong')?.textContent).toBe('English · ไทย · Français');
+    setLang('th');
 
     // Step 3: the systems and the news.
     const cards = [...host.querySelectorAll<HTMLButtonElement>('.system-card')];

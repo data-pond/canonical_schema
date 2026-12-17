@@ -762,158 +762,6 @@
       ]
     },
     {
-      "id": "tlc",
-      "name": "Thai Library Classification",
-      "description": "TLC notation identifying this subject classification.",
-      "schemeUri": "https://w3id.org/worldbibliotech/schemes/tlc/",
-      "uriScheme": "TLC:{{originalId}}",
-      "linkedDataUri": "https://nlt.go.th/tlc/{{originalId}}",
-      "governingBody": "National Library of Thailand",
-      "rightsHolder": null,
-      "licence": null,
-      "language": "th",
-      "origin": "official",
-      "status": "active",
-      "skosPath": "files/tlc/tlc-2026-12-15-4c111b04.ttl",
-      "localUrl": "/skos-sources/files/tlc/tlc-2026-12-15-4c111b04.ttl",
-      "arweaveTxId": "bNVM4vi5Fkdur7G8cmdRQOGNap-sIDu7aP9vmMq7wHk",
-      "sha256": "4c111b048967d35ef273d941895fe5ddba875e7ad73dc4add304b67edaf74082",
-      "bytes": 284588,
-      "conceptCount": 713,
-      "translations": [
-        {
-          "lang": "amh",
-          "localUrl": "/skos-sources/translations/tlc/amh.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "ara",
-          "localUrl": "/skos-sources/translations/tlc/ara.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "cat",
-          "localUrl": "/skos-sources/translations/tlc/cat.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "deu",
-          "localUrl": "/skos-sources/translations/tlc/deu.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "eng",
-          "localUrl": "/skos-sources/translations/tlc/eng.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "fas",
-          "localUrl": "/skos-sources/translations/tlc/fas.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "fra",
-          "localUrl": "/skos-sources/translations/tlc/fra.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "gez",
-          "localUrl": "/skos-sources/translations/tlc/gez.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "heb",
-          "localUrl": "/skos-sources/translations/tlc/heb.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "hin",
-          "localUrl": "/skos-sources/translations/tlc/hin.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "ind",
-          "localUrl": "/skos-sources/translations/tlc/ind.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "ita",
-          "localUrl": "/skos-sources/translations/tlc/ita.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "jpn",
-          "localUrl": "/skos-sources/translations/tlc/jpn.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "kor",
-          "localUrl": "/skos-sources/translations/tlc/kor.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "nld",
-          "localUrl": "/skos-sources/translations/tlc/nld.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "orm",
-          "localUrl": "/skos-sources/translations/tlc/orm.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "pol",
-          "localUrl": "/skos-sources/translations/tlc/pol.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "por",
-          "localUrl": "/skos-sources/translations/tlc/por.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "rus",
-          "localUrl": "/skos-sources/translations/tlc/rus.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "spa",
-          "localUrl": "/skos-sources/translations/tlc/spa.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "swe",
-          "localUrl": "/skos-sources/translations/tlc/swe.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "tir",
-          "localUrl": "/skos-sources/translations/tlc/tir.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "tur",
-          "localUrl": "/skos-sources/translations/tlc/tur.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "ukr",
-          "localUrl": "/skos-sources/translations/tlc/ukr.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "vie",
-          "localUrl": "/skos-sources/translations/tlc/vie.ttl",
-          "arweaveTxId": null
-        },
-        {
-          "lang": "zho",
-          "localUrl": "/skos-sources/translations/tlc/zho.ttl",
-          "arweaveTxId": null
-        }
-      ]
-    },
-    {
       "id": "udc",
       "name": "Universal Decimal Classification",
       "description": "UDC notation identifying this subject classification.",
@@ -1108,16 +956,6 @@
       "bytes": 3407
     },
     {
-      "id": "bbk-tlc",
-      "fileName": "bbk-tlc.ttl",
-      "sourceSystem": "bbk",
-      "targetSystem": "tlc",
-      "localUrl": "/skos-sources/bridges/bbk-tlc.ttl",
-      "arweaveTxId": null,
-      "sha256": "e96a1a9953769d2e10b956140fb6ecf6e89d1ace37a714e338b30c90bc03b558",
-      "bytes": 51862
-    },
-    {
       "id": "bbk-udc",
       "fileName": "bbk-udc.ttl",
       "sourceSystem": "bbk",
@@ -1166,16 +1004,6 @@
       "arweaveTxId": null,
       "sha256": "0e5b24d222d5597f1b3adc4990ace923f1dc3073efce96b0c77420b76cc2c0ef",
       "bytes": 1301
-    },
-    {
-      "id": "cc-tlc",
-      "fileName": "cc-tlc.ttl",
-      "sourceSystem": "cc",
-      "targetSystem": "tlc",
-      "localUrl": "/skos-sources/bridges/cc-tlc.ttl",
-      "arweaveTxId": null,
-      "sha256": "35d180c701447f0b7fa815a0c18cb64c373b55a7147eb878a091855271e01c27",
-      "bytes": 25083
     },
     {
       "id": "cc-udc",
@@ -1228,16 +1056,6 @@
       "bytes": 2408
     },
     {
-      "id": "clc-tlc",
-      "fileName": "clc-tlc.ttl",
-      "sourceSystem": "clc",
-      "targetSystem": "tlc",
-      "localUrl": "/skos-sources/bridges/clc-tlc.ttl",
-      "arweaveTxId": null,
-      "sha256": "c886da7148f68f2ea4904a42e07dbb69875cce8c33a8dc7033a6e8502b03d1ca",
-      "bytes": 62140
-    },
-    {
       "id": "clc-udc",
       "fileName": "clc-udc.ttl",
       "sourceSystem": "clc",
@@ -1286,16 +1104,6 @@
       "arweaveTxId": null,
       "sha256": "2469b3b4f66174d721e39fd3707d376a9225d3e23f6019a6e1beb115d0d073ad",
       "bytes": 11625
-    },
-    {
-      "id": "pond-tlc",
-      "fileName": "pond-tlc.ttl",
-      "sourceSystem": "pond",
-      "targetSystem": "tlc",
-      "localUrl": "/skos-sources/bridges/pond-tlc.ttl",
-      "arweaveTxId": null,
-      "sha256": "84bec3b4cc8df40a55ef8f59444bba80ad963dc7b3856f0fac9a5a28fca327a2",
-      "bytes": 1542
     },
     {
       "id": "pond-udc",
@@ -1348,16 +1156,6 @@
       "bytes": 11621
     },
     {
-      "id": "proto-tlc",
-      "fileName": "proto-tlc.ttl",
-      "sourceSystem": "proto",
-      "targetSystem": "tlc",
-      "localUrl": "/skos-sources/bridges/proto-tlc.ttl",
-      "arweaveTxId": null,
-      "sha256": "8efa83f86a0d4ceb03612aa8a0f1eac800c7e2eb3944b4dc507b95a253ff0c42",
-      "bytes": 4302
-    },
-    {
       "id": "proto-udc",
       "fileName": "proto-udc.ttl",
       "sourceSystem": "proto",
@@ -1366,56 +1164,6 @@
       "arweaveTxId": null,
       "sha256": "f60faecdead48580f603cd5db412981c5cd01e2f6e4e0dccd4b10118a8685e75",
       "bytes": 5439
-    },
-    {
-      "id": "tlc-bbk",
-      "fileName": "tlc-bbk.ttl",
-      "sourceSystem": "tlc",
-      "targetSystem": "bbk",
-      "localUrl": "/skos-sources/bridges/tlc-bbk.ttl",
-      "arweaveTxId": null,
-      "sha256": "a07d00345407dedc8e86436d2e1c4c1db12dd6efa854647fcf56b953f37c22da",
-      "bytes": 50395
-    },
-    {
-      "id": "tlc-clc",
-      "fileName": "tlc-clc.ttl",
-      "sourceSystem": "tlc",
-      "targetSystem": "clc",
-      "localUrl": "/skos-sources/bridges/tlc-clc.ttl",
-      "arweaveTxId": null,
-      "sha256": "6208e5eb543f224ce1f1cb0036f23335e6084c559d634c11d6ea9e44bc97e06a",
-      "bytes": 59246
-    },
-    {
-      "id": "tlc-pond",
-      "fileName": "tlc-pond.ttl",
-      "sourceSystem": "tlc",
-      "targetSystem": "pond",
-      "localUrl": "/skos-sources/bridges/tlc-pond.ttl",
-      "arweaveTxId": null,
-      "sha256": "e8f7ca01788fa4dc6e59e527060d2c4aca172b16119061f1c7aef6728364d77c",
-      "bytes": 1544
-    },
-    {
-      "id": "tlc-proto",
-      "fileName": "tlc-proto.ttl",
-      "sourceSystem": "tlc",
-      "targetSystem": "proto",
-      "localUrl": "/skos-sources/bridges/tlc-proto.ttl",
-      "arweaveTxId": null,
-      "sha256": "4989f253c8095b9ddc7aab1b7fd4344d1958d419076824faf2ad44c700a09683",
-      "bytes": 4979
-    },
-    {
-      "id": "tlc-udc",
-      "fileName": "tlc-udc.ttl",
-      "sourceSystem": "tlc",
-      "targetSystem": "udc",
-      "localUrl": "/skos-sources/bridges/tlc-udc.ttl",
-      "arweaveTxId": null,
-      "sha256": "1105357527b01cfe2758a43a50b5f6b286feb52c55ccf96954db572934536c37",
-      "bytes": 59401
     },
     {
       "id": "udc-bbk",
@@ -1466,16 +1214,6 @@
       "arweaveTxId": null,
       "sha256": "4010aabc1d6a9beb155f6fb988d0a85f857b5c0dfba466b945b60b10b513329d",
       "bytes": 5010
-    },
-    {
-      "id": "udc-tlc",
-      "fileName": "udc-tlc.ttl",
-      "sourceSystem": "udc",
-      "targetSystem": "tlc",
-      "localUrl": "/skos-sources/bridges/udc-tlc.ttl",
-      "arweaveTxId": null,
-      "sha256": "519e55598b8e6440231eda23d9d6964d9e1bc9d69169e77ee09622a712c06998",
-      "bytes": 60937
     }
   ]
 }
